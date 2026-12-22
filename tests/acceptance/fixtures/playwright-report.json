@@ -1,0 +1,38 @@
+{
+  "suites": [
+    {
+      "title": "routes.matrix.spec.ts",
+      "specs": [],
+      "suites": [
+        {
+          "title": "[CHK-E2E-01] route matrix",
+          "specs": [
+            {
+              "title": "home desktop light",
+              "tests": [{ "status": "expected", "results": [{ "status": "passed" }] }]
+            },
+            {
+              "title": "home mobile dark",
+              "tests": [{ "status": "unexpected", "results": [{ "status": "failed" }] }]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "ecg.interaction.spec.ts",
+      "specs": [
+        {
+          "title": "[CHK-E2E-07] keyboard calipers",
+          "tests": [{ "status": "expected", "results": [{ "status": "passed" }] }]
+        },
+        {
+          "title": "[CHK-E2E-07] touch-only check",
+          "tests": [{ "status": "skipped", "results": [{ "status": "skipped" }] }]
+        },
+        { "title": "[CHK-E2E-09] storage failure", "tests": [] }
+      ]
+    }
+  ],
+  "errors": [{ "message": "Error: cannot load mobile.resilience.perf.spec.ts" }]
+}

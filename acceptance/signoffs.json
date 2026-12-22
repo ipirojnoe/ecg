@@ -1,0 +1,5 @@
+{
+  "schema_version": "1",
+  "purpose": "Подписи ручных и экспертных проверок. Запись: {check_id, verdict: approved|rejected, reviewer, role, date (YYYY-MM-DD), evidence (путь к отчёту или скриншотам), scope, notes}. Запись делает только человек-проверяющий; агент не создаёт подписи от чужого имени.",
+  "signoffs": []
+}

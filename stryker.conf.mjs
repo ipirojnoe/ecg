@@ -1,0 +1,53 @@
+// StrykerJS mutation configuration for critical pure modules.
+// Thresholds must not be lowered silently.
+export default {
+  mutate: [
+    'src/ecg/transform.ts',
+    'src/ecg/measurements.ts',
+    'src/education/grading.ts',
+    'src/education/protocol.ts',
+    'src/education/progress/**/*.ts',
+    'src/education/progressMigration.ts',
+    'src/education/progressSave.ts',
+    'src/education/progressStorage.ts',
+  ],
+  testRunner: 'vitest',
+  vitest: { configFile: 'vitest.mutation.config.ts' },
+  coverageAnalysis: 'perTest',
+  reporters: ['progress', 'clear-text', 'json', 'html'],
+  jsonReporter: { fileName: 'reports/mutation/mutation.json' },
+  htmlReporter: { fileName: 'reports/mutation/mutation.html' },
+  thresholds: { high: 80, low: 70, break: 65 },
+  concurrency: 4,
+  timeoutMS: 30000,
+  maxTestRunnerReuse: 0,
+  tempDirName: '.stryker-tmp',
+  cleanTempDir: true,
+  ignoreStatic: true,
+  // Avoid copying caches, data and tooling into the sandbox (huge, unused by unit tests).
+  ignorePatterns: [
+    '/.cache',
+    '/.venv',
+    '/dist',
+    '/coverage',
+    '/tmp',
+    '/playwright-report',
+    '/test-results',
+    '/docs',
+    '/medical',
+    '/scripts',
+    '/tests/e2e',
+    '/tests/medical',
+    '/tests/fixtures',
+    '/tests/reference',
+    '/.github',
+    '/reports',
+    '*.md',
+    '*.pdf',
+    'requirements*.txt',
+    'package-lock.json',
+  ],
+  // Vitest/Vite handles TypeScript transforms; disabling Stryker's type-check preprocessor avoids
+  // parsing unrelated files and caches and is standard for Vitest-based TypeScript projects.
+  disableTypeChecks: false,
+};

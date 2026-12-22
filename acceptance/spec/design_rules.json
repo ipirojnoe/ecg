@@ -1,0 +1,64 @@
+{
+  "schema_version": "1",
+  "purpose": "Static frontend rules for CHK-UI-01..06. Paths are relative to the repository root.",
+  "color_literal_allowed_files": ["src/styles/tokens.css", "src/ecg/theme.ts"],
+  "color_literal_pattern": "#[0-9a-fA-F]{3,8}\\b|\\brgba?\\(|\\bhsla?\\(",
+  "inline_style": {
+    "allowed_files": [
+      "src/ecg/viewer/EcgCanvasSurface.tsx",
+      "src/ecg/viewer/Loupe.tsx",
+      "src/components/ui/ProgressBar.tsx",
+      "src/components/ui/Meter.tsx",
+      "src/pages/calibration/CalibrationRuler.tsx"
+    ],
+    "forbidden_properties_pattern": "(margin|padding|color|background|font|border|gap|display|position|left|top)\\s*:"
+  },
+  "max_lines": {
+    "tsx": 300,
+    "ts": 450,
+    "css": 600
+  },
+  "max_lines_exempt": ["src/medical/schemas.ts"],
+  "forbidden_calls": [
+    {
+      "pattern": "window\\.location\\.reload",
+      "why": "сброс состояния через перезагрузку страницы"
+    },
+    {
+      "pattern": "\\balert\\(",
+      "why": "нативный alert"
+    },
+    {
+      "pattern": "\\bwindow\\.confirm\\(|\\bconfirm\\(",
+      "why": "нативный confirm (использовать Dialog)"
+    },
+    {
+      "pattern": "dangerouslySetInnerHTML",
+      "why": "небезопасная вставка HTML"
+    }
+  ],
+  "external_url_pattern": "https?://(fonts\\.googleapis|fonts\\.gstatic|cdn\\.|unpkg\\.com|cdn\\.jsdelivr|cdn\\.tailwindcss)",
+  "fonts": {
+    "dir_candidates": ["public/fonts", "src/assets/fonts"],
+    "required_families": ["Ubuntu"],
+    "format": ".woff2"
+  },
+  "copy": {
+    "description": "All user-facing Russian copy lives in the copy dictionary; .tsx files contain no Cyrillic literals (comments excluded).",
+    "dictionary_file": "src/copy/ru.ts",
+    "scan_globs": ["src/pages", "src/components", "src/ecg", "src/app"],
+    "allow_files": []
+  },
+  "testid_registry_file": "src/testing/testIds.ts",
+  "bundle_budget": {
+    "purpose": "CHK-PERF-01: measured on dist/ after `npm run build`; gzip level 9. Baseline 2026-12-19: one entry chunk 457 KB raw / ~129 KB gzip.",
+    "entry_js_gzip_kib_max": 90,
+    "any_js_chunk_gzip_kib_max": 120,
+    "css_gzip_kib_max": 30,
+    "require_route_level_splitting_min_chunks": 4
+  },
+  "production_forbidden_strings": {
+    "purpose": "CHK-UI-07: test hooks must be compiled out of the production build (VITE_E2E unset).",
+    "strings": ["__ECG_TEST_APIS__"]
+  }
+}

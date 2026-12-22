@@ -1,0 +1,317 @@
+{
+  "datasets": [
+    {
+      "annotation_origin": "Clinical ECG reports mapped to SCP-ECG statements; some records include human validation flags. Base release has no beat-level waveform delineation.",
+      "diagnostic_classification": "SCP-ECG statement codes with likelihood scores; diagnostic statements in scp_statements.csv",
+      "doi": "10.13026/kfzx-aw45",
+      "duration_seconds": 10,
+      "id": "ptb-xl",
+      "imported": true,
+      "imported_record_count": 81,
+      "known_limitations": [
+        "Likelihood scores are not formal probabilities; only labels scored 100 (or rhythm/form codes with unknown likelihood 0 that the physician report confirms) are used as answers, and even those remain source labels, not physician re-verification by this project.",
+        "All selected PTB-XL records are the original 500 Hz waveforms (records500, task T1.5).",
+        "No beat-level annotations in the base PTB-XL release; auxiliary PTB-XL+ 12SL statements are automatic algorithm output, not physician labels."
+      ],
+      "label_fields": [
+        "scp_codes",
+        "infarction_stadium1",
+        "infarction_stadium2",
+        "heart_axis",
+        "validated_by_human"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "AVR",
+        "AVL",
+        "AVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "license": "CC-BY-4.0",
+      "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+      "record_format": "WFDB format 16, 12 leads, original 500 Hz files (records500)",
+      "sampling_frequency_hz": [
+        100,
+        500
+      ],
+      "selection_reason": "Broad diagnostic label coverage including myocardial infarction stages, hypertrophy, conduction disturbances, pre-excitation, long QT and axis findings.",
+      "title": "PTB-XL, a large publicly available electrocardiography dataset",
+      "url": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "version": "1.0.3"
+    },
+    {
+      "annotation_origin": "Derived features and measurements from PTB-XL waveforms and clinical labels",
+      "diagnostic_classification": "Derived ECG features, delineation and SCP labels linked to PTB-XL",
+      "doi": "10.13026/g6h6-7g88",
+      "duration_seconds": 10,
+      "id": "ptb-xl-plus",
+      "imported": true,
+      "imported_record_count": 81,
+      "known_limitations": [
+        "Only labels/12sl_statements.csv, mapping and SNOMED description metadata are imported; features, median beats and delineations are not imported.",
+        "12SL statements are automatic algorithm output, not physician diagnosis; they may be discordant with PTB-XL cardiologist reports and are mapped only via explicit rules with limitation notes."
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVR",
+        "aVL",
+        "aVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "license": "CC-BY-4.0",
+      "license_url": "https://physionet.org/files/ptb-xl-plus/1.0.1/LICENSE.txt",
+      "record_format": "Auxiliary labels/12sl_statements.csv merged onto selected PTB-XL WFDB records; derived features/median beats not imported",
+      "sampling_frequency_hz": [
+        100,
+        500
+      ],
+      "selection_reason": "Auxiliary automatic Marquette 12SL diagnostic statements attached to selected PTB-XL records to support explicit algorithm-labelled coverage of rare findings; never treated as physician labels. Global 12SL and Uni-G features (features/12sl_features.csv, unig_features.csv) are used only by the automated answer-key cross-check (crosscheck_answer_keys.py) as independent measurements, never as answers.",
+      "title": "PTB-XL+, a comprehensive electrocardiographic feature dataset",
+      "url": "https://physionet.org/content/ptb-xl-plus/1.0.1/",
+      "version": "1.0.1"
+    },
+    {
+      "annotation_origin": "Physician-labeled rhythm and conditions; per dataset description a second physician validated and disagreements were adjudicated. Labels apply to the 10-second recording; no beat-level annotations.",
+      "diagnostic_classification": "SNOMED CT codes in header #Dx; ConditionNames_SNOMED-CT.csv maps acronyms to codes",
+      "doi": "10.13026/wgex-er52",
+      "duration_seconds": 10,
+      "id": "chapman",
+      "imported": true,
+      "imported_record_count": 28,
+      "known_limitations": [
+        "Several additional conditions were applied to the entire 10-second waveform rather than annotated per beat.",
+        "Condition acronyms are not all present in the 113-topic taxonomy; unmapped labels remain raw labels.",
+        "No beat-level annotations.",
+        "ConditionNames_SNOMED-CT.csv lists 63 acronyms and repeats some codes; 94 codes occur in the headers. Names of all of them are kept in medical/mappings/chapman_snomed_names.json (missing names from the PhysioNet/CinC Challenge 2021 SNOMED tables)."
+      ],
+      "label_fields": [
+        "Dx",
+        "Age",
+        "Sex"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVR",
+        "aVL",
+        "aVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "license": "CC-BY-4.0",
+      "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+      "record_format": "WFDB header with MATLAB container (format 16+24), 12 leads",
+      "sampling_frequency_hz": [
+        500
+      ],
+      "selection_reason": "Independent 12-lead 500 Hz source with clear physician-assigned rhythm and axis labels for atrial flutter, sinus bradycardia, first-degree AV block, sinus tachycardia and axis deviation. T1.8 adds 24 records chosen from all 45,152 headers for topics below target (SNOMED CT codes with an explicit mapping rule; ambiguous codes are excluded with a reason).",
+      "title": "A large scale 12-lead electrocardiogram database for arrhythmia study (Chapman-Shaoxing-Ningbo)",
+      "url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "annotation_origin": "Manual delineation by certified cardiologists independently for each of 12 leads (dataset README); diagnosis labels recorded alongside the ECG.",
+      "diagnostic_classification": "Cardiologist-assigned labels in ludb.csv and header comments (rhythm, axis, conduction, extrasystoles, hypertrophy, pacing, ischemia, repolarization)",
+      "doi": "10.13026/eegm-h675",
+      "duration_seconds": 10,
+      "id": "ludb",
+      "imported": true,
+      "imported_record_count": 43,
+      "known_limitations": [
+        "A 200-record Russian validation database; not population-representative.",
+        "Diagnosis vocabulary is free text and must be mapped carefully; some historical/abbreviated labels (e.g. 'P-synchrony') need conservative interpretation.",
+        "Annotations per lead may have different beat counts and do not imply a global multi-lead onset."
+      ],
+      "label_fields": [
+        "Sex",
+        "Age",
+        "Rhythms",
+        "Electric axis of the heart",
+        "Conduction abnormalities",
+        "Extrasystolies",
+        "Hypertrophies",
+        "Cardiac pacing",
+        "Ischemia",
+        "Non-specific repolarization abnormalities",
+        "Other states"
+      ],
+      "leads": [
+        "i",
+        "ii",
+        "iii",
+        "avr",
+        "avl",
+        "avf",
+        "v1",
+        "v2",
+        "v3",
+        "v4",
+        "v5",
+        "v6"
+      ],
+      "license": "ODC-By-1.0",
+      "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+      "record_format": "WFDB format 16; 12 per-lead annotation files with manual P/QRS/T onsets, peaks and offsets",
+      "sampling_frequency_hz": [
+        500
+      ],
+      "selection_reason": "Primary source for manual P/QRS/T delineation reference measurements and a broad set of rhythms, blocks, pacing, hypertrophy, ischemia and early repolarization labels.",
+      "title": "Lobachevsky University Electrocardiography Database (LUDB)",
+      "url": "https://physionet.org/content/ludb/1.0.1/",
+      "version": "1.0.1"
+    },
+    {
+      "annotation_origin": "Reference beat annotations produced/verified by cardiologists as described in PhysioNet documentation",
+      "diagnostic_classification": "Beat-level WFDB reference annotations in .atr (e.g. N, V, A, F, L, R); no single per-record diagnosis string",
+      "doi": "10.13026/C2F305",
+      "duration_seconds": 1800,
+      "id": "mit-bih-arrhythmia",
+      "imported": true,
+      "imported_record_count": 7,
+      "known_limitations": [
+        "Beat annotation symbols describe beats, not an overall clinical diagnosis; we do not infer mono/polymorphic PVC subtype.",
+        "Only 2 leads and a special 212 packed format require an independent decoder and UI support for long rhythm strips.",
+        "Only 3 records imported; no claim of representative arrhythmia prevalence."
+      ],
+      "label_fields": [
+        "atr symbols",
+        "aux_note rhythm/comment annotations"
+      ],
+      "leads": [
+        "MLII",
+        "V1"
+      ],
+      "license": "ODC-By-1.0",
+      "license_url": "https://physionet.org/content/mitdb/1.0.0/",
+      "record_format": "WFDB format 212, 2 channels, 30 minutes",
+      "sampling_frequency_hz": [
+        360
+      ],
+      "selection_reason": "Long real 2-lead rhythm strips with expert beat annotations for PVC, fusion, couplet/run annotation tasks and technical rendering/performance validation.",
+      "title": "MIT-BIH Arrhythmia Database",
+      "url": "https://physionet.org/content/mitdb/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "annotation_origin": "Reference rhythm annotations in .atr files as documented by PhysioNet",
+      "diagnostic_classification": "Rhythm-change annotations in .atr aux_note: e.g. N, VF, VT, VFL, BI, NOISE",
+      "doi": "10.13026/C22P44",
+      "duration_seconds": 2100,
+      "id": "vfdb",
+      "imported": true,
+      "imported_record_count": 1,
+      "known_limitations": [
+        "Two channels share the original name 'ECG'; the UI labels them ECG 1 and ECG 2 without inferring lead identity.",
+        "Rhythm annotation segments can include NOISE and unannotated prefixes; no beat-level P/QRS/T delineation.",
+        "Only record 426 imported (contains documented VF and VT segments)."
+      ],
+      "label_fields": [
+        "atr aux_note"
+      ],
+      "leads": [
+        "ECG",
+        "ECG"
+      ],
+      "license": "ODC-By-1.0",
+      "license_url": "https://physionet.org/content/vfdb/1.0.0/",
+      "record_format": "WFDB format 212, 2 unnamed ECG channels",
+      "sampling_frequency_hz": [
+        250
+      ],
+      "selection_reason": "Real ventricular fibrillation and ventricular tachycardia rhythm segments with dataset annotations.",
+      "title": "MIT-BIH Malignant Ventricular Ectopy Database",
+      "url": "https://physionet.org/content/vfdb/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "annotation_origin": "Manual boundary annotations by two cardiologists (first pass qt1/qt2 and second pass q1c/q2c) for selected beats; q1c second-pass annotator 1 used as curated reference annotator",
+      "diagnostic_classification": "No diagnosis labels; manual P/QRS/T boundary annotations (annotators qt1/qt2 first pass, q1c/q2c second pass (q1c is second-pass annotator 1)) plus beat annotations",
+      "doi": "10.13026/C24K53",
+      "duration_seconds": 900,
+      "id": "qtdb",
+      "imported": true,
+      "imported_record_count": 2,
+      "known_limitations": [
+        "Annotations are record-level reference boundaries and are displayed on reference signal 0 in this app; they are not claimed as simultaneous per-lead boundaries for signal 1.",
+        "Not all beats are annotated; only annotated beats yield reference intervals.",
+        "QTDB diagnoses are not provided, so cases are measurement-focused and do not assign a diagnosis."
+      ],
+      "label_fields": [
+        "q1c annotations",
+        "atr beat annotations"
+      ],
+      "leads": [
+        "MLII",
+        "V5"
+      ],
+      "license": "ODC-By-1.0",
+      "license_url": "https://physionet.org/content/qtdb/1.0.0/",
+      "record_format": "WFDB format 212, 2 leads, 15 minutes; 250 Hz signals resampled by PhysioNet from 360 Hz sources",
+      "sampling_frequency_hz": [
+        250
+      ],
+      "selection_reason": "Manual P/QRS/T boundary reference measurements on long 2-lead recordings for measurement validation and independent interval checks.",
+      "title": "QT Database",
+      "url": "https://physionet.org/content/qtdb/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "annotation_origin": "Dataset folder/filename category labels (2_Special_Form_VTTdP = Torsades de pointes / special-form polymorphic VT; 1_Dangerous_VFL_VF code VF = ventricular fibrillation; 3_Threatening_VT code VTHR = high-rate ventricular tachycardia); fragments are cut from VFDB rhythm episodes; no beat annotations.",
+      "diagnostic_classification": "Source category label from folder and filename; not an independent physician diagnosis for an individual fragment.",
+      "doi": "10.13026/kpfg-xs25",
+      "duration_seconds": 2,
+      "id": "ecg-fragment-dangerous-arrhythmia",
+      "imported": true,
+      "imported_record_count": 13,
+      "known_limitations": [
+        "Single-lead short ECG fragments without beat annotations; not full 12-lead diagnostic ECGs.",
+        "Category labels come from dataset folder/filename organization; expert clinical confirmation remains required.",
+        "Each fragment is a short segment, not a full rhythm strip showing QT prolongation."
+      ],
+      "label_fields": [
+        "folder",
+        "filename"
+      ],
+      "leads": [
+        "col 1"
+      ],
+      "license": "ODC-By-1.0",
+      "license_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/LICENSE.txt",
+      "record_format": "WFDB format 16, single-lead 2-3 s fragments at 250 Hz",
+      "sampling_frequency_hz": [
+        250
+      ],
+      "selection_reason": "Only open-license real ECG source found with an explicit Torsades de pointes category for rare arrhythmia coverage.",
+      "title": "ECG Fragment Database for Exploration of Dangerous Arrhythmia",
+      "url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+      "version": "1.0.0"
+    }
+  ],
+  "policy": {
+    "no_synthetic_clinical_data": true,
+    "raw_signal_policy": "Published binaries preserve source ADC sample values, lead order, sample count, sampling frequency and polarity. No generated leads, no morphology edits, no resampling and no synthetic ECGs are used as clinical cases.",
+    "search_and_annotation_policy": "Labels are preserved verbatim; normalized diagnoses are traceable mapping rules and never presented as independent physician conclusions for this app.",
+    "selection": "Curated subset for educational coverage and browser bundle limits; not a bulk mirror of PhysioNet."
+  },
+  "research_date": "2026-12-19",
+  "schema_version": "1.0.0"
+}

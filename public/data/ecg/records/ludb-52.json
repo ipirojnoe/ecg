@@ -1,0 +1,205 @@
+{
+  "annotation_files": [
+    "data/52.i",
+    "data/52.ii",
+    "data/52.iii",
+    "data/52.avr",
+    "data/52.avl",
+    "data/52.avf",
+    "data/52.v1",
+    "data/52.v2",
+    "data/52.v3",
+    "data/52.v4",
+    "data/52.v5",
+    "data/52.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      -1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      704.0,
+      1157.0,
+      1105.0,
+      693.0,
+      755.0,
+      1104.0,
+      776.0,
+      1574.0,
+      2024.0,
+      1924.0,
+      1576.0,
+      1452.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-52",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: vertical"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [
+      "Undefined ischemia/scar/supp.nstemi: apical",
+      "Undefined ischemia/scar/supp.nstemi: lateral wall"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Atrial flutter, typical"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "69",
+    "patient_id": "ludb-52",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-009",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "rhythms",
+      "source_label": "Atrial flutter, typical",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "original_files_fingerprint_sha256": "05e0da1b8c4076c9faf108694ac290df780f36f353b59ea5636030172e223d8d",
+  "original_id": "52",
+  "prepared_files_fingerprint_sha256": "a66bef77e497b1487700ed80e9b584faf4613defeda0da4ef0bc965851edd4d3",
+  "prepared_signal_sha256": "44c35fc93d614a40f227df95668ad3d370b985bc4ca872e086abe36f9dd547d7",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-52.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/52.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: vertical"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: apical"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: lateral wall"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,69 @@
+{
+  "exceptions": [
+    {
+      "case_id": "case-ptbxl-1075",
+      "detail_contains": "DX-022",
+      "reason": "В заключении врача выскальзывающий ритм из АВ-соединения указан предположительно («may reflect»), допускается и полная АВ-блокада на фоне фибрилляции предсердий; засчитываемый ответ требует проверки.",
+      "reviewer": "pending: подтвердить выскальзывающий ритм из АВ-соединения на фоне фибрилляции предсердий",
+      "rule": "AMBIGUOUS"
+    },
+    {
+      "case_id": "case-ptbxl-11602",
+      "detail_contains": "DX-023",
+      "reason": "Ускоренный ритм из АВ-соединения взят из автоматически созданного и неподтверждённого заключения («unbestätigter Bericht»); находку должен подтвердить врач.",
+      "reviewer": "pending: подтвердить ускоренный ритм из АВ-соединения",
+      "rule": "AMBIGUOUS"
+    },
+    {
+      "case_id": "case-ptbxl-11641",
+      "detail_contains": "DX-112",
+      "reason": "Перепутанные электроды рук указаны в заключении предположительно («möglicherweise vertauscht»); засчитываемый ответ требует проверки.",
+      "reviewer": "pending: подтвердить неправильное наложение электродов рук",
+      "rule": "AMBIGUOUS"
+    },
+    {
+      "case_id": "case-ptbxl-2262",
+      "detail_contains": "DX-014",
+      "reason": "Многофокусная предсердная тахикардия указана в заключении предположительно («possible chaotic atrial rhythm»); засчитываемый ответ требует проверки.",
+      "reviewer": "pending: подтвердить многофокусную предсердную тахикардию",
+      "rule": "AMBIGUOUS"
+    },
+    {
+      "case_id": "case-ptbxl-3301",
+      "detail_contains": "DX-016",
+      "reason": "Врач пишет, что три предсердные экстрасистолы подряд «можно расценить» как короткий пароксизм наджелудочковой тахикардии; засчитываемый ответ требует проверки.",
+      "reviewer": "pending: подтвердить короткий пароксизм предсердной тахикардии",
+      "rule": "AMBIGUOUS"
+    },
+    {
+      "case_id": "case-ptbxl-4054",
+      "detail_contains": "PACE",
+      "reason": "Метка PACE (кардиостимулятор) в базе, вероятно, ошибочна: в заключении врача описана АВ-блокада 2:1 и рекомендована имплантация кардиостимулятора, а не стимулированный ритм. Тема стимуляции не оценивается.",
+      "reviewer": "pending: подтвердить отсутствие стимулированного ритма и ошибочность метки PACE",
+      "rule": "R1"
+    },
+    {
+      "case_id": "case-ptbxl-4054",
+      "detail_contains": "PACE",
+      "reason": "Метка PACE (кардиостимулятор) в базе, вероятно, ошибочна: в заключении врача описана АВ-блокада 2:1 и рекомендована имплантация кардиостимулятора, а не стимулированный ритм. Тема стимуляции не оценивается.",
+      "reviewer": "pending: подтвердить отсутствие стимулированного ритма и ошибочность метки PACE",
+      "rule": "R3"
+    },
+    {
+      "case_id": "case-ptbxl-882",
+      "detail_contains": "DX-013",
+      "reason": "Многофокусный предсердный ритм указан в заключении предположительно («possible chaotic atrial rhythm»); засчитываемый ответ требует проверки.",
+      "reviewer": "pending: подтвердить многофокусный предсердный ритм",
+      "rule": "AMBIGUOUS"
+    },
+    {
+      "case_id": "case-ptbxl-9136",
+      "detail_contains": "DX-045",
+      "reason": "Врач закодировал АВ-блокаду II степени при предсердной тахикардии с проведением 2:1: спорно, считать ли это АВ-блокадой II степени 2:1 или только блокадой проведения при предсердной тахикардии (эффект дигиталиса).",
+      "reviewer": "pending: уточнить трактовку проведения 2:1 при предсердной тахикардии",
+      "rule": "AMBIGUOUS"
+    }
+  ],
+  "policy": "Waivers for answer-key findings (rules R1-R5 of CHK-CASE-01 and of validate_cases) and AMBIGUOUS markers for answers that rest on hedged or unresolved physician wording. Each entry: case_id, rule, detail_contains (substring of the finding or the taxonomy id), reason (Russian, shown to students as the case review_note), reviewer. reviewer=\"pending: <what to check>\" until a physician decides (decision D-02); such a case is published as disputed. Only an expert may replace pending with a name (CHK-EXP-02).",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,230 @@
+{
+  "annotation_files": [
+    "data/72.i",
+    "data/72.ii",
+    "data/72.iii",
+    "data/72.avr",
+    "data/72.avl",
+    "data/72.avf",
+    "data/72.v1",
+    "data/72.v2",
+    "data/72.v3",
+    "data/72.v4",
+    "data/72.v5",
+    "data/72.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      26.0,
+      -14.0,
+      -41.0,
+      -7.0,
+      33.0,
+      -28.0,
+      -7.0,
+      12.0,
+      13.0,
+      -13.0,
+      -25.0,
+      -15.0
+    ],
+    "gain_per_mv": [
+      3460.0,
+      1776.0,
+      3145.0,
+      2222.0,
+      3128.0,
+      1719.0,
+      1932.0,
+      1742.0,
+      1600.0,
+      1750.0,
+      1800.0,
+      2020.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-72",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [],
+    "conduction": [
+      "Incomplete right bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [
+      "P-synchrony"
+    ],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "75",
+    "patient_id": "ludb-72",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label P-synchrony is interpreted as atrial-sensing/ventricular-pacing (P-synchronous ventricular pacing); dataset does not specify full NBG mode.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-029",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Dual-chamber pacemaker: atrial sensing and ventricular pacing",
+      "name_ru": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+      "source_field": "pacing",
+      "source_label": "P-synchrony",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-013",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Incomplete right bundle branch block",
+      "name_ru": "Неполная блокада правой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Incomplete right bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-071"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "original_files_fingerprint_sha256": "d555ef54a3c74568f31ab8b7ceb5d54408e88dabdff18e5b836a092f47ebb562",
+  "original_id": "72",
+  "prepared_files_fingerprint_sha256": "6632fc6a006279fa852ff34aaf3cd308778a4d49e2438caf0c82281afcbf9488",
+  "prepared_signal_sha256": "2b4b4c6b33c21ad82e03b3cf5f32c7d2bf2446f6dfefb519a5cc221830786269",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-72.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/72.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

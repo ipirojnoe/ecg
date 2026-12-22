@@ -1,0 +1,267 @@
+{
+  "case_id": "case-ecgfrag-419c-vttdp-3998s",
+  "claim_ids": [
+    "CLM-PVT-TDP",
+    "CLM-RU-VA-LQTS",
+    "CLM-RU-VA-SCHWARTZ-SCORE",
+    "CLM-RU-VA-TDP-DEF",
+    "CLM-RU-VA-VT-DEF",
+    "CLM-TDP-MECHANISM",
+    "CLM-TDP-SHORT-RUNS",
+    "CLM-TDP-SIGNIFICANCE",
+    "CLM-TREMOR-AF-MIMIC",
+    "CLM-VF-FEATURES",
+    "CLM-VT-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "не указан",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "не указан",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-TDP"
+  ],
+  "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 92,
+  "ecg_id": "ecgfrag-419c-vttdp-3998s",
+  "ecg_summary": {
+    "duration_seconds": 2.884,
+    "leads": [
+      "col 1"
+    ],
+    "n_leads": 1,
+    "n_samples": 721,
+    "sampling_frequency_hz": 250.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Source folder/filename category 2_Special_Form_VTTdP labels a short single-lead dangerous-arrhythmia fragment; not a full 12-lead diagnosis or QT-prolongation strip.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ecgfrag-vttpd",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Torsades de pointes",
+      "name_ru": "Тахикардия типа «пируэт» (Torsades de pointes)",
+      "source_field": "labels.source_label_codes[]",
+      "source_label": "source fragment category VTTdP",
+      "source_label_field": "labels.source_label_codes",
+      "taxonomy_id": "DX-033"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": null,
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": null,
+    "sex": null
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": false,
+            "input": "task",
+            "task_ref": "case-ecgfrag-419c-vttdp-3998s-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ecgfrag-419c-vttdp-3998s.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kpfg-xs25",
+    "dataset_url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "f284a662e53b0925da6e1ba70a493320050bfc94a0e1689aea364de972ddbe01",
+    "original_id": "419_C_VTTdP_399_8s_frag",
+    "prepared_signal_sha256": "d77e98bba56fc721b7eb5eada83d015420b47e6de22509ee2ae5aa24a3b07e77",
+    "source_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/2_Special_Form_VTTdP/frag/419_C_VTTdP_399_8s_frag.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "annotation_source": "Source dataset folder/filename category label; no beat annotations",
+    "diagnosis_labels": [
+      "Torsades de pointes (VTTdP special-form polymorphic VT/VF fragments)"
+    ],
+    "filename": "419_C_VTTdP_399_8s_frag.hea",
+    "folder": "2_Special_Form_VTTdP",
+    "source_label_codes": [
+      "VTTdP"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+    "litfl-ventricular-fibrillation-vf-ecg-library",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-PVT-TDP",
+        "CLM-RU-VA-LQTS",
+        "CLM-RU-VA-SCHWARTZ-SCORE",
+        "CLM-RU-VA-TDP-DEF",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-TDP-MECHANISM",
+        "CLM-TDP-SHORT-RUNS",
+        "CLM-TDP-SIGNIFICANCE",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-VF-FEATURES",
+        "CLM-VT-FEATURES"
+      ],
+      "correct_ids": [
+        "DX-033"
+      ],
+      "criteria_ids": [
+        "CRIT-TDP"
+      ],
+      "explanation": "По метке набора данных на записи есть: «Тахикардия типа «пируэт» (Torsades de pointes)». Полиморфная желудочковая тахикардия: вершины QRS как бы вращаются вокруг изолинии. Удлинённый QT вне приступа: без него диагноз не ставят. Типичная ошибка: назвать «пируэтом» любую полиморфную тахикардию, не измерив QT.",
+      "options": [
+        {
+          "id": "DX-032",
+          "label": "Фибрилляция желудочков",
+          "rationale": {
+            "claim_ids": [
+              "CLM-VF-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: хаотичные волны, ни P, ни QRS, ни T не различить."
+          }
+        },
+        {
+          "id": "DX-034",
+          "label": "Однокамерный стимулятор: предсердная стимуляция",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PACEMAKER-PATTERNS"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: спайк стоит только перед зубцом P."
+          }
+        },
+        {
+          "id": "DX-033",
+          "label": "Тахикардия типа «пируэт» (Torsades de pointes)",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PVT-TDP",
+              "CLM-RU-VA-TDP-DEF"
+            ],
+            "text": "По метке набора данных эта находка есть. Признаки: полиморфная желудочковая тахикардия: вершины QRS как бы вращаются вокруг изолинии. Удлинённый QT вне приступа: без него диагноз не ставят."
+          }
+        },
+        {
+          "id": "DX-031",
+          "label": "Ускоренный идиовентрикулярный ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AIVR-FEATURES",
+              "CLM-RU-VA-AIVR-DEF"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: широкие желудочковые комплексы с частотой до 100–120 в мин, часто со сливными."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ecgfrag-419c-vttdp-3998s-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 092",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

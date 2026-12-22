@@ -1,0 +1,458 @@
+{
+  "case_id": "case-vfdb-426",
+  "claim_ids": [
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-AIVR-FEATURES",
+    "CLM-AT-FOCAL",
+    "CLM-AV-DISSOCIATION",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-PAC-ABERRANT-BLOCKED",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PVT-TDP",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AT-WARMUP",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-AVNRT-MECH",
+    "CLM-RU-SVT-AVRT-MECH",
+    "CLM-RU-SVT-DEF",
+    "CLM-RU-SVT-NARROW-QRS",
+    "CLM-RU-SVT-ORTHODROMIC",
+    "CLM-RU-SVT-PAC-PR-JUMP",
+    "CLM-RU-SVT-SHARES",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-VA-AIVR-DEF",
+    "CLM-RU-VA-ARREST",
+    "CLM-RU-VA-CLASS-QRS-MORPH",
+    "CLM-RU-VA-CLASS-RATE",
+    "CLM-RU-VA-CLASS-TYPES",
+    "CLM-RU-VA-COMMON-ECG-SIGNS",
+    "CLM-RU-VA-MECHANISMS",
+    "CLM-RU-VA-PREEXCITED-AF-MIMIC",
+    "CLM-RU-VA-SUBSTRATE",
+    "CLM-RU-VA-VF-FLUTTER-DEF",
+    "CLM-RU-VA-VT-DEF",
+    "CLM-RU-VA-VT-DURATION",
+    "CLM-RU-VA-VT-MORPHOLOGY",
+    "CLM-RU-VA-WCT-AS-VT",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY",
+    "CLM-SVT-DEF",
+    "CLM-SVT-PAROXYSMAL",
+    "CLM-TREMOR-AF-MIMIC",
+    "CLM-VF-FEATURES",
+    "CLM-VF-SIGNIFICANCE",
+    "CLM-VT-CAPTURE-FUSION",
+    "CLM-VT-FEATURES",
+    "CLM-VT-SIGNIFICANCE",
+    "CLM-WCT-DIFFERENTIATION"
+  ],
+  "clinical_context": {
+    "age_display": "не указан",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "не указан",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-NSR-RATE",
+    "CRIT-SVT-UNDIFF",
+    "CRIT-VF",
+    "CRIT-VT"
+  ],
+  "dataset_id": "vfdb",
+  "dataset_version": "1.0.0",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 88,
+  "ecg_id": "vfdb-426",
+  "ecg_summary": {
+    "duration_seconds": 2100.0,
+    "leads": [
+      "ECG",
+      "ECG"
+    ],
+    "n_leads": 2,
+    "n_samples": 525000,
+    "sampling_frequency_hz": 250.0,
+    "source_format": "212"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "ECG",
+    "reason": "annotated VF segment",
+    "time_ms": 905902.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Метки NOISE и N оставлены как в источнике. С темами справочника связаны только явные метки VF и VT.",
+    "Разметка: Участок до первой метки ритма не размечен."
+  ],
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "VFDB rhythm annotation (N — normal sinus rhythm) in part of the recording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-N",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "N",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "VFDB rhythm annotation (SVTA — supraventricular tachyarrhythmia) without a stated mechanism maps to the undifferentiated SVT topic.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-SVTA",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Undifferentiated supraventricular tachycardia",
+      "name_ru": "Недифференцированная суправентрикулярная тахикардия",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "SVTA",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-018"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Explicit VT rhythm annotation in VFDB .atr aux_note.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-VT",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular tachycardia",
+      "name_ru": "Желудочковая тахикардия",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "VT",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-030"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Explicit VF rhythm annotation in VFDB .atr aux_note.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-VF",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular fibrillation",
+      "name_ru": "Фибрилляция желудочков",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "VF",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-032"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": null,
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "vfdb-426",
+    "sex": null
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "annotation_file": "medical/annotations/vfdb-426.json",
+              "correct_ids": [
+                "DX-032"
+              ],
+              "evidence": "rhythm_annotations: VF for the whole 10 s around the case focus",
+              "source": "manual_annotation"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "annotation_file": "medical/annotations/vfdb-426.json",
+              "evidence": "beat and rhythm annotations of the record",
+              "source": "manual_annotation"
+            },
+            "task_ref": "case-vfdb-426-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/vfdb-426.json",
+    "annotation_source": "VFDB .atr rhythm-change annotations (aux_note)",
+    "dataset_doi": "10.13026/C22P44",
+    "dataset_url": "https://physionet.org/content/vfdb/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/content/vfdb/1.0.0/",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "f8fb6034b3efc58842c2851efbfbb79c815ca320c38d2805d5c72c7346d5726a",
+    "original_id": "426",
+    "prepared_signal_sha256": "77386511b716774e1e41735d7564b4fe88bbe9adbf5e1b7b001b980af654062d",
+    "source_url": "https://physionet.org/files/vfdb/1.0.0/426.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "annotation_source": "VFDB .atr rhythm-change annotations",
+    "rhythm_labels": [
+      "N",
+      "NOISE",
+      "SVTA",
+      "VF",
+      "VT"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "aha-2007-part2",
+    "litfl-accelerated-idioventricular-rhythm-aivr",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-av-block-3rd-degree-complete-heart-block",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "litfl-supraventricular-tachycardia-svt-ecg-library",
+    "litfl-ventricular-fibrillation-vf-ecg-library",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "litfl-vt-versus-svt-ecg-library",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-AIVR-FEATURES",
+        "CLM-AT-FOCAL",
+        "CLM-AV-DISSOCIATION",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-PAC-ABERRANT-BLOCKED",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PVT-TDP",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AT-WARMUP",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-AVNRT-MECH",
+        "CLM-RU-SVT-AVRT-MECH",
+        "CLM-RU-SVT-DEF",
+        "CLM-RU-SVT-NARROW-QRS",
+        "CLM-RU-SVT-ORTHODROMIC",
+        "CLM-RU-SVT-PAC-PR-JUMP",
+        "CLM-RU-SVT-SHARES",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-VA-AIVR-DEF",
+        "CLM-RU-VA-ARREST",
+        "CLM-RU-VA-CLASS-QRS-MORPH",
+        "CLM-RU-VA-CLASS-RATE",
+        "CLM-RU-VA-CLASS-TYPES",
+        "CLM-RU-VA-COMMON-ECG-SIGNS",
+        "CLM-RU-VA-MECHANISMS",
+        "CLM-RU-VA-PREEXCITED-AF-MIMIC",
+        "CLM-RU-VA-SUBSTRATE",
+        "CLM-RU-VA-VF-FLUTTER-DEF",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-RU-VA-VT-DURATION",
+        "CLM-RU-VA-VT-MORPHOLOGY",
+        "CLM-RU-VA-WCT-AS-VT",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-SVT-DEF",
+        "CLM-SVT-PAROXYSMAL",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-VF-FEATURES",
+        "CLM-VF-SIGNIFICANCE",
+        "CLM-VT-CAPTURE-FUSION",
+        "CLM-VT-FEATURES",
+        "CLM-VT-SIGNIFICANCE",
+        "CLM-WCT-DIFFERENTIATION"
+      ],
+      "correct_ids": [
+        "DX-001",
+        "DX-018",
+        "DX-030",
+        "DX-032"
+      ],
+      "criteria_ids": [
+        "CRIT-NSR-RATE",
+        "CRIT-SVT-UNDIFF",
+        "CRIT-VF",
+        "CRIT-VT"
+      ],
+      "explanation": "По разметке ритма в наборе данных на записи есть: «Синусовый ритм» — нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин; «Недифференцированная суправентрикулярная тахикардия» — регулярная тахикардия с узкими QRS и внезапным началом, зубцы P скрыты или видны сразу после QRS; «Желудочковая тахикардия» — широкие одинаковые QRS чаще 100 в мин; возможны АВ-диссоциация, сливные комплексы и захваты; «Фибрилляция желудочков» — хаотичные волны, ни P, ни QRS, ни T не различить.",
+      "options": [
+        {
+          "id": "DX-018",
+          "label": "Недифференцированная суправентрикулярная тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-SVT-DEF",
+              "CLM-SVT-DEF",
+              "CLM-RU-SVT-NARROW-QRS",
+              "CLM-SVT-PAROXYSMAL"
+            ],
+            "text": "По разметке ритма в наборе данных эта находка есть. Признаки: частота более 100 в мин, источник выше желудочков. QRS обычно 120 мс или уже; шире он бывает при блокаде ножки, аберрантном проведении или дополнительном пути."
+          }
+        },
+        {
+          "id": "DX-017",
+          "label": "Предсердная тахикардия с блокадой АВ-проведения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AT-FOCAL",
+              "CLM-RU-SVT-AT-AV-BLOCK"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: одинаковые несинусовые P чаще 100 в мин, их больше, чем QRS, изолиния сохранена."
+          }
+        },
+        {
+          "id": "DX-032",
+          "label": "Фибрилляция желудочков",
+          "rationale": {
+            "claim_ids": [
+              "CLM-VF-FEATURES",
+              "CLM-RU-VA-VF-FLUTTER-DEF"
+            ],
+            "text": "По разметке ритма в наборе данных эта находка есть. Признаки: хаотичные волны разной амплитуды и формы. Зубцы P, комплексы QRS и зубцы T не различимы."
+          }
+        },
+        {
+          "id": "DX-019",
+          "label": "Трепетание предсердий",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-SVT-AFL-ECG"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF."
+          }
+        },
+        {
+          "id": "DX-001",
+          "label": "Синусовый ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "По разметке ритма в наборе данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+          }
+        },
+        {
+          "id": "DX-030",
+          "label": "Желудочковая тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-VA-VT-DEF",
+              "CLM-VT-FEATURES",
+              "CLM-RU-VA-COMMON-ECG-SIGNS"
+            ],
+            "text": "По разметке ритма в наборе данных эта находка есть. Признаки: три и более желудочковых комплекса подряд с частотой более 100 в мин. QRS широкие; при мономорфной форме одинаковы в каждом отведении, кроме сливных и захватов."
+          }
+        },
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARRHYTHMIA"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-vfdb-426-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 088",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.rhythm_labels",
+      "label": "NOISE"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,24 @@
+/* A section of the page: a line above it, no frame. Frames are left to what has to stand apart. */
+.card {
+  min-width: 0;
+  padding-top: var(--space-5);
+  border-top: 1px solid var(--color-border);
+}
+
+.head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-3);
+}
+
+/* Parts of a card keep their distance without a wrapper; the title has its own. */
+.card > * + * {
+  margin-top: var(--space-4);
+}
+
+.card > .head + * {
+  margin-top: 0;
+}

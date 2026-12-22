@@ -1,0 +1,766 @@
+{
+  "claims": [
+    {
+      "applicability_limits": "Breathing phase is not recorded on a standard ECG; respiratory and non-respiratory forms cannot be separated by the tracing alone.",
+      "claim_id": "CLM-SINUS-ARR-PHYSIOLOGY",
+      "end": "(e.g. due to heart disease or digoxin toxicity).",
+      "locator": "Mechanism",
+      "source_id": "litfl-sinus-arrhythmia-ecg-library",
+      "start": "Sinus arrhythmia is a normal physiological phenomenon"
+    },
+    {
+      "applicability_limits": "A list of alternatives, not diagnostic criteria.",
+      "claim_id": "CLM-SINUS-ARR-DDX",
+      "end": "Type I Sinoatrial Exit Block",
+      "locator": "Differential diagnosis",
+      "source_id": "litfl-sinus-arrhythmia-ecg-library",
+      "start": "There are several other entities that cause sinus rhythm with an irregular ventricular rate"
+    },
+    {
+      "applicability_limits": "Applies to a constant conduction ratio without visible pauses.",
+      "claim_id": "CLM-SINUS-BRADY-SA2",
+      "end": null,
+      "locator": "Differential diagnosis",
+      "source_id": "litfl-sinus-bradycardia-ecg-library",
+      "start": "Sinus bradycardia may be indistinguishable from type II sino-atrial block"
+    },
+    {
+      "applicability_limits": "The cause is established clinically, not from the ECG.",
+      "claim_id": "CLM-SINUS-TACHY-SECONDARY",
+      "end": "causes have been excluded.",
+      "locator": "Causes",
+      "source_id": "litfl-sinus-tachycardia-ecg-library",
+      "start": "Sinus tachycardia is usually a secondary condition."
+    },
+    {
+      "applicability_limits": "Explains the mechanism; sinus node activity itself is not visible on the surface ECG.",
+      "claim_id": "CLM-SA-PT-CELLS",
+      "end": "This leads to sino-atrial exit block.",
+      "locator": "Anatomical basis",
+      "source_id": "litfl-sinoatrial-exit-block-ecg-library",
+      "start": "Sinus node dysfunction can result from either:"
+    },
+    {
+      "applicability_limits": "Exact multiples may be blurred by concomitant sinus arrhythmia.",
+      "claim_id": "CLM-SA-BLOCK-PATTERNS",
+      "end": "exact multiple of the preceding P-P interval.",
+      "locator": "Patterns of conduction",
+      "source_id": "litfl-sinoatrial-exit-block-ecg-library",
+      "start": "The P-P interval progressively shortens prior to the dropped P wave."
+    },
+    {
+      "applicability_limits": "First-degree block is invisible; third-degree block cannot be distinguished from sinus arrest.",
+      "claim_id": "CLM-SA-BLOCK-VISIBLE",
+      "end": null,
+      "locator": "Patterns of conduction",
+      "source_id": "litfl-sinoatrial-exit-block-ecg-library",
+      "start": "Only second degree SA block (types I and II) can be diagnosed from the 12-lead ECG."
+    },
+    {
+      "applicability_limits": "Compare several leads and the T wave of neighbouring beats.",
+      "claim_id": "CLM-PAC-HIDDEN-ABERRANT",
+      "end": "It is usually followed by a compensatory pause as the sinus node resets",
+      "locator": "P wave morphology; aberrancy and blocked PACs",
+      "source_id": "litfl-premature-atrial-complex-pac",
+      "start": "The abnormal P wave may be hidden in the preceding T wave"
+    },
+    {
+      "applicability_limits": "General mechanism for atrial, junctional and ventricular ectopics.",
+      "claim_id": "CLM-ECTOPIC-ORIGIN",
+      "end": "producing a premature contraction",
+      "locator": "Origin of ectopic beats",
+      "source_id": "litfl-premature-atrial-complex-pac",
+      "start": "Groups of pacemaker cells throughout the conducting system are capable of spontaneous depolarisation"
+    },
+    {
+      "applicability_limits": "Educational summary; management decisions need clinical data.",
+      "claim_id": "CLM-PAC-SIGNIFICANCE",
+      "end": "AVNRT , AVRT",
+      "locator": "Clinical significance",
+      "source_id": "litfl-premature-atrial-complex-pac",
+      "start": "PACs are a normal electrophysiological phenomenon not usually requiring investigation or treatment"
+    },
+    {
+      "applicability_limits": "General mechanism of a wide ectopic QRS complex.",
+      "claim_id": "CLM-PVC-MECHANISM",
+      "end": "prolonged duration and abnormal morphology",
+      "locator": "Electrophysiology of ventricular ectopics",
+      "source_id": "litfl-premature-ventricular-complex-pvc-ecg-library",
+      "start": "Ectopic firing of a focus within the ventricles bypasses the His-Purkinje system"
+    },
+    {
+      "applicability_limits": "Does not apply to acute ischaemia or structural heart disease without further assessment.",
+      "claim_id": "CLM-PVC-SIGNIFICANCE",
+      "end": "by causing \"R on T\" phenomenon",
+      "locator": "Clinical significance",
+      "source_id": "litfl-premature-ventricular-complex-pvc-ecg-library",
+      "start": "PVCs are a normal electrophysiological phenomenon not usually requiring investigation or treatment"
+    },
+    {
+      "applicability_limits": "Counting requires a continuous rhythm strip.",
+      "claim_id": "CLM-PVC-PATTERNS",
+      "end": "three and thirty consecutive PVCs",
+      "locator": "Classification",
+      "source_id": "litfl-premature-ventricular-complex-pvc-ecg-library",
+      "start": "Couplet - two consecutive PVCs NSVT"
+    },
+    {
+      "applicability_limits": "P-wave shapes must be compared within one lead.",
+      "claim_id": "CLM-MAT-EXCLUDE",
+      "end": "aberrantly conducted to the ventricles.",
+      "locator": "Electrocardiographic features",
+      "source_id": "litfl-multifocal-atrial-tachycardia-mat-ecg-library",
+      "start": "Isoelectric baseline between P-waves"
+    },
+    {
+      "applicability_limits": "Describes hospitalised patients; mortality figures do not apply to an incidental finding.",
+      "claim_id": "CLM-MAT-CONTEXT",
+      "end": "The net result is increased atrial automaticity.",
+      "locator": "Clinical relevance; mechanism",
+      "source_id": "litfl-multifocal-atrial-tachycardia-mat-ecg-library",
+      "start": "Usually occurs in seriously ill elderly patients"
+    },
+    {
+      "applicability_limits": "The mechanism cannot be established from a short surface ECG.",
+      "claim_id": "CLM-AT-MECHANISM",
+      "end": null,
+      "locator": "Pathophysiology of FAT",
+      "source_id": "litfl-atrial-tachycardia-ecg-library",
+      "start": "The underlying mechanism can involve increased automaticity, triggered activity or reentry"
+    },
+    {
+      "applicability_limits": "Abrupt onset and offset must be recorded or reported by the patient.",
+      "claim_id": "CLM-SVT-PAROXYSMAL",
+      "end": "presence of accessory pathways",
+      "locator": "Definition; classification",
+      "source_id": "litfl-supraventricular-tachycardia-svt-ecg-library",
+      "start": "In the absence of aberrant conduction (e.g. bundle branch block), the ECG will demonstrate a narrow complex tachycardia"
+    },
+    {
+      "applicability_limits": "Typical values without drugs; antiarrhythmics slow the atrial rate.",
+      "claim_id": "CLM-AFL-MECH-RATES",
+      "end": "resulting in a ventricular rate of ~150 bpm",
+      "locator": "Pathophysiology of atrial flutter",
+      "source_id": "litfl-atrial-flutter-ecg-library",
+      "start": "Atrial flutter is a form of supraventricular tachycardia caused by a re-entry circuit within the right atrium."
+    },
+    {
+      "applicability_limits": "Applies to flutter with variable AV conduction.",
+      "claim_id": "CLM-AFL-VARIABLE-AF",
+      "end": null,
+      "locator": "Variable AV conduction ratio",
+      "source_id": "litfl-atrial-flutter-ecg-library",
+      "start": "The ventricular response is irregular and may mimic atrial fibrillation (AF)"
+    },
+    {
+      "applicability_limits": "Does not exclude AV node disease when the ventricular rate is unexpectedly low without drugs.",
+      "claim_id": "CLM-AFL-AVBLOCK-TERM",
+      "end": null,
+      "locator": "Pathophysiology of atrial flutter",
+      "source_id": "litfl-atrial-flutter-ecg-library",
+      "start": "AV block is a physiological response to rapid atrial rates and implies a normally functioning AV node."
+    },
+    {
+      "applicability_limits": "The ECG does not estimate the individual risk.",
+      "claim_id": "CLM-AF-COMPLICATIONS",
+      "end": "embolic events such as stroke.",
+      "locator": "Overview",
+      "source_id": "litfl-atrial-fibrillation-ecg-library",
+      "start": "Complications of AF include haemodynamic instability"
+    },
+    {
+      "applicability_limits": "The mechanism is described as not fully understood.",
+      "claim_id": "CLM-AF-MECHANISM",
+      "end": "(i.e. dilated left atrium).",
+      "locator": "ECG features; mechanism",
+      "source_id": "litfl-atrial-fibrillation-ecg-library",
+      "start": "Fibrillatory waves may mimic P waves leading to misdiagnosis"
+    },
+    {
+      "applicability_limits": "The rate boundaries are arbitrary according to the source.",
+      "claim_id": "CLM-JUNCTIONAL-RATES",
+      "end": "Junctional Tachycardia: > 100 bpm",
+      "locator": "Terminology",
+      "source_id": "litfl-accelerated-junctional-rhythm-ajr",
+      "start": "Junctional rhythms are arbitrarily classified by their rate"
+    },
+    {
+      "applicability_limits": "Mechanism; the cause is not visible on the ECG.",
+      "claim_id": "CLM-AJR-MECHANISM",
+      "end": "decreased automaticity in the sinus node.",
+      "locator": "Overview",
+      "source_id": "litfl-accelerated-junctional-rhythm-ajr",
+      "start": "Accelerated junctional rhythm (AJR) occurs when the rate"
+    },
+    {
+      "applicability_limits": "A list of common causes; needs clinical correlation.",
+      "claim_id": "CLM-AJR-CAUSES",
+      "end": "Cardiac surgery",
+      "locator": "Causes",
+      "source_id": "litfl-accelerated-junctional-rhythm-ajr",
+      "start": "Anything that disrupts electrical activity in the SA node can precipitate AJR."
+    },
+    {
+      "applicability_limits": "Fusion and capture beats may be absent in a short recording.",
+      "claim_id": "CLM-AJR-VS-AIVR",
+      "end": "rather than junctional focus.",
+      "locator": "Differential diagnosis",
+      "source_id": "litfl-accelerated-junctional-rhythm-ajr",
+      "start": "AJR with aberrant conduction may be difficult to distinguish"
+    },
+    {
+      "applicability_limits": "The escape rhythm is a consequence; the primary disorder must be named separately.",
+      "claim_id": "CLM-ESCAPE-MECHANISM",
+      "end": "digoxin poisoning",
+      "locator": "Mechanism; causes",
+      "source_id": "litfl-junctional-escape-rhythm-ecg-library",
+      "start": "Under normal conditions, subsidiary pacemakers are suppressed"
+    },
+    {
+      "applicability_limits": "Relative frequency; no numbers are given.",
+      "claim_id": "CLM-PJC-FREQUENCY",
+      "end": "usually activated normally.",
+      "locator": "Junctional ectopics",
+      "source_id": "litfl-premature-junctional-complex-pjc",
+      "start": "Junctional ectopics are much less common than PACs or PVCs."
+    },
+    {
+      "applicability_limits": "Aberrant beats may look like ventricular ectopics.",
+      "claim_id": "CLM-PJC-TIMING",
+      "end": "most commonly with a RBBB morphology.",
+      "locator": "Electrocardiographic features",
+      "source_id": "litfl-premature-junctional-complex-pjc",
+      "start": "Occurs sooner than would be expected for the next sinus impulse."
+    },
+    {
+      "applicability_limits": "Haemodynamic state cannot be read from the ECG.",
+      "claim_id": "CLM-VT-SIGNIFICANCE",
+      "end": "is required in all cases of VT",
+      "locator": "Clinical significance",
+      "source_id": "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+      "start": "VT may impair cardiac output with consequent hypotension"
+    },
+    {
+      "applicability_limits": "No single ECG feature is sufficient.",
+      "claim_id": "CLM-WCT-DIFFERENTIATION",
+      "end": "is not always possible.",
+      "locator": "Introduction",
+      "source_id": "litfl-vt-versus-svt-ecg-library",
+      "start": "Regular broad complex tachycardias can be ventricular (VT) or supraventricular"
+    },
+    {
+      "applicability_limits": "Diagnosis always requires assessment of the patient: artefact can look similar.",
+      "claim_id": "CLM-VF-SIGNIFICANCE",
+      "end": "depletion of myocardial energy stores",
+      "locator": "Clinical significance",
+      "source_id": "litfl-ventricular-fibrillation-vf-ecg-library",
+      "start": "This rapid and irregular electrical activity renders the ventricles unable to contract"
+    },
+    {
+      "applicability_limits": "QT must be measured in beats outside the tachycardia.",
+      "claim_id": "CLM-TDP-MECHANISM",
+      "end": "known as 'R on T' phenomenon",
+      "locator": "Pathophysiology of TdP",
+      "source_id": "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+      "start": "A prolonged QT reflects prolonged myocyte repolarisation"
+    },
+    {
+      "applicability_limits": "Use all available leads and a long strip.",
+      "claim_id": "CLM-TDP-SHORT-RUNS",
+      "end": "may not be apparent",
+      "locator": "Electrocardiographic pearls",
+      "source_id": "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+      "start": "During short runs of TdP or single lead recording"
+    },
+    {
+      "applicability_limits": "Educational summary, not a treatment protocol.",
+      "claim_id": "CLM-TDP-SIGNIFICANCE",
+      "end": "ventricular fibrillation (VF)",
+      "locator": "Clinical significance",
+      "source_id": "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+      "start": "TdP is often short lived and self terminating"
+    },
+    {
+      "applicability_limits": "Rate limits differ between sources (the Russian 2025 guideline uses <100 per minute).",
+      "claim_id": "CLM-AIVR-MECH-RATE",
+      "end": "consistent with Ventricular Tachycardia",
+      "locator": "Pathophysiology; ventricular rate",
+      "source_id": "litfl-accelerated-idioventricular-rhythm-aivr",
+      "start": "Proposed mechanism is enhanced automaticity of ventricular pacemaker"
+    },
+    {
+      "applicability_limits": "The programmed mode cannot be proven from a short ECG.",
+      "claim_id": "CLM-PACING-MODES",
+      "end": "for set time following atrial activity.",
+      "locator": "Common pacing modes",
+      "source_id": "litfl-pacemaker-rhythms-normal-patterns",
+      "start": "AAI - Atrial pacing and sensing"
+    },
+    {
+      "applicability_limits": "The cause of malfunction is found by device interrogation, not by the ECG.",
+      "claim_id": "CLM-PACING-OVERSENSE-OUTPUT",
+      "end": "electrolyte disturbance, MI or exit block",
+      "locator": "Problems with sensing and pacing",
+      "source_id": "litfl-pacemaker-malfunction-ecg-library",
+      "start": "Oversensing occurs when electrical signal are inappropriately recognised"
+    },
+    {
+      "applicability_limits": "A normal ECG does not exclude malfunction.",
+      "claim_id": "CLM-PACING-CHALLENGE",
+      "end": "ECG changes can be subtle or absent",
+      "locator": "Overview",
+      "source_id": "litfl-pacemaker-malfunction-ecg-library",
+      "start": "Diagnosis of pacemaker malfunction is challenging"
+    },
+    {
+      "applicability_limits": "Applies to isolated first-degree block only.",
+      "claim_id": "CLM-1AVB-BENIGN",
+      "end": null,
+      "locator": "Clinical significance",
+      "source_id": "litfl-first-degree-heart-block-ecg-library",
+      "start": "As an isolated finding this is a benign entity that does not cause haemodynamic instability"
+    },
+    {
+      "applicability_limits": "Generalisation; exceptions exist (infranodal Wenckebach).",
+      "claim_id": "CLM-MOBITZ1-MECH-PROGNOSIS",
+      "end": "progression to third degree heart block",
+      "locator": "Mechanism; clinical significance",
+      "source_id": "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon",
+      "start": "Mobitz I is usually due to reversible conduction block"
+    },
+    {
+      "applicability_limits": "The level of block is inferred, not measured, on a surface ECG.",
+      "claim_id": "CLM-MOBITZ2-MECHANISM",
+      "end": "(e.g. infarction, fibrosis, necrosis)",
+      "locator": "Other features; mechanism",
+      "source_id": "litfl-av-block-2nd-degree-mobitz-ii-hay-block",
+      "start": "The P waves 'march through' at a constant rate"
+    },
+    {
+      "applicability_limits": "Educational summary; pacing indications follow current guidelines.",
+      "claim_id": "CLM-MOBITZ2-PROGNOSIS",
+      "end": "insertion of a permanent pace",
+      "locator": "Clinical significance",
+      "source_id": "litfl-av-block-2nd-degree-mobitz-ii-hay-block",
+      "start": "Mobitz II is much more likely than Mobitz I to be associated"
+    },
+    {
+      "applicability_limits": "The source notes that the distinction is not infallible.",
+      "claim_id": "CLM-FIXED-AVB-CLUES",
+      "end": "more likely to progress to 3rd degree heart block or asystole.",
+      "locator": "Mobitz I or II?",
+      "source_id": "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+      "start": "Mobitz I conduction is more likely to produce narrow QRS complexes"
+    },
+    {
+      "applicability_limits": "Requires a recording longer than 10 seconds.",
+      "claim_id": "CLM-FIXED-AVB-OBSERVE",
+      "end": "observe what happens to the PR intervals.",
+      "locator": "Mobitz I or II?",
+      "source_id": "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+      "start": "The only way to be certain is to observe the patient"
+    },
+    {
+      "applicability_limits": "The residual relation may be visible only in a long strip.",
+      "claim_id": "CLM-HIGH-AVB-RELATION",
+      "end": "either Mobitz I or Mobitz II AV block.",
+      "locator": "Definition",
+      "source_id": "litfl-av-block-2nd-degree-high-grade-av-block",
+      "start": "Unlike 3rd degree heart block there is still some relationship"
+    },
+    {
+      "applicability_limits": "The level of the escape focus is inferred from QRS width and rate.",
+      "claim_id": "CLM-3AVB-MECHANISM",
+      "end": "sudden cardiac death (if prolonged).",
+      "locator": "Definition",
+      "source_id": "litfl-av-block-3rd-degree-complete-heart-block",
+      "start": "In complete heart block, there is complete absence of AV conduction"
+    },
+    {
+      "applicability_limits": "Educational summary; management follows current guidelines.",
+      "claim_id": "CLM-3AVB-SIGNIFICANCE",
+      "end": "such as AIVR or VT )",
+      "locator": "Clinical significance; differential diagnosis",
+      "source_id": "litfl-av-block-3rd-degree-complete-heart-block",
+      "start": "Patients with third degree heart block are at high risk of ventricular standstill"
+    },
+    {
+      "applicability_limits": "Pseudo-Q waves must not be read as a previous infarction.",
+      "claim_id": "CLM-PREEXC-MECHANISM",
+      "end": "slurred upstroke of the QRS complex",
+      "locator": "ECG features; pathophysiology",
+      "source_id": "litfl-pre-excitation-syndromes-ecg-library",
+      "start": "Pseudo-infarction pattern in up to 70% of patients"
+    },
+    {
+      "applicability_limits": "A short PR interval alone does not prove an accessory pathway.",
+      "claim_id": "CLM-SHORT-PR-LGL",
+      "end": null,
+      "locator": "Short PR interval",
+      "source_id": "litfl-pr-interval-ecg-library",
+      "start": "A short PR interval is seen with: Preexcitation syndromes AV nodal (junctional) rhythm."
+    },
+    {
+      "applicability_limits": "The cause is established by other methods.",
+      "claim_id": "CLM-RAE-CAUSE",
+      "end": null,
+      "locator": "Causes",
+      "source_id": "litfl-right-atrial-enlargement-ecg-library",
+      "start": "The principal cause is pulmonary hypertension due to: Chronic lung disease (cor pulmonale)"
+    },
+    {
+      "applicability_limits": "AHA 2009 prefers the term left atrial abnormality.",
+      "claim_id": "CLM-LAE-CAUSE",
+      "end": null,
+      "locator": "Overview",
+      "source_id": "litfl-left-atrial-enlargement-ecg-library",
+      "start": "Left atrial enlargement (LAE) is due to pressure or volume overload of the left atrium. LAE is often a precursor to atrial fibrillation."
+    },
+    {
+      "applicability_limits": "Schematic description of normal atrial activation.",
+      "claim_id": "CLM-P-WAVE-FORMATION",
+      "end": "the middle 1/3 is a combination of the two",
+      "locator": "The atrial waveform",
+      "source_id": "litfl-p-wave-ecg-library",
+      "start": "Atrial depolarisation proceeds sequentially from right to left"
+    },
+    {
+      "applicability_limits": "Quick method; borderline axis needs calculation.",
+      "claim_id": "CLM-LAD-CAUSES",
+      "end": null,
+      "locator": "Recognition; causes",
+      "source_id": "litfl-left-axis-deviation-lad-ecg-library",
+      "start": "QRS is POSITIVE (dominant R wave) in Lead I QRS is NEGATIVE (dominant S wave) in leads II, III and aVF"
+    },
+    {
+      "applicability_limits": "A list of causes, not proof of any of them.",
+      "claim_id": "CLM-LAD-CAUSE-LIST",
+      "end": "Wolff-Parkinson White syndrome",
+      "locator": "Causes",
+      "source_id": "litfl-left-axis-deviation-lad-ecg-library",
+      "start": "Causes of LAD Left anterior fascicular block"
+    },
+    {
+      "applicability_limits": "A list of causes; may be normal in children and thin adults.",
+      "claim_id": "CLM-RAD-CAUSES",
+      "end": "vertically positioned heart",
+      "locator": "Recognition; causes",
+      "source_id": "litfl-right-axis-deviation-rad-ecg-library",
+      "start": "QRS is POSITIVE (dominant R wave) in Lead II , Lead III and aVF"
+    },
+    {
+      "applicability_limits": "Nonspecific finding.",
+      "claim_id": "CLM-PRWP-CAUSES",
+      "end": "May be a normal variant",
+      "locator": "Overview; causes",
+      "source_id": "litfl-poor-r-wave-progression-prwp-ecg-library",
+      "start": "Poor R-wave progression (PRWP) is a common ECG finding"
+    },
+    {
+      "applicability_limits": "Check the calibration mark first.",
+      "claim_id": "CLM-LOW-VOLTAGE-MECH",
+      "end": "myxoedematous involvement of the heart",
+      "locator": "Mechanisms",
+      "source_id": "litfl-low-qrs-voltage-ecg-library",
+      "start": "The \"damping\" effect of increased layers of fluid, fat or air"
+    },
+    {
+      "applicability_limits": "The ECG alone does not confirm tamponade.",
+      "claim_id": "CLM-TAMPONADE-URGENT",
+      "end": null,
+      "locator": "Causes",
+      "source_id": "litfl-low-qrs-voltage-ecg-library",
+      "start": "Patients with this triad need to be immediately assessed for clinical or echocardiographic evidence of tamponade."
+    },
+    {
+      "applicability_limits": "Describes isolated RBBB.",
+      "claim_id": "CLM-RBBB-MECHANISM",
+      "end": "normal in isolated RBBB",
+      "locator": "Electrophysiology",
+      "source_id": "litfl-right-bundle-branch-block-rbbb-ecg-library",
+      "start": "In RBBB, the left ventricle is activated normally"
+    },
+    {
+      "applicability_limits": "Explains the pattern; not a diagnostic criterion.",
+      "claim_id": "CLM-LBBB-MECHANISM",
+      "end": "extends the QRS duration to ≥ 120 ms",
+      "locator": "Electrophysiology",
+      "source_id": "litfl-left-bundle-branch-block-lbbb-ecg-library",
+      "start": "In LBBB, conduction delay means that impulses travel first via the right bundle branch"
+    },
+    {
+      "applicability_limits": "The cause is not identified by the ECG.",
+      "claim_id": "CLM-LBBB-ORGANIC",
+      "end": null,
+      "locator": "Causes",
+      "source_id": "litfl-left-bundle-branch-block-lbbb-ecg-library",
+      "start": "It is unusual for LBBB to exist in the absence of organic disease."
+    },
+    {
+      "applicability_limits": "Explains the pattern; not a diagnostic criterion.",
+      "claim_id": "CLM-LAFB-MECHANISM",
+      "end": "deep S waves in inferior leads",
+      "locator": "Electrophysiology",
+      "source_id": "litfl-left-anterior-fascicular-block-lafb-ecg-library",
+      "start": "In LAFB, impulses are conducted to the left ventricle (LV) via the posterior fascicle"
+    },
+    {
+      "applicability_limits": "Exclusion needs clinical data, not only the ECG.",
+      "claim_id": "CLM-LPFB-MECH-EXCLUDE",
+      "end": "No evidence of any other cause for right axis deviation",
+      "locator": "Criteria note; electrophysiology",
+      "source_id": "litfl-left-posterior-fascicular-block-lpfb-ecg-library",
+      "start": "The diagnosis of LFPB can only be made after excluding other causes of RAD."
+    },
+    {
+      "applicability_limits": "Explains the pattern; not a diagnostic criterion.",
+      "claim_id": "CLM-LVH-PATHO",
+      "end": "in the lateral leads",
+      "locator": "Pathophysiology",
+      "source_id": "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+      "start": "The left ventricle hypertrophies in response to pressure overload"
+    },
+    {
+      "applicability_limits": "A normal ECG does not exclude hypertrophy.",
+      "claim_id": "CLM-LVH-INSENSITIVE",
+      "end": "requires echocardiography or cardiac MRI",
+      "locator": "Handy tips",
+      "source_id": "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+      "start": "Voltage criteria should not be interpreted in isolation"
+    },
+    {
+      "applicability_limits": "Applies when RBBB is present.",
+      "claim_id": "CLM-RVH-RBBB-CAUSES",
+      "end": null,
+      "locator": "ECG pearl",
+      "source_id": "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+      "start": "There are no universally accepted criteria for diagnosing RVH in the presence of RBBB; the standard voltage criteria do not apply."
+    },
+    {
+      "applicability_limits": "Prognosis describes patient groups, not one patient.",
+      "claim_id": "CLM-ANTERIOR-PROGNOSIS",
+      "end": "myocardium infarct size.",
+      "locator": "Reciprocal change; clinical relevance",
+      "source_id": "litfl-anterior-myocardial-infarction-ecg-library",
+      "start": "The magnitude of reciprocal change in inferior leads"
+    },
+    {
+      "applicability_limits": "The source warns that ECG localisation matches anatomy poorly.",
+      "claim_id": "CLM-ANTERIOR-PATTERNS",
+      "end": "as determined by imaging or autopsy.",
+      "locator": "Patterns of anterior infarction",
+      "source_id": "litfl-anterior-myocardial-infarction-ecg-library",
+      "start": "The different infarct patterns are named according to the leads"
+    },
+    {
+      "applicability_limits": "Percentages come from the source's summary.",
+      "claim_id": "CLM-INFERIOR-COMPLICATIONS",
+      "end": "sensitive marker for inferior infarction",
+      "locator": "Associated features",
+      "source_id": "litfl-inferior-stemi-ecg-library",
+      "start": "Associated features, all of which confer a worse prognosis"
+    },
+    {
+      "applicability_limits": "Educational summary.",
+      "claim_id": "CLM-LATERAL-SIGNIFICANCE",
+      "end": "consequent worse prognosis.",
+      "locator": "Clinical significance; recognition",
+      "source_id": "litfl-lateral-stemi-ecg-library",
+      "start": "Infarction of the lateral wall usually occurs as part of a larger territory infarction"
+    },
+    {
+      "applicability_limits": "Educational summary; confirm with leads V7-V9.",
+      "claim_id": "CLM-POSTERIOR-MISSED",
+      "end": "increased risk of left ventricular dysfunction and death.",
+      "locator": "Introduction",
+      "source_id": "litfl-posterior-myocardial-infarction-ecg-library",
+      "start": "Isolated posterior MI is less common"
+    },
+    {
+      "applicability_limits": "Explains the mirror pattern; not specific on its own.",
+      "claim_id": "CLM-POSTERIOR-MIRROR",
+      "end": "becomes an upright T wave",
+      "locator": "Explanation of the changes in V1-3",
+      "source_id": "litfl-posterior-myocardial-infarction-ecg-library",
+      "start": "Posterior infarction is confirmed by the presence of ST elevation and Q waves"
+    },
+    {
+      "applicability_limits": "Needs a previous ECG and serial recordings.",
+      "claim_id": "CLM-ANEURYSM-VS-STEMI",
+      "end": "Reciprocal ST depression High clinical suspicion of STEMI",
+      "locator": "Differentiation from acute STEMI",
+      "source_id": "litfl-left-ventricular-aneursym-ecg-library",
+      "start": "Factors favouring left ventricular aneurysm ECG identical to previous ECGs"
+    },
+    {
+      "applicability_limits": "The aneurysm itself is confirmed by imaging.",
+      "claim_id": "CLM-ANEURYSM-MECH-RISK",
+      "end": "Mural thrombus and subsequent embolisation",
+      "locator": "Pathophysiology; clinical significance",
+      "source_id": "litfl-left-ventricular-aneursym-ecg-library",
+      "start": "The mechanism is thought to be related to incomplete reperfusion"
+    },
+    {
+      "applicability_limits": "Educational advice, not a formal criterion.",
+      "claim_id": "CLM-BER-AGE",
+      "end": "risk factors for ischaemic heart disease.",
+      "locator": "Clinical relevance",
+      "source_id": "litfl-benign-early-repolarisation-ecg-library",
+      "start": "Widespread ST elevation in BER may mimic pericarditis or acute MI"
+    },
+    {
+      "applicability_limits": "Serial ECGs are needed to see the stages.",
+      "claim_id": "CLM-PERICARDITIS-STAGES",
+      "end": "may not follow this typical pattern.",
+      "locator": "Stages of pericarditis",
+      "source_id": "litfl-pericarditis-ecg-library",
+      "start": "Stage 1 - widespread STE and PR depression"
+    },
+    {
+      "applicability_limits": "Shape is judged together with the QRS amplitude and clinical data.",
+      "claim_id": "CLM-T-PEAKED-HYPERACUTE",
+      "end": "small amplitude.",
+      "locator": "Peaked and hyperacute T waves",
+      "source_id": "litfl-t-wave-ecg-library",
+      "start": "Tall, narrow, symmetrically peaked T-waves are characteristically seen in hyperkalaemia"
+    },
+    {
+      "applicability_limits": "A list of conditions; shape alone does not prove ischaemia.",
+      "claim_id": "CLM-T-INVERSION-CAUSES",
+      "end": "usually symmetrical and deep (>3mm).",
+      "locator": "Inverted T waves",
+      "source_id": "litfl-t-wave-ecg-library",
+      "start": "Inverted T waves are seen in the following conditions"
+    },
+    {
+      "applicability_limits": "Measure in V2-V3 where the U wave is best seen.",
+      "claim_id": "CLM-U-PROMINENT",
+      "end": "Severe hypokalaemia",
+      "locator": "Prominent U waves",
+      "source_id": "litfl-u-wave-ecg-library",
+      "start": "U waves are described as prominent if"
+    },
+    {
+      "applicability_limits": "Applies to patients with chest pain.",
+      "claim_id": "CLM-U-INVERTED-ISCH",
+      "end": "presence of left ventricular dysfunction",
+      "locator": "Inverted U waves",
+      "source_id": "litfl-u-wave-ecg-library",
+      "start": "In patients presenting with chest pain, inverted U waves"
+    },
+    {
+      "applicability_limits": "A list of causes; needs electrolytes and a drug history.",
+      "claim_id": "CLM-QT-RISK-CAUSES",
+      "end": "(a \"T-U fusion complex\")",
+      "locator": "Increased QT interval",
+      "source_id": "litfl-ecg-differential-diagnosis-ecg-library",
+      "start": "Increased QT-interval (and QTc-interval) Hypokalaemia"
+    },
+    {
+      "applicability_limits": "Repeat the recording with correct electrode positions.",
+      "claim_id": "CLM-LEAD-REVERSAL-CLUES",
+      "end": "myocardial ischaemia and infarction",
+      "locator": "Introduction; LA/RA reversal",
+      "source_id": "litfl-ecg-limb-lead-reversal-ecg-library",
+      "start": "Accidental misplacement of the limb lead electrodes is a common cause of ECG abnormality"
+    },
+    {
+      "applicability_limits": "A single clinical example.",
+      "claim_id": "CLM-TREMOR-AF-MIMIC",
+      "end": "due to Parkinson's disease",
+      "locator": "Example 2: parkinsonian tremor",
+      "source_id": "litfl-ecg-motion-artefacts-ecg-library",
+      "start": "The irregular baseline in this ECG gives the appearance of atrial fibrillation"
+    },
+    {
+      "applicability_limits": "The serum level may not correlate closely with the ECG.",
+      "claim_id": "CLM-HYPERK-MECHANISM",
+      "end": "ultimately cardiac arrest.",
+      "locator": "Pathophysiology; note",
+      "source_id": "litfl-hyperkalaemia-ecg-library",
+      "start": "Increased extracellular potassium reduces myocardial excitability"
+    },
+    {
+      "applicability_limits": "A case report; the rate boundary is a convention.",
+      "claim_id": "CLM-WAP-VS-MAT",
+      "end": "greater than 100 bpm.",
+      "locator": "Discussion",
+      "source_id": "pmc-wandering-atrial-pacemaker",
+      "start": "WAP and multifocal atrial tachycardia (MAT) differ only with the heart rate"
+    },
+    {
+      "applicability_limits": "A case report; does not describe all patients with WAP.",
+      "claim_id": "CLM-WAP-PATIENTS",
+      "end": "ischemic heart.",
+      "locator": "Abstract",
+      "source_id": "pmc-wandering-atrial-pacemaker",
+      "start": "Wandering atrial pacemaker (WAP) is a benign atrial arrhythmia observed in elderly patients"
+    },
+    {
+      "applicability_limits": "A case report with a literature review.",
+      "claim_id": "CLM-PARASYSTOLE-AUTOMATICITY",
+      "end": "ectopic pacemaker activit",
+      "locator": "Discussion",
+      "source_id": "pmc-ventricular-parasystole",
+      "start": "Parasystoles are driven by abnormal automaticity"
+    },
+    {
+      "applicability_limits": "Hypotheses; the mechanism is not settled.",
+      "claim_id": "CLM-VENTRICULOPHASIC-MECH",
+      "end": "sinus node blood supply",
+      "locator": "Introduction",
+      "source_id": "pmc-ventriculophasic-response",
+      "start": "three mechanisms have been proposed to explain the occurrence of VR"
+    },
+    {
+      "applicability_limits": "A small study of patients with advanced heart block and pacemakers.",
+      "claim_id": "CLM-VENTRICULOPHASIC-MEANING",
+      "end": null,
+      "locator": "Abstract: conclusion",
+      "source_id": "pmc-ventriculophasic-response",
+      "start": "VR, like SA, increases with deep breathing and likely reflects intact parasympathetic nervous system function."
+    },
+    {
+      "applicability_limits": "A case report.",
+      "claim_id": "CLM-ECHO-MECHANISM",
+      "end": "within the AV node refractory period.",
+      "locator": "Discussion",
+      "source_id": "pmc-echo-reciprocal-beats",
+      "start": "Usually, an electrical impulse of PVC passes through the AV node retrogradely"
+    },
+    {
+      "applicability_limits": "A case report.",
+      "claim_id": "CLM-ECHO-MIMIC",
+      "end": null,
+      "locator": "Case description",
+      "source_id": "pmc-echo-reciprocal-beats",
+      "start": "it can be mistakenly interpreted as a PVC interpolation after bigeminies owing to its similarity"
+    },
+    {
+      "applicability_limits": "A case report; PR prolongation after an interpolated beat is not obligatory.",
+      "claim_id": "CLM-INTERPOLATED-CONCEALED",
+      "end": "AV nodal conduction delay.",
+      "locator": "Comments",
+      "source_id": "pmc-interpolated-pvc",
+      "start": "an interpolated PVC was retrogradely conducted to the AV node (AVN)"
+    },
+    {
+      "applicability_limits": "A case report.",
+      "claim_id": "CLM-INTERPOLATED-MISTAKE",
+      "end": "uncommonly observed on surface ECGs.",
+      "locator": "Comments: conclusion",
+      "source_id": "pmc-interpolated-pvc",
+      "start": "This case study is presented here to showcase the manifestation of AV nodal block"
+    },
+    {
+      "applicability_limits": "Research index calculated by software; not a bedside criterion.",
+      "claim_id": "CLM-PEST-PROGNOSIS",
+      "end": "from a general population cohort.",
+      "locator": "Discussion",
+      "source_id": "pmc-postextrasystolic-t-wave",
+      "start": "In this study, we demonstrate that the post-extrasystolic variation of ST segment and T wave (PEST)"
+    }
+  ],
+  "note": "Exact-quote specs that support the full knowledge-card sections (task T2.4): mechanism, clinical significance, common mistakes, differential diagnosis. Read by scripts/medical/build_evidence.py; cited explicitly from medical/knowledge/card_sections.json.",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,366 @@
+{
+  "annotation_files": [
+    "data/15.i",
+    "data/15.ii",
+    "data/15.iii",
+    "data/15.avr",
+    "data/15.avl",
+    "data/15.avf",
+    "data/15.v1",
+    "data/15.v2",
+    "data/15.v3",
+    "data/15.v4",
+    "data/15.v5",
+    "data/15.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-15.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 95,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 774,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -2.0,
+      -2.0,
+      -1.0,
+      1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      1.0,
+      0.0,
+      -27.0,
+      -5.0,
+      -3.0
+    ],
+    "gain_per_mv": [
+      1144.0,
+      1091.0,
+      1082.0,
+      952.0,
+      1019.0,
+      970.0,
+      1344.0,
+      907.0,
+      1420.0,
+      10032.0,
+      1802.0,
+      1442.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-15",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "I degree av block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [
+      "Ischemia: anterior wall",
+      "Ischemia: apical",
+      "Ischemia: lateral wall",
+      "Ischemia: septal"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "71",
+    "patient_id": "ludb-15",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-010",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "conduction",
+      "source_label": "I degree av block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-038",
+      "mapping_status": "source_label_mapped",
+      "name_en": "ST-T changes suspicious for ischemia without acute infarction",
+      "name_ru": "Изменения ST-T, подозрительные в отношении ишемии без острого инфаркта",
+      "source_field": "ischemia",
+      "source_label": "Ischemia: anterior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-102"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/15.hea",
+      "sha256": "6db9ffff3d9b8e160cc5c81022b45e969bc4f1d404916c777ae90449f0fe1f5b",
+      "size_bytes": 787,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.hea"
+    },
+    {
+      "path": "data/15.dat",
+      "sha256": "1c9567c4c985cd380610b83490bc4087e8eef36587799c3cf7862fe6a0fd4c47",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.dat"
+    },
+    {
+      "path": "data/15.i",
+      "sha256": "b80f17a79ae97e53219adf4c937441a2bff4e667eef190278f9f30264df71904",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.i"
+    },
+    {
+      "path": "data/15.ii",
+      "sha256": "da5b1e49b262d9773c21d78e2b0c15e1b9f68c669ea32a71a909745cf569da32",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.ii"
+    },
+    {
+      "path": "data/15.iii",
+      "sha256": "44d007e606a370474f14b7bec79ba94de810ea7107022897e014243bf0bd9a27",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.iii"
+    },
+    {
+      "path": "data/15.avr",
+      "sha256": "57e2b2da94f60ac784962a79e44c67733aceb4fd955187e9c98df14f25aea0a7",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.avr"
+    },
+    {
+      "path": "data/15.avl",
+      "sha256": "5ec613b689d035fdbe58da31ed6be0677cf66a48da041dca3a082edf0783f1d1",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.avl"
+    },
+    {
+      "path": "data/15.avf",
+      "sha256": "5e5157ce199598191ec13d32c946917aa6306f90e87c29dc1c70691835cb41f4",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.avf"
+    },
+    {
+      "path": "data/15.v1",
+      "sha256": "5683e0433236dd9937dd8d8bad5db4bdde795c29012dd415f539a7c209ac69a6",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.v1"
+    },
+    {
+      "path": "data/15.v2",
+      "sha256": "02c528aa4bd2183bc45b12f4fa2fe5776282bbf80bb622116c694d7737bd767d",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.v2"
+    },
+    {
+      "path": "data/15.v3",
+      "sha256": "073103fc7b8a39bebf0008fd04199b636120b8d02e3f382e16ef32cf1aae0199",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.v3"
+    },
+    {
+      "path": "data/15.v4",
+      "sha256": "9479cc12c6335bb7132a4bec07c8c838bfca2ad0925090cf6af77aed066ef248",
+      "size_bytes": 98,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.v4"
+    },
+    {
+      "path": "data/15.v5",
+      "sha256": "1b8303699f0ebfb95e29dc09ec65390fdb5929aa067b7232875c737db5b27ff3",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.v5"
+    },
+    {
+      "path": "data/15.v6",
+      "sha256": "9dcdd7393e33dcfc25539944d5269d00a51019ff23306b9d7375fe0ddb48525a",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/15.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "cac5bdb031715bbc0aca3c42fc2222eee6ef8c050bd6dcf13e767985a6acbad0",
+  "original_id": "15",
+  "prepared_files_fingerprint_sha256": "5afcb82534dd8c6f9de206ff1052efd6ff0353422e2c331edfce6dd0901e47a9",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-15.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "1c9567c4c985cd380610b83490bc4087e8eef36587799c3cf7862fe6a0fd4c47",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-15.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 71",
+    "<sex>: M",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "Electric axis of the heart: left axis deviation.",
+    "I degree AV block.",
+    "Left atrial hypertrophy.",
+    "Left ventricular hypertrophy.",
+    "Ischemia: anterior wall.",
+    "Ischemia: lateral wall.",
+    "Ischemia: septal.",
+    "Ischemia: apical."
+  ],
+  "source_record_path": "data/15",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/15.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

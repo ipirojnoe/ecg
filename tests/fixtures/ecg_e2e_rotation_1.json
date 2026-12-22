@@ -1,0 +1,221 @@
+{
+  "base_manifest_version": "1.0.0",
+  "base_seed": "ecg-e2e-manifest-v1",
+  "note": "Optional rotation sample from records not in the base manifest, for expanding coverage across runs. It does not replace the release-gated base manifest.",
+  "remaining_count": 70,
+  "rotation_index": 1,
+  "rotation_seed": "ecg-e2e-manifest-v1:rotation:1",
+  "schema_version": "1.0.0",
+  "selected": [
+    {
+      "case_id": "case-ludb-35",
+      "dataset_id": "ludb",
+      "ecg_id": "ludb-35",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-623",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-623",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-1959",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-1959",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ludb-21",
+      "dataset_id": "ludb",
+      "ecg_id": "ludb-21",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ludb-22",
+      "dataset_id": "ludb",
+      "ecg_id": "ludb-22",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-8191",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-8191",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-7244",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-7244",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-2434",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-2434",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-11602",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-11602",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-3",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-3",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-290",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-290",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-chapman-JS10813",
+      "dataset_id": "chapman",
+      "ecg_id": "chapman-JS10813",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ludb-70",
+      "dataset_id": "ludb",
+      "ecg_id": "ludb-70",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-mitbih-207",
+      "dataset_id": "mit-bih-arrhythmia",
+      "ecg_id": "mitbih-207",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ludb-175",
+      "dataset_id": "ludb",
+      "ecg_id": "ludb-175",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-2069",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-2069",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-414",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-414",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ludb-23",
+      "dataset_id": "ludb",
+      "ecg_id": "ludb-23",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-4438",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-4438",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-234",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-234",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-1239",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-1239",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-532",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-532",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-2753",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-2753",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-160",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-160",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-11571",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-11571",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-chapman-JS21403",
+      "dataset_id": "chapman",
+      "ecg_id": "chapman-JS21403",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-514",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-514",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-4110",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-4110",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-286",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-286",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ecgfrag-427c-vttdp-7235s",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "ecg_id": "ecgfrag-427c-vttdp-7235s",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-743",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-743",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-chapman-JS11514",
+      "dataset_id": "chapman",
+      "ecg_id": "chapman-JS11514",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-2417",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-2417",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-3476",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-3476",
+      "rotation_reason": "rotation_1"
+    },
+    {
+      "case_id": "case-ptbxl-5028",
+      "dataset_id": "ptb-xl",
+      "ecg_id": "ptbxl-5028",
+      "rotation_reason": "rotation_1"
+    }
+  ]
+}

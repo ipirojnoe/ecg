@@ -1,0 +1,162 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS00288",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "AF",
+        "code": "164890007",
+        "name": "Atrial Flutter"
+      }
+    ],
+    "snomed_codes": [
+      "164890007"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "metadata": {
+    "age": "59",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS00288",
+    "rx": "Unknown",
+    "sex": "Female",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164890007: Atrial Flutter",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164890007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164890007 Atrial Flutter",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-019"
+    }
+  ],
+  "original_files_fingerprint_sha256": "72f389f883f82a0d6e0a2d9f97f460eff93111bd566769ff13bfd2e1d3486b9e",
+  "original_id": "JS00288",
+  "prepared_files_fingerprint_sha256": "f734bf9dd7357dc6e136a06475edeeb68fda86d8beb05921c165aceef3510d58",
+  "prepared_signal_sha256": "873f0c595dc90915d8af5a89dae8a65e869457e1985362019513da44c31c7caf",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS00288.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/01/012/JS00288.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,181 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS00217",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "ST",
+        "code": "427084000",
+        "name": "Sinus Tachycardia"
+      },
+      {
+        "acronym": "ARS",
+        "code": "47665007",
+        "name": "Axis right shift"
+      }
+    ],
+    "snomed_codes": [
+      "427084000",
+      "47665007"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "metadata": {
+    "age": "37",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS00217",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 427084000: Sinus Tachycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-427084000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus tachycardia",
+      "name_ru": "Синусовая тахикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "427084000 Sinus Tachycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-004"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 47665007: Axis right shift",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-47665007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Right axis deviation",
+      "name_ru": "Отклонение электрической оси вправо",
+      "source_field": "labels.conditions[].code",
+      "source_label": "47665007 Axis right shift",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-065"
+    }
+  ],
+  "original_files_fingerprint_sha256": "6595b170b80bf81443f21a4058d14b046607c3187e52e97d2c54c520f23ff443",
+  "original_id": "JS00217",
+  "prepared_files_fingerprint_sha256": "d31470c7185c178ad4d7a3d97b622fe574fe1169edfcefe4417a76e16edba15b",
+  "prepared_signal_sha256": "186a15c6aa48ffcfc63ae7d342524628bbf8e3ae03892fb465c744de044feb00",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS00217.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/01/012/JS00217.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

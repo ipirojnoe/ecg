@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0.0",
+  "policy": "Manual Russian translations of free-text annotator comments from WFDB headers (MIT-BIH, QTDB; lines 3+). The original is matched exactly after whitespace normalisation. Every translation stays translation_status=unreviewed until a physician checks it (CHK-EXP-06). Comments describe findings of the record, so the UI shows them only after the answer is submitted (decision D-25).",
+  "comments": [
+    {
+      "original": "The PVCs are multiform. The junctional escape beats follow PVCs.",
+      "text_ru": "Желудочковые экстрасистолы полиморфные. Выскальзывающие комплексы из АВ-соединения возникают после желудочковых экстрасистол.",
+      "records": ["mitbih-124"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "The PVCs are multiform. There are occasional bursts of high-frequency noise in the upper channel, and severe noise and artifact in the lower channel.",
+      "text_ru": "Желудочковые экстрасистолы полиморфные. В верхнем канале периодически появляются вспышки высокочастотного шума, в нижнем — выраженные помехи и артефакты.",
+      "records": ["mitbih-200"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "The PVCs are uniform. The couplets, many of which include a fusion PVC, are often seen in a bigeminal pattern. The triplets each consist of two PVCs and a fusion PVC.",
+      "text_ru": "Желудочковые экстрасистолы мономорфные. Парные экстрасистолы, многие из которых включают сливной желудочковый комплекс, часто повторяются по типу бигеминии. Каждый триплет состоит из двух желудочковых экстрасистол и одного сливного комплекса.",
+      "records": ["mitbih-208"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "The PVCs are multiform.",
+      "text_ru": "Желудочковые экстрасистолы полиморфные.",
+      "records": ["qtdb-sel233"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "The PVCs are uniform and late-cycle. Junctional escape beats occur following episodes of ventricular trigeminy.",
+      "text_ru": "Желудочковые экстрасистолы мономорфные, поздние. Выскальзывающие комплексы из АВ-соединения возникают после эпизодов желудочковой тригеминии.",
+      "records": ["mitbih-201"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "There is borderline first degree AV block and sinus arrhythmia. The PVCs are multiform. The lower channel exhibits considerable noise and baseline shifts.",
+      "text_ru": "Пограничная АВ-блокада I степени и синусовая аритмия. Желудочковые экстрасистолы полиморфные. В нижнем канале значительные помехи и смещения изолинии.",
+      "records": ["mitbih-108"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "The PVCs are uniform.",
+      "text_ru": "Желудочковые экстрасистолы мономорфные.",
+      "records": ["mitbih-114"],
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "This is an extremely difficult record. The predominant rhythm is normal sinus with first degree AV block and left bundle branch block. There are periods when the conduction block changes to a right bundle branch block pattern. The PVCs are multiform. Idioventricular rhythm appears following the longest episode of ventricular flutter. The record ends during the episode of SVTA.",
+      "text_ru": "Крайне сложная запись. Основной ритм — синусовый с АВ-блокадой I степени и блокадой левой ножки пучка Гиса. В отдельные периоды нарушение проведения сменяется картиной блокады правой ножки пучка Гиса. Желудочковые экстрасистолы полиморфные. После самого длинного эпизода трепетания желудочков появляется идиовентрикулярный ритм. Запись заканчивается во время эпизода наджелудочковой тахиаритмии (SVTA).",
+      "records": ["mitbih-207"],
+      "translation_status": "unreviewed"
+    }
+  ]
+}

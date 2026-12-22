@@ -1,0 +1,356 @@
+{
+  "case_id": "case-ptbxl-11602",
+  "claim_ids": [
+    "CLM-AIVR-FEATURES",
+    "CLM-AJR-CAUSES",
+    "CLM-AJR-FEATURES",
+    "CLM-AJR-MECHANISM",
+    "CLM-AJR-VS-AIVR",
+    "CLM-JUNCTIONAL-ESCAPE",
+    "CLM-JUNCTIONAL-RATES",
+    "CLM-NSR-FEATURES",
+    "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+    "CLM-RU-SVT-JUNCTIONAL-TACHY",
+    "CLM-RU-VA-AIVR-DEF"
+  ],
+  "clinical_context": {
+    "age_display": "86 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AJR"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 34,
+  "ecg_id": "ptbxl-11602",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "disputed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "ACCEL JUNCT-R $SRETC",
+        "original": "Accelerated Junctional rhythm with retrograde conduction",
+        "text_ru": "Ускоренный ритм из АВ-соединения, с ретроградным проведением"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "PTB-XL German report \"beschleunigter AV-Rhythmus\" (accelerated AV rhythm); translated and mapped with limitation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-report-accelerated-av",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Accelerated AV junctional rhythm",
+      "name_ru": "Ускоренный АВ-узловой ритм",
+      "source_field": "labels.report",
+      "source_label": "report phrase: beschleunigter av-rhythmus",
+      "source_label_field": "labels.report",
+      "taxonomy_id": "DX-023"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "86.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "21684",
+    "sex": "1"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_axis",
+            "reference": {
+              "correct_ids": [
+                "AXIS_NORMAL"
+              ],
+              "evidence": "labels.heart_axis: MID",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-11602-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-11602.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "1401c312b9be6f7a9fea6ed819f7b02174d294d09e1a7aea446b7c84cfa8ffa9",
+    "original_id": "11602",
+    "prepared_signal_sha256": "ed72e9d8dbad19f3327f9cc06d5385255c0c1d0f1b34f3f42b6931125b73c6b9",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/11000/11602_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": "MID",
+    "infarction_stadium1": "unknown",
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "True",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "ACCEL",
+        "JUNCT-R",
+        "$SRETC",
+        "AB"
+      ],
+      "statements_ext": [
+        "('ACCEL', 100.0)",
+        "('JUNCT-R', 100.0)",
+        "('$SRETC', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "beschleunigter av-rhythmus lagetyp normal rechtsschenkelblock qrs(t) abnorm    anteroseptaler myokardschaden nicht auszuschliessen 4.46                          unbestÄtigter bericht",
+    "scp_codes": {
+      "ABQRS": 0.0,
+      "ASMI": 15.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "review_note": "Требует проверки экспертом. Ускоренный ритм из АВ-соединения взят из автоматически созданного и неподтверждённого заключения («unbestätigter Bericht»); находку должен подтвердить врач.",
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "litfl-accelerated-idioventricular-rhythm-aivr",
+    "litfl-accelerated-junctional-rhythm-ajr",
+    "litfl-junctional-escape-rhythm-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AIVR-FEATURES",
+        "CLM-AJR-CAUSES",
+        "CLM-AJR-FEATURES",
+        "CLM-AJR-MECHANISM",
+        "CLM-AJR-VS-AIVR",
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-JUNCTIONAL-RATES",
+        "CLM-NSR-FEATURES",
+        "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+        "CLM-RU-SVT-JUNCTIONAL-TACHY",
+        "CLM-RU-VA-AIVR-DEF"
+      ],
+      "correct_ids": [
+        "DX-023"
+      ],
+      "criteria_ids": [
+        "CRIT-AJR"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Ускоренный АВ-узловой ритм». Частота обычно 60–100 в мин. QRS менее 120 мс, если нет блокады ножки или аберрантного проведения. P ретроградный до, во время или после QRS либо не связан с ним. Типичная ошибка: принять ритм за синусовый из-за нормальной частоты, не проверив зубцы P. Часть ответов этого случая спорна и ждёт проверки экспертом.",
+      "options": [
+        {
+          "id": "DX-023",
+          "label": "Ускоренный АВ-узловой ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AJR-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота обычно 60–100 в мин. QRS менее 120 мс, если нет блокады ножки или аберрантного проведения. P ретроградный до, во время или после QRS либо не связан с ним."
+          }
+        },
+        {
+          "id": "DX-022",
+          "label": "АВ-узловой выскальзывающий ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-JUNCTIONAL-ESCAPE"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: узкие QRS с частотой 40–60 в мин без связанных с ними зубцов P."
+          }
+        },
+        {
+          "id": "DX-024",
+          "label": "АВ-узловые выскальзывающие комплексы",
+          "rationale": {
+            "claim_ids": [
+              "CLM-JUNCTIONAL-ESCAPE",
+              "CLM-ESCAPE-MECHANISM"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: узкий QRS приходит поздно, после паузы, без связанного зубца P."
+          }
+        },
+        {
+          "id": "DX-021",
+          "label": "АВ-узловой ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AJR-FEATURES",
+              "CLM-ECT-ATRIAL-RHYTHM"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: узкий QRS без P либо с отрицательным P в нижних отведениях и PR короче 120 мс."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-11602-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 034",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.scp_codes",
+      "label": "ABQRS:0.0 (likelihood_below_100)"
+    },
+    {
+      "field": "labels.scp_codes",
+      "label": "ASMI:15.0 (likelihood_below_100)"
+    }
+  ],
+  "verification_status": "source_verified"
+}

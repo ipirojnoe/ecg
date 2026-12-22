@@ -1,0 +1,20 @@
+{
+  "schema_version": "1",
+  "purpose": "Taxonomy topics that are methodological/educational, not ECG findings. They must never appear as answer options (correct or distractor) in diagnostic tasks of clinical cases. Used by CHK-CASE-03.",
+  "topics": [
+    { "id": "EXT-01", "name_ru": "Основы электрофизиологии сердца" },
+    { "id": "EXT-02", "name_ru": "Принципы регистрации ЭКГ" },
+    { "id": "EXT-03", "name_ru": "Стандартные, усиленные и грудные отведения" },
+    { "id": "EXT-04", "name_ru": "Зубцы, сегменты и интервалы ЭКГ" },
+    { "id": "EXT-05", "name_ru": "Калибровка и скорость записи" },
+    { "id": "EXT-06", "name_ru": "Расчёт частоты сердечных сокращений" },
+    { "id": "EXT-07", "name_ru": "Определение электрической оси сердца" },
+    { "id": "EXT-08", "name_ru": "Расчёт QTc и ограничения формул коррекции" },
+    { "id": "EXT-09", "name_ru": "Систематический алгоритм интерпретации ЭКГ" },
+    { "id": "EXT-14", "name_ru": "Дифференциальная диагностика ЭКГ-паттернов" },
+    { "id": "EXT-15", "name_ru": "Неотложные состояния в ЭКГ" },
+    { "id": "EXT-16", "name_ru": "Сочетанные патологии и комбинированные аритмии" },
+    { "id": "EXT-17", "name_ru": "Сравнение ЭКГ в динамике" },
+    { "id": "EXT-19", "name_ru": "Аннотированные типы ударов и ритмов в цифровых датасетах" }
+  ]
+}

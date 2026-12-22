@@ -1,0 +1,259 @@
+{
+  "annotation_files": [
+    "data/108.i",
+    "data/108.ii",
+    "data/108.iii",
+    "data/108.avr",
+    "data/108.avl",
+    "data/108.avf",
+    "data/108.v1",
+    "data/108.v2",
+    "data/108.v3",
+    "data/108.v4",
+    "data/108.v5",
+    "data/108.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -16.0,
+      -14.0,
+      1.0,
+      14.0,
+      -9.0,
+      -6.0,
+      -14.0,
+      -14.0,
+      -11.0,
+      -17.0,
+      -10.0,
+      -11.0
+    ],
+    "gain_per_mv": [
+      1015.0,
+      665.0,
+      1150.0,
+      720.0,
+      980.0,
+      745.0,
+      875.0,
+      2575.0,
+      2560.0,
+      2140.0,
+      1550.0,
+      900.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-108",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "Complete right bundle branch block",
+      "Left anterior hemiblock"
+    ],
+    "extrasystoles": [
+      "Atrial extrasystole: left atrial",
+      "Atrial extrasystole, type: quadrigemini"
+    ],
+    "hypertrophies": [
+      "Left atrial hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [
+      "Non-specific repolarization abnormalities: apical",
+      "Non-specific repolarization abnormalities: septal"
+    ],
+    "rhythms": [
+      "Irregular sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "55",
+    "patient_id": "ludb-108",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus arrhythmia",
+      "name_ru": "Синусовая аритмия",
+      "source_field": "rhythms",
+      "source_label": "Irregular sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-002"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-pac-04",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "extrasystoles",
+      "source_label": "Atrial extrasystole: left atrial",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-012",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete right bundle branch block",
+      "name_ru": "Полная блокада правой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Complete right bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-070"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-016",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Left anterior hemiblock",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-072"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-repol-048",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "repolarization",
+      "source_label": "Non-specific repolarization abnormalities: apical",
+      "source_label_field": "labels.repolarization",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files_fingerprint_sha256": "c5af0d44aec42f22703f7712ae5ffcc05acbd5817a2ab523d8db60cf51718234",
+  "original_id": "108",
+  "prepared_files_fingerprint_sha256": "a83f5f94edcab1e67fc7186c95ad956d00a4769bab5fd98e2fc6b23b2312df94",
+  "prepared_signal_sha256": "c6cf6f3a8898f889724ec3d3c8f772e877929e9e707b9e66b33708e1fb5db7e5",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-108.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/108.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

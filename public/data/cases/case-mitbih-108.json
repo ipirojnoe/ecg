@@ -1,0 +1,526 @@
+{
+  "case_id": "case-mitbih-108",
+  "claim_ids": [
+    "CLM-AJR-VS-AIVR",
+    "CLM-CAPTURE-GENERAL",
+    "CLM-ESCAPE-MECHANISM",
+    "CLM-JUNCTIONAL-ESCAPE",
+    "CLM-MITDB-ANNOTATION",
+    "CLM-MITDB-ANNOTATION-REVIEW",
+    "CLM-PAC-NORMAL",
+    "CLM-PJC-FEATURES",
+    "CLM-PJC-TIMING",
+    "CLM-PVC-MULTIFOCAL",
+    "CLM-RATE-CALC",
+    "CLM-RATE-RWAVE",
+    "CLM-RU-BRADY-CLINICAL",
+    "CLM-RU-VA-COMMON-ECG-SIGNS",
+    "CLM-RU-VA-PVC-DEF",
+    "CLM-RU-VA-PVC-MORPHOLOGY",
+    "CLM-SA-PT-CELLS",
+    "CLM-SINUS-ARREST",
+    "CLM-VT-CAPTURE-FUSION"
+  ],
+  "clinical_context": {
+    "age_display": "87 лет",
+    "medications": [
+      {
+        "original": "Digoxin, Quinaglute",
+        "text": "дигоксин, хинидин",
+        "translation_status": "dictionary"
+      }
+    ],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": [
+      {
+        "original": "There is borderline first degree AV block and sinus arrhythmia. The PVCs are multiform. The lower channel exhibits considerable noise and baseline shifts.",
+        "text": "Пограничная АВ-блокада I степени и синусовая аритмия. Желудочковые экстрасистолы полиморфные. В нижнем канале значительные помехи и смещения изолинии.",
+        "translation_status": "unreviewed"
+      }
+    ]
+  },
+  "criteria_ids": [
+    "CRIT-ANNOTATION-ORIGIN",
+    "CRIT-FUSION",
+    "CRIT-JUNCTIONAL-ESCAPE",
+    "CRIT-MEASURE-INTERVALS"
+  ],
+  "dataset_id": "mit-bih-arrhythmia",
+  "dataset_version": "1.0.0",
+  "difficulty": 2,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 121,
+  "ecg_id": "mitbih-108",
+  "ecg_summary": {
+    "duration_seconds": 1805.5555555555557,
+    "leads": [
+      "MLII",
+      "V1"
+    ],
+    "n_leads": 2,
+    "n_samples": 650000,
+    "sampling_frequency_hz": 360.0,
+    "source_format": "212"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "MLII",
+    "reason": "reference RR annotation",
+    "time_ms": 943050.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Разметка комплексов относится ко всей записи и показана на обоих каналах. По отдельным каналам её не делали.",
+    "Разметка: Символ разметки MIT-BIH обозначает тип отдельного комплекса, а не общий клинический диагноз. Мономорфные экстрасистолы или полиморфные, по нему не узнать."
+  ],
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation j (nodal/junctional escape beat); expert beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-j",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional escape complexes",
+      "name_ru": "АВ-узловые выскальзывающие комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation j (count=1)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-024"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation F (fusion of ventricular and normal beat); beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-F",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Fusion complexes",
+      "name_ru": "Сливные комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation F (count=2)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-056"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Maps presence of reference beat annotations to the project data-literacy topic; no mono/polymorphic PVC inference.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-EXT-19",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Annotated beat and rhythm types in digital datasets",
+      "name_ru": "Аннотированные типы ударов и ритмов в цифровых датасетах",
+      "source_field": "annotations[].kind=beat",
+      "source_label": "MIT-BIH reference beat annotations present",
+      "source_label_field": "annotations.beats",
+      "taxonomy_id": "EXT-19"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": null,
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "mitbih-108",
+    "sex": null
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/mitbih-108.json",
+              "method": "60 000 / средний RR на 10 секундах вокруг отмеченного места, циклов: 8, отведение MLII",
+              "source": "manual_annotation",
+              "tolerance": 5.0,
+              "unit": "bpm",
+              "value": 54.6
+            }
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "annotation_file": "medical/annotations/mitbih-108.json",
+              "evidence": "beat and rhythm annotations of the record",
+              "source": "manual_annotation"
+            },
+            "task_ref": "case-mitbih-108-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/mitbih-108.json",
+    "annotation_source": "MIT-BIH .atr reference beat annotations",
+    "dataset_doi": "10.13026/C2F305",
+    "dataset_url": "https://physionet.org/content/mitdb/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/content/mitdb/1.0.0/",
+    "measurement_source": "medical/annotations/mitbih-108.json",
+    "original_files_fingerprint_sha256": "f503cbef405a5ed6b4cda6b1acc531220731a67ead066d3778e0eeed09fba775",
+    "original_id": "108",
+    "prepared_signal_sha256": "8754f6c193db2fe27f136e0dfc2e97d583bc6e8ddb65373cf62a8147c41fa13c",
+    "source_url": "https://physionet.org/files/mitdb/1.0.0/108.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "annotation_source": "MIT-BIH .atr beat and rhythm annotations (reference annotations)",
+    "beat_symbol_counts": {
+      "A": 4,
+      "F": 2,
+      "N": 1739,
+      "V": 17,
+      "j": 1
+    },
+    "beat_symbols": [
+      "Atrial premature beat",
+      "Fusion of ventricular and normal beat",
+      "Nodal (junctional) escape beat",
+      "Normal beat",
+      "Premature ventricular contraction"
+    ],
+    "rhythm_labels": [
+      "N"
+    ],
+    "rhythm_segments": [
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 1763,
+        "end_ms": 1805555.555556,
+        "end_sample": 650000,
+        "median_rate_bpm": 58.378,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 63.888889,
+        "start_sample": 23
+      }
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Дополнительная образовательная программа",
+    "Комбинированные аритмии с участием АВ-соединения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "EXT",
+    "I",
+    "III"
+  ],
+  "source_ids": [
+    "litfl-accelerated-junctional-rhythm-ajr",
+    "litfl-ecg-rate-interpretation",
+    "litfl-fusion-beat-dressler-beat-ecg-library",
+    "litfl-junctional-escape-rhythm-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-premature-junctional-complex-pjc",
+    "litfl-premature-ventricular-complex-pvc-ecg-library",
+    "litfl-sinoatrial-exit-block-ecg-library",
+    "litfl-sinus-node-dysfunction-sick-sinus-syndrome",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "physionet-mitdb",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-MITDB-ANNOTATION",
+        "CLM-MITDB-ANNOTATION-REVIEW"
+      ],
+      "correct_ids": [
+        "A",
+        "F",
+        "N",
+        "V",
+        "j"
+      ],
+      "criteria_ids": [
+        "CRIT-ANNOTATION-ORIGIN"
+      ],
+      "explanation": "В исходной разметке записи отмечены комплексы: A — предсердная экстрасистола, 4: преждевременный зубец P другой формы, за ним обычно узкий QRS; F — сливной комплекс (желудочковый и нормальный), 2: QRS промежуточный по форме и ширине между синусовым и желудочковым; N — нормальный комплекс, 1739: комплекс без признаков экстрасистолы и блокады ножки; узкий QRS говорит о наджелудочковом происхождении; V — желудочковая экстрасистола, 17: преждевременный QRS 120 мс и шире без зубца P перед ним; j — выскальзывающий комплекс из АВ-соединения, 1: узкий QRS, который приходит с опозданием, после паузы, без связанного с ним зубца P. Тип каждого комплекса проверили кардиологи. Общего диагноза такая разметка не даёт.",
+      "options": [
+        {
+          "id": "j",
+          "label": "j — выскальзывающий комплекс из АВ-соединения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-JUNCTIONAL-ESCAPE",
+              "CLM-ESCAPE-MECHANISM"
+            ],
+            "text": "В разметке записи таких комплексов: 1. Отличительный признак: узкий QRS, который приходит с опозданием, после паузы, без связанного с ним зубца P."
+          }
+        },
+        {
+          "id": "R",
+          "label": "R — комплекс с блокадой правой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RBBB-FEATURES"
+            ],
+            "text": "В разметке этой записи таких комплексов нет. Отличительный признак: QRS шире 120 мс, RSR' в V1–V3, широкий S в I и V6."
+          }
+        },
+        {
+          "id": "N",
+          "label": "N — нормальный комплекс",
+          "rationale": {
+            "claim_ids": [
+              "CLM-QRS-WIDTH"
+            ],
+            "text": "В разметке записи таких комплексов: 1739. Отличительный признак: комплекс без признаков экстрасистолы и блокады ножки; узкий QRS говорит о наджелудочковом происхождении."
+          }
+        },
+        {
+          "id": "A",
+          "label": "A — предсердная экстрасистола",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PAC-NORMAL"
+            ],
+            "text": "В разметке записи таких комплексов: 4. Отличительный признак: преждевременный зубец P другой формы, за ним обычно узкий QRS."
+          }
+        },
+        {
+          "id": "L",
+          "label": "L — комплекс с блокадой левой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AHA3-LBBB"
+            ],
+            "text": "В разметке этой записи таких комплексов нет. Отличительный признак: QRS 120 мс и шире, широкий зазубренный R без q в I и V6."
+          }
+        },
+        {
+          "id": "V",
+          "label": "V — желудочковая экстрасистола",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-VA-PVC-DEF"
+            ],
+            "text": "В разметке записи таких комплексов: 17. Отличительный признак: преждевременный QRS 120 мс и шире без зубца P перед ним."
+          }
+        },
+        {
+          "id": "F",
+          "label": "F — сливной комплекс (желудочковый и нормальный)",
+          "rationale": {
+            "claim_ids": [
+              "CLM-CAPTURE-GENERAL"
+            ],
+            "text": "В разметке записи таких комплексов: 2. Отличительный признак: QRS промежуточный по форме и ширине между синусовым и желудочковым."
+          }
+        },
+        {
+          "id": "S",
+          "label": "S — наджелудочковая экстрасистола",
+          "rationale": {
+            "claim_ids": [
+              "CLM-QRS-WIDTH",
+              "CLM-PAC-NORMAL"
+            ],
+            "text": "В разметке этой записи таких комплексов нет. Отличительный признак: преждевременный комплекс из источника выше желудочков, поэтому QRS обычно узкий."
+          }
+        }
+      ],
+      "prompt": "Какие типы комплексов отмечены на этой записи в разметке MIT-BIH?",
+      "scoring": {
+        "max_score": 40,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-mitbih-108-annotations",
+      "type": "multi_select",
+      "weight": 40
+    },
+    {
+      "answer": {
+        "tolerance": 20.0,
+        "tolerance_type": "absolute",
+        "unit": "ms",
+        "value": 1155.556
+      },
+      "claim_ids": [
+        "CLM-RATE-CALC",
+        "CLM-RATE-RWAVE",
+        "CLM-MITDB-ANNOTATION"
+      ],
+      "criteria_ids": [
+        "CRIT-MEASURE-INTERVALS"
+      ],
+      "explanation": "Эталон RR = 1155,6 мс (отведение MLII): расстояние между соседними отметками комплексов в исходной разметке. Интервал RR измеряют между вершинами двух соседних зубцов R. При скорости 25 мм/с малый квадрат сетки равен 40 мс, большой — 200 мс. Здесь это соответствует 52 в мин (60 000 / RR). Допуск ±20 мс учитывает точность разметки и отметки на экране.",
+      "prompt": "Измерьте калиперами интервал RR (мс) между соседними нормальными комплексами (N–N) в отмеченном месте записи.",
+      "reference": {
+        "annotation_file": "medical/annotations/mitbih-108.json",
+        "end_sample": 339706,
+        "lead": "MLII",
+        "method": "RR reference derived from consecutive MIT-BIH .atr beat annotation samples",
+        "start_sample": 339290,
+        "tolerance_justification": "Interval tolerance 20 ms: source boundary resolution <= 4 ms (250 Hz) or 2 ms (500 Hz), manual annotation uncertainty, and integer-pixel click rounding on the standard 25 mm/s, 4 px/mm display (2 px * 10 ms/px). Amplitude tolerance 0.06 mV: 2 px at 10 mm/mV (0.025 mV/px each) plus ADC quantization. Tolerances are fixed a priori and not tuned per test."
+      },
+      "scoring": {
+        "max_score": 20,
+        "mode": "numeric_within_tolerance"
+      },
+      "task_id": "case-mitbih-108-measurement-rr",
+      "type": "numeric",
+      "weight": 20
+    },
+    {
+      "claim_ids": [
+        "CLM-AJR-VS-AIVR",
+        "CLM-CAPTURE-GENERAL",
+        "CLM-ESCAPE-MECHANISM",
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-PAC-NORMAL",
+        "CLM-PJC-FEATURES",
+        "CLM-PJC-TIMING",
+        "CLM-PVC-MULTIFOCAL",
+        "CLM-RU-BRADY-CLINICAL",
+        "CLM-RU-VA-COMMON-ECG-SIGNS",
+        "CLM-RU-VA-PVC-DEF",
+        "CLM-RU-VA-PVC-MORPHOLOGY",
+        "CLM-SA-PT-CELLS",
+        "CLM-SINUS-ARREST",
+        "CLM-VT-CAPTURE-FUSION"
+      ],
+      "correct_ids": [
+        "DX-024",
+        "DX-056"
+      ],
+      "criteria_ids": [
+        "CRIT-FUSION",
+        "CRIT-JUNCTIONAL-ESCAPE"
+      ],
+      "explanation": "По разметке кардиологов из набора данных на записи есть: «АВ-узловые выскальзывающие комплексы». Комплекс появляется поздно, после паузы: импульс сверху не пришёл вовремя. QRS обычно узкий, менее 120 мс, без связанного с ним предшествующего зубца P. «Сливные комплексы». Форма и ширина QRS промежуточные между синусовым и желудочковым комплексами. На той же записи есть и чистый наджелудочковый, и чистый желудочковый ритм. По разметке комплексов на 10 секундах вокруг отмеченного места (отведение MLII): средняя ЧСС 55 в мин. Типичная ошибка: назвать его экстрасистолой. Экстрасистола приходит раньше ожидаемого синусового комплекса, выскальзывающий комплекс — позже.",
+      "options": [
+        {
+          "id": "DX-056",
+          "label": "Сливные комплексы",
+          "rationale": {
+            "claim_ids": [
+              "CLM-CAPTURE-GENERAL"
+            ],
+            "text": "По разметке кардиологов из набора данных эта находка есть. Признаки: форма и ширина QRS промежуточные между синусовым и желудочковым комплексами. На той же записи есть и чистый наджелудочковый, и чистый желудочковый ритм."
+          }
+        },
+        {
+          "id": "DX-023",
+          "label": "Ускоренный АВ-узловой ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AJR-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: узкие QRS 60–100 в мин, P ретроградные или не связаны с QRS."
+          }
+        },
+        {
+          "id": "DX-024",
+          "label": "АВ-узловые выскальзывающие комплексы",
+          "rationale": {
+            "claim_ids": [
+              "CLM-ESCAPE-MECHANISM",
+              "CLM-JUNCTIONAL-ESCAPE"
+            ],
+            "text": "По разметке кардиологов из набора данных эта находка есть. Признаки: комплекс появляется поздно, после паузы: импульс сверху не пришёл вовремя. QRS обычно узкий, менее 120 мс, без связанного с ним предшествующего зубца P."
+          }
+        },
+        {
+          "id": "DX-055",
+          "label": "Ретроградная активация предсердий из желудочкового очага",
+          "rationale": {
+            "claim_ids": [
+              "CLM-ECHO-MECHANISM"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: ретроградный P следует за широким желудочковым QRS."
+          }
+        },
+        {
+          "id": "DX-025",
+          "label": "Экстрасистолы из АВ-соединения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PJC-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: преждевременный узкий QRS без P или с отрицательным P и PR короче 120 мс."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 40,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-mitbih-108-diagnosis",
+      "type": "multi_select",
+      "weight": 40
+    }
+  ],
+  "title": "ЭКГ № 121",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,5 @@
+{
+  "gaps": [],
+  "policy": "Mandatory topics whose knowledge-card section cannot be filled from a verifiable source (task T2.4). Entry: taxonomy_id, section, reason, sources_searched. At most 10 % of mandatory topics; key topics may not have gaps.",
+  "schema_version": "1.0.0"
+}

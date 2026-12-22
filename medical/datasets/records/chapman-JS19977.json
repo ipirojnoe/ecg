@@ -1,0 +1,260 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS19977.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS19977",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "APB",
+        "code": "284470004",
+        "name": "atrial premature beats"
+      },
+      {
+        "acronym": "ST",
+        "code": "427084000",
+        "name": "Sinus Tachycardia"
+      },
+      {
+        "acronym": "IDC / IVB",
+        "code": "698252002",
+        "name": "Interior differences conduction / Intraventricular block"
+      },
+      {
+        "acronym": "AJR",
+        "code": "426664006",
+        "name": "accelerated junctional rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "284470004",
+      "427084000",
+      "698252002",
+      "426664006"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "73",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS19977",
+    "rx": "Unknown",
+    "sex": "Female",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 427084000: Sinus Tachycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-427084000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus tachycardia",
+      "name_ru": "Синусовая тахикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "427084000 Sinus Tachycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-004"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-284470004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "labels.conditions[].code",
+      "source_label": "284470004 atrial premature beats",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426664006: accelerated junctional rhythm. accelerated junctional rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426664006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Accelerated AV junctional rhythm",
+      "name_ru": "Ускоренный АВ-узловой ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426664006 accelerated junctional rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-023"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 698252002: Interior differences conduction / Intraventricular block. IDC/IVB nonspecific intraventricular conduction disorder, as PTB-XL IVCD.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-698252002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific intraventricular conduction delay",
+      "name_ru": "Неспецифическое замедление внутрижелудочкового проведения",
+      "source_field": "labels.conditions[].code",
+      "source_label": "698252002 Interior differences conduction / Intraventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-076"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/20/205/JS19977.hea",
+      "sha256": "231a6fde76f3373d048b93bec98d703d3540a0ea3da4386d1a24ec48f36b2103",
+      "size_bytes": 702,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/205/JS19977.hea"
+    },
+    {
+      "path": "WFDBRecords/20/205/JS19977.mat",
+      "sha256": "313ca01498c57c94f0dbdda8056d356331c8befaa5448d6dd56a367ce648de9d",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/205/JS19977.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "82234715a4dd6c40acb8852e7971003d95cf2e540e8917ba6450584efb417d78",
+  "original_id": "JS19977",
+  "prepared_files_fingerprint_sha256": "5fc477c45f9220027e3c265fec4ddf39b864d49bd8e57992b2686033e1e63a7a",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS19977.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "450738caebdcd917b635b1fa0c57ca4b77c641ff0b2999c70d0def0fc91d1f89",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS19977.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 73",
+    "Sex: Female",
+    "Dx: 284470004,427084000,698252002,426664006",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/20/205/JS19977",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/205/JS19977.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

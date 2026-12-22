@@ -1,0 +1,2952 @@
+{
+  "limits": [
+    {
+      "claim_id": "CLM-1AVB",
+      "original": "PR >200 ms with preserved 1:1 conduction; measure in several beats.",
+      "text_ru": "PR >200 мс при сохранённом проведении 1:1; измеряйте в нескольких комплексах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-1AVB-BENIGN",
+      "original": "Applies to isolated first-degree block only.",
+      "text_ru": "Относится только к изолированной блокаде I степени.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-3AVB-FEATURES",
+      "original": "Complete absence of AV conduction; escape rhythm may be junctional or ventricular.",
+      "text_ru": "Полное отсутствие АВ-проведения; выскальзывающий ритм может быть из АВ-соединения или желудочковым.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-3AVB-MECHANISM",
+      "original": "The level of the escape focus is inferred from QRS width and rate.",
+      "text_ru": "Уровень замещающего очага предполагают по ширине QRS и частоте.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-3AVB-SIGNIFICANCE",
+      "original": "Educational summary; management follows current guidelines.",
+      "text_ru": "Учебное обобщение; тактику определяют по действующим рекомендациям.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AF-COMPLICATIONS",
+      "original": "The ECG does not estimate the individual risk.",
+      "text_ru": "ЭКГ не оценивает индивидуальный риск.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AF-FEATURES",
+      "original": "QRS width may be wide with BBB/accessory pathway/aberrancy.",
+      "text_ru": "Комплекс QRS может быть широким при блокаде ножки, дополнительном пути проведения или аберрации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AF-MECHANISM",
+      "original": "The mechanism is described as not fully understood.",
+      "text_ru": "Источник указывает, что механизм изучен не полностью.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AFL-AVBLOCK-TERM",
+      "original": "Does not exclude AV node disease when the ventricular rate is unexpectedly low without drugs.",
+      "text_ru": "Не исключает поражения АВ-узла при неожиданно редком желудочковом ритме без лекарств.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AFL-FEATURES",
+      "original": "Typical anticlockwise pattern described; atypical flutter patterns exist.",
+      "text_ru": "Описан типичный вариант (против часовой стрелки); существуют атипичные формы трепетания.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AFL-MECH-RATES",
+      "original": "Typical values without drugs; antiarrhythmics slow the atrial rate.",
+      "text_ru": "Типичные значения без лекарств; антиаритмические препараты урежают предсердный ритм.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AFL-VARIABLE-AF",
+      "original": "Applies to flutter with variable AV conduction.",
+      "text_ru": "Относится к трепетанию с меняющейся кратностью АВ-проведения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-12-LEADS",
+      "original": "Technical description of lead composition.",
+      "text_ru": "Техническое описание состава отведений.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-BASELINE-WANDER",
+      "original": "Filter settings are device-level details; relevant as artifact caveat.",
+      "text_ru": "Настройки фильтров — особенность аппарата; важно как оговорка об артефактах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-DISPLAY",
+      "original": "Display convention; digital zoom is not claimed as physical millimetre calibration.",
+      "text_ru": "Правило отображения; цифровое увеличение не считается калибровкой в физических миллиметрах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-GLOBAL-INTERVALS",
+      "original": "Applies to digital simultaneous recording; manual single-lead values are systematically shorter.",
+      "text_ru": "Относится к цифровой синхронной записи; ручные измерения в одном отведении систематически короче.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-LA-RA-SWITCH",
+      "original": "Recognition clue; a prior ECG helps confirm.",
+      "text_ru": "Признак для распознавания; подтвердить помогает предыдущая ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-LIMB-LEAD-DEF",
+      "original": "Electrophysiological definition; Einthoven's law follows in the source with symbol artifacts.",
+      "text_ru": "Электрофизиологическое определение; закон Эйнтховена приведён далее в источнике с искажёнными символами.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-NOISE-SOURCES",
+      "original": "Technical description; tremor is not named specifically, muscle artifact is.",
+      "text_ru": "Техническое описание; тремор отдельно не назван, названы мышечные артефакты.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-PRECORDIAL-SITES",
+      "original": "Adult standard placement; special situations (large breasts, children) are discussed separately.",
+      "text_ru": "Стандартное расположение у взрослых; особые ситуации (крупная грудь, дети) обсуждаются отдельно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-PRECORDIAL-SWITCH",
+      "original": "Recognition clue for precordial cable switch.",
+      "text_ru": "Признак для распознавания перестановки проводов грудных отведений.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-RA-RL-LA-LL-SWITCH",
+      "original": "Recognition clues; LA-LL reversal is often subtle.",
+      "text_ru": "Признаки для распознавания; перестановка левой руки и левой ноги часто малозаметна.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA1-V5V6-LOW",
+      "original": "Technical caveat; not quantified per criterion.",
+      "text_ru": "Техническая оговорка; количественно для отдельных критериев не оценена.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA2-CONDUCTION-AXIS-LIST",
+      "original": "Statement names only; no criteria (e.g., no low-voltage threshold or R-wave progression definition).",
+      "text_ru": "Только названия заключений; критериев нет (например, порога низкого вольтажа и определения нарастания R).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA2-LEXICON",
+      "original": "Diagnostic lexicon, not a complete modern disease classification.",
+      "text_ru": "Диагностический словарь, а не полная современная классификация заболеваний.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA2-OVERALL-TECH",
+      "original": "Lexicon of statement names; no diagnostic criteria are given (the table layout separates codes from labels).",
+      "text_ru": "Перечень формулировок заключений; диагностических критериев нет (вёрстка таблицы отделяет коды от названий).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA2-SINUS-LIST",
+      "original": "Statement name only; Part II explicitly does not define criteria for sinus rhythm.",
+      "text_ru": "Только название заключения; часть II прямо не устанавливает критериев синусового ритма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-ABERRANCY-PREEXC",
+      "original": "Terminology and mechanism only; it gives no ECG criteria to tell aberrancy from ventricular ectopy.",
+      "text_ru": "Только терминология и механизм; ЭКГ-критериев для отличия аберрации от желудочковой эктопии цитата не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-AXIS-DEF",
+      "original": "Conceptual definition; age-specific normal ranges are given in the statement's table.",
+      "text_ru": "Понятийное определение; возрастные границы нормы приведены в таблице документа.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-AXIS-RAD",
+      "original": "Adult thresholds only; children normally have a more rightward axis.",
+      "text_ru": "Только пороги для взрослых; у детей в норме ось расположена правее.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-BRUGADA-TERM",
+      "original": "Caveat for differential diagnosis of an rSr' pattern in V1; not Brugada diagnostic criteria.",
+      "text_ru": "Оговорка для дифференциальной диагностики rSr' в V1; это не диагностические критерии Бругада.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-ILBBB",
+      "original": "Adult thresholds; pediatric thresholds are age-specific; criteria overlap with LVH.",
+      "text_ru": "Пороги для взрослых; у детей пороги зависят от возраста; критерии перекрываются с гипертрофией левого желудочка.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-IRBBB-HEALTHY",
+      "original": "Electrode position must be checked before interpretation.",
+      "text_ru": "Сначала проверьте положение электродов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-IVCD-DEF",
+      "original": "General definition only; the sentence naming aberrant conduction is split by the journal page layout, so no ECG criteria for aberrancy are given here.",
+      "text_ru": "Только общее определение; фраза, называющая аберрантное проведение, разорвана вёрсткой страницы, поэтому ЭКГ-критериев аберрации здесь нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-LBBB",
+      "original": "Criteria require compatible QRS morphology; not every wide QRS is LBBB.",
+      "text_ru": "Критерии требуют соответствующей морфологии QRS; не каждый широкий QRS — БЛНПГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-LBBB-RPEAK-ST",
+      "original": "Supplements the QRS-duration and morphology criteria; ischemia interpretation in LBBB is addressed in Part VI.",
+      "text_ru": "Дополняет критерии продолжительности и формы QRS; оценка ишемии при этой блокаде рассматривается в части VI.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-LPFB",
+      "original": "Requires exclusion of other causes of right-axis deviation (clinical context); pediatric use restricted.",
+      "text_ru": "Требует исключения других причин отклонения оси вправо (клинический контекст); у детей применение ограничено.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-NIVCD",
+      "original": "Diagnosis of exclusion; pediatric thresholds differ.",
+      "text_ru": "Диагноз исключения; у детей пороги иные.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-QRS-NORMAL",
+      "original": "Thresholds depend on measurement method (global vs single-lead), age and sex; the committee calls them provisional.",
+      "text_ru": "Пороги зависят от способа измерения (глобальное или в одном отведении), возраста и пола; комитет называет их предварительными.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-RBBB-QRS",
+      "original": "Adult threshold 120 ms; pediatric thresholds are age-specific.",
+      "text_ru": "Порог 120 мс для взрослых; у детей пороги зависят от возраста.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-RPEAK-TIME",
+      "original": "Definition only; thresholds are given in the specific conduction-block criteria.",
+      "text_ru": "Только определение; пороговые значения приводятся в критериях отдельных блокад.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-TERMS-NOT-REC",
+      "original": "Reporting terminology recommendation; many Russian textbooks still use bifascicular block.",
+      "text_ru": "Рекомендация по терминологии заключения; во многих отечественных учебниках термин «двухпучковая блокада» сохраняется.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA3-WPW",
+      "original": "Criteria suggest full preexcitation; for short PR with normal QRS the quote only supplies the 120 ms PR threshold in the preexcitation context.",
+      "text_ru": "Критерии указывают на полное предвозбуждение; для укорочения PQ при нормальном QRS цитата даёт лишь порог 120 мс в контексте предвозбуждения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-HYPERTROPHY-MIXED",
+      "original": "Explains the mixed mechanism of ST-T changes in ventricular hypertrophy; it does not state voltage criteria for hypertrophy.",
+      "text_ru": "Объясняет смешанный механизм изменений ST-T при гипертрофии желудочков; не содержит вольтажных критериев гипертрофии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-INVERTED-U",
+      "original": "U-wave inversion can be subtle; not an isolated diagnostic finding.",
+      "text_ru": "Инверсия зубца U бывает малозаметной; это не самостоятельный диагностический признак.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-ISOLATED-T",
+      "original": "Reporting guidance; giant T-wave inversion causes are listed as typical, not exhaustive, and clinical correlation is required.",
+      "text_ru": "Рекомендации по формулировке заключения; причины гигантских отрицательных зубцов T перечислены как типичные, а не исчерпывающие, необходима клиническая оценка.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-MINOR-T",
+      "original": "Reporting guidance for minor T-wave changes; it gives no numeric thresholds.",
+      "text_ru": "Рекомендации по заключению при незначительных изменениях зубца T; числовых порогов не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-PRIMARY-REPOL",
+      "original": "Defines primary repolarization abnormalities and lists broad causes; it does not give lead-specific criteria and cannot identify the cause from a single tracing.",
+      "text_ru": "Определяет первичные нарушения реполяризации и перечисляет их возможные причины; не содержит критериев по отведениям и не позволяет установить причину по одной ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-QT-DEF",
+      "original": "Defines the QT interval and lists measurement problems; it is a standardisation statement for adult ECG reporting.",
+      "text_ru": "Определяет интервал QT и перечисляет трудности измерения; положение о стандартизации заключений по ЭКГ взрослых.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-QT-LIMITS",
+      "original": "Rate-corrected thresholds; AHA notes practical compromise and limits vary by population/method.",
+      "text_ru": "Пороги для QT с поправкой на ЧСС; AHA отмечает их компромиссный характер, пороги зависят от популяции и метода.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-QT-LONGEST-LEAD",
+      "original": "T/U fusion may require alternative measurement leads/tangent method; measurement uncertainty remains.",
+      "text_ru": "При слиянии T и U могут потребоваться другие отведения или метод касательной; неопределённость измерения сохраняется.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-QT-QRS-CORRECTION",
+      "original": "Applies to wide QRS (bundle-branch block, pacing); JT normal values are not given in the quote.",
+      "text_ru": "Относится к расширенному QRS (блокада ножки пучка Гиса, электрокардиостимуляция); нормальные значения JT в цитате не приводятся.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+      "original": "Describes how the Bazett and Fridericia formulas are computed; their limitations are covered by the accompanying recommendation, not by this quote.",
+      "text_ru": "Описывает способ расчёта по формулам Базетта и Фридерика; их ограничения изложены в сопутствующей рекомендации, а не в этой цитате.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-QTC-RECOMMEND",
+      "original": "Standardisation recommendation for ECG reporting; it does not name a specific linear formula.",
+      "text_ru": "Рекомендация по стандартизации заключений ЭКГ; конкретную линейную формулу цитата не называет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-SECONDARY-DIRECTION",
+      "original": "Describes the usual (discordant) direction of secondary ST-T changes; deviations from this pattern may indicate concurrent primary changes and need clinical context.",
+      "text_ru": "Описывает обычную (дискордантную) направленность вторичных изменений ST-T; отклонение от этой закономерности может указывать на сопутствующие первичные изменения и требует клинического контекста.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-SECONDARY-REPOL",
+      "original": "Conceptual definition of secondary repolarization changes; it does not exclude coexisting primary (e.g., ischaemic) changes.",
+      "text_ru": "Концептуальное определение вторичных нарушений реполяризации; не исключает сопутствующих первичных (например, ишемических) изменений.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-ST-DEP",
+      "original": "Qualitative/quantitative ST depression threshold depends on age, sex and clinical context.",
+      "text_ru": "Порог депрессии ST зависит от возраста, пола и клинической ситуации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-ST-DEP-CAUSES",
+      "original": "Lists causes of ST depression without thresholds or morphology criteria; the cause must be inferred from other ECG findings and clinical data.",
+      "text_ru": "Перечисляет причины депрессии сегмента ST без пороговых значений и морфологических критериев; причину определяют по другим признакам ЭКГ и клиническим данным.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-ST-NORMAL-WAVEFORM",
+      "original": "Morphological guidance for distinguishing normal J-point elevation from ischaemia; not a validated stand-alone rule and requires clinical context.",
+      "text_ru": "Морфологический ориентир для отличия нормального подъёма точки J от ишемии; как самостоятельное правило не валидирован и требует клинического контекста.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-ST-PR-REFERENCE",
+      "original": "Technical caveat about the reference baseline; it does not describe pericarditis or give a PR-depression threshold.",
+      "text_ru": "Техническое замечание о выборе изолинии; не описывает перикардит и не содержит порога депрессии сегмента PR.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-STE-CAUSES",
+      "original": "Lists the main causes of ST elevation and stresses that differentiation is often difficult; specific differentiating criteria are only cited, not given.",
+      "text_ru": "Перечисляет основные причины подъёма сегмента ST и подчёркивает трудность их разграничения; конкретные дифференциальные критерии лишь упомянуты, но не приведены.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-STE-NORMAL-V1V3",
+      "original": "Normal-variant statement for adults; reference values depend on age, sex and ethnicity and were derived from selected populations.",
+      "text_ru": "Положение о норме для взрослых; референсные значения зависят от возраста, пола и этнической принадлежности и получены в отдельных популяциях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-T-AMPLITUDE-V2",
+      "original": "Upper normal T-wave amplitude ranges vary by age, sex and population; exceeding them does not by itself establish hyperkalaemia or ischaemia.",
+      "text_ru": "Верхние границы нормы амплитуды зубца T зависят от возраста, пола и популяции; их превышение само по себе не доказывает гиперкалиемию или ишемию.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-T-LATERAL-NEG",
+      "original": "Population prevalence data for older adults; it does not state the cause of lateral T-wave inversion.",
+      "text_ru": "Популяционные данные о распространённости у пожилых; причина отрицательного зубца T в боковых отведениях не указывается.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-T-LOW",
+      "original": "Descriptive definition only; a low T wave is nonspecific and has many causes.",
+      "text_ru": "Только описательное определение; низкий зубец T неспецифичен и имеет множество причин.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-T-NORMAL-AGE",
+      "original": "Age-dependent normal T-wave polarity; the persistence of a juvenile pattern in adults still requires exclusion of pathology.",
+      "text_ru": "Возрастные нормы полярности зубца T; сохранение ювенильного типа у взрослых всё равно требует исключения патологии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-T-NOTCH-VS-U",
+      "original": "Practical measurement hint; the 150 ms value applies at heart rates of 50-100 bpm.",
+      "text_ru": "Практический ориентир при измерении; значение 150 мс относится к ЧСС 50–100 в минуту.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-TRANSIENT-SECONDARY",
+      "original": "General statement on the time course of secondary repolarization changes; it gives no criteria for post-extrasystolic T-wave changes in sinus beats.",
+      "text_ru": "Общее положение о динамике вторичных изменений реполяризации; не содержит критериев постэкстрасистолических изменений зубца T в синусовых комплексах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-TWAVE-REPORT",
+      "original": "Reporting guidance; nonspecific ST-T changes require clinical correlation.",
+      "text_ru": "Рекомендации по описанию; неспецифические изменения ST-T требуют сопоставления с клиникой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-U-HYPOK",
+      "original": "The potassium value is illustrative; the source notes that apparent U-wave enlargement may reflect T-U fusion, and the ECG cannot replace a serum potassium measurement.",
+      "text_ru": "Значение калия приведено как ориентир; источник указывает, что кажущееся увеличение зубца U может быть слиянием T и U, а ЭКГ не заменяет определение калия в крови.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-U-RATE",
+      "original": "Describes the normal U wave and its rate dependence; it does not define a pathological U-wave amplitude.",
+      "text_ru": "Описывает нормальный зубец U и его зависимость от ЧСС; не определяет патологическую амплитуду зубца U.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-U-SUBTLE",
+      "original": "States detection difficulty and reader responsibility; it does not define abnormal U-wave criteria.",
+      "text_ru": "Говорит о трудности выявления и ответственности врача, расшифровывающего ЭКГ; критериев патологического зубца U не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA4-UWAVE",
+      "original": "U-wave abnormalities are often subtle and nonspecific.",
+      "text_ru": "Изменения зубца U часто малозаметны и неспецифичны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-AMPLITUDE",
+      "original": "Standard calibration: 10 mm = 1 mV.",
+      "text_ru": "Стандартная калибровка: 10 мм = 1 мВ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-ATRIAL-RECS",
+      "original": "Terminology and reporting recommendations.",
+      "text_ru": "Рекомендации по терминологии и заключению.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-BVH",
+      "original": "Low sensitivity; the >60 mm V2-V4 criterion is for congenital heart disease.",
+      "text_ru": "Низкая чувствительность; критерий суммы более 60 мм в V2–V4 относится к врождённым порокам.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-COMBINED-ATRIAL",
+      "original": "Little evidence on accuracy of biatrial criteria.",
+      "text_ru": "Данных о точности критериев изменений обоих предсердий мало.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-COPD-PATTERN",
+      "original": "Low limb-lead voltage is described within the COPD pattern; no numeric low-voltage threshold is given.",
+      "text_ru": "Низкий вольтаж в отведениях от конечностей описан как часть картины ХОБЛ; числовой порог низкого вольтажа не приводится.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LAA",
+      "original": "Adult criteria; accuracy versus imaging is limited.",
+      "text_ru": "Критерии для взрослых; точность по сравнению с визуализацией ограничена.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-ACCURACY",
+      "original": "Population-level accuracy; varies by criterion and patient group.",
+      "text_ru": "Точность на уровне популяций; зависит от критерия и группы пациентов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-AGE",
+      "original": "Age limitation of voltage criteria; children use separate age-specific standards.",
+      "text_ru": "Возрастное ограничение вольтажных критериев; для детей используются отдельные возрастные нормативы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-ILBBB",
+      "original": "Describes LVH-related incomplete LBBB; clinical context and other criteria still needed.",
+      "text_ru": "Описывает неполную блокаду левой ножки на фоне гипертрофии; нужны клинический контекст и другие критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-LAA-SUPPORT",
+      "original": "Supporting criterion only; P-wave changes also occur without LVH.",
+      "text_ru": "Только вспомогательный критерий; изменения зубца P бывают и без гипертрофии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-LAD",
+      "original": "Supporting finding; LAD has several possible causes (age, fascicular block).",
+      "text_ru": "Вспомогательная находка; у отклонения оси влево несколько возможных причин (возраст, блокада ветви).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-LAFB",
+      "original": "Caveat for LVH assessment when LAFB is present.",
+      "text_ru": "Оговорка для оценки гипертрофии левого желудочка при блокаде передней ветви.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-LBBB",
+      "original": "The specific criteria (left atrial abnormality, QRS >155 ms, precordial voltage) are named in the preceding sentence, which is split by a page break.",
+      "text_ru": "Специфичные признаки (изменения левого предсердия, QRS более 155 мс, вольтаж в грудных отведениях) названы в предыдущей фразе, разорванной разрывом страницы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-RBBB",
+      "original": "Caveat about criterion performance; specific RBBB-adjusted cut-offs have modest accuracy.",
+      "text_ru": "Оговорка о работе критериев; специальные пороги при этой блокаде имеют умеренную точность.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-SOKOLOW-CORNELL",
+      "original": "Names the criteria; numeric cut-offs are in Table 1 of the statement and vary by sex and population.",
+      "text_ru": "Называет критерии; числовые пороги приведены в таблице 1 документа и различаются по полу и популяции.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-ST-RISK",
+      "original": "Association; the document calls for further investigation.",
+      "text_ru": "Статистическая связь; документ указывает на необходимость дальнейших исследований.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-STT",
+      "original": "ST-T changes support but do not by themselves establish LVH; ischemia must be considered clinically.",
+      "text_ru": "Изменения ST-T подкрепляют, но сами по себе не устанавливают гипертрофию; ишемию нужно оценивать клинически.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-LVH-VOLTAGE",
+      "original": "Multiple voltage criteria exist and are not universally interchangeable.",
+      "text_ru": "Существует несколько вольтажных критериев, и они не взаимозаменяемы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-RAA",
+      "original": "Adult amplitude criteria at standard calibration.",
+      "text_ru": "Амплитудные критерии для взрослых при стандартной калибровке.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-RVH",
+      "original": "ECG sensitivity for RVH is limited because LV forces dominate.",
+      "text_ru": "Чувствительность ЭКГ для гипертрофии правого желудочка ограничена, так как преобладают потенциалы левого желудочка.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-RVH-LOW-SENS",
+      "original": "Low sensitivity; numeric cut-offs are in Table 2 of the statement.",
+      "text_ru": "Низкая чувствительность; числовые пороги приведены в таблице 2 документа.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-RVH-PATTERNS",
+      "original": "Mainly described in congenital heart disease.",
+      "text_ru": "Описано преимущественно при врождённых пороках сердца.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA5-RVH-RAD-REQUIRED",
+      "original": "Requirement and caveat; clinical information is especially important for RVH.",
+      "text_ru": "Требование и оговорка; при этой гипертрофии клинические данные нужны больше, чем обычно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-ANTERIOR-LAD",
+      "original": "Lead-territory correlation for acute anterior ischaemia; the extent of involved chest leads varies with occlusion site.",
+      "text_ru": "Соответствие отведений зоне поражения при острой передней ишемии; число вовлечённых грудных отведений зависит от уровня окклюзии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-CONFOUNDERS",
+      "original": "Lists confounders of reciprocal ST changes in the ischaemia context; it gives no criteria for the confounding conditions themselves.",
+      "text_ru": "Перечисляет факторы, искажающие реципрокные изменения ST при ишемии; критериев самих этих состояний не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-DEEP-T-LAD",
+      "original": "Interpretive recommendation for a specific pattern; it requires clinical context and does not establish the diagnosis without coronary imaging or neurological assessment.",
+      "text_ru": "Рекомендация по интерпретации конкретного паттерна; требует клинического контекста и не устанавливает диагноз без коронарографии или неврологической оценки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-DIFFUSE-STDEP",
+      "original": "Describes the mechanism of diffuse ST depression in ischaemia; non-ischaemic causes (hypertrophy, drugs, hypokalaemia) must be excluded.",
+      "text_ru": "Описывает механизм распространённой депрессии ST при ишемии; необходимо исключить неишемические причины (гипертрофия, лекарства, гипокалиемия).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-EXTENSIVE-ANTERIOR-REC",
+      "original": "Recommendation addressed to automated interpretation; the lead pattern is useful for teaching but needs clinical confirmation.",
+      "text_ru": "Рекомендация адресована алгоритмам автоматической интерпретации; паттерн отведений полезен для обучения, но требует клинического подтверждения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-HIGH-LATERAL-DIAG",
+      "original": "Describes a specific LAD occlusion site; isolated high-lateral infarction from a diagonal or circumflex branch is not covered here.",
+      "text_ru": "Описывает конкретный уровень окклюзии передней нисходящей артерии; изолированный высокий боковой инфаркт при поражении диагональной или огибающей ветви здесь не рассматривается.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-INFERIOR-RCA-LCX",
+      "original": "Culprit-artery correlation for inferior STEMI; ratios between leads II and III are tendencies, not absolute rules.",
+      "text_ru": "Соотношение с инфаркт-связанной артерией при нижнем инфаркте миокарда с подъёмом сегмента ST; соотношение подъёма ST в II и III показывает тенденцию, исключения возможны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-IVCD-ST",
+      "original": "States the general effect of conduction disturbances on ST criteria; specific criteria for ischaemia in LBBB are given elsewhere in the document.",
+      "text_ru": "Общее положение о влиянии нарушений проведения на критерии ST; специальные критерии ишемии при БЛНПГ приведены в другом месте документа.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-MID-DISTAL-LAD-REC",
+      "original": "Recommendation addressed to automated interpretation; the absence of inferior ST depression is one feature, not a stand-alone localization rule.",
+      "text_ru": "Рекомендация адресована алгоритмам автоматической интерпретации; отсутствие депрессии ST в нижних отведениях — один из признаков, по нему одному локализацию не определяют.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-MULTIVESSEL",
+      "original": "Automated interpretation suggestion; requires clinical confirmation.",
+      "text_ru": "Подсказка автоматической интерпретации; требует клинического подтверждения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-NO-RECIPROCAL",
+      "original": "Explains why reciprocal changes may be missing on a standard 12-lead ECG; absence of reciprocity should not be used to exclude infarction.",
+      "text_ru": "Объясняет, почему реципрокные изменения могут отсутствовать на стандартной ЭКГ в 12 отведениях; их отсутствие не исключает инфаркт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-PERICARDITIS-REGIONS",
+      "original": "Single morphological clue; diffuse ST elevation also occurs in other conditions, and the full pericarditis pattern is not described here.",
+      "text_ru": "Один морфологический признак; распространённый подъём ST встречается и при других состояниях, полная картина перикардита здесь не описана.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-POSTERIOR-TERM",
+      "original": "Terminology recommendation; the same document notes that imaging often attributes these changes to the lateral rather than the posterior wall.",
+      "text_ru": "Терминологическая рекомендация; в том же документе отмечено, что по данным визуализации эти изменения часто относятся к боковой, а не задней стенке.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-POSTISCHEMIC-T",
+      "original": "T-wave changes evolve over time and are not specific to one etiology.",
+      "text_ru": "Изменения зубца T меняются со временем и не специфичны для одной причины.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-PROXIMAL-LAD",
+      "original": "Angiographic correlation pattern for proximal LAD occlusion in acute STEMI; individual anatomy may modify the lead distribution.",
+      "text_ru": "Ангиографически подтверждённый паттерн проксимальной окклюзии передней нисходящей артерии при остром инфаркте миокарда с подъёмом сегмента ST; индивидуальная анатомия может менять распределение изменений по отведениям.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-RECIPROCAL-LEAD-PAIRS",
+      "original": "Illustrative lead pairs; the magnitude of elevation and reciprocal depression need not be identical, especially in aVL.",
+      "text_ru": "Примеры пар отведений; величина подъёма и реципрокной депрессии не обязательно одинакова, особенно в aVL.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+      "original": "Electrophysiological principle; the same section notes that reciprocal depression may be absent when no lead faces the opposite direction or when confounders reduce voltage.",
+      "text_ru": "Электрофизиологический принцип; в том же разделе отмечено, что реципрокная депрессия может отсутствовать, если нет отведения с противоположной ориентацией или при мешающих факторах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-RV-V4R",
+      "original": "Right-sided lead changes are transient, so a late recording may miss right ventricular involvement.",
+      "text_ru": "Изменения в правых грудных отведениях преходящи, поэтому поздняя регистрация может не выявить вовлечение правого желудочка.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-STE-MEN40",
+      "original": "Age/sex/lead-specific thresholds; not a stand-alone diagnosis.",
+      "text_ru": "Пороги зависят от возраста, пола и отведения; диагноз по ним одним не ставят.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-STE-THRESH",
+      "original": "Legacy threshold statement; contemporary OMI/STEMI criteria may differ by age/sex/lead; clinical context required.",
+      "text_ru": "Прежняя формулировка порога; современные критерии окклюзионного ИМ и ИМ с подъёмом ST могут различаться по возрасту, полу и отведению; нужна клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-TALL-R-V1V2",
+      "original": "Cites one MRI correlation study of healed infarcts; tall R waves in V1-V2 also have non-infarct causes.",
+      "text_ru": "Ссылается на одно исследование с МРТ при зарубцевавшихся инфарктах; высокие зубцы R в V1-V2 бывают и при неинфарктных причинах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AHA6-V1V2-STD-POST-LAT",
+      "original": "Single-sentence statement without thresholds; ST depression in V1-V2 also occurs in other conditions.",
+      "text_ru": "Утверждение из одного предложения без порогов; депрессия ST в V1-V2 встречается и при других состояниях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AIVR-FEATURES",
+      "original": "Rate overlaps VT at upper range; clinical context needed.",
+      "text_ru": "Верхняя граница частоты перекрывается с ЖТ; нужна клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AIVR-MECH-RATE",
+      "original": "Rate limits differ between sources (the Russian 2025 guideline uses <100 per minute).",
+      "text_ru": "Границы частоты в источниках различаются (в российских рекомендациях 2025 года — менее 100 в минуту).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AJR-CAUSES",
+      "original": "A list of common causes; needs clinical correlation.",
+      "text_ru": "Перечень частых причин; требует клинического сопоставления.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AJR-FEATURES",
+      "original": "Rate terminology is arbitrary; retrograde P waves may be present.",
+      "text_ru": "Границы частоты в названиях условны; возможны ретроградные зубцы P.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AJR-MECHANISM",
+      "original": "Mechanism; the cause is not visible on the ECG.",
+      "text_ru": "Механизм; причина на ЭКГ не видна.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AJR-VS-AIVR",
+      "original": "Fusion and capture beats may be absent in a short recording.",
+      "text_ru": "В короткой записи сливных и захваченных комплексов может не быть.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ALTERNANS-TRIAD",
+      "original": "Triad prompts urgent evaluation for tamponade; ECG finding alone is not diagnostic.",
+      "text_ru": "Триада требует срочного обследования на тампонаду; сама ЭКГ-находка диагноз не ставит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ANEURYSM-MECH-RISK",
+      "original": "The aneurysm itself is confirmed by imaging.",
+      "text_ru": "Саму аневризму подтверждают визуализацией.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ANEURYSM-VS-STEMI",
+      "original": "Needs a previous ECG and serial recordings.",
+      "text_ru": "Нужны прежняя ЭКГ и серия записей.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ANTERIOR-MI",
+      "original": "Anterior STEMI can have absent reciprocal changes; clinical correlation required.",
+      "text_ru": "При переднем ИМ с подъёмом ST реципрокных изменений может не быть; требуется сопоставление с клиникой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ANTERIOR-PATTERNS",
+      "original": "The source warns that ECG localisation matches anatomy poorly.",
+      "text_ru": "Источник предупреждает, что ЭКГ-локализация плохо совпадает с анатомией.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ANTERIOR-PROGNOSIS",
+      "original": "Prognosis describes patient groups, not one patient.",
+      "text_ru": "Прогноз относится к группам больных, а не к одному пациенту.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AT-AV-BLOCK",
+      "original": "Exception noted for digoxin toxicity; context dependent.",
+      "text_ru": "Исключение отмечено для интоксикации дигоксином; зависит от клинической ситуации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AT-FOCAL",
+      "original": "P-wave morphology mapping and clinical context needed to localize focus.",
+      "text_ru": "Для локализации очага нужны анализ морфологии зубца P и клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AT-MECHANISM",
+      "original": "The mechanism cannot be established from a short surface ECG.",
+      "text_ru": "По короткой поверхностной ЭКГ механизм не устанавливается.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AT-PAROXYSMAL",
+      "original": "Focal atrial tachycardia may be paroxysmal or sustained; duration is not established by a short ECG snapshot.",
+      "text_ru": "Фокусная предсердная тахикардия бывает пароксизмальной или устойчивой; по короткой записи ЭКГ длительность не определить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ATRIAL-ABNORMALITY-P",
+      "original": "General P-wave assessment principle; nonspecific atrial abnormality remains a descriptive ECG finding.",
+      "text_ru": "Общий принцип оценки зубца P; неспецифические изменения предсердий остаются описательной находкой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AV-DISSOCIATION",
+      "original": "AV dissociation is a descriptive finding; its mechanism varies.",
+      "text_ru": "АВ-диссоциация — описательная находка; её механизм бывает разным.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-AXIS-RANGES",
+      "original": "Pediatric axis ranges differ with age.",
+      "text_ru": "У детей границы положения оси зависят от возраста.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-BER-AGE",
+      "original": "Educational advice, not a formal criterion.",
+      "text_ru": "Учебная рекомендация, а не формальный критерий.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-BER-FEATURES",
+      "original": "Common in young healthy patients; can mimic pericarditis/MI.",
+      "text_ru": "Часто встречается у молодых здоровых людей; может имитировать перикардит или ИМ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-BIATRIAL-FEATURES",
+      "original": "Requires both LAE and RAE criteria.",
+      "text_ru": "Требуются критерии увеличения и левого, и правого предсердия.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-BRUGADA-CLINICAL",
+      "original": "Clinical criteria required; ECG sign in isolation has uncertain significance.",
+      "text_ru": "Нужны клинические критерии; изолированный ЭКГ-признак имеет неопределённое значение.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-BRUGADA-TYPE1",
+      "original": "Type 1 pattern alone requires clinical criteria for Brugada syndrome diagnosis.",
+      "text_ru": "Для диагноза синдрома Бругада одного паттерна типа 1 недостаточно, нужны клинические критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-BVH-FEATURES",
+      "original": "Low sensitivity because opposing ventricular forces cancel.",
+      "text_ru": "Низкая чувствительность, так как противоположные потенциалы желудочков взаимно гасятся.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-CAPTURE-GENERAL",
+      "original": "Fusion beats indicate competing supraventricular and ventricular foci.",
+      "text_ru": "Сливные комплексы указывают на конкуренцию наджелудочкового и желудочкового очагов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-CHAPMAN-LABELS",
+      "original": "Whole-record labels, not beat-level annotations.",
+      "text_ru": "Метки относятся ко всей записи, разметки отдельных комплексов нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-DIFFERENTIAL-STE",
+      "original": "Differential list, not a diagnostic algorithm.",
+      "text_ru": "Это перечень для дифференциальной диагностики, а не диагностический алгоритм.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ECHO-MECHANISM",
+      "original": "A case report.",
+      "text_ru": "Описание клинического случая.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ECHO-MIMIC",
+      "original": "A case report.",
+      "text_ru": "Описание клинического случая.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ECT-ATRIAL-RHYTHM",
+      "original": "P-wave morphology interpretation requires multiple leads and clinical context.",
+      "text_ru": "Оценка морфологии зубца P требует нескольких отведений и клинической ситуации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ECTOPIC-ORIGIN",
+      "original": "General mechanism for atrial, junctional and ventricular ectopics.",
+      "text_ru": "Общий механизм предсердных, узловых и желудочковых экстрасистол.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-2022-SCOPE",
+      "original": "Only the public ESC landing-page scope statement was retrieved; full guideline PDF returned 403 during retrieval and is not cached. Not used for specific thresholds.",
+      "text_ru": "Получено только публичное описание области применения на странице ESC; полный текст рекомендаций при загрузке вернул ошибку 403 и не сохранён. Для конкретных порогов не используется.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-BBB-PACED",
+      "original": "Management-oriented statement for patients with high clinical suspicion of ischaemia; it gives no ECG criteria for infarction in bundle branch block or paced rhythm.",
+      "text_ru": "Положение о тактике при высоком клиническом подозрении на ишемию; ЭКГ-критериев инфаркта при блокаде ножки или навязанном ритме не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-EXTRA-LEADS",
+      "original": "Recommendation on recording supplemental leads; it does not state ST thresholds for these leads.",
+      "text_ru": "Рекомендация о регистрации дополнительных отведений; пороги смещения сегмента ST для них не указаны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-NSTE-ECG",
+      "original": "Lists ECG changes seen in non-ST-elevation ACS without thresholds; a normal ECG does not exclude ACS.",
+      "text_ru": "Перечисляет изменения ЭКГ при ОКС без подъёма сегмента ST без числовых порогов; нормальная ЭКГ не исключает ОКС.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-NSTE-ECG-ABNORMALITIES",
+      "original": "Qualitative statement without thresholds; Wellens' sign requires clinical context.",
+      "text_ru": "Качественное положение без пороговых значений; признак Велленса требует клинического контекста.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+      "original": "Lists ECG findings possible in NSTE-ACS without thresholds; none is specific, and a normal ECG does not exclude ACS.",
+      "text_ru": "Перечисляет возможные изменения ЭКГ при ОКС без подъёма ST без пороговых значений; ни одно из них не специфично, нормальная ЭКГ не исключает ОКС.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-OMI-NO-STE",
+      "original": "General caveat that acute occlusion may occur without ST elevation; specific alternative patterns are described in the following text and supplementary data.",
+      "text_ru": "Общая оговорка: острая окклюзия возможна без подъёма сегмента ST; конкретные альтернативные паттерны описаны далее и в дополнительных материалах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-POSTERIOR-RV",
+      "original": "Qualitative occlusion patterns without numeric thresholds; they support urgent triage rather than a definitive diagnosis.",
+      "text_ru": "Качественные признаки окклюзии без числовых порогов; служат основанием для срочной сортировки, а не для окончательного диагноза.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-REPEAT-ECG",
+      "original": "Timing recommendation for initial and repeat ECG in suspected ACS; it does not define what change on a repeat ECG is significant.",
+      "text_ru": "Рекомендация о сроках первой и повторной ЭКГ при подозрении на ОКС; не определяет, какое изменение на повторной ЭКГ считать значимым.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-ACS-STE-CRIT",
+      "original": "Adult STEMI working-diagnosis criteria that require an appropriate clinical context and the absence of LV hypertrophy or LBBB.",
+      "text_ru": "Критерии рабочего диагноза «инфаркт миокарда с подъёмом сегмента ST» у взрослых; применимы в соответствующем клиническом контексте и при отсутствии гипертрофии ЛЖ и блокады ЛНПГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-AF-2020-CRITERIA",
+      "original": "This sentence is the 2020 recommendation as reproduced in the 2024 table of revised recommendations; the 2024 version keeps ECG confirmation but drops the explicit wording.",
+      "text_ru": "Это формулировка рекомендации 2020 года, приведённая в таблице пересмотренных рекомендаций 2024 года; в версии 2024 года сохранено требование ЭКГ-подтверждения, но без этой подробной формулировки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-AF-DEF-ECG",
+      "original": "Conceptual definition from an adult management guideline; RR irregularity is not expected when complete AV block coexists.",
+      "text_ru": "Концептуальное определение из рекомендаций по ведению взрослых; при сочетании с полной АВ-блокадой нерегулярности RR не ожидается.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-AF-DURATION",
+      "original": "Consensus duration threshold for monitoring devices; the guideline itself flags weak evidence and lists the 30-second definition as a gap in evidence.",
+      "text_ru": "Консенсусный порог длительности для мониторирующих устройств; сами рекомендации отмечают слабую доказательную базу и называют 30-секундный критерий пробелом в доказательствах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-AF-TEMPORAL",
+      "original": "Temporal categories describe observed episodes and require history or repeated monitoring; a single ECG cannot assign them.",
+      "text_ru": "Категории по течению описывают наблюдаемые эпизоды и требуют анамнеза или повторного мониторирования; по одной ЭКГ их не определить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESC-AF-WPW",
+      "original": "Clinical risk statement; it gives no ECG criteria for pre-excitation itself.",
+      "text_ru": "Утверждение о клиническом риске; ЭКГ-критериев самого предвозбуждения цитата не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ESCAPE-MECHANISM",
+      "original": "The escape rhythm is a consequence; the primary disorder must be named separately.",
+      "text_ru": "Выскальзывающий ритм вторичен; первичное нарушение указывают отдельно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-EXAM-CALIBRATION",
+      "original": "Template for systematic ECG review.",
+      "text_ru": "Шаблон систематического анализа ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-EXAM-SYSTEMATIC",
+      "original": "Systematic checklist is educational; not a diagnostic algorithm by itself.",
+      "text_ru": "Систематический перечень шагов — учебный; как диагностический алгоритм не предназначен.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-FIXED-AVB",
+      "original": "Type cannot always be determined from a short fixed-ratio strip.",
+      "text_ru": "По короткой записи с фиксированным проведением тип блокады не всегда можно определить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-FIXED-AVB-CLUES",
+      "original": "The source notes that the distinction is not infallible.",
+      "text_ru": "Источник указывает, что это различие не безошибочно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-FIXED-AVB-OBSERVE",
+      "original": "Requires a recording longer than 10 seconds.",
+      "text_ru": "Нужна запись длиннее обычной.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HIGH-AVB-RELATION",
+      "original": "The residual relation may be visible only in a long strip.",
+      "text_ru": "Сохранённая связь иногда видна только в длинной записи.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HIGH-GRADE-AVB",
+      "original": "Some P-QRS relationship remains, unlike complete heart block.",
+      "text_ru": "Часть связи между P и QRS сохраняется, в отличие от полной АВ-блокады.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HIGH-LATERAL-MI",
+      "original": "High-lateral STEMI pattern.",
+      "text_ru": "Паттерн высокобокового ИМ с подъёмом ST.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HYPERK-EARLY",
+      "original": "ECG changes correlate imperfectly with potassium level.",
+      "text_ru": "Изменения ЭКГ неточно соответствуют уровню калия.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HYPERK-MECHANISM",
+      "original": "The serum level may not correlate closely with the ECG.",
+      "text_ru": "Уровень калия может плохо соответствовать изменениям ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HYPERK-PROGRESSION",
+      "original": "Life-threatening at high potassium; urgent clinical management.",
+      "text_ru": "При высоком уровне калия состояние угрожает жизни; нужна срочная клиническая помощь.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HYPOK-DEF",
+      "original": "Definition threshold; ECG changes correlate imperfectly with potassium level.",
+      "text_ru": "Пороговое определение; изменения ЭКГ неточно соответствуют уровню калия.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-HYPOK-FEATURES",
+      "original": "Apparent QT prolongation may represent QU fusion.",
+      "text_ru": "Кажущееся удлинение QT может быть слиянием QT и зубца U.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ILBBB-FEATURES",
+      "original": "Morphology must match LBBB.",
+      "text_ru": "Морфология должна соответствовать БЛНПГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-INFERIOR-COMPLICATIONS",
+      "original": "Percentages come from the source's summary.",
+      "text_ru": "Проценты приведены по обзору источника.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-INFERIOR-MI",
+      "original": "Inferior MI may associate with RV infarction and AV block.",
+      "text_ru": "Нижний ИМ может сочетаться с инфарктом правого желудочка и АВ-блокадой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-INTERPOLATED-CONCEALED",
+      "original": "A case report; PR prolongation after an interpolated beat is not obligatory.",
+      "text_ru": "Описание случая; удлинение PR после вставочной экстрасистолы не обязательно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-INTERPOLATED-MISTAKE",
+      "original": "A case report.",
+      "text_ru": "Описание клинического случая.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-INTERPOLATED-PVC",
+      "original": "May be accompanied by concealed retrograde conduction and PR prolongation of the following sinus beat.",
+      "text_ru": "Может сопровождаться скрытым ретроградным проведением и удлинением PR следующего синусового комплекса.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-IRBBB-FEATURES",
+      "original": "Common normal variant in children; differential includes Brugada pattern.",
+      "text_ru": "Частый вариант нормы у детей; в дифференциальный ряд входит паттерн Бругада.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ISCHEMIA-ST",
+      "original": "Task-force thresholds; depends on clinical context.",
+      "text_ru": "Пороги рабочей группы; зависят от клинической ситуации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ISCHEMIA-T",
+      "original": "T-wave inversion must be interpreted with QRS dominance and dynamics.",
+      "text_ru": "Инверсию зубца T оценивают с учётом направленности QRS и динамики.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-J-DEPRESSION",
+      "original": "J-point depression has multiple causes; isolated J-point depression needs clinical correlation.",
+      "text_ru": "У депрессии точки J много причин; изолированная депрессия точки J требует сопоставления с клиникой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-J-DEVIATE",
+      "original": "J-point deviation is nonspecific and requires lead/clinical context.",
+      "text_ru": "Смещение точки J неспецифично; учитываются отведение и клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-J-POINT",
+      "original": "J-point elevation can be normal or pathological depending on lead/age/sex/morphology.",
+      "text_ru": "Подъём точки J может быть нормой или патологией в зависимости от отведения, возраста, пола и морфологии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-JUNCTIONAL-ESCAPE",
+      "original": "Escape rhythm implies failure/slowing of higher pacemakers.",
+      "text_ru": "Выскальзывающий ритм означает отказ или замедление вышележащих водителей ритма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-JUNCTIONAL-RATES",
+      "original": "The rate boundaries are arbitrary according to the source.",
+      "text_ru": "По указанию источника границы частоты условны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-JUVENILE-T-PAEDIATRIC",
+      "original": "Age-dependent normal variant; anterior T-wave inversion beyond childhood may indicate pathology and requires expert evaluation.",
+      "text_ru": "Возрастной вариант нормы; инверсия зубца T в передних отведениях после детского возраста может указывать на патологию и требует оценки экспертом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAD-CAUSE-LIST",
+      "original": "A list of causes, not proof of any of them.",
+      "text_ru": "Перечень причин, а не доказательство какой-либо из них.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAD-CAUSES",
+      "original": "Quick method; borderline axis needs calculation.",
+      "text_ru": "Быстрый способ; пограничную ось нужно рассчитать.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAD-FEATURES",
+      "original": "Axis is an ECG finding with multiple causes.",
+      "text_ru": "Положение оси — ЭКГ-находка, у которой много причин.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAE-CAUSE",
+      "original": "AHA 2009 prefers the term left atrial abnormality.",
+      "text_ru": "AHA 2009 предпочитает термин «изменения левого предсердия».",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAE-FEATURES",
+      "original": "P-wave criteria; association with AF is described by source.",
+      "text_ru": "Критерии по зубцу P; связь с фибрилляцией предсердий описана в источнике.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAFB-FEATURES",
+      "original": "Exclude other causes of left axis deviation.",
+      "text_ru": "Нужно исключить другие причины отклонения оси влево.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LAFB-MECHANISM",
+      "original": "Explains the pattern; not a diagnostic criterion.",
+      "text_ru": "Объясняет картину; критерием диагноза не служит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LATERAL-MI",
+      "original": "Reciprocal inferior changes depend on high-lateral involvement.",
+      "text_ru": "Реципрокные изменения в нижних отведениях зависят от вовлечения высокобоковой стенки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LATERAL-SIGNIFICANCE",
+      "original": "Educational summary.",
+      "text_ru": "Учебное обобщение.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LBBB-DISCORDANCE",
+      "original": "Secondary ST-T changes are expected in LBBB and complicate ischemia interpretation.",
+      "text_ru": "Вторичные изменения ST-T при БЛНПГ ожидаемы и затрудняют оценку ишемии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LBBB-FEATURES",
+      "original": "LBBB alters QRS/ST-T interpretation and can mask infarction.",
+      "text_ru": "БЛНПГ меняет интерпретацию QRS и ST-T и может маскировать инфаркт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LBBB-MECHANISM",
+      "original": "Explains the pattern; not a diagnostic criterion.",
+      "text_ru": "Объясняет картину; критерием диагноза не служит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LBBB-ORGANIC",
+      "original": "The cause is not identified by the ECG.",
+      "text_ru": "Причину по ЭКГ не определяют.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LEAD-POSITION",
+      "original": "Standard precordial placement; misplacement causes artifact/pseudo-pathology.",
+      "text_ru": "Стандартное положение грудных электродов; неправильная установка даёт артефакты и ложную патологию.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LEAD-REVERSAL",
+      "original": "Lead reversal can simulate pathology; check P/QRS/T concordance.",
+      "text_ru": "Перепутанные электроды могут имитировать патологию; проверьте согласованность P, QRS и T.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LEAD-REVERSAL-CLUES",
+      "original": "Repeat the recording with correct electrode positions.",
+      "text_ru": "Повторите запись с правильным наложением электродов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LOW-VOLTAGE-FEATURES",
+      "original": "Limb vs precordial criteria are separate.",
+      "text_ru": "Критерии для отведений от конечностей и грудных отведений разные.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LOW-VOLTAGE-MECH",
+      "original": "Check the calibration mark first.",
+      "text_ru": "Сначала проверьте калибровочный сигнал.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LPFB-FEATURES",
+      "original": "Diagnosis requires excluding other causes of right axis deviation.",
+      "text_ru": "Для диагноза нужно исключить другие причины отклонения оси вправо.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LPFB-MECH-EXCLUDE",
+      "original": "Exclusion needs clinical data, not only the ECG.",
+      "text_ru": "Для исключения других причин нужны клинические данные, а не только ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LUDB-ANNOTATION",
+      "original": "Manual delineation per lead; project does not claim independent physician review of curated cases.",
+      "text_ru": "Ручная разметка по каждому отведению; независимый врач отобранные случаи для проекта не проверял.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LUDB-DELINEATION",
+      "original": "Per-lead manual annotation; source does not claim every lead has identical beats.",
+      "text_ru": "Ручная разметка по каждому отведению; источник не утверждает, что во всех отведениях размечены одни и те же комплексы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LV-ANEURYSM",
+      "original": "Persistent ST elevation after MI; requires clinical/imaging correlation.",
+      "text_ru": "Стойкий подъём ST после ИМ; требуется сопоставление с клиникой и визуализацией.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LVH-INSENSITIVE",
+      "original": "A normal ECG does not exclude hypertrophy.",
+      "text_ru": "Нормальная ЭКГ гипертрофию не исключает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LVH-NO-SINGLE",
+      "original": "High specificity, low sensitivity; voltage criteria vary.",
+      "text_ru": "Высокая специфичность, низкая чувствительность; вольтажные критерии различаются.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LVH-PATHO",
+      "original": "Explains the pattern; not a diagnostic criterion.",
+      "text_ru": "Объясняет картину; критерием диагноза не служит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-LVH-SOKOLOW",
+      "original": "One of several LVH criteria; non-voltage features increase confidence.",
+      "text_ru": "Один из нескольких критериев ГЛЖ; невольтажные признаки повышают уверенность.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MAT-CONTEXT",
+      "original": "Describes hospitalised patients; mortality figures do not apply to an incidental finding.",
+      "text_ru": "Описывает госпитализированных больных; данные о летальности не относятся к случайной находке.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MAT-EXCLUDE",
+      "original": "P-wave shapes must be compared within one lead.",
+      "text_ru": "Формы зубца P сравнивают в одном отведении.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MAT-FEATURES",
+      "original": "Requires several distinct P morphologies; not every irregular atrial rhythm is MAT.",
+      "text_ru": "Нужны несколько различных морфологий зубца P; не каждый нерегулярный предсердный ритм — многофокусная предсердная тахикардия.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MINZDRAV-BRADY-DEF",
+      "original": "Russian Ministry of Health clinical recommendations 2025 (adult bradyarrhythmias); short quote from official PDF; not physician re-verified for this app.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 года (брадиаритмии у взрослых); короткая цитата из официального PDF; для этого приложения врачом повторно не проверено.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MINZDRAV-SND-SPECTRUM",
+      "original": "Russian clinical recommendations 2025 spectrum list; not a substitute for individual clinical evaluation.",
+      "text_ru": "Перечень из клинических рекомендаций России 2025 года; не заменяет индивидуальную клиническую оценку.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MITDB-ANNOTATION",
+      "original": "Reference beat annotations, not overall clinical diagnosis.",
+      "text_ru": "Эталонная разметка отдельных комплексов, а не общий клинический диагноз.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MITDB-ANNOTATION-REVIEW",
+      "original": "Two cardiologists reviewed/corrected labels and resolved disagreements by consensus.",
+      "text_ru": "Два кардиолога проверили и исправили метки, разногласия решены консенсусом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MOBITZ1",
+      "original": "Fixed-ratio block may not reveal Mobitz type.",
+      "text_ru": "При фиксированном соотношении проведения тип Мобитц может не выявляться.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MOBITZ1-MECH-PROGNOSIS",
+      "original": "Generalisation; exceptions exist (infranodal Wenckebach).",
+      "text_ru": "Обобщение; бывают исключения (периодика Венкебаха ниже АВ-узла).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MOBITZ2",
+      "original": "Fixed-ratio block may result from either Mobitz I or II.",
+      "text_ru": "Фиксированное соотношение проведения возможно и при Мобитц I, и при Мобитц II.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MOBITZ2-MECHANISM",
+      "original": "The level of block is inferred, not measured, on a surface ECG.",
+      "text_ru": "Уровень блокады по поверхностной ЭКГ предполагают, а не измеряют.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MOBITZ2-PROGNOSIS",
+      "original": "Educational summary; pacing indications follow current guidelines.",
+      "text_ru": "Учебное обобщение; показания к стимуляции определяют по действующим рекомендациям.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-MOTION-ARTIFACT",
+      "original": "Tremor can mimic AF/flutter; inspect all leads and clinical context.",
+      "text_ru": "Тремор может имитировать фибрилляцию или трепетание предсердий; проверьте все отведения и клиническую ситуацию.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-NSR-FEATURES",
+      "original": "Adult rate range; age-appropriate ranges differ in children.",
+      "text_ru": "Диапазон частоты для взрослых; у детей возрастные нормы другие.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-NSR-MECHANISM",
+      "original": "Simplified conduction sequence for education.",
+      "text_ru": "Последовательность проведения упрощена для обучения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-P-WAVE-FORMATION",
+      "original": "Schematic description of normal atrial activation.",
+      "text_ru": "Схематичное описание нормального возбуждения предсердий.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PAC-ABERRANT-BLOCKED",
+      "original": "Aberrant conduction typically RBBB-like; blocked PAC requires careful P-wave inspection.",
+      "text_ru": "Аберрантное проведение обычно похоже на БПНПГ; блокированную предсердную экстрасистолу ищут, внимательно осматривая зубцы P.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PAC-HIDDEN-ABERRANT",
+      "original": "Compare several leads and the T wave of neighbouring beats.",
+      "text_ru": "Сравнивайте несколько отведений и зубец T соседних комплексов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PAC-NORMAL",
+      "original": "P wave may be hidden in preceding T wave.",
+      "text_ru": "Зубец P может скрываться в предшествующем зубце T.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PAC-RETROGRADE",
+      "original": "Short PR <120 ms is classified as PJC by source.",
+      "text_ru": "При коротком PR <120 мс источник относит комплекс к экстрасистоле из АВ-соединения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PAC-SIGNIFICANCE",
+      "original": "Educational summary; management decisions need clinical data.",
+      "text_ru": "Учебное обобщение; решение о тактике требует клинических данных.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACEMAKER-CAPTURE",
+      "original": "Failure to capture can have multiple causes.",
+      "text_ru": "У отсутствия захвата бывает несколько причин.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACEMAKER-DUAL",
+      "original": "Absence of paced complexes may reflect native conduction, not failure.",
+      "text_ru": "Отсутствие стимулированных комплексов может отражать собственное проведение, а не неисправность.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACEMAKER-MALFUNCTION",
+      "original": "Native rhythm above threshold can mask capture/output failure.",
+      "text_ru": "Собственный ритм выше порога может маскировать отсутствие захвата или импульса.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACEMAKER-PATTERNS",
+      "original": "Pacing spikes may be subtle in bipolar leads.",
+      "text_ru": "При биполярной стимуляции спайки могут быть малозаметны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACEMAKER-SENSING",
+      "original": "Oversensing inhibits pacing; ECG may be subtle.",
+      "text_ru": "Гиперчувствительность подавляет стимуляцию; изменения на ЭКГ могут быть малозаметны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACING-CHALLENGE",
+      "original": "A normal ECG does not exclude malfunction.",
+      "text_ru": "Обычная ЭКГ не исключает нарушения работы стимулятора.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACING-MODES",
+      "original": "The programmed mode cannot be proven from a short ECG.",
+      "text_ru": "Запрограммированный режим по короткой ЭКГ доказать нельзя.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PACING-OVERSENSE-OUTPUT",
+      "original": "The cause of malfunction is found by device interrogation, not by the ECG.",
+      "text_ru": "Причину нарушения устанавливают при проверке устройства, а не по ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PARASYSTOLE-AUTOMATICITY",
+      "original": "A case report with a literature review.",
+      "text_ru": "Описание случая с обзором литературы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PARASYSTOLE-DEF",
+      "original": "Case-report/educational review context; parasystole diagnosis requires continuous rhythm analysis and expert confirmation.",
+      "text_ru": "Контекст описания случая или учебного обзора; для диагноза парасистолии нужен непрерывный анализ ритма и подтверждение экспертом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PE-FEATURES",
+      "original": "Findings are neither sensitive nor specific; PE remains a clinical diagnosis.",
+      "text_ru": "Находки не чувствительны и не специфичны; ТЭЛА остаётся клиническим диагнозом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PE-LIMITATIONS",
+      "original": "Classic pattern cannot rule in/out PE.",
+      "text_ru": "Классическая картина не позволяет ни подтвердить, ни исключить ТЭЛА.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PERICARDITIS-FEATURES",
+      "original": "Serial changes and clinical context required.",
+      "text_ru": "Нужны динамика изменений и клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PERICARDITIS-STAGES",
+      "original": "Serial ECGs are needed to see the stages.",
+      "text_ru": "Чтобы увидеть стадии, нужна серия ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PERSISTENT-JUVENILE-T",
+      "original": "Describes persistent juvenile pattern in adults; not specific and requires clinical correlation.",
+      "text_ru": "Описывает сохранение ювенильного паттерна у взрослых; неспецифично и требует сопоставления с клиникой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PEST-PROGNOSIS",
+      "original": "Research index calculated by software; not a bedside criterion.",
+      "text_ru": "Исследовательский показатель, рассчитанный программой; для визуальной оценки не предназначен.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PJC-FEATURES",
+      "original": "Retrograde P timing may precede, coincide with or follow QRS.",
+      "text_ru": "Ретроградный зубец P может предшествовать QRS, совпадать с ним или следовать за ним.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PJC-FREQUENCY",
+      "original": "Relative frequency; no numbers are given.",
+      "text_ru": "Относительная частота; числовых данных нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PJC-TIMING",
+      "original": "Aberrant beats may look like ventricular ectopics.",
+      "text_ru": "Аберрантные комплексы могут напоминать желудочковые экстрасистолы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-POSTERIOR-MI",
+      "original": "Confirmed by posterior leads V7-9 when available.",
+      "text_ru": "Подтверждается задними отведениями V7–V9, если они записаны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-POSTERIOR-MIRROR",
+      "original": "Explains the mirror pattern; not specific on its own.",
+      "text_ru": "Объясняет зеркальную картину; сама по себе она не специфична.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-POSTERIOR-MISSED",
+      "original": "Educational summary; confirm with leads V7-V9.",
+      "text_ru": "Учебное обобщение; подтверждают отведениями V7–V9.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-POSTEXTRASYSTOLIC-T",
+      "original": "Post-extrasystolic repolarization changes are common and nonspecific; prognostic use is research context and requires expert review.",
+      "text_ru": "Постэкстрасистолические изменения реполяризации часты и неспецифичны; прогностическое значение изучается и требует оценки экспертом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PR-INTERVAL",
+      "original": "Normal range 120-200 ms; short PR suggests pre-excitation or junctional rhythm.",
+      "text_ru": "Норма 120–200 мс; короткий PR указывает на предвозбуждение или ритм из АВ-соединения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PR-SEGMENT",
+      "original": "PR depression is most characteristic of acute pericarditis; atrial ischemia is another cause.",
+      "text_ru": "Депрессия PR наиболее характерна для острого перикардита; другая причина — ишемия предсердий.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PREEXC-MECHANISM",
+      "original": "Pseudo-Q waves must not be read as a previous infarction.",
+      "text_ru": "Псевдозубцы Q нельзя трактовать как перенесённый инфаркт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PRWP-CAUSES",
+      "original": "Nonspecific finding.",
+      "text_ru": "Неспецифичный признак.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PRWP-FEATURES",
+      "original": "Common, nonspecific; causes include prior anteroseptal MI, LVH, RVH, lead misplacement.",
+      "text_ru": "Частая неспецифичная находка; причины — перенесённый переднеперегородочный ИМ, ГЛЖ, гипертрофия правого желудочка, неправильная установка электродов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PTBXL-LABELS",
+      "original": "Likelihoods are dataset metadata, not independently verified probabilities.",
+      "text_ru": "Вероятности взяты из набора данных, независимо их не проверяли.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVC-COUPLET",
+      "original": "Pattern terminology; NSVT is three or more consecutive PVCs in the same source.",
+      "text_ru": "Терминология паттернов; по тому же источнику неустойчивая ЖТ — три и более желудочковых экстрасистолы подряд.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVC-FEATURES",
+      "original": "Morphology and pattern should be described separately from a clinical diagnosis.",
+      "text_ru": "Морфологию и паттерн описывают отдельно от клинического диагноза.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVC-MECHANISM",
+      "original": "General mechanism of a wide ectopic QRS complex.",
+      "text_ru": "Общий механизм широкого эктопического комплекса QRS.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVC-MULTIFOCAL",
+      "original": "Terminology describes PVC morphology/origin; requires multi-lead inspection and is not a clinical diagnosis by itself.",
+      "text_ru": "Термин описывает морфологию и происхождение экстрасистол; нужно смотреть несколько отведений; клинический диагноз по нему одному не ставят.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVC-PATTERNS",
+      "original": "Counting requires a continuous rhythm strip.",
+      "text_ru": "Для подсчёта нужна непрерывная запись ритма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVC-SIGNIFICANCE",
+      "original": "Does not apply to acute ischaemia or structural heart disease without further assessment.",
+      "text_ru": "Не распространяется без дополнительной оценки на острую ишемию и структурное заболевание сердца.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-PVT-TDP",
+      "original": "QT prolongation is required for TdP; polymorphic VT without QT prolongation has other causes.",
+      "text_ru": "Для тахикардии «пируэт» обязательно удлинение QT; у полиморфной ЖТ без удлинения QT другие причины.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-Q-WAVE-PATH",
+      "original": "Q-wave criteria can be mimicked by cardiomyopathy, rotation and lead misplacement; clinical correlation required.",
+      "text_ru": "Критерии патологического зубца Q могут имитировать кардиомиопатия, поворот сердца и неправильная установка электродов; нужно сопоставление с клиникой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QRS-WIDTH",
+      "original": "Global QRS duration may be longer than single-lead measurement.",
+      "text_ru": "Общая длительность QRS может быть больше, чем измеренная в одном отведении.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QT-CAVEAT",
+      "original": "Bazett over-corrects at >100 bpm and under-corrects at <60 bpm.",
+      "text_ru": "Формула Базетта даёт избыточную поправку при ЧСС >100 в мин и недостаточную при ЧСС <60 в мин.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QT-FORMULAS",
+      "original": "No single formula is universally best; formula choice affects QTc.",
+      "text_ru": "Универсально лучшей формулы нет; выбор формулы влияет на QTc.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QT-MEASURE",
+      "original": "Lead with longest QT should be used; U-wave fusion affects measurement.",
+      "text_ru": "Используйте отведение с самым длинным QT; слияние с зубцом U влияет на измерение.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QT-NORMAL",
+      "original": "Sex-specific thresholds; short QT threshold also listed as <350 ms by source.",
+      "text_ru": "Пороги зависят от пола; источник также приводит порог короткого QT <350 мс.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QT-RISK-CAUSES",
+      "original": "A list of causes; needs electrolytes and a drug history.",
+      "text_ru": "Перечень причин; нужны электролиты и сведения о лекарствах.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-QTDB-ANNOTATION",
+      "original": "Selected beats only; q1c second-pass annotator 1.",
+      "text_ru": "Размечены только отобранные комплексы; второй проход аннотатора 1 (файл q1c).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RAD-CAUSES",
+      "original": "A list of causes; may be normal in children and thin adults.",
+      "text_ru": "Перечень причин; у детей и худощавых взрослых может быть нормой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RAD-FEATURES",
+      "original": "Axis is an ECG finding with multiple causes; normal in some children/thin adults.",
+      "text_ru": "Положение оси — ЭКГ-находка, у которой много причин; у некоторых детей и худощавых взрослых это норма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RAE-CAUSE",
+      "original": "The cause is established by other methods.",
+      "text_ru": "Причину устанавливают другими методами.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RAE-FEATURES",
+      "original": "Amplitude criteria in specified leads.",
+      "text_ru": "Амплитудные критерии в указанных отведениях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RATE-CALC",
+      "original": "Paper speed changes must be accounted for; digital displays use explicit scale.",
+      "text_ru": "Нужно учитывать изменение скорости ленты; цифровой экран использует явно заданную шкалу.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RATE-RWAVE",
+      "original": "Multiple rate methods; irregular rhythms require average/counting methods.",
+      "text_ru": "Методов расчёта ЧСС несколько; при нерегулярном ритме нужны усреднение или подсчёт комплексов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RBBB-FEATURES",
+      "original": "RBBB criteria require appropriate lead morphology.",
+      "text_ru": "Критерии БПНПГ требуют соответствующей морфологии в отведениях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RBBB-MECHANISM",
+      "original": "Describes isolated RBBB.",
+      "text_ru": "Описывает изолированную блокаду правой ножки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RECIPROCAL-ECHO",
+      "original": "Single case report of dual AV nodal pathways; reciprocal beats require expert electrophysiologic interpretation.",
+      "text_ru": "Единичное описание случая с двойными путями АВ-узла; реципрокные комплексы требуют электрофизиологической оценки экспертом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-AFL-DEF",
+      "original": "Adult definition; atrial rates can be slower in treated patients and the macro-re-entry circuit cannot be located from the surface ECG with certainty.",
+      "text_ru": "Определение для взрослых; на фоне антиаритмической терапии частота волн трепетания может быть ниже, а контур макро-ри-ентри по поверхностной ЭКГ точно не локализуется.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-AFL-ECG-CRITERIA",
+      "original": "The sawtooth pattern in the inferior leads applies to typical flutter; atypical flutter may lack it.",
+      "text_ru": "«Пилообразная» форма волн F в нижних отведениях характерна для типичного трепетания; при атипичном трепетании её может не быть.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-AFL-TYPES",
+      "original": "Anatomical classification; the circuit is confirmed by electrophysiological study, and the surface ECG only suggests the type.",
+      "text_ru": "Анатомическая классификация; контур подтверждают при ЭФИ, а поверхностная ЭКГ лишь позволяет предположить тип трепетания.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-CLASSIFICATION",
+      "original": "Temporal classification requires history and repeated recordings; a single ECG shows AF or flutter but not its form.",
+      "text_ru": "Классификация по течению требует анамнеза и повторных записей; одна ЭКГ выявляет ФП или трепетание, но не их форму.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-DEF",
+      "original": "Adult guideline definition; the ventricular rhythm may be regular when AF coexists with complete AV block.",
+      "text_ru": "Определение из рекомендаций для взрослых; при сочетании ФП с полной АВ-блокадой ритм желудочков может быть регулярным.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-DURATION",
+      "original": "The 30-second threshold is a consensus convention for ambulatory and single-lead devices with limited evidence; it is not a physiological cut-off.",
+      "text_ru": "Порог 30 секунд — консенсусное соглашение для амбулаторных и одноканальных устройств с ограниченной доказательной базой, а не физиологическая граница.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-ECG-CRITERIA",
+      "original": "Adult diagnostic criteria; regular electrical activity may be seen in V1, and RR irregularity is absent when AF coexists with complete AV block.",
+      "text_ru": "Диагностические критерии для взрослых; в отведении V1 иногда видна регулярная предсердная активность, а нерегулярность RR отсутствует при сочетании ФП с полной АВ-блокадой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-HYPERTENSION",
+      "original": "Risk factor statement; stroke risk is assessed with clinical scales.",
+      "text_ru": "Утверждение о факторе риска; риск инсульта оценивают по клиническим шкалам.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-TRIGGER",
+      "original": "Pathogenesis; not an ECG criterion.",
+      "text_ru": "Патогенез, а не ЭКГ-критерий.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-AF-WPW-RR",
+      "original": "Risk-stratification marker within a management section; the shortest pre-excited RR interval is measured during AF and is not a criterion for diagnosing pre-excitation in sinus rhythm.",
+      "text_ru": "Маркер стратификации риска из раздела о лечении; минимальный интервал RR с предвозбуждением измеряют во время ФП, для диагностики предвозбуждения при синусовом ритме он не служит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-ADVANCED-AVB-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the guideline groups 2:1 block with advanced block; other sources treat 2:1 as a separate, unclassifiable second-degree pattern.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; рекомендации объединяют блокаду 2:1 с далеко зашедшей; в других источниках 2:1 выделяют отдельно как неклассифицируемый вариант II степени.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-ALTERNATING-BBB",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a prognostic ECG warning sign; the guideline does not define the morphology criteria of each bundle branch block.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; прогностически значимый ЭКГ-признак; критерии формы QRS каждой блокады ножки в рекомендациях не приводятся.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-ATHLETE-BRADY",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the judgement requires symptoms and exercise response, which a single ECG cannot provide.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; для оценки нужны данные о симптомах и реакции на нагрузку, которых нет на однократной ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-ATROPINE-TEST",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; criteria of a pharmacological test, not of the resting ECG; applies to asymptomatic patients being tested.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; критерии медикаментозной пробы, а не ЭКГ покоя; относятся к обследуемым бессимптомным пациентам.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a physiological statement; it does not by itself distinguish vagal from structural block on a single ECG.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; физиологическое положение; само по себе не позволяет отличить вагусную блокаду от органической по одной ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-AVB-1-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a verbal definition without the numeric PR-interval threshold (over 200 ms in adults), which must be cited from another source.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; словесное определение без числового порога интервала PQ (более 200 мс у взрослых), который нужно подтверждать другим источником.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-AVB-2-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a general definition; the subtype is decided by the behaviour of the PR interval before the blocked P wave.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; общее определение; разновидность определяется поведением интервала PQ перед непроведённым зубцом P.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-AVB-3-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; AV dissociation is also seen without complete block (for example, with an accelerated subsidiary rhythm), so dissociation alone does not prove third-degree block.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; АВ-диссоциация бывает и без полной блокады (например, при ускоренном замещающем ритме), поэтому сама по себе она не доказывает АВ-блокаду III степени.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-AVB-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a general definition of AV block without ECG thresholds; grade-specific criteria must come from the classification.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; общее определение АВ-блокады без ЭКГ-порогов; признаки конкретных степеней берутся из классификации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-AVB-LEVEL",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the level of block is anatomical and is confirmed precisely only by intracardiac study; the surface ECG gives indirect clues.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; уровень блокады — анатомическое понятие, точно устанавливается только внутрисердечным исследованием; поверхностная ЭКГ даёт лишь косвенные признаки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-CAROTID-SINUS-PAUSE",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the 3-second threshold applies to the carotid sinus massage test, not to spontaneous pauses on a routine ECG.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; порог 3 секунды относится к пробе с массажем каротидного синуса, а не к спонтанным паузам на обычной ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-CAUSES",
+      "original": "Aetiology; the ECG does not separate reversible from irreversible causes.",
+      "text_ru": "Этиология; по ЭКГ обратимые причины от необратимых не отличить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-CLINICAL",
+      "original": "Symptoms are nonspecific and do not localise the block level.",
+      "text_ru": "Симптомы неспецифичны и не указывают уровень нарушения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-DEMAND-PACING-PRINCIPLE",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a simplified patient-information text; it does not describe ECG features such as spike position or escape interval.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; упрощённый текст для пациентов; ЭКГ-признаки (положение артефакта стимула, интервал выскальзывания) не описаны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-DEMAND-SENSING-PRINCIPLE",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a simplified patient-information text; it does not describe ECG features such as spike position or escape interval.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; упрощённый текст для пациентов; ЭКГ-признаки (положение артефакта стимула, интервал выскальзывания) не описаны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-DX-CRITERIA",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a general diagnostic principle; it links the diagnosis to documented ECG findings together with symptoms but lists no specific criteria.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; общий принцип диагностики: диагноз опирается на зарегистрированные ЭКГ-находки вместе с симптомами, конкретных критериев не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-DX-FORMULATION",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a rule for wording the clinical diagnosis; it contains no ECG measurement criteria.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; правило формулировки клинического диагноза; ЭКГ-критериев измерения не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-ECG-12-LEAD",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; an indication statement for the resting ECG; intermittent bradyarrhythmias may be absent from a single recording.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; указание на показания к ЭКГ покоя; преходящие брадиаритмии на однократной записи могут отсутствовать.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-ECG-FASCICLES",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a conceptual model only; no QRS criteria for bundle branch or fascicular blocks are given.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; только концептуальная модель; ЭКГ-критерии блокад ножек и ветвей не приводятся.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-FASCICULAR-CLASS",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a classification list only; it gives no QRS-duration or morphology criteria for these blocks.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; только классификационный перечень; критериев длительности и формы QRS для этих блокад не приводится.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-FUNCTIONAL-1AVB",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the exercise and atropine criteria need testing beyond the resting ECG; narrow QRS alone does not exclude infranodal disease.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; критерии нагрузки и атропиновой пробы требуют исследований помимо ЭКГ покоя; узкий QRS сам по себе не исключает инфранодального поражения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-IHD",
+      "original": "Aetiology; applies to conduction system damage in general.",
+      "text_ru": "Этиология; относится к поражению проводящей системы в целом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-LENEGRE",
+      "original": "Aetiology of chronic AV block.",
+      "text_ru": "Причины хронической АВ-блокады.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-MASKED-BBB",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; context is patient selection for resynchronisation therapy; the description is brief and not a full diagnostic definition.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; контекст — отбор пациентов для ресинхронизирующей терапии; описание краткое, это не полное диагностическое определение.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-MOBITZ1-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a verbal definition; atypical Wenckebach periods and 2:1 conduction cannot be classified by this rule alone.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; словесное определение; атипичные периодики Венкебаха и проведение 2:1 только по этому правилу не классифицируются.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-MOBITZ2-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a verbal definition; it requires at least two consecutively conducted beats before the blocked P wave and cannot be applied to 2:1 block.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; словесное определение; требует не менее двух подряд проведённых комплексов перед блокированным зубцом P и неприменимо к блокаде 2:1.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-NBG-CODE",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; explains pacing-mode nomenclature only; the ECG appearance of each mode is not described.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; поясняет только обозначения режимов стимуляции; ЭКГ-картина каждого режима не описана.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; refers to nocturnal findings, mostly in young people and athletes; daytime or symptomatic findings need separate assessment.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; относится к ночным находкам, преимущественно у молодых и спортсменов; дневные или симптомные нарушения требуют отдельной оценки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-NOCTURNAL-MOBITZ1",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; applies to transient nocturnal block in young healthy people and athletes, not to daytime or symptomatic block.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; относится к преходящей ночной блокаде у молодых здоровых лиц и спортсменов, а не к дневной или симптомной блокаде.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-OVERDRIVE",
+      "original": "Explains pauses after tachycardia termination.",
+      "text_ru": "Объясняет паузы после окончания тахикардии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-PHYSIOLOGICAL-SINUS-BRADY",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; these limits apply to long-term ECG monitoring in adults; they are lower bounds of normal, not the 60/min definition of sinus bradycardia on a resting ECG.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; пороги относятся к длительному мониторированию ЭКГ у взрослых и задают нижнюю границу нормы; синусовую брадикардию на ЭКГ покоя определяют иначе (менее 60 в минуту).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-SA-BLOCK-GRADES",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a classification by sinoatrial conduction; SA block of first degree is invisible on the surface ECG and third degree is hard to distinguish from sinus arrest.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; классификация по синоатриальному проведению; блокада I степени на поверхностной ЭКГ не видна, а III степень трудно отличить от остановки синусового узла.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-SND-DEF",
+      "original": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a clinical-electrophysiological definition of sinus node dysfunction, not an ECG criterion for any single finding.",
+      "text_ru": "Клинические рекомендации Минздрава России 2025 г. по брадиаритмиям у взрослых; клинико-электрофизиологическое определение дисфункции синусового узла, а не ЭКГ-критерий отдельной находки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-BRADY-SND-FIBROSIS",
+      "original": "Morphological cause; not visible on the ECG.",
+      "text_ru": "Морфологическая причина; на ЭКГ не видна.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-NSTE-ISCHEMIA-SIGNS",
+      "original": "Criteria apply to patients with suspected NSTE-ACS; ECG changes must be interpreted together with symptoms and troponin, and a normal ECG does not exclude NSTE-ACS.",
+      "text_ru": "Критерии относятся к пациентам с подозрением на ОКС без подъёма ST; изменения ЭКГ оценивают вместе с симптомами и тропонином, нормальная ЭКГ не исключает ОКС.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-NSTE-NONSPECIFIC",
+      "original": "Thresholds are given for patients with suspected ACS; outside this setting minor ST-T changes have many causes.",
+      "text_ru": "Пороги приведены для пациентов с подозрением на ОКС; вне этого контекста незначительные изменения ST-T имеют множество причин.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-NSTE-PERICARDITIS",
+      "original": "Describes post-infarction pericarditis in NSTEMI patients; it is not a full set of diagnostic criteria for acute pericarditis.",
+      "text_ru": "Описывает постинфарктный перикардит у пациентов с ИМ без подъёма ST; это не полный набор диагностических критериев острого перикардита.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-NSTE-SERIAL-ECG",
+      "original": "Organisational recommendation for suspected ACS; the 15-30 min interval is an example, not a fixed rule.",
+      "text_ru": "Организационная рекомендация при подозрении на ОКС; интервал 15–30 мин приведён как пример, а не жёсткое правило.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-NSTE-UDMI-ST-T",
+      "original": "Criterion for new ischaemic changes in the diagnosis of MI; requires an acute clinical context and is not applicable in LBBB, paced rhythm or LVH with repolarization changes.",
+      "text_ru": "Критерий остро возникших ишемических изменений при диагностике ИМ; требует острого клинического контекста и неприменим при БЛНПГ, ритме ЭКС и гипертрофии ЛЖ с нарушениями реполяризации.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-NSTE-WELLENS",
+      "original": "Pattern described for patients with NSTE-ACS (typically recorded in a pain-free interval); not applicable without an appropriate clinical context.",
+      "text_ru": "Паттерн описан у пациентов с ОКС без подъёма ST (обычно регистрируется вне болевого приступа); без соответствующего клинического контекста неприменим.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-CONFOUNDERS",
+      "original": "A list of conditions that confound STEMI recognition, without ECG criteria for distinguishing each of them from acute infarction.",
+      "text_ru": "Перечень состояний, затрудняющих распознавание инфаркта миокарда с подъёмом сегмента ST, без ЭКГ-критериев их отличия от острого инфаркта.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-DEF",
+      "original": "Clinical definition of STEMI (persistent ST elevation >20 min or new LBBB); the ECG thresholds themselves are given elsewhere and the diagnosis of infarction also requires troponin dynamics.",
+      "text_ru": "Клиническое определение инфаркта миокарда с подъёмом сегмента ST (стойкий подъём сегмента ST более 20 минут или остро возникшая блокада ЛНПГ); сами пороги ЭКГ приведены отдельно, а диагноз инфаркта требует также динамики тропонина.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-ECG-STD-T-CRIT",
+      "original": "Criteria for new ischaemic ST depression and T-wave inversion in adults; they are not specific for infarction and do not by themselves distinguish reciprocal from primary ischaemic changes.",
+      "text_ru": "Критерии новой ишемической депрессии сегмента ST и инверсии зубца T у взрослых; они не специфичны для инфаркта и сами по себе не отличают реципрокные изменения от первичных ишемических.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-ECG-STE-CRIT",
+      "original": "Adult threshold criteria for new J-point ST elevation in two contiguous leads; they require the absence of LV hypertrophy and LBBB and must be interpreted together with symptoms and troponin.",
+      "text_ru": "Пороговые критерии для взрослых: новый подъём сегмента ST в точке J в двух смежных отведениях; применимы при отсутствии гипертрофии ЛЖ и блокады ЛНПГ и оцениваются вместе с клиникой и уровнем тропонина.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-EXTRA-LEADS",
+      "original": "Recommendation on which supplemental leads to record; it names the leads but does not give the ST thresholds for them.",
+      "text_ru": "Рекомендация о регистрации дополнительных отведений; называет отведения, но не приводит для них пороги смещения сегмента ST.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-LOCALIZATION",
+      "original": "Anatomical classification of infarct location by LV wall; it lists the territories used in ECG reports but does not specify which leads define each territory.",
+      "text_ru": "Анатомическая классификация локализации инфаркта по стенкам ЛЖ; перечисляет зоны, используемые в заключениях ЭКГ, но не указывает, какие отведения соответствуют каждой зоне.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-NECROSIS",
+      "original": "Prognosis; infarct size is not measured by the ECG alone.",
+      "text_ru": "Прогноз; размер инфаркта по одной ЭКГ не измеряют.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-NONDIAG-ECG",
+      "original": "Applies to patients with ongoing clinical suspicion of acute coronary syndrome and a non-diagnostic ECG; the 15-30 min interval is an example, not a fixed rule.",
+      "text_ru": "Относится к пациентам с сохраняющимся клиническим подозрением на ОКС и неинформативной ЭКГ; интервал 15-30 минут приведён как пример, а не как жёсткое правило.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-PRIOR-MI",
+      "original": "States that pathological Q waves indicate prior infarction once non-ischaemic causes are excluded; the numeric Q-wave criteria are not given in this passage.",
+      "text_ru": "Указывает, что патологические зубцы Q свидетельствуют о перенесённом ИМ после исключения неишемических причин; числовые критерии зубца Q в этом фрагменте не приводятся.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-Q-CLASS",
+      "original": "An optional classification by later ECG evolution; it does not define what a pathological Q wave is.",
+      "text_ru": "Необязательная классификация по последующей эволюции ЭКГ; не даёт определения патологического зубца Q.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-REMODEL",
+      "original": "Clinical significance of an aneurysm; it is confirmed by imaging.",
+      "text_ru": "Клиническое значение аневризмы; подтверждают её визуализацией.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-REPERFUSION",
+      "original": "Applies to persistent ST elevation acute coronary syndrome.",
+      "text_ru": "Относится к острому коронарному синдрому со стойким подъёмом ST.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-RV-V3R-V4R",
+      "original": "Applies to inferior STEMI with suspected right ventricular involvement; changes in right precordial leads are transient, so early recording is needed.",
+      "text_ru": "Относится к нижнему инфаркту миокарда с подъёмом сегмента ST с подозрением на вовлечение правого желудочка; изменения в правых грудных отведениях преходящи, поэтому их регистрируют как можно раньше.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-STEMI-ST-RESOLUTION",
+      "original": "Reperfusion criterion after thrombolysis, assessed against the baseline ECG in the lead with maximal ST elevation; not a general rule for serial ECG interpretation.",
+      "text_ru": "Критерий реперфузии после тромболитической терапии: сравнение с исходной ЭКГ в отведении с максимальным подъёмом сегмента ST; не универсальное правило сравнения ЭКГ в динамике.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AFL-1TO1",
+      "original": "Drug-related special case; QRS widening here reflects drug effect and rate, so it illustrates wide-QRS supraventricular rhythm rather than classic functional aberrancy.",
+      "text_ru": "Частный случай на фоне антиаритмических препаратов; расширение QRS здесь связано с действием препарата и высокой ЧСС, поэтому цитата иллюстрирует широкие QRS при наджелудочковом ритме, а не классическую функциональную аберрацию.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AFL-CLINICAL",
+      "original": "Clinical course data; not ECG criteria.",
+      "text_ru": "Данные о клиническом течении, а не ЭКГ-критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AFL-CONDUCTION",
+      "original": "Typical conduction ratios in untreated adults; 1:1 conduction can occur (for example with class IC drugs) and is described elsewhere in the guideline.",
+      "text_ru": "Типичные коэффициенты проведения у взрослых без терапии; возможно и проведение 1:1 (например, на фоне препаратов IC класса), о чём сказано в другом разделе.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AFL-ECG",
+      "original": "Describes typical cavotricuspid flutter; after ablation or surgery and in left atrial macro-re-entry the ECG pattern may be atypical, as the same section states.",
+      "text_ru": "Описано типичное (кавотрикуспидальное) трепетание предсердий; после аблации, операций и при левопредсердном макро-ри-ентри ЭКГ-картина может быть нетипичной, о чём говорится в том же разделе.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AFL-HIDDEN-F",
+      "original": "Teaching caveat about masked flutter waves; the drug test mentioned is a clinical procedure, not something a student performs from the tracing.",
+      "text_ru": "Оговорка о маскировке волн F; упомянутая медикаментозная проба — клиническая процедура, а не приём анализа самой ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AP-FORMS",
+      "original": "A normal ECG does not exclude a concealed accessory pathway.",
+      "text_ru": "Нормальная ЭКГ не исключает скрытый дополнительный путь.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AT-AV-BLOCK",
+      "original": "Describes recognition of atrial tachycardia when AV conduction is slowed; it does not state whether the block is physiological or due to drugs or conduction disease.",
+      "text_ru": "Цитата описывает распознавание предсердной тахикардии при замедленном АВ-проведении, но не уточняет, физиологическая это блокада или обусловленная препаратами либо поражением проводящей системы.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AT-LOCALIZATION",
+      "original": "Applies to a structurally normal heart without prior ablation; localisation is used for ablation planning and is beyond the basic recognition expected of students.",
+      "text_ru": "Применимо при структурно нормальном сердце и без предшествующей аблации; локализация источника нужна для планирования аблации и выходит за рамки базового распознавания аритмии студентом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AT-WARMUP",
+      "original": "Warm-up and cool-down are visible only if the onset or termination is recorded (Holter, monitor strip); a single 10-second ECG usually cannot show them.",
+      "text_ru": "Феномены «разогрева» и «охлаждения» видны только при записи начала или окончания тахикардии (холтеровское мониторирование, длинная запись); обычная 10-секундная ЭКГ их, как правило, не показывает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AVNRT-ECG",
+      "original": "Describes typical slow-fast AVNRT; atypical forms show different RP′ relationships, and the exact mechanism often needs an electrophysiological study.",
+      "text_ru": "Описана типичная («медленно-быстрая») АВУРТ; при атипичных формах соотношение RP′ иное, а точный механизм нередко устанавливают только при ЭФИ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AVNRT-MECH",
+      "original": "One of several SVT mechanisms; not applicable to every SVT.",
+      "text_ru": "Один из нескольких механизмов; относится не ко всякой наджелудочковой тахикардии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-AVRT-MECH",
+      "original": "Mechanism of accessory pathway tachycardia.",
+      "text_ru": "Механизм тахикардии с участием дополнительного пути.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-DEF",
+      "original": "Adult guideline definition of SVT by count and rate; it does not by itself identify the specific mechanism on a given ECG.",
+      "text_ru": "Определение НЖТ из рекомендаций для взрослых: задаёт число комплексов и порог ЧСС, но не позволяет по ЭКГ установить конкретный механизм тахикардии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-CAUSES",
+      "original": "Associated conditions, not diagnostic criteria.",
+      "text_ru": "Сопутствующие состояния, а не диагностические критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-DEF",
+      "original": "Adult definition; the atrial rate range overlaps with atrial flutter, so the rate alone does not separate focal atrial tachycardia from macro-re-entry.",
+      "text_ru": "Определение для взрослых; диапазон частоты предсердного ритма перекрывается с трепетанием предсердий, поэтому одна частота не отличает фокусную предсердную тахикардию от макро-ри-ентри.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-ECG",
+      "original": "An isoelectric baseline between P′ waves favours but does not prove a focal mechanism (the same guideline notes it does not exclude re-entry); hidden P′ waves may require vagal manoeuvres or drug testing to unmask.",
+      "text_ru": "Изолиния между зубцами P′ говорит в пользу фокусного механизма, но не доказывает его (в тех же рекомендациях указано, что она не исключает ри-ентри); скрытые зубцы P′ иногда выявляют только вагусными приёмами или медикаментозной пробой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-MECH",
+      "original": "The mechanism is not distinguishable on a surface ECG.",
+      "text_ru": "По поверхностной ЭКГ механизм не различить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-INAPPROPRIATE-ST",
+      "original": "A diagnosis of exclusion; cannot be made from a single ECG.",
+      "text_ru": "Диагноз исключения; по одной ЭКГ не ставится.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+      "original": "Applies to non-paroxysmal junctional tachycardia.",
+      "text_ru": "Относится к непароксизмальной тахикардии из АВ-соединения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-JUNCTIONAL-TACHY",
+      "original": "The quoted rate range (110-250 per minute) is for junctional tachycardia, faster than the usual definition of accelerated junctional rhythm; the concealed junctional extrasystole statement is a caveat, not a description of conducted premature junctional complexes.",
+      "text_ru": "Приведённый диапазон ЧСС (110-250 в минуту) относится к узловой тахикардии и выше обычных границ ускоренного АВ-узлового ритма; упоминание скрытых узловых экстрасистол — оговорка, а не описание проведённых экстрасистол из АВ-соединения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-MACROREENTRY",
+      "original": "Electrophysiological mechanism; circuit location requires further study.",
+      "text_ru": "Электрофизиологический механизм; расположение круга уточняют дополнительными методами.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-MAT-CONTEXT",
+      "original": "Clinical context of multifocal atrial tachycardia.",
+      "text_ru": "Клинический контекст многофокусной предсердной тахикардии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-MAT-DEF",
+      "original": "Defines the tachycardic form only; the guideline gives no separate definition of multifocal atrial rhythm at a rate below 100 per minute.",
+      "text_ru": "Определяет только тахикардическую форму; отдельного определения многофокусного предсердного ритма с ЧСС менее 100 в минуту в рекомендациях нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-MAT-ECG",
+      "original": "Adult tachycardia criteria; atrial fibrillation is named only as the differential diagnosis, and no criteria are given for multifocal atrial rhythm below 100 per minute.",
+      "text_ru": "Критерии относятся к тахикардии у взрослых; фибрилляция предсердий упомянута лишь как дифференциальный диагноз, а критериев многофокусного предсердного ритма с ЧСС менее 100 в минуту цитата не даёт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-NARROW-QRS",
+      "original": "Defines the narrow-QRS threshold for adults and notes that some ventricular tachycardias can look relatively narrow, so QRS width alone does not prove a supraventricular origin.",
+      "text_ru": "Порог узкого QRS приведён для взрослых; цитата предупреждает, что некоторые желудочковые тахикардии дают относительно узкие QRS, поэтому ширина QRS сама по себе не доказывает наджелудочковое происхождение.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-ORTHODROMIC",
+      "original": "The 70 ms VA criterion requires oesophageal or intracardiac recording and cannot be measured on the surface ECG; ST depression during SVT is not by itself evidence of ischaemia.",
+      "text_ru": "Критерий VA >70 мс требует чреспищеводной или эндокардиальной записи и не измеряется на поверхностной ЭКГ; депрессия сегмента ST во время НЖТ сама по себе не означает ишемию.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-PAC-BURDEN",
+      "original": "The >500 per 24 h threshold is an expert-consensus Holter criterion for burden, not an ECG morphology criterion; a standard 12-lead ECG cannot quantify it.",
+      "text_ru": "Порог более 500 за сутки — экспертный критерий бремени экстрасистолии по холтеровскому мониторированию, а не морфологический ЭКГ-признак; стандартная ЭКГ в 12 отведениях его не оценивает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-PAC-PR-JUMP",
+      "original": "Mechanistic description of AVNRT initiation; it shows that a premature atrial complex may conduct with a prolonged PR, but it is not a general definition of premature atrial complexes.",
+      "text_ru": "Механизм запуска АВУРТ; цитата показывает, что предсердная экстрасистола может проводиться с удлинённым интервалом PR, но это не общее определение предсердной экстрасистолии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-PREEXCITED-AF",
+      "original": "Comment within an emergency-treatment section; it gives a recognition pattern, not a full diagnostic rule, and wide irregular tachycardia also occurs with AF plus bundle branch block.",
+      "text_ru": "Комментарий из раздела неотложной терапии: даёт ориентир для распознавания, а не полное диагностическое правило; нерегулярная тахикардия с широкими QRS встречается и при ФП с блокадой ножки пучка Гиса.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-SHARES",
+      "original": "Epidemiology; the ECG of a single episode needs its own analysis.",
+      "text_ru": "Эпидемиологические данные; запись конкретного приступа анализируют отдельно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-SINUS-TACHY-DEF",
+      "original": "Adult rate threshold (>100 per minute); paediatric rate norms differ, and the clinical cause must be sought outside the ECG.",
+      "text_ru": "Порог ЧСС >100 в минуту относится к взрослым; у детей возрастные нормы иные, а причину тахикардии ЭКГ не устанавливает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-SINUS-TACHY-ECG",
+      "original": "P-wave morphology is the same in physiological, inappropriate and sinus node re-entrant tachycardia, so a single ECG cannot separate these forms; the gradual onset and offset require history or Holter data.",
+      "text_ru": "Морфология зубца P одинакова при физиологической, нефизиологической и синусовой узловой ри-ентри тахикардии, поэтому одна ЭКГ не различает эти формы; постепенное начало и окончание оценивают по анамнезу или холтеровскому мониторированию.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-ST-COMPENSATORY",
+      "original": "Lists causes; the ECG alone does not identify the cause.",
+      "text_ru": "Перечень причин; сама по себе ЭКГ причину не устанавливает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-ST-TRIGGERS",
+      "original": "Clinical triggers, not ECG criteria.",
+      "text_ru": "Клинические причины, а не ЭКГ-критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-WPW-CRITERIA",
+      "original": "Adult thresholds; the degree of pre-excitation varies with pathway location and AV-node conduction, so a QRS under 120 ms does not exclude an accessory pathway.",
+      "text_ru": "Пороговые значения для взрослых; выраженность предвозбуждения зависит от расположения дополнительного пути и АВ-проведения, поэтому QRS менее 120 мс не исключает дополнительный путь.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-WPW-PHENOMENON",
+      "original": "Terminology passage; concealed pathways produce no pre-excitation on the resting ECG, so a normal ECG does not exclude an accessory pathway.",
+      "text_ru": "Терминологическая цитата; скрытый дополнительный путь не даёт признаков предвозбуждения на ЭКГ покоя, поэтому нормальная ЭКГ не исключает его наличия.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-SVT-WPW-SCD",
+      "original": "Prognostic statement; individual risk is assessed clinically.",
+      "text_ru": "Прогностическое утверждение; индивидуальный риск оценивают клинически.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-AIVR-DEF",
+      "original": "Guideline term 'accelerated ventricular rhythm' with a 40-100/min rate window for adults; context (e.g., reperfusion) is not described here.",
+      "text_ru": "Термин рекомендаций «ускоренный желудочковый ритм» с диапазоном частоты 40-100 в минуту для взрослых; клинический контекст (например, реперфузия) в цитате не описан.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-ARREST",
+      "original": "Epidemiological data on sudden cardiac death.",
+      "text_ru": "Эпидемиологические данные о внезапной сердечной смерти.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-BRUGADA-DX",
+      "original": "Diagnostic ECG criterion for Brugada syndrome (type 1, ≥2 mm, V1-V2); the quote does not describe type 1 morphology in detail or type 2-3 patterns.",
+      "text_ru": "ЭКГ-критерий синдрома Бругада (1 тип, ≥2 мм, V1-V2); подробного описания морфологии 1 типа и паттернов 2-3 типов цитата не содержит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-BRUGADA-PHENOCOPY",
+      "original": "Caveat that Brugada-like ECG changes have transient causes (phenocopies) that must be excluded; no ECG discrimination criteria are given.",
+      "text_ru": "Оговорка о преходящих причинах бругадаподобных изменений ЭКГ (фенокопиях), которые необходимо исключить; критериев различения по ЭКГ цитата не даёт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-CLASS-QRS-MORPH",
+      "original": "Classification by QRS morphology within one VT episode; text extracted from a table, with column text merged.",
+      "text_ru": "Классификация по морфологии QRS в пределах одного эпизода ЖТ; текст извлечён из таблицы, содержимое столбцов слито.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-CLASS-RATE",
+      "original": "Adult rate/cycle-length categories from a classification table; the intervening table text about clinical significance is included verbatim.",
+      "text_ru": "Категории частоты и длины цикла для взрослых из таблицы классификации; промежуточный текст таблицы о клинической значимости включён дословно.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-CLASS-TYPES",
+      "original": "Classification table for diagnosis wording; table layout is flattened in the text extraction, so column boundaries are lost.",
+      "text_ru": "Таблица классификации для формулировки диагноза; при извлечении текста структура таблицы сглажена, границы столбцов потеряны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-COMMON-ECG-SIGNS",
+      "original": "General ECG features of ventricular arrhythmias; the text lists them without stating sensitivity, and fusion complexes are named without a definition.",
+      "text_ru": "Общие ЭКГ-признаки желудочковых нарушений ритма; чувствительность признаков не указана, сливные комплексы названы без определения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-ECG-INHERITED",
+      "original": "General screening statement; it names conditions detectable on the 12-lead ECG but gives no diagnostic thresholds.",
+      "text_ru": "Общее положение о скрининге; называет состояния, выявляемые на ЭКГ в 12 отведениях, но не приводит диагностических порогов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-FREQUENT-PVC",
+      "original": "The burden thresholds (>10% of beats, >10/h in acute MI) refer to Holter monitoring, not to a single resting 12-lead ECG.",
+      "text_ru": "Пороги бремени ЖЭ (>10% комплексов, >10 в час при остром инфаркте миокарда) относятся к холтеровскому мониторированию, а не к одной ЭКГ покоя в 12 отведениях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-LQTS",
+      "original": "Refers to the congenital syndrome, not to acquired QT prolongation.",
+      "text_ru": "Относится к врождённому синдрому, а не к приобретённому удлинению QT.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-LQTS-DX-CRITERIA",
+      "original": "Diagnostic thresholds for congenital long QT syndrome; they apply after secondary causes of QT prolongation are excluded and are not a general report threshold for 'prolonged QT'.",
+      "text_ru": "Диагностические пороги врождённого синдрома удлинённого QT; применяются после исключения вторичных причин удлинения QT это не общий порог для заключения «удлинение QT».",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-MECHANISMS",
+      "original": "The mechanism is not distinguishable on a single surface ECG.",
+      "text_ru": "По одной поверхностной ЭКГ механизм не различить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-PREEXCITED-AF-MIMIC",
+      "original": "Caveat on a VT mimic (pre-excited atrial fibrillation); recognition details are limited to the 'fast, broad, irregular' description.",
+      "text_ru": "Оговорка об имитации ЖТ (ФП при наличии дополнительного пути проведения); описание признаков ограничено формулой «быстрая, широкая, нерегулярная».",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-PVC-DEF",
+      "original": "Textbook-style definition of a PVC for adults; the 120 ms QRS threshold and absent preceding P wave are typical features, not exclusive criteria (aberrant supraventricular beats can mimic them).",
+      "text_ru": "Определение ЖЭ для взрослых; порог QRS ≥120 мс и отсутствие предшествующего зубца P - типичные, но не исключительные признаки (аберрантно проведённые наджелудочковые экстрасистолы могут их имитировать).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-PVC-MORPHOLOGY",
+      "original": "Defines mono- vs polymorphic PVCs only by QRS morphology on the recording; the guideline treats 'monofocal' and 'monomorphic' as synonyms, which is a simplification.",
+      "text_ru": "Разделение ЖЭ на мономорфные и полиморфные только по морфологии QRS на записи; отождествление «монофокусных» и «мономорфных» - упрощение, принятое в рекомендациях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-PVC-SHORT-COUPLING",
+      "original": "Describes short-coupled PVCs falling on the preceding T wave; no numeric coupling-interval threshold is given.",
+      "text_ru": "Описывает ЖЭ с коротким интервалом сцепления, наложенные на зубец T предшествующего комплекса; числового порога интервала сцепления цитата не даёт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-QT-DEF",
+      "original": "Normal QTc ranges here (340-480 ms women, 340-460 ms men) are wider than in other standards (e.g., AHA 2009); formula choice affects the value.",
+      "text_ru": "Нормальные значения QTc в цитате (340-480 мс у женщин, 340-460 мс у мужчин) шире, чем в других стандартах (например, AHA 2009); результат зависит от выбранной формулы коррекции.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-QTC-EXERCISE",
+      "original": "Applies to suspected congenital long QT syndrome during exercise testing, not to routine resting ECG interpretation.",
+      "text_ru": "Относится к диагностике предполагаемого врождённого синдрома удлинённого QT при нагрузочной пробе, а не к рутинной оценке ЭКГ покоя.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-SCHWARTZ-SCORE",
+      "original": "Score for congenital long QT syndrome combining ECG, history, family and genetic data; ECG items alone do not establish the diagnosis. Table text is flattened.",
+      "text_ru": "Шкала для врождённого синдрома удлинённого QT, сочетающая ЭКГ, анамнез, семейные и генетические данные; одни ЭКГ-признаки диагноз не устанавливают. Текст таблицы сглажен при извлечении.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-SQTS-DEF",
+      "original": "Conceptual definition without a numeric QTc threshold; see the diagnostic score for cut-offs.",
+      "text_ru": "Понятийное определение без числового порога QTc; пороговые значения приведены в диагностической шкале.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-SQTS-GOLLOB",
+      "original": "Adult probabilistic score (Gollob 2011); ECG items need clinical, family and genetic context, and table text is flattened.",
+      "text_ru": "Вероятностная шкала для взрослых (Gollob, 2011); ЭКГ-пункты требуют клинических, семейных и генетических данных, текст таблицы сглажен.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-SQTS-MEASURE",
+      "original": "Measurement rule for the short QT score; it does not specify which QT correction formula to use.",
+      "text_ru": "Правило измерения для шкалы короткого QT; формула коррекции QT в цитате не уточняется.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-SQTS-PEDIATRIC",
+      "original": "Adult diagnosis refers to the Gollob score; the QTc <316 ms and J-Tpeak <181 ms criteria apply only to children and adolescents under 20 years.",
+      "text_ru": "Для взрослых указана шкала Gollob; критерии QTc <316 мс и J-Tpeak <181 мс относятся только к детям и подросткам до 20 лет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-SUBSTRATE",
+      "original": "Applies to re-entrant paroxysmal VT; idiopathic VT also exists.",
+      "text_ru": "Относится к пароксизмальной тахикардии по механизму повторного входа; бывает и идиопатическая форма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-TDP-DEF",
+      "original": "Defines torsades de pointes as a QT-associated subtype of polymorphic VT; polymorphic VT with a normal QT (e.g., ischaemic) should not be labelled torsades.",
+      "text_ru": "Определяет ЖТ типа «пируэт» как подтип полиморфной ЖТ, связанный с удлинением QT; полиморфную ЖТ при нормальном QT (например, ишемическую) так называть не следует.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-VF-FLUTTER-DEF",
+      "original": "Rate thresholds (>250/min for flutter, ≥300/min for VF) are descriptive; on a real tracing VF is recognised by chaotic morphology rather than by counting rate.",
+      "text_ru": "Пороги частоты (>250 в минуту для трепетания, от 300 в минуту для ФЖ) описательные; на реальной записи ФЖ распознают по хаотичной форме колебаний, а не по подсчёту частоты.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-VT-DEF",
+      "original": "Adult rate threshold (>100/min); the definition notes independence from atrial and AV nodal conduction but does not itself list AV dissociation, capture or fusion beats as criteria.",
+      "text_ru": "Порог частоты (>100 в минуту) установлен для взрослых; определение указывает на независимость от предсердного и АВ-узлового проведения, но не перечисляет АВ-диссоциацию, захваты и сливные комплексы как критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-VT-DURATION",
+      "original": "Duration-based definitions require a recording long enough to time the episode; a single 10-second ECG often cannot classify a run as sustained.",
+      "text_ru": "Определения по длительности требуют записи, достаточной для оценки эпизода; стандартная 10-секундная ЭКГ часто не позволяет отнести эпизод к устойчивой ЖТ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-VT-MORPHOLOGY",
+      "original": "Morphology-based definitions of monomorphic, polymorphic and bidirectional VT; the listed causes of bidirectional VT are not exhaustive.",
+      "text_ru": "Определения мономорфной, полиморфной и двунаправленной ЖТ по морфологии QRS; перечень причин двунаправленной ЖТ не исчерпывающий.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RU-VA-WCT-AS-VT",
+      "original": "Emergency-care rule for wide-QRS tachycardia, not an ECG discrimination algorithm; it does not give morphological VT criteria.",
+      "text_ru": "Правило неотложной помощи при тахикардии с широкими QRS, а не ЭКГ-алгоритм дифференциальной диагностики; морфологических критериев ЖТ цитата не даёт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RVH-FEATURES",
+      "original": "Voltage criteria do not apply reliably in the presence of RBBB.",
+      "text_ru": "При БПНПГ вольтажные критерии ненадёжны.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-RVH-RBBB-CAUSES",
+      "original": "Applies when RBBB is present.",
+      "text_ru": "Относится к сочетанию с блокадой правой ножки.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SA-BLOCK-PATTERNS",
+      "original": "Exact multiples may be blurred by concomitant sinus arrhythmia.",
+      "text_ru": "При сопутствующей синусовой аритмии точная кратность может нарушаться.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SA-BLOCK-VISIBLE",
+      "original": "First-degree block is invisible; third-degree block cannot be distinguished from sinus arrest.",
+      "text_ru": "I степень не видна, III степень по поверхностной ЭКГ неотличима от остановки синусового узла.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SA-EXIT-BLOCK",
+      "original": "Only second-degree SA block types I and II are diagnosable from the surface ECG per source.",
+      "text_ru": "По источнику, по поверхностной ЭКГ диагностируются только синоатриальные блокады II степени типов I и II.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SA-PT-CELLS",
+      "original": "Explains the mechanism; sinus node activity itself is not visible on the surface ECG.",
+      "text_ru": "Объясняет механизм; сама активность синусового узла на поверхностной ЭКГ не видна.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SHORT-PR",
+      "original": "Short PR is not diagnostic of WPW by itself.",
+      "text_ru": "Короткий PR сам по себе не доказывает WPW.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SHORT-PR-LGL",
+      "original": "A short PR interval alone does not prove an accessory pathway.",
+      "text_ru": "Сам по себе короткий PR не доказывает наличия дополнительного пути.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SHORT-QT-DEF",
+      "original": "Diagnosis integrates symptoms, family history and ECG.",
+      "text_ru": "Диагноз учитывает симптомы, семейный анамнез и ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SHORT-QT-VISKIN",
+      "original": "Proposed approach from cited review, not a universal guideline.",
+      "text_ru": "Подход, предложенный в цитируемом обзоре, а не универсальная рекомендация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-ARR-DDX",
+      "original": "A list of alternatives, not diagnostic criteria.",
+      "text_ru": "Перечень альтернатив, а не диагностические критерии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-ARR-PHYSIOLOGY",
+      "original": "Breathing phase is not recorded on a standard ECG; respiratory and non-respiratory forms cannot be separated by the tracing alone.",
+      "text_ru": "Фаза дыхания на обычной ЭКГ не записывается; по одной плёнке дыхательную и недыхательную формы не различить.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-ARREST",
+      "original": "Pause threshold from source; context/rhythm monitor correlation required.",
+      "text_ru": "Порог паузы — по источнику; нужно сопоставление с клиникой и мониторированием ритма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-ARRHYTHMIA",
+      "original": "Most often respiratory and physiological in the young; non-respiratory forms may be pathological.",
+      "text_ru": "Чаще дыхательная и физиологическая у молодых; недыхательные формы могут быть патологическими.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-BRADY",
+      "original": "Adult threshold; age-dependent in children.",
+      "text_ru": "Порог для взрослых; у детей зависит от возраста.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-BRADY-SA2",
+      "original": "Applies to a constant conduction ratio without visible pauses.",
+      "text_ru": "Относится к постоянной кратности проведения без видимых пауз.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-TACHY",
+      "original": "Usually secondary; clinical context is required.",
+      "text_ru": "Обычно вторична; нужна клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SINUS-TACHY-SECONDARY",
+      "original": "The cause is established clinically, not from the ECG.",
+      "text_ru": "Причину устанавливают клинически, а не по ЭКГ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-ST-SEGMENT",
+      "original": "ST changes have many causes and require clinical context.",
+      "text_ru": "У изменений ST много причин; нужна клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SVT-DEF",
+      "original": "SVT is an umbrella term; QRS width alone does not classify origin.",
+      "text_ru": "Наджелудочковая тахикардия — собирательный термин; одна ширина QRS не определяет источник.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-SVT-PAROXYSMAL",
+      "original": "Abrupt onset and offset must be recorded or reported by the patient.",
+      "text_ru": "Внезапное начало и окончание должны быть записаны или описаны пациентом.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-T-INVERSION-CAUSES",
+      "original": "A list of conditions; shape alone does not prove ischaemia.",
+      "text_ru": "Перечень состояний; одна форма зубца ишемию не доказывает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-T-PEAKED-HYPERACUTE",
+      "original": "Shape is judged together with the QRS amplitude and clinical data.",
+      "text_ru": "Форму оценивают вместе с амплитудой QRS и клиническими данными.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-T-WAVE-NORMAL",
+      "original": "Normal T wave is concordant; amplitude limits differ by sex/lead.",
+      "text_ru": "Нормальный зубец T конкордантен; границы амплитуды различаются по полу и отведению.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-TAMPONADE-URGENT",
+      "original": "The ECG alone does not confirm tamponade.",
+      "text_ru": "Одна ЭКГ тампонаду не подтверждает.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-TDP-MECHANISM",
+      "original": "QT must be measured in beats outside the tachycardia.",
+      "text_ru": "QT измеряют вне тахикардии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-TDP-SHORT-RUNS",
+      "original": "Use all available leads and a long strip.",
+      "text_ru": "Используйте все доступные отведения и длинную запись.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-TDP-SIGNIFICANCE",
+      "original": "Educational summary, not a treatment protocol.",
+      "text_ru": "Учебное обобщение, а не протокол лечения.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-TREMOR-AF-MIMIC",
+      "original": "A single clinical example.",
+      "text_ru": "Единичный клинический пример.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-U-INVERTED",
+      "original": "Common causes include CAD, hypertension, valvular disease; context required.",
+      "text_ru": "Частые причины — ишемическая болезнь сердца, артериальная гипертензия, пороки клапанов; нужна клиническая ситуация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-U-INVERTED-ISCH",
+      "original": "Applies to patients with chest pain.",
+      "text_ru": "Относится к пациентам с болью в груди.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-U-PROMINENT",
+      "original": "Measure in V2-V3 where the U wave is best seen.",
+      "text_ru": "Измеряйте в V2–V3, где зубец U виден лучше всего.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-U-WAVE-NORMAL",
+      "original": "U-wave origin is uncertain; best seen in V2-V3.",
+      "text_ru": "Происхождение зубца U не установлено; лучше всего виден в V2–V3.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI-PRIOR-MI",
+      "original": "Requires exclusion of non-ischaemic causes of Q waves.",
+      "text_ru": "Требует исключить неишемические причины зубцов Q.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-HYPERACUTE-T",
+      "original": "Describes early T-wave and Q-wave evolution qualitatively; no amplitude threshold is given for hyperacute T waves.",
+      "text_ru": "Качественно описывает раннюю эволюцию зубцов T и Q; порога амплитуды для сверхострых зубцов T не приводит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-JPOINT-V2V3",
+      "original": "Adult J-point thresholds; the text itself notes that modest ST elevation confined to V2-V3 may be normal, so clinical context is required.",
+      "text_ru": "Пороги для точки J у взрослых; в тексте подчёркнуто, что умеренный подъём сегмента ST только в V2-V3 может быть вариантом нормы, поэтому нужен клинический контекст.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-LAD-AVR",
+      "original": "Describes ECG patterns associated with significant LAD occlusion and the prognostic meaning of aVR elevation; these patterns lack formal sensitivity and specificity data in this text.",
+      "text_ru": "Описывает ЭКГ-паттерны, связанные со значимой окклюзией передней нисходящей артерии, и прогностическое значение подъёма ST в aVR; данных о чувствительности и специфичности в тексте нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-LBBB-PACED",
+      "original": "A single concordance criterion for LBBB and right ventricular pacing; it is specific but insensitive and requires clinical correlation.",
+      "text_ru": "Единственный критерий конкордантности при блокаде ЛНПГ и стимуляции правого желудочка; он специфичен, но малочувствителен и требует клинического сопоставления.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-NEW-Q-ARTEFACT",
+      "original": "Caveat for comparing serial ECGs: a new Q wave versus a prior tracing must be verified before diagnosing silent infarction.",
+      "text_ru": "Оговорка при сравнении ЭКГ в динамике: новый зубец Q по сравнению с предыдущей записью нужно подтвердить, прежде чем диагностировать бессимптомный инфаркт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-POSTERIOR-LEADS",
+      "original": "Thresholds for posterior leads V7-V9 in suspected circumflex occlusion; the quote begins mid-sentence (preceded by isolated ST depression of at least 0.5 mm in V1-V3).",
+      "text_ru": "Пороги для задних отведений V7-V9 при подозрении на окклюзию огибающей артерии; цитата начинается с середины предложения (перед ней речь идёт об изолированной депрессии ST не менее 0,5 мм в V1-V3).",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-POSTERIOR-V1V3",
+      "original": "The sign is explicitly called non-specific; confirmation with posterior leads is advisable.",
+      "text_ru": "Признак прямо назван неспецифичным; желательно подтверждение в задних отведениях.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-Q-CONFOUNDERS",
+      "original": "Lists normal septal Q waves and non-infarct causes of Q waves or QS complexes; it does not give criteria to tell them apart from infarction.",
+      "text_ru": "Перечисляет нормальные септальные зубцы Q и неинфарктные причины зубцов Q или комплексов QS; критериев их отличия от инфаркта не приводит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-Q-SPECIFICITY",
+      "original": "Concerns prior or silent infarction; Q-wave findings need exclusion of non-ischaemic causes and do not date the infarct.",
+      "text_ru": "Относится к перенесённому или бессимптомному инфаркту; находки зубца Q требуют исключения неишемических причин и не позволяют определить давность инфаркта.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-RECIPROCAL",
+      "original": "Qualitative statement on convex ST elevation with reciprocal depression; absence of reciprocal changes does not exclude acute occlusion.",
+      "text_ru": "Качественное утверждение о выпуклом подъёме сегмента ST с реципрокной депрессией; отсутствие реципрокных изменений не исключает острой окклюзии.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-REINFARCTION",
+      "original": "Concerns suspected re-infarction within 28 days; the ECG findings must be combined with troponin dynamics and clinical findings.",
+      "text_ru": "Относится к подозрению на повторный инфаркт в течение 28 дней; ЭКГ-признаки оценивают вместе с динамикой тропонина и клиникой.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-SERIAL-ECG",
+      "original": "Applies to patients with persistent or recurrent symptoms or an initial non-diagnostic ECG; fixed electrode positions are needed for valid comparison.",
+      "text_ru": "Относится к пациентам с сохраняющимися или повторяющимися симптомами либо с неинформативной исходной ЭКГ; для корректного сравнения нужны одинаковые позиции электродов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-ST-CONFOUNDERS",
+      "original": "Lists non-ischaemic causes of ST deviation and the value of a prior ECG; it gives no criteria for distinguishing them.",
+      "text_ru": "Перечисляет неишемические причины смещения сегмента ST и подчёркивает ценность предыдущей ЭКГ; критериев их дифференциации не приводит.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-TABLE2",
+      "original": "Valid only in the absence of LV hypertrophy and bundle branch block; adult thresholds that suggest ischaemia, not infarction by themselves.",
+      "text_ru": "Применимо только при отсутствии гипертрофии ЛЖ и блокады ножки пучка Гиса; пороги для взрослых указывают на ишемию, но сами по себе не доказывают инфаркт.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-UDMI4-TABLE3",
+      "original": "Valid in the absence of LV hypertrophy and LBBB; criteria for prior infarction that do not establish infarct age.",
+      "text_ru": "Применимо при отсутствии гипертрофии ЛЖ и блокады ЛНПГ; критерии перенесённого инфаркта, не определяющие его давность.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VENTRICULOPHASIC",
+      "original": "Physiologic response observed in heart block; distinction from sinus arrhythmia requires beat-level P-P analysis.",
+      "text_ru": "Физиологический ответ при АВ-блокаде; отличие от синусовой аритмии требует анализа интервалов P–P по каждому комплексу.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VENTRICULOPHASIC-MEANING",
+      "original": "A small study of patients with advanced heart block and pacemakers.",
+      "text_ru": "Небольшое исследование пациентов с далеко зашедшей блокадой и стимуляторами.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VENTRICULOPHASIC-MECH",
+      "original": "Hypotheses; the mechanism is not settled.",
+      "text_ru": "Гипотезы; механизм окончательно не установлен.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VF-FEATURES",
+      "original": "Artifact can mimic VF; must correlate with clinical status and monitor.",
+      "text_ru": "Артефакт может имитировать фибрилляцию желудочков; обязательно сопоставление с состоянием пациента и монитором.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VF-SIGNIFICANCE",
+      "original": "Diagnosis always requires assessment of the patient: artefact can look similar.",
+      "text_ru": "Диагноз всегда требует оценки состояния пациента: артефакт может выглядеть похоже.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VFDB-ANNOTATION",
+      "original": "Rhythm-change annotations only; no beat annotations.",
+      "text_ru": "Только метки смены ритма; разметки отдельных комплексов нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VT-CAPTURE-FUSION",
+      "original": "Capture/fusion beats support AV dissociation and VT.",
+      "text_ru": "Захваченные и сливные комплексы подтверждают АВ-диссоциацию и ЖТ.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VT-FEATURES",
+      "original": "Suggestive features support VT but do not replace clinical evaluation.",
+      "text_ru": "Признаки в пользу ЖТ не заменяют клиническую оценку.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-VT-SIGNIFICANCE",
+      "original": "Haemodynamic state cannot be read from the ECG.",
+      "text_ru": "Состояние гемодинамики по ЭКГ не определяется.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-WAP-BENIGN",
+      "original": "Single case-report context in a patient with electrical injury; not a population guideline.",
+      "text_ru": "Единичное описание случая у пациента с электротравмой; не популяционная рекомендация.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-WAP-MIGRATION",
+      "original": "Educational case report wording; does not by itself establish whether a given ECG represents migration confined to the SA node region versus migration toward the AV junction.",
+      "text_ru": "Формулировка учебного описания случая; сама по себе не определяет, ограничена ли миграция областью синусового узла или идёт к АВ-соединению.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-WAP-PATIENTS",
+      "original": "A case report; does not describe all patients with WAP.",
+      "text_ru": "Описание случая; не охватывает всех пациентов с миграцией водителя ритма.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-WAP-VS-MAT",
+      "original": "A case report; the rate boundary is a convention.",
+      "text_ru": "Описание случая; граница по частоте условна.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-WCT-DIFFERENTIATION",
+      "original": "No single ECG feature is sufficient.",
+      "text_ru": "Ни один отдельный ЭКГ-признак не достаточен.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "claim_id": "CLM-WPW-FEATURES",
+      "original": "ECG pattern alone is WPW pattern; WPW syndrome requires compatible tachyarrhythmia.",
+      "text_ru": "Сам ЭКГ-паттерн — это феномен WPW; синдром WPW требует соответствующей тахиаритмии.",
+      "translation_status": "unreviewed"
+    }
+  ],
+  "policy": "Перевод applicability_limits утверждений для карточек (evidence_limitations). Английский оригинал хранится для контроля: если оригинал в claims.json изменился, сборка карточек останавливается до нового перевода. Перевод не проверен экспертом (CHK-EXP-06).",
+  "schema_version": "1.0.0"
+}

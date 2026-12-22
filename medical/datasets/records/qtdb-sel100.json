@@ -1,0 +1,146 @@
+{
+  "annotation_files": [
+    "sel100.atr",
+    "sel100.q1c"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/qtdb-sel100.json",
+    "annotation_source": "QTDB q1c manual reference boundaries (annotator 1, second pass)",
+    "available": true,
+    "beat_count": 30,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 240,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      11,
+      11
+    ],
+    "adc_zero": [
+      1024,
+      1024
+    ],
+    "baseline": [
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C24K53",
+  "dataset_id": "qtdb",
+  "dataset_title": "QT Database",
+  "dataset_url": "https://physionet.org/content/qtdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 900.0,
+  "ecg_id": "qtdb-sel100",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "annotation_source": "q1c manual P/QRS/T delineation + atr beat annotations",
+    "diagnosis_labels": null
+  },
+  "leads": [
+    "MLII",
+    "V5"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/qtdb/1.0.0/",
+  "mapping_status": "no_normalized_diagnosis_labels",
+  "metadata": {
+    "header_comments": [
+      "69 M 1085 1629 x1",
+      "Aldomet, Inderal",
+      "Produced by xform from record 100, beginning at 7:00.000"
+    ],
+    "patient_id": "qtdb-sel100"
+  },
+  "n_leads": 2,
+  "n_samples": 225000,
+  "normalized_diagnoses": [],
+  "original_files": [
+    {
+      "path": "sel100.hea",
+      "sha256": "561e939ae0becd28c196850a1933d12802286ff15e0a6a77c5a34246923b1e16",
+      "size_bytes": 220,
+      "url": "https://physionet.org/files/qtdb/1.0.0/sel100.hea"
+    },
+    {
+      "path": "sel100.dat",
+      "sha256": "ce8ebe4f797decbec93d3aa6e0d0f13310529dcc3dd9a1a25debe94d7ea9d8b8",
+      "size_bytes": 675000,
+      "url": "https://physionet.org/files/qtdb/1.0.0/sel100.dat"
+    },
+    {
+      "path": "sel100.atr",
+      "sha256": "13181945c7451af019a6a76efeb4b84be6e967f1596bc833aa31693a14149dcd",
+      "size_bytes": 2270,
+      "url": "https://physionet.org/files/qtdb/1.0.0/sel100.atr"
+    },
+    {
+      "path": "sel100.q1c",
+      "sha256": "ba50b0bac0af77e89317b4d4b66bda66872d877b4d0a234b30842ab620360915",
+      "size_bytes": 730,
+      "url": "https://physionet.org/files/qtdb/1.0.0/sel100.q1c"
+    }
+  ],
+  "original_files_fingerprint_sha256": "6e7b76915b48f321bffacc7c9756da8e7721d6154eb1913d8a070c804328dbe3",
+  "original_id": "sel100",
+  "prepared_files_fingerprint_sha256": "59ae5e254da9f33be0fbebb72af97996c89032c3351a8f50f906ac2e88379ec3",
+  "prepared_signal": {
+    "file": "data/ecg/signals/qtdb-sel100.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "edcfec825d2beba71d3b227bebeed12214c5c1e4efe1fca50c6503cbb1a31b2b",
+    "size_bytes": 900000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "segments": [
+    {
+      "text": "69 M 1085 1629 x1",
+      "type": "source_header_comment"
+    },
+    {
+      "text": "Aldomet, Inderal",
+      "type": "source_header_comment"
+    },
+    {
+      "text": "Produced by xform from record 100, beginning at 7:00.000",
+      "type": "source_header_comment"
+    }
+  ],
+  "signal": {
+    "file": "signals/qtdb-sel100.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 225000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_header_comments": [
+    "69 M 1085 1629 x1",
+    "Aldomet, Inderal",
+    "Produced by xform from record 100, beginning at 7:00.000"
+  ],
+  "source_record_path": "sel100",
+  "source_url": "https://physionet.org/files/qtdb/1.0.0/sel100.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

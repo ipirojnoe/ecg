@@ -1,0 +1,69 @@
+{
+  "expert_review_status": "not_expert_reviewed",
+  "fields": [
+    {
+      "field": "pr_ms",
+      "how": {
+        "claim_ids": [
+          "CLM-PR-INTERVAL"
+        ],
+        "text": "Интервал PR измеряют от начала зубца P до начала комплекса QRS."
+      },
+      "reference_range": {
+        "claim_ids": [
+          "CLM-PR-INTERVAL",
+          "CLM-1AVB"
+        ],
+        "text": "В норме он равен 120–200 мс; больше 200 мс — АВ-блокада I степени."
+      }
+    },
+    {
+      "field": "qrs_ms",
+      "how": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "text": "Ширину QRS измеряют от начала первого зубца комплекса до конца последнего."
+      },
+      "reference_range": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "text": "В норме она равна 70–100 мс; узкий комплекс имеет наджелудочковое происхождение."
+      }
+    },
+    {
+      "field": "qt_ms",
+      "how": {
+        "claim_ids": [
+          "CLM-AHA4-QT-DEF",
+          "CLM-QT-MEASURE"
+        ],
+        "text": "Интервал QT измеряют от начала комплекса QRS до конца зубца T; крупный зубец U, слившийся с T, включают в измерение, отдельный мелкий — нет."
+      },
+      "reference_range": {
+        "claim_ids": [
+          "CLM-QT-NORMAL"
+        ],
+        "text": "Ориентир нормы: QT меньше половины предыдущего интервала RR."
+      }
+    },
+    {
+      "field": "rr_ms",
+      "how": {
+        "claim_ids": [
+          "CLM-RATE-RWAVE"
+        ],
+        "text": "Интервал RR измеряют между вершинами двух соседних зубцов R."
+      },
+      "reference_range": {
+        "claim_ids": [
+          "CLM-RATE-CALC"
+        ],
+        "text": "При скорости 25 мм/с малый квадрат сетки равен 40 мс, большой — 200 мс."
+      }
+    }
+  ],
+  "note": "How each interval is measured and what it is compared with; used in the explanations of numeric tasks.",
+  "schema_version": "1.0.0"
+}

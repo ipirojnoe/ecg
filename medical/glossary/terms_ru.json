@@ -1,0 +1,341 @@
+{
+  "policy": "Предпочтительные формы применяются во всех текстах для студента (карточки, критерии, уроки, кейсы, классификатор). Машинные правила проверки — acceptance/spec/terminology.json (CHK-TEXT-02); каждое правило оттуда связано здесь с термином. Словарь составлен по разделу 15.1 плана и не проверен экспертом (CHK-EXP-03); термины со статусом pending_expert_decision не меняются до решения эксперта.",
+  "schema_version": "1.0.0",
+  "taxonomy_renames": [
+    {
+      "current_wording": "Изменения зубца P",
+      "field": "section_title",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Изменения волны P",
+      "target": "section IV"
+    },
+    {
+      "current_wording": "Изменения сегмента ST, зубцов T и U",
+      "field": "section_title",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Изменения сегмента ST, волн T и U",
+      "target": "section IX"
+    },
+    {
+      "current_wording": "Ювенильная форма зубца T",
+      "field": "name_ru",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Ювенильная форма волны T",
+      "target": "DX-099"
+    },
+    {
+      "current_wording": "Постэкстрасистолические изменения зубца T",
+      "field": "name_ru",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Постэкстрасистолические изменения волны T",
+      "target": "DX-107"
+    },
+    {
+      "current_wording": "Высокие остроконечные зубцы T",
+      "field": "name_ru",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Высокие остроконечные волны T",
+      "target": "DX-108"
+    },
+    {
+      "current_wording": "Увеличение зубца U",
+      "field": "name_ru",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Увеличение волны U",
+      "target": "DX-110"
+    },
+    {
+      "current_wording": "Инверсия зубца U",
+      "field": "name_ru",
+      "reason": "Терминология по словарю (зубец вместо волны); номер и ID темы не изменены, исходная формулировка списка пользователя сохранена здесь.",
+      "source_wording": "Инверсия волны U",
+      "target": "DX-111"
+    }
+  ],
+  "terms": [
+    {
+      "acceptance_rule_ids": [
+        "p-volna",
+        "volna-letter"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "P-волна",
+        "волна P",
+        "волны T"
+      ],
+      "id": "zubec",
+      "note": "«Волна» допустима только для f/F-волн (волны фибрилляции и трепетания), дельта-волны, волны Осборна (J) и эпсилон-волны.",
+      "preferred": "зубец P, Q, R, S, T, U",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "st-podem"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "ST-подъём"
+      ],
+      "id": "st-elevation",
+      "note": "",
+      "preferred": "подъём (элевация) сегмента ST",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "st-depressia-calque"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "ST-депрессия"
+      ],
+      "id": "st-depression",
+      "note": "",
+      "preferred": "депрессия сегмента ST",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "PR-интервал как основная форма"
+      ],
+      "id": "pq-interval",
+      "note": "В РФ основной — PQ; PR допустим в скобках.",
+      "preferred": "интервал PQ (PR)",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "QRS-комплекс"
+      ],
+      "id": "qrs-complex",
+      "note": "",
+      "preferred": "комплекс QRS",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "isoelectric-base"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "изоэлектрическая база"
+      ],
+      "id": "isoline",
+      "note": "",
+      "preferred": "изолиния",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "irregularly-irregular"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "нерегулярно нерегулярный"
+      ],
+      "id": "irregular-rhythm",
+      "note": "Калька с irregularly irregular.",
+      "preferred": "абсолютно нерегулярный ритм; нерегулярные интервалы RR",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "мерцательная аритмия (как основная форма)"
+      ],
+      "id": "atrial-fibrillation",
+      "note": "Старое название допустимо один раз в скобках.",
+      "preferred": "фибрилляция предсердий",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "флаттер"
+      ],
+      "id": "atrial-flutter",
+      "note": "",
+      "preferred": "трепетание предсердий (например, с проведением 2:1)",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "AV-блок"
+      ],
+      "id": "av-block",
+      "note": "",
+      "preferred": "АВ-блокада I/II/III степени; II степени тип Мобитц I (с периодикой Самойлова — Венкебаха), тип Мобитц II",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "LBBB/RBBB в тексте"
+      ],
+      "id": "bundle-branch-block",
+      "note": "Аббревиатура — после полного названия.",
+      "preferred": "блокада левой/правой ножки пучка Гиса (БЛНПГ/БПНПГ)",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "девиация оси"
+      ],
+      "id": "electrical-axis",
+      "note": "",
+      "preferred": "электрическая ось сердца: нормальное положение, отклонение влево/вправо",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "ЖЭС без расшифровки при первом упоминании",
+        "PVC"
+      ],
+      "id": "pvc",
+      "note": "",
+      "preferred": "желудочковая экстрасистола",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "r-peak-time"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "R peak time"
+      ],
+      "id": "r-peak-time",
+      "note": "",
+      "preferred": "время внутреннего отклонения (время пика R)",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "podsubr"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "подсубрая"
+      ],
+      "id": "subacute",
+      "note": "Опечатка.",
+      "preferred": "подострая стадия",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "pending_expert_decision",
+      "forbidden": [
+        "STEMI как основная форма"
+      ],
+      "id": "stemi",
+      "note": "Соотношение со стадийной моделью ИМ — на решение эксперта (раздел 13.11 плана, CHK-EXP-03).",
+      "preferred": "ОКС с подъёмом сегмента ST (ОКСпST), ИМ с подъёмом ST (ИМпST)",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [],
+      "expert_review_status": "pending_expert_decision",
+      "forbidden": [
+        "pacing",
+        "sensing"
+      ],
+      "id": "pacing",
+      "note": "Выбор между «детекцией» и «восприятием» — за экспертом (CHK-EXP-03).",
+      "preferred": "электрокардиостимулятор (ЭКС); навязывание; детекция/восприятие — на решение эксперта",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    },
+    {
+      "acceptance_rule_ids": [
+        "bare-english-ecg-jargon"
+      ],
+      "expert_review_status": "not_expert_reviewed",
+      "forbidden": [
+        "varying",
+        "notch",
+        "slur",
+        "coved",
+        "strain",
+        "saddleback",
+        "downsloping",
+        "upsloping",
+        "beat",
+        "rhythm strip",
+        "wandering"
+      ],
+      "id": "english-jargon",
+      "note": "Переводы, принятые в текстах: см. translations.",
+      "preferred": "русский термин; латинский допускается только в скобках после русского",
+      "source": "Словарь терминов проекта: русская терминология, основной стандарт — клинические рекомендации Минздрава РФ"
+    }
+  ],
+  "title": "Терминологический словарь текстов для студента (РФ)",
+  "translations": [
+    {
+      "en": "notch",
+      "ru": "зазубренность (notch)"
+    },
+    {
+      "en": "slur",
+      "ru": "сглаженность (slur)"
+    },
+    {
+      "en": "coved ST elevation",
+      "ru": "куполообразный (coved) подъём ST"
+    },
+    {
+      "en": "saddleback ST elevation",
+      "ru": "седловидный подъём ST"
+    },
+    {
+      "en": "strain pattern",
+      "ru": "картина перегрузки (strain pattern)"
+    },
+    {
+      "en": "RV strain",
+      "ru": "перегрузка правого желудочка"
+    },
+    {
+      "en": "downsloping / upsloping",
+      "ru": "косонисходящий / косовосходящий"
+    },
+    {
+      "en": "varying amplitude",
+      "ru": "различной амплитуды"
+    },
+    {
+      "en": "beat annotations",
+      "ru": "разметка отдельных комплексов"
+    },
+    {
+      "en": "rhythm annotations",
+      "ru": "разметка ритма"
+    },
+    {
+      "en": "rhythm strip",
+      "ru": "ритмограмма"
+    },
+    {
+      "en": "wandering atrial pacemaker",
+      "ru": "миграция водителя ритма"
+    },
+    {
+      "en": "echo beat / reciprocal beat",
+      "ru": "эхо-комплекс / реципрокный комплекс"
+    }
+  ]
+}

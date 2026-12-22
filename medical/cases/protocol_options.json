@@ -1,0 +1,241 @@
+{
+  "expert_review_status": "not_expert_reviewed",
+  "lists": {
+    "protocol_axis": {
+      "label": "Электрическая ось",
+      "options": [
+        {
+          "id": "AXIS_NORMAL",
+          "label": "Не отклонена: от −30° до +90°"
+        },
+        {
+          "id": "AXIS_LEFT",
+          "label": "Отклонена влево: левее −30°",
+          "taxonomy_ids": [
+            "DX-064"
+          ]
+        },
+        {
+          "id": "AXIS_RIGHT",
+          "label": "Отклонена вправо: правее +90°",
+          "taxonomy_ids": [
+            "DX-065"
+          ]
+        },
+        {
+          "id": "AXIS_EXTREME",
+          "label": "Резко отклонена: между −90° и 180°"
+        }
+      ]
+    },
+    "protocol_rhythms": {
+      "label": "Основной ритм",
+      "options": [
+        {
+          "id": "DX-001",
+          "label": "Синусовый ритм",
+          "rate_range_bpm": [
+            60,
+            100
+          ],
+          "taxonomy_ids": [
+            "DX-001"
+          ]
+        },
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "taxonomy_ids": [
+            "DX-002"
+          ]
+        },
+        {
+          "id": "DX-003",
+          "label": "Синусовая брадикардия",
+          "rate_range_bpm": [
+            null,
+            60
+          ],
+          "taxonomy_ids": [
+            "DX-003"
+          ]
+        },
+        {
+          "id": "DX-004",
+          "label": "Синусовая тахикардия",
+          "rate_range_bpm": [
+            100,
+            null
+          ],
+          "taxonomy_ids": [
+            "DX-004"
+          ]
+        },
+        {
+          "id": "ATRIAL_RHYTHM",
+          "label": "Несинусовый предсердный ритм (эктопический, мигрирующий, многофокусный)",
+          "taxonomy_ids": [
+            "DX-005",
+            "DX-006",
+            "DX-009",
+            "DX-013"
+          ]
+        },
+        {
+          "id": "ATRIAL_TACHYCARDIA",
+          "label": "Предсердная тахикардия",
+          "taxonomy_ids": [
+            "DX-014",
+            "DX-015",
+            "DX-016",
+            "DX-017"
+          ]
+        },
+        {
+          "id": "DX-018",
+          "label": "Наджелудочковая тахикардия с узкими QRS, механизм не уточнён",
+          "taxonomy_ids": [
+            "DX-018"
+          ]
+        },
+        {
+          "id": "DX-019",
+          "label": "Трепетание предсердий",
+          "taxonomy_ids": [
+            "DX-019"
+          ]
+        },
+        {
+          "id": "DX-020",
+          "label": "Фибрилляция предсердий",
+          "taxonomy_ids": [
+            "DX-020"
+          ]
+        },
+        {
+          "id": "JUNCTIONAL",
+          "label": "Ритм из АВ-соединения",
+          "taxonomy_ids": [
+            "DX-021",
+            "DX-022",
+            "DX-023"
+          ]
+        },
+        {
+          "id": "DX-031",
+          "label": "Ускоренный идиовентрикулярный ритм",
+          "taxonomy_ids": [
+            "DX-031"
+          ]
+        },
+        {
+          "id": "DX-030",
+          "label": "Желудочковая тахикардия",
+          "taxonomy_ids": [
+            "DX-030",
+            "DX-033"
+          ]
+        },
+        {
+          "id": "DX-032",
+          "label": "Фибрилляция желудочков",
+          "taxonomy_ids": [
+            "DX-032"
+          ]
+        },
+        {
+          "id": "PACED",
+          "label": "Ритм электрокардиостимулятора",
+          "taxonomy_ids": [
+            "DX-034",
+            "DX-035",
+            "DX-036",
+            "DX-037",
+            "DX-038"
+          ]
+        }
+      ]
+    },
+    "protocol_st_t": {
+      "label": "Сегмент ST и зубец T",
+      "options": [
+        {
+          "id": "ST_T_NORMAL",
+          "label": "Без значимых изменений"
+        },
+        {
+          "id": "ST_ELEVATION",
+          "label": "Подъём ST"
+        },
+        {
+          "id": "ST_DEPRESSION",
+          "label": "Депрессия ST"
+        },
+        {
+          "id": "T_INVERSION",
+          "label": "Отрицательные зубцы T"
+        },
+        {
+          "id": "ST_T_NONSPECIFIC",
+          "label": "Неспецифические изменения ST и T",
+          "taxonomy_ids": [
+            "DX-106"
+          ]
+        }
+      ]
+    }
+  },
+  "policy": "Answer lists of the stepwise protocol (decision D-06, plan section 7.3). A select field is graded only when exactly one option follows from a physician label or a manual annotation; otherwise it is a self-check without a score.",
+  "references": {
+    "rhythm_annotations": {
+      "description": "Rhythm labels of the MIT-BIH and VFDB annotation files; a label missing here (bigeminy, flutter of the ventricles, noise) leaves the field ungraded.",
+      "labels": {
+        "AFIB": "DX-020",
+        "AFL": "DX-019",
+        "IVR": "DX-031",
+        "N": "DX-001",
+        "NOD": "JUNCTIONAL",
+        "P": "PACED",
+        "SBR": "DX-003",
+        "SVTA": "DX-018",
+        "VF": "DX-032",
+        "VT": "DX-030"
+      }
+    },
+    "st_t_scp_codes": {
+      "blocking": [
+        "ISC_",
+        "ISCAL",
+        "ISCAN",
+        "ISCAS",
+        "ISCIL",
+        "ISCIN",
+        "ISCLA",
+        "INJAL",
+        "INJAS",
+        "INJIL",
+        "INJIN",
+        "INJLA",
+        "DIG",
+        "EL",
+        "LOWT",
+        "TAB_",
+        "HVOLT",
+        "ANEUR"
+      ],
+      "blocking_report": "st[- ]?(hebung|senkung)|st.{0,12}segments?.{0,20}(elevat|depress)|t.waves?.{0,20}(invert|tall|low)|t neg|neg\\. ?t",
+      "description": "PTB-XL SCP codes about ST and T. The field is graded only with likelihood 100, when no other code of this list is present and the report names no definite ST or T change.",
+      "graded": {
+        "INVT": "T_INVERSION",
+        "NDT": "ST_T_NONSPECIFIC",
+        "NORM": "ST_T_NORMAL",
+        "NST_": "ST_T_NONSPECIFIC",
+        "NT_": "ST_T_NONSPECIFIC",
+        "STD_": "ST_DEPRESSION",
+        "STE_": "ST_ELEVATION"
+      },
+      "min_likelihood": 100
+    }
+  },
+  "schema_version": "1.0.0"
+}

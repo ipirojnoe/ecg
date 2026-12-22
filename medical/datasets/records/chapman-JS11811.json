@@ -1,0 +1,273 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS11811.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11811",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-034"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-035"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-036"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-038"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      },
+      {
+        "acronym": "SARR",
+        "code": "5609005",
+        "name": "sinus arrest"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "PR",
+        "code": "10370003",
+        "name": "pacing rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "270492004",
+      "5609005",
+      "55930002",
+      "10370003"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "62",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11811",
+    "rx": "Unknown",
+    "sex": "Female",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 5609005: sinus arrest. sinus arrest.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-5609005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus pause (sinus arrest)",
+      "name_ru": "Остановка (пауза) синусового узла",
+      "source_field": "labels.conditions[].code",
+      "source_label": "5609005 sinus arrest",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-007"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 55930002: s t changes. 's t changes', as PTB-XL NST_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-55930002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "55930002 s t changes",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/12/124/JS11811.hea",
+      "sha256": "ac83a5a2b5deb5de47bc722d35eef0257cb43d7758cc908db847dc77f4523f86",
+      "size_bytes": 686,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/124/JS11811.hea"
+    },
+    {
+      "path": "WFDBRecords/12/124/JS11811.mat",
+      "sha256": "1b9f2da21a5de170bce1d9109b7053b6db460d42285e6b585b250813eb24357b",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/124/JS11811.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "cbdbdba80b5905a024e4cc1010c38d79172f58b0fa0b9b8c7c182d6f33422d7c",
+  "original_id": "JS11811",
+  "prepared_files_fingerprint_sha256": "1edb47185aa421b1a6b8c0e1f5329689bd08fe0b24d19eedd9e0d8787d4fb5fb",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS11811.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "6ce729656a868966722d42f911a058a1a97517278d175f8296a3e1f6ed2fbf8b",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11811.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 62",
+    "Sex: Female",
+    "Dx: 270492004,5609005,55930002,10370003",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/12/124/JS11811",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/124/JS11811.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "10370003 pacing rhythm"
+    }
+  ],
+  "verification_status": "source_verified"
+}

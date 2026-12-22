@@ -1,0 +1,746 @@
+{
+  "exclusions": [
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "10370003 pacing rhythm",
+      "reason": "Ритм электрокардиостимулятора без указания режима и камеры.",
+      "suggests_taxonomy_ids": [
+        "DX-034",
+        "DX-035",
+        "DX-036",
+        "DX-037",
+        "DX-038"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "111288001 ventricular flutter",
+      "reason": "Трепетание желудочков: отдельной темы в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-030",
+        "DX-032"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "11157007 ventricular bigeminy",
+      "reason": "Желудочковая бигеминия без указания морфологии экстрасистол.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164865005 myocardial infarction / myocardial infraction in back wall / Myocardial infgraction in the front wall / Myocardial infraction in the lower wall / Myocardial infraction in the side wall",
+      "reason": "Инфаркт миокарда без однозначной локализации и стадии (код общий для MI, MIBW, MIFW, MILW, MISW).",
+      "suggests_taxonomy_ids": [
+        "DX-081",
+        "DX-082",
+        "DX-083",
+        "DX-084",
+        "DX-085",
+        "DX-086",
+        "DX-087",
+        "DX-088",
+        "DX-089",
+        "DX-090",
+        "DX-091",
+        "DX-092",
+        "DX-093",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164909002 left bundle branch block / left back bundle branch block / left front bundle branch block",
+      "reason": "Код общий для блокады левой ножки и её ветвей (LBBB, LBBBB, LFBBB в словаре датасета): тема не определяется однозначно.",
+      "suggests_taxonomy_ids": [
+        "DX-072",
+        "DX-073",
+        "DX-074",
+        "DX-075"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164912004 P wave Change",
+      "reason": "Изменение зубца P без уточнения.",
+      "suggests_taxonomy_ids": [
+        "DX-062"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164917005 abnormal Q wave",
+      "reason": "Патологический зубец Q без локализации и стадии инфаркта.",
+      "suggests_taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-088",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164930006 ST extension",
+      "reason": "Изменение интервала ST без уточнения (STE «ST extension»).",
+      "suggests_taxonomy_ids": [
+        "DX-106"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164937009 U wave",
+      "reason": "Изменение зубца U без указания: увеличение или инверсия.",
+      "suggests_taxonomy_ids": [
+        "DX-110",
+        "DX-111"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "164942001 fQRS Wave",
+      "reason": "Фрагментация QRS: отдельной темы нет.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "17338001 ventricular premature beat",
+      "reason": "Желудочковые экстрасистолы без указания морфологии (моно- или полиморфные).",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "17366009 sinus atrium to atrial wandering rhythm",
+      "reason": "Миграция водителя ритма от синусового узла к предсердиям: соответствие теме «в пределах синусового узла» требует решения эксперта.",
+      "suggests_taxonomy_ids": [
+        "DX-005"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "195042002 2 degree atrioventricular block",
+      "reason": "АВ-блокада II степени без указания типа.",
+      "suggests_taxonomy_ids": [
+        "DX-043",
+        "DX-044",
+        "DX-045",
+        "DX-046"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "195101003 Wandering in the atrioventricalualr node / Sinus Atrium to Atrial Wandering Rhythm",
+      "reason": "Миграция водителя ритма: в словаре датасета код общий для WAVN (к АВ-соединению) и SAAWR (в пределах предсердий).",
+      "suggests_taxonomy_ids": [
+        "DX-005",
+        "DX-006"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "233892002 accelerated atrial escape rhythm",
+      "reason": "Ускоренный предсердный выскальзывающий ритм: отдельной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-009"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "233897008 Atrioventricular Reentrant Tachycardia",
+      "reason": "АВ-реципрокная тахикардия: отдельной темы в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-018"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "233917008 atrioventricular block",
+      "reason": "АВ-блокада без указания степени.",
+      "suggests_taxonomy_ids": [
+        "DX-042",
+        "DX-043",
+        "DX-044",
+        "DX-045",
+        "DX-046",
+        "DX-047"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251146004 lower voltage QRS in all lead",
+      "reason": "Низкий вольтаж QRS: по словарю датасета (LVQRSAL) — во всех отведениях, но в отобранных записях автоматическая сверка нашла амплитуду QRS в грудных отведениях 2,6–3,3 мВ. Значение метки неоднозначно (все отведения или только от конечностей) — решение за экспертом.",
+      "suggests_taxonomy_ids": [
+        "DX-067",
+        "DX-068"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251166008 atrioventricular  node reentrant tachycardia",
+      "reason": "АВ-узловая реципрокная тахикардия: отдельной темы в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-018"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251173003 atrial bigeminy",
+      "reason": "Предсердная бигеминия: отдельной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-010"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251180001 ventricular escape trigeminy",
+      "reason": "Желудочковая тригеминия без указания морфологии экстрасистол.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251187003 atrial escape beat",
+      "reason": "Предсердный выскальзывающий комплекс: отдельной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-009"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251198002 colockwise rotation",
+      "reason": "Поворот сердца по часовой стрелке: отдельной темы нет.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251199005 countercolockwise rotation",
+      "reason": "Поворот сердца против часовой стрелки: отдельной темы нет.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251205003 prolonged P wave",
+      "reason": "Удлинённый зубец P: только признак, не диагноз.",
+      "suggests_taxonomy_ids": [
+        "DX-060"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "251223006 tall p wave",
+      "reason": "Высокий зубец P: только амплитудный признак.",
+      "suggests_taxonomy_ids": [
+        "DX-059"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "426627000 bradycardia",
+      "reason": "Брадикардия без указания источника ритма.",
+      "suggests_taxonomy_ids": [
+        "DX-003"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "426648003 junctional tachycardia",
+      "reason": "Тахикардия из АВ-соединения: отдельной темы нет, частота не размечена.",
+      "suggests_taxonomy_ids": [
+        "DX-021",
+        "DX-023"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "427172004 premature ventricular contractions",
+      "reason": "Желудочковые экстрасистолы без указания морфологии (моно- или полиморфные).",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "54329005 anterior myocardial infarction",
+      "reason": "Передний инфаркт без указания стадии.",
+      "suggests_taxonomy_ids": [
+        "DX-083",
+        "DX-084"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "55827005 left ventricular high voltage",
+      "reason": "Высокий вольтаж левого желудочка: только амплитудный признак, не диагноз гипертрофии.",
+      "suggests_taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "57054005 acute myocardial infarction",
+      "reason": "Острый инфаркт без указания локализации.",
+      "suggests_taxonomy_ids": [
+        "DX-081",
+        "DX-083",
+        "DX-085",
+        "DX-087",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "59118001 right bundle branch block",
+      "reason": "Блокада правой ножки без указания, полная или неполная: тема не определяется однозначно.",
+      "suggests_taxonomy_ids": [
+        "DX-070",
+        "DX-071"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "61721007 clockwise or counterclockwise vectorcardiographic loop",
+      "reason": "Поворот сердца по векторкардиографической петле: отдельной темы нет.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "63593006 supraventricular premature beats",
+      "reason": "Наджелудочковые экстрасистолы без указания источника.",
+      "suggests_taxonomy_ids": [
+        "DX-010",
+        "DX-025"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "6374002 bundle branch block",
+      "reason": "Блокада ножки пучка Гиса без уточнения стороны и степени.",
+      "suggests_taxonomy_ids": [
+        "DX-070",
+        "DX-071",
+        "DX-074",
+        "DX-075"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "67751000119106 right atrial  high voltage",
+      "reason": "Высокий вольтаж правого предсердия: только амплитудный признак.",
+      "suggests_taxonomy_ids": [
+        "DX-059"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "713422000 Atrial Tachycardia",
+      "reason": "Предсердная тахикардия без указания длительности и АВ-проведения: стойкая, пароксизм или с блокадой — не различается.",
+      "suggests_taxonomy_ids": [
+        "DX-015",
+        "DX-016",
+        "DX-017"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "75532003 ventricular escape beat",
+      "reason": "Желудочковый выскальзывающий комплекс: отдельной темы в классификаторе нет.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "77867006 decreased qt interval",
+      "reason": "Укорочение QT: признак, не диагноз синдрома короткого QT.",
+      "suggests_taxonomy_ids": [
+        "EXT-12"
+      ]
+    },
+    {
+      "dataset_id": "chapman",
+      "field": "labels.conditions",
+      "label": "81898007 ventricular escape rhythm",
+      "reason": "Желудочковый выскальзывающий ритм: отдельной темы в классификаторе нет.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: horizontal",
+      "reason": "Положение электрической оси в пределах нормы (нормальное, вертикальное или горизонтальное): отдельной диагностической темы в классификаторе нет; используется на шаге «ось» пошагового протокола (T2.6).",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: normal",
+      "reason": "Положение электрической оси в пределах нормы (нормальное, вертикальное или горизонтальное): отдельной диагностической темы в классификаторе нет; используется на шаге «ось» пошагового протокола (T2.6).",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: vertical",
+      "reason": "Положение электрической оси в пределах нормы (нормальное, вертикальное или горизонтальное): отдельной диагностической темы в классификаторе нет; используется на шаге «ось» пошагового протокола (T2.6).",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: ivs, middle part",
+      "reason": "Локализация источника желудочковой экстрасистолы — уточнение к меткам типа и морфологии; отдельных тем по локализации в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: lv, undefined",
+      "reason": "Локализация источника желудочковой экстрасистолы — уточнение к меткам типа и морфологии; отдельных тем по локализации в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: lvot, lvs",
+      "reason": "Локализация источника желудочковой экстрасистолы — уточнение к меткам типа и морфологии; отдельных тем по локализации в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: rvot, anterior wall",
+      "reason": "Локализация источника желудочковой экстрасистолы — уточнение к меткам типа и морфологии; отдельных тем по локализации в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: rvot, antero-septal part",
+      "reason": "Локализация источника желудочковой экстрасистолы — уточнение к меткам типа и морфологии; отдельных тем по локализации в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, type: single pvc",
+      "reason": "Одиночная желудочковая экстрасистола в записи с меткой «morphology: polymorphic» учитывается как полиморфные экстрасистолы (DX-027), а не как мономорфные.",
+      "suggests_taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.hypertrophies",
+      "label": "Left ventricular overload",
+      "reason": "«Перегрузка левого желудочка» в LUDB не имеет однозначного соответствия в классификаторе (ближайшие темы — гипертрофия ЛЖ и изменения ST-T при гипертрофии); решение — за экспертом.",
+      "suggests_taxonomy_ids": [
+        "DX-078",
+        "DX-103"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Scar formation: apical",
+      "reason": "Верхушечной локализации инфаркта в классификаторе нет; метка не подменяется другой локализацией.",
+      "suggests_taxonomy_ids": [
+        "DX-082",
+        "DX-084"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Stemi: apical",
+      "reason": "Верхушечной локализации инфаркта в классификаторе нет; метка не подменяется другой локализацией.",
+      "suggests_taxonomy_ids": [
+        "DX-081",
+        "DX-083"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "reason": "Метка LUDB объединяет ишемию, рубец и подозрение на инфаркт без подъёма ST без уточнения; однозначной темы нет, поэтому находка не оценивается.",
+      "suggests_taxonomy_ids": [
+        "DX-100",
+        "DX-102",
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: apical",
+      "reason": "Метка LUDB объединяет ишемию, рубец и подозрение на инфаркт без подъёма ST без уточнения; однозначной темы нет, поэтому находка не оценивается.",
+      "suggests_taxonomy_ids": [
+        "DX-100",
+        "DX-102",
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: inferior wall",
+      "reason": "Метка LUDB объединяет ишемию, рубец и подозрение на инфаркт без подъёма ST без уточнения; однозначной темы нет, поэтому находка не оценивается.",
+      "suggests_taxonomy_ids": [
+        "DX-100",
+        "DX-102",
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "reason": "Метка LUDB объединяет ишемию, рубец и подозрение на инфаркт без подъёма ST без уточнения; однозначной темы нет, поэтому находка не оценивается.",
+      "suggests_taxonomy_ids": [
+        "DX-100",
+        "DX-102",
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: posterior wall",
+      "reason": "Метка LUDB объединяет ишемию, рубец и подозрение на инфаркт без подъёма ST без уточнения; однозначной темы нет, поэтому находка не оценивается.",
+      "suggests_taxonomy_ids": [
+        "DX-100",
+        "DX-102",
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: septal",
+      "reason": "Метка LUDB объединяет ишемию, рубец и подозрение на инфаркт без подъёма ST без уточнения; однозначной темы нет, поэтому находка не оценивается.",
+      "suggests_taxonomy_ids": [
+        "DX-100",
+        "DX-102",
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ludb",
+      "field": "labels.pacing",
+      "label": "Pacemaker presence, undefined",
+      "reason": "Общий флаг наличия кардиостимулятора; режим стимуляции задаётся отдельными метками LUDB (предсердная, желудочковая, P-синхронизированная), которые сопоставлены с темами.",
+      "suggests_taxonomy_ids": [
+        "DX-034",
+        "DX-035",
+        "DX-036",
+        "DX-037",
+        "DX-038"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "ABQRS",
+      "reason": "«Изменённый QRS» — неспецифический описательный код без диагностической темы.",
+      "suggests_taxonomy_ids": []
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "BIGU",
+      "reason": "Бигеминия неизвестного происхождения (наджелудочковая или желудочковая): источник экстрасистол не указан, однозначной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-010",
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "DIG",
+      "reason": "Эффект дигиталиса: отдельной темы в классификаторе нет (ближайшая — электролитные и лекарственные изменения, EXT-10).",
+      "suggests_taxonomy_ids": [
+        "EXT-10",
+        "DX-106"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "HVOLT",
+      "reason": "Высокий вольтаж QRS — амплитудный признак без диагноза гипертрофии; самостоятельной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "PRC(S)",
+      "reason": "Экстрасистолы без указания источника: однозначной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-010",
+        "DX-025",
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "QWAVE",
+      "reason": "Наличие зубцов Q без локализации и давности — описательный признак; тема инфаркта определяется диагностическими кодами.",
+      "suggests_taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "SEHYP",
+      "reason": "Гипертрофия межжелудочковой перегородки: отдельной темы в классификаторе нет.",
+      "suggests_taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "TRIGU",
+      "reason": "Тригеминия неизвестного происхождения (наджелудочковая или желудочковая): источник экстрасистол не указан, однозначной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-010",
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "dataset_id": "ptb-xl",
+      "field": "labels.scp_codes",
+      "label": "VCLVH",
+      "reason": "Амплитудные критерии гипертрофии ЛЖ без диагностического заключения о гипертрофии; самостоятельной темы нет.",
+      "suggests_taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "dataset_id": "vfdb",
+      "field": "labels.rhythm_labels",
+      "label": "NOISE",
+      "reason": "Аннотация участка с помехами — техническая метка, а не находка ЭКГ.",
+      "suggests_taxonomy_ids": []
+    }
+  ],
+  "policy": "Confident dataset labels that are deliberately NOT mapped to a taxonomy topic, each with a reason (rule R1 of CHK-CASE-01). An excluded label is never graded; suggests_taxonomy_ids are kept out of the wrong-answer options of the record's case. Keyed by (dataset_id, field, label) exactly as in unmapped_raw_labels. Expert review: CHK-EXP-01.",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,108 @@
+{
+  "$defs": {
+    "ExpertReview": {
+      "additionalProperties": false,
+      "description": "One physician decision (decision D-02, INV-04). Filled only by a physician, never by automation.\n\nExactly one object key: case_id (case), topic_id (knowledge card topic) or object_id (claim).\nOnly verdict \"approved\" permits expert_reviewed on that object.",
+      "properties": {
+        "case_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Case Id"
+        },
+        "date": {
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+          "title": "Date",
+          "type": "string"
+        },
+        "notes": {
+          "minLength": 1,
+          "title": "Notes",
+          "type": "string"
+        },
+        "object_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Object Id"
+        },
+        "reviewer": {
+          "minLength": 1,
+          "title": "Reviewer",
+          "type": "string"
+        },
+        "topic_id": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Topic Id"
+        },
+        "verdict": {
+          "enum": [
+            "approved",
+            "changes_requested",
+            "rejected"
+          ],
+          "title": "Verdict",
+          "type": "string"
+        }
+      },
+      "required": [
+        "reviewer",
+        "date",
+        "verdict",
+        "notes"
+      ],
+      "title": "ExpertReview",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "policy": {
+      "minLength": 1,
+      "title": "Policy",
+      "type": "string"
+    },
+    "reviews": {
+      "items": {
+        "$ref": "#/$defs/ExpertReview"
+      },
+      "title": "Reviews",
+      "type": "array"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "policy",
+    "reviews",
+    "schema_version"
+  ],
+  "title": "ExpertReviewsDoc",
+  "type": "object"
+}

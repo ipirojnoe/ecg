@@ -1,0 +1,576 @@
+{
+  "case_id": "case-chapman-JS00072",
+  "claim_ids": [
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-AHA3-AXIS-DEF",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA5-LVH-LAD",
+    "CLM-AXIS-RANGES",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-EXAM-SYSTEMATIC",
+    "CLM-LAD-CAUSE-LIST",
+    "CLM-LAD-CAUSES",
+    "CLM-LAD-FEATURES",
+    "CLM-LAFB-FEATURES",
+    "CLM-LBBB-MECHANISM",
+    "CLM-LVH-SOKOLOW",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY",
+    "CLM-UDMI4-TABLE3"
+  ],
+  "clinical_context": {
+    "age_display": "68 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AXIS-NORMAL",
+    "CRIT-LAD",
+    "CRIT-NSR-RATE"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 2,
+  "ecg_id": "chapman-JS00072",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 120,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426783006: Sinus Rhythm",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426783006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426783006 Sinus Rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 39732003: Axis left shift",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-39732003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "labels.conditions[].code",
+      "source_label": "39732003 Axis left shift",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-064"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "68",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS00072",
+    "sex": "Female"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-001"
+              ],
+              "evidence": "labels.conditions: 426783006 Sinus Rhythm",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_axis",
+            "reference": {
+              "correct_ids": [
+                "AXIS_LEFT"
+              ],
+              "evidence": "labels.conditions: 39732003 Axis left shift",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS00072-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS00072.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "8854bdcd0729619801b1814112abe868c6bc1b77797b12ccac43f79562a88c19",
+    "original_id": "JS00072",
+    "prepared_signal_sha256": "9bb7c35eab2279050976306f49a1e5d1b030b03fb1b22286e69ede829be3891c",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/01/010/JS00072.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "SR",
+        "code": "426783006",
+        "name": "Sinus Rhythm"
+      },
+      {
+        "acronym": "ALS",
+        "code": "39732003",
+        "name": "Axis left shift"
+      }
+    ],
+    "snomed_codes": [
+      "426783006",
+      "39732003"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии электрической оси и амплитуды QRS",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "V"
+  ],
+  "source_ids": [
+    "aha-2007-part2",
+    "aha-2009-part3",
+    "aha-2009-part5",
+    "litfl-ecg-axis-interpretation",
+    "litfl-ecg-exam-template",
+    "litfl-left-anterior-fascicular-block-lafb-ecg-library",
+    "litfl-left-axis-deviation-lad-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-AHA3-AXIS-DEF",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA5-LVH-LAD",
+        "CLM-AXIS-RANGES",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-EXAM-SYSTEMATIC",
+        "CLM-LAD-CAUSE-LIST",
+        "CLM-LAD-CAUSES",
+        "CLM-LAD-FEATURES",
+        "CLM-LAFB-FEATURES",
+        "CLM-LBBB-MECHANISM",
+        "CLM-LVH-SOKOLOW",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-UDMI4-TABLE3"
+      ],
+      "criteria_ids": [
+        "CRIT-AXIS-NORMAL",
+        "CRIT-LAD",
+        "CRIT-NSR-RATE"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовый ритм». Регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки. «Отклонение электрической оси влево». Ось QRS менее −30°. QRS положительный в I и отрицательный в II, III, aVF. Типичная ошибка: считать ритм синусовым только потому, что зубцы P есть. Отрицательные P в нижних отведениях указывают на несинусовый источник.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-001"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-002",
+              "label": "Синусовая аритмия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-ARRHYTHMIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+              }
+            },
+            {
+              "id": "DX-001",
+              "label": "Синусовый ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+              }
+            },
+            {
+              "id": "DX-003",
+              "label": "Синусовая брадикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-BRADY",
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм реже 60 в мин, каждый зубец P проведён."
+              }
+            },
+            {
+              "id": "DX-004",
+              "label": "Синусовая тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-TACHY",
+                  "CLM-RU-SVT-SINUS-TACHY-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Синусовый ритм» (нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-064"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-066",
+              "label": "Недостаточное нарастание амплитуды зубца R",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PRWP-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: R в V3 не выше 3 мм, патологических Q нет."
+              }
+            },
+            {
+              "id": "DX-067",
+              "label": "Низкая амплитуда в отведениях от конечностей",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в отведениях от конечностей меньше 5 мм."
+              }
+            },
+            {
+              "id": "DX-064",
+              "label": "Отклонение электрической оси влево",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAD-FEATURES",
+                  "CLM-LAD-CAUSES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: ось QRS менее −30°. QRS положительный в I и отрицательный в II, III, aVF."
+              }
+            },
+            {
+              "id": "DX-065",
+              "label": "Отклонение электрической оси вправо",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAD-FEATURES",
+                  "CLM-RAD-CAUSES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось правее +90°: QRS отрицательный в I, положительный в aVF."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAD-FEATURES",
+                  "CLM-LAD-CAUSES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Отклонение электрической оси влево» (ось левее −30°: QRS положительный в I, отрицательный в II)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-100",
+              "label": "Изменения ST-T, подозрительные в отношении острого или подострого инфаркта",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-SERIAL-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: новые изменения ST-T, которые меняются на повторных записях."
+              }
+            },
+            {
+              "id": "DX-104",
+              "label": "Изменения ST-T, связанные с нарушениями внутрижелудочкового проведения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA4-SECONDARY-DIRECTION",
+                  "CLM-AHA4-SECONDARY-REPOL"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: QRS расширен, ST и T направлены противоположно ему."
+              }
+            },
+            {
+              "id": "DX-108",
+              "label": "Высокие остроконечные зубцы T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-T-PEAKED-HYPERACUTE"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: узкие симметричные острые T."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-SERIAL-ECG",
+                  "CLM-AHA4-SECONDARY-DIRECTION",
+                  "CLM-AHA4-SECONDARY-REPOL",
+                  "CLM-T-PEAKED-HYPERACUTE"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Изменения ST-T, подозрительные в отношении острого или подострого инфаркта» (новые изменения ST-T, которые меняются на повторных записях); «Изменения ST-T, связанные с нарушениями внутрижелудочкового проведения» (QRS расширен, ST и T направлены противоположно ему); «Высокие остроконечные зубцы T» (узкие симметричные острые T)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "DX-113",
+              "label": "Артефакты, обусловленные тремором",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-TREMOR-AF-MIMIC"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: изолиния дрожит, но ритм регулярный и в части отведений видны P."
+              }
+            },
+            {
+              "id": "EXT-12",
+              "label": "Синдром короткого QT",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SHORT-QT-VISKIN"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: резко укороченный QT: QTc менее 330 мс у мужчин или 340 мс у женщин."
+              }
+            },
+            {
+              "id": "EXT-10",
+              "label": "Электролитные нарушения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-TREMOR-AF-MIMIC",
+                  "CLM-SHORT-QT-VISKIN",
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Артефакты, обусловленные тремором» (изолиния дрожит, но ритм регулярный и в части отведений видны P); «Синдром короткого QT» (резко укороченный QT: QTc менее 330 мс у мужчин или 340 мс у женщин); «Электролитные нарушения» (высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-chapman-JS00072-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 002",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

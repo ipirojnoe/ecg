@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "available": {
+      "title": "Available",
+      "type": "boolean"
+    },
+    "beats": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Beats",
+      "type": "array"
+    },
+    "dataset_id": {
+      "title": "Dataset Id",
+      "type": "string"
+    },
+    "ecg_id": {
+      "title": "Ecg Id",
+      "type": "string"
+    },
+    "formulas": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Formulas",
+      "type": "object"
+    },
+    "heart_rate": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Heart Rate"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    },
+    "method": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Method"
+    },
+    "preferred_lead": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Preferred Lead"
+    },
+    "reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reason"
+    },
+    "recommended": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Recommended"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source_annotation_file": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Source Annotation File"
+    },
+    "tolerance": {
+      "additionalProperties": true,
+      "title": "Tolerance",
+      "type": "object"
+    },
+    "verification_status": {
+      "title": "Verification Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "ecg_id",
+    "dataset_id",
+    "available",
+    "source_annotation_file",
+    "method",
+    "tolerance",
+    "beats",
+    "limitations",
+    "verification_status"
+  ],
+  "title": "MeasurementDoc",
+  "type": "object"
+}

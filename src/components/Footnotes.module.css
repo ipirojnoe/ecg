@@ -1,0 +1,43 @@
+.ref {
+  min-width: 24px;
+  min-height: 24px;
+  padding: 0 2px;
+  border: 0;
+  background: transparent;
+  color: var(--color-primary);
+  font-size: var(--text-xs);
+  line-height: 1;
+  /* Raised without `super`: that would push the lines of the text apart. */
+  position: relative;
+  top: -0.35em;
+  margin-block: -4px;
+  vertical-align: middle;
+}
+
+.ref:hover {
+  text-decoration: underline;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  overflow-wrap: anywhere;
+}
+
+.list > li {
+  margin: 0;
+  scroll-margin: calc(var(--topbar-height) + var(--space-3));
+}
+
+/* The link and the quotes under it are separate targets of at least 24 px. */
+.list > li > a {
+  display: inline-block;
+  padding-block: var(--space-1);
+}
+
+/* The focused entry is the one that the reader has just asked for. */
+.list > li:focus {
+  outline: 2px solid var(--color-focus-ring);
+  outline-offset: 4px;
+}

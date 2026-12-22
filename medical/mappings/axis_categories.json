@@ -1,0 +1,73 @@
+{
+  "description": "Axis category of the protocol step «axis» from physician data (plan section 7.3). PTB-XL heart_axis uses the German position types: «Linkstyp» and «Rechtstyp» may still be within −30…+90°, so LAD, RAD, AXL and AXR alone give no reference.",
+  "deviation_required_topics": [
+    "DX-072",
+    "DX-073",
+    "DX-079"
+  ],
+  "expert_review_status": "not_expert_reviewed",
+  "ludb_axis": [
+    {
+      "category": "AXIS_NORMAL",
+      "label": "Electric axis of the heart: normal"
+    },
+    {
+      "category": "AXIS_NORMAL",
+      "label": "Electric axis of the heart: horizontal"
+    },
+    {
+      "category": "AXIS_NORMAL",
+      "label": "Electric axis of the heart: vertical"
+    },
+    {
+      "category": "AXIS_LEFT",
+      "label": "Electric axis of the heart: left axis deviation"
+    },
+    {
+      "category": "AXIS_RIGHT",
+      "label": "Electric axis of the heart: right axis deviation"
+    }
+  ],
+  "ptbxl_heart_axis": [
+    {
+      "category": "AXIS_NORMAL",
+      "code": "MID",
+      "reason": "Нормальное положение оси («Lagetyp normal» в заключениях)."
+    },
+    {
+      "category": "AXIS_LEFT",
+      "code": "ALAD",
+      "reason": "Патологическое отклонение влево («überdrehter Linkstyp», «abnormal left axis deviation» в заключениях)."
+    },
+    {
+      "category": null,
+      "code": "LAD",
+      "reason": "В заключениях это и «left axis deviation», и «Linkstyp»: второй вариант может быть в пределах нормы."
+    },
+    {
+      "category": null,
+      "code": "AXL",
+      "reason": "Пограничное отклонение влево: категория не определена."
+    },
+    {
+      "category": null,
+      "code": "RAD",
+      "reason": "В заключениях это и «right axis deviation», и «Rechtstyp»: второй вариант может быть в пределах нормы."
+    },
+    {
+      "category": null,
+      "code": "AXR",
+      "reason": "Полувертикальное или вертикальное положение («Steillage»): категория не определена."
+    },
+    {
+      "category": null,
+      "code": "ARAD",
+      "reason": "«Extrem überdrehter Rechtstyp»: неясно, отклонение вправо или резкое отклонение."
+    }
+  ],
+  "schema_version": "1.0.0",
+  "topics": {
+    "DX-064": "AXIS_LEFT",
+    "DX-065": "AXIS_RIGHT"
+  }
+}

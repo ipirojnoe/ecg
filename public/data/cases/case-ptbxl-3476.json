@@ -1,0 +1,376 @@
+{
+  "case_id": "case-ptbxl-3476",
+  "claim_ids": [
+    "CLM-AT-FOCAL",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AT-WARMUP",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-AVNRT-MECH",
+    "CLM-RU-SVT-AVRT-MECH",
+    "CLM-RU-SVT-DEF",
+    "CLM-RU-SVT-NARROW-QRS",
+    "CLM-RU-SVT-ORTHODROMIC",
+    "CLM-RU-SVT-PAC-PR-JUMP",
+    "CLM-RU-SVT-SHARES",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-VA-VT-DEF",
+    "CLM-SINUS-TACHY",
+    "CLM-SVT-DEF",
+    "CLM-SVT-PAROXYSMAL",
+    "CLM-VT-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "75 лет",
+    "height_cm": 160,
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": [],
+    "weight_kg": 45
+  },
+  "criteria_ids": [
+    "CRIT-SVT-UNDIFF"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 68,
+  "ecg_id": "ptbxl-3476",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "EATACH",
+        "original": "Unusual P axis, possible ectopic atrial tachycardia",
+        "text_ru": "Необычная ось P, возможна эктопическая предсердная тахикардия"
+      },
+      {
+        "code": "ST& IT",
+        "original": "ST & T wave abnormality, consider inferior ischemia",
+        "text_ru": "Изменения ST и изменения T, возможна ишемия нижней стенки"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Paroxysmal supraventricular tachycardia without a stated mechanism maps to the undifferentiated SVT topic.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-PSVT",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Undifferentiated supraventricular tachycardia",
+      "name_ru": "Недифференцированная суправентрикулярная тахикардия",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "PSVT",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-018"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "75.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "418",
+    "sex": "1"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-018"
+              ],
+              "evidence": "labels.scp_codes: PSVT",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-3476-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-3476.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "2d7eb6e1db2dc2fc49ce26baf14c37ca7ec6eda2a8bb73a043df7a1e70ff8e9f",
+    "original_id": "3476",
+    "prepared_signal_sha256": "58f883272943093e1095d0d89dd3e80f6cdecf1124e5df9ae68b138791e26102",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/03000/03476_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": null,
+    "infarction_stadium1": null,
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "EATACH",
+        "ST&",
+        "IT",
+        "AB"
+      ],
+      "statements_ext": [
+        "('EATACH', 100.0)",
+        "('ST&', 100.0)",
+        "('IT', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "a rapid, regular supraventricular tachycardia is present. non-specific st-t wave changes.",
+    "scp_codes": {
+      "NST_": 0.0,
+      "PSVT": 100.0,
+      "SVTAC": 0.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "litfl-supraventricular-tachycardia-svt-ecg-library",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AT-FOCAL",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AT-WARMUP",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-AVNRT-MECH",
+        "CLM-RU-SVT-AVRT-MECH",
+        "CLM-RU-SVT-DEF",
+        "CLM-RU-SVT-NARROW-QRS",
+        "CLM-RU-SVT-ORTHODROMIC",
+        "CLM-RU-SVT-PAC-PR-JUMP",
+        "CLM-RU-SVT-SHARES",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-SINUS-TACHY",
+        "CLM-SVT-DEF",
+        "CLM-SVT-PAROXYSMAL",
+        "CLM-VT-FEATURES"
+      ],
+      "correct_ids": [
+        "DX-018"
+      ],
+      "criteria_ids": [
+        "CRIT-SVT-UNDIFF"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Недифференцированная суправентрикулярная тахикардия». Частота более 100 в мин, источник выше желудочков. QRS обычно 120 мс или уже; шире он бывает при блокаде ножки, аберрантном проведении или дополнительном пути. Типичная ошибка: считать широкий QRS доказательством желудочкового источника, а узкий — исключением желудочковой тахикардии: из обоих правил есть исключения.",
+      "options": [
+        {
+          "id": "DX-016",
+          "label": "Короткий пароксизм предсердной тахикардии с регулярным АВ-проведением 1:1",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AT-FOCAL",
+              "CLM-RU-SVT-AT-WARMUP"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: приступ с одинаковыми несинусовыми зубцами P, часто с постепенным ускорением."
+          }
+        },
+        {
+          "id": "DX-019",
+          "label": "Трепетание предсердий",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-SVT-AFL-ECG"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF."
+          }
+        },
+        {
+          "id": "DX-017",
+          "label": "Предсердная тахикардия с блокадой АВ-проведения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AT-FOCAL",
+              "CLM-RU-SVT-AT-AV-BLOCK"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: одинаковые несинусовые P чаще 100 в мин, их больше, чем QRS, изолиния сохранена."
+          }
+        },
+        {
+          "id": "DX-018",
+          "label": "Недифференцированная суправентрикулярная тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-SVT-DEF",
+              "CLM-SVT-DEF",
+              "CLM-RU-SVT-NARROW-QRS",
+              "CLM-SVT-PAROXYSMAL"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота более 100 в мин, источник выше желудочков. QRS обычно 120 мс или уже; шире он бывает при блокаде ножки, аберрантном проведении или дополнительном пути."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-3476-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 068",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.scp_codes",
+      "label": "NST_:0.0 (likelihood_below_100)"
+    }
+  ],
+  "verification_status": "source_verified"
+}

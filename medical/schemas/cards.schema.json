@@ -1,0 +1,323 @@
+{
+  "$defs": {
+    "KnowledgeCard": {
+      "additionalProperties": false,
+      "properties": {
+        "additional_features": {
+          "items": {
+            "$ref": "#/$defs/TextBlock"
+          },
+          "title": "Additional Features",
+          "type": "array"
+        },
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "clinical_significance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TextBlock"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "common_mistakes": {
+          "items": {
+            "$ref": "#/$defs/TextBlock"
+          },
+          "title": "Common Mistakes",
+          "type": "array"
+        },
+        "criteria_limitations": {
+          "items": {
+            "$ref": "#/$defs/TextBlock"
+          },
+          "title": "Criteria Limitations",
+          "type": "array"
+        },
+        "definition": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TextBlock"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "differential_diagnosis": {
+          "items": {
+            "$ref": "#/$defs/TextBlock"
+          },
+          "title": "Differential Diagnosis",
+          "type": "array"
+        },
+        "evidence_limitations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Limitations",
+          "type": "array"
+        },
+        "expert_review_status": {
+          "title": "Expert Review Status",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "key_leads": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Key Leads",
+          "type": "array"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "mandatory_features": {
+          "items": {
+            "$ref": "#/$defs/TextBlock"
+          },
+          "title": "Mandatory Features",
+          "type": "array"
+        },
+        "mechanism": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/TextBlock"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ru": {
+          "title": "Name Ru",
+          "type": "string"
+        },
+        "quantitative_criteria": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Quantitative Criteria",
+          "type": "array"
+        },
+        "recognition_algorithm": {
+          "items": {
+            "$ref": "#/$defs/TextBlock"
+          },
+          "title": "Recognition Algorithm",
+          "type": "array"
+        },
+        "related_cases": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Related Cases",
+          "type": "array"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "section_title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Section Title"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "status_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Status Note"
+        },
+        "subsection": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Subsection"
+        },
+        "synonyms": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Synonyms",
+          "type": "array"
+        },
+        "taxonomy_id": {
+          "title": "Taxonomy Id",
+          "type": "string"
+        },
+        "taxonomy_number": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Taxonomy Number"
+        },
+        "verification_status": {
+          "title": "Verification Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "taxonomy_id",
+        "taxonomy_number",
+        "kind",
+        "section",
+        "name_ru",
+        "name_en",
+        "synonyms",
+        "definition",
+        "mechanism",
+        "mandatory_features",
+        "additional_features",
+        "quantitative_criteria",
+        "key_leads",
+        "recognition_algorithm",
+        "differential_diagnosis",
+        "common_mistakes",
+        "criteria_limitations",
+        "clinical_significance",
+        "related_cases",
+        "source_ids",
+        "claim_ids",
+        "verification_status",
+        "expert_review_status"
+      ],
+      "title": "KnowledgeCard",
+      "type": "object"
+    },
+    "TextBlock": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "taxonomy_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Taxonomy Ids"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "claim_ids"
+      ],
+      "title": "TextBlock",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "card_count": {
+      "title": "Card Count",
+      "type": "integer"
+    },
+    "cards": {
+      "items": {
+        "$ref": "#/$defs/KnowledgeCard"
+      },
+      "title": "Cards",
+      "type": "array"
+    },
+    "draft_card_count": {
+      "title": "Draft Card Count",
+      "type": "integer"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Note"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "verified_card_count": {
+      "title": "Verified Card Count",
+      "type": "integer"
+    }
+  },
+  "required": [
+    "schema_version",
+    "card_count",
+    "verified_card_count",
+    "draft_card_count",
+    "cards"
+  ],
+  "title": "CardsDoc",
+  "type": "object"
+}

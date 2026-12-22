@@ -1,0 +1,3178 @@
+{
+  "criteria": [
+    {
+      "age_sex_specific": "adult; age-specific ranges in children",
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-NSR-FEATURES"
+      ],
+      "conditions": [
+        "adult",
+        "regular rhythm",
+        "P before every QRS",
+        "constant PR"
+      ],
+      "criterion_id": "CRIT-NSR-RATE",
+      "exceptions": [
+        "children: age-dependent range",
+        "other rhythms with similar rate excluded"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "ЧСС синусового ритма у взрослых",
+      "operator": "between",
+      "parameter": "heart_rate",
+      "source_ids": [
+        "litfl-normal-sinus-rhythm-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-001",
+        "EXT-18"
+      ],
+      "threshold": 60,
+      "threshold_high": 100,
+      "unit": "bpm"
+    },
+    {
+      "age_sex_specific": "adult",
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-SINUS-BRADY"
+      ],
+      "conditions": [
+        "sinus rhythm"
+      ],
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "exceptions": [
+        "children: below age-appropriate range instead"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "Синусовая брадикардия у взрослых",
+      "operator": "<",
+      "parameter": "heart_rate",
+      "source_ids": [
+        "litfl-sinus-bradycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-003"
+      ],
+      "threshold": 60,
+      "threshold_high": null,
+      "unit": "bpm"
+    },
+    {
+      "age_sex_specific": "adult",
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-SINUS-TACHY"
+      ],
+      "conditions": [
+        "sinus rhythm"
+      ],
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "exceptions": [
+        "children: above age-appropriate range instead"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "Синусовая тахикардия у взрослых",
+      "operator": ">",
+      "parameter": "heart_rate",
+      "source_ids": [
+        "litfl-sinus-tachycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-004"
+      ],
+      "threshold": 100,
+      "threshold_high": null,
+      "unit": "bpm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-SINUS-ARRHYTHMIA"
+      ],
+      "conditions": [
+        "sinus P waves with constant morphology",
+        "no PAC/Mobitz I"
+      ],
+      "criterion_id": "CRIT-SINUS-ARRHYTHMIA-VAR",
+      "exceptions": [
+        "respiratory variation is usually physiological"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "Синусовая аритмия: вариабельность P-P",
+      "operator": ">",
+      "parameter": "pp_interval_variation",
+      "source_ids": [
+        "litfl-sinus-arrhythmia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-002"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-PR-INTERVAL"
+      ],
+      "conditions": [
+        "P onset to QRS onset",
+        "constant across beats"
+      ],
+      "criterion_id": "CRIT-PR-NORMAL",
+      "exceptions": [
+        "short PR suggests pre-excitation or junctional rhythm; long PR suggests AV delay"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "Нормальный интервал PR",
+      "operator": "between",
+      "parameter": "pr_interval",
+      "source_ids": [
+        "litfl-pr-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-04",
+        "EXT-08"
+      ],
+      "threshold": 120,
+      "threshold_high": 200,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-1AVB",
+        "CLM-PR-INTERVAL"
+      ],
+      "conditions": [
+        "P wave conducted 1:1"
+      ],
+      "criterion_id": "CRIT-PR-LONG",
+      "exceptions": [
+        "pre-excitation/junctional rhythm excluded",
+        "measurement variability"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "АВ-блокада I степени",
+      "operator": ">",
+      "parameter": "pr_interval",
+      "source_ids": [
+        "litfl-first-degree-heart-block-ecg-library",
+        "litfl-pr-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-042"
+      ],
+      "threshold": 200,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-SHORT-PR"
+      ],
+      "conditions": [
+        "normal QRS duration for DX-048"
+      ],
+      "criterion_id": "CRIT-PR-SHORT",
+      "exceptions": [
+        "pre-excitation may prolong QRS; junctional rhythm"
+      ],
+      "leads": [
+        "II"
+      ],
+      "name_ru": "Короткий PR",
+      "operator": "<",
+      "parameter": "pr_interval",
+      "source_ids": [
+        "litfl-pr-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-048",
+        "DX-049"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-QRS-WIDTH"
+      ],
+      "conditions": [
+        "global earliest onset to latest offset"
+      ],
+      "criterion_id": "CRIT-QRS-NORMAL",
+      "exceptions": [
+        "single-lead measurement may underestimate global duration"
+      ],
+      "leads": [
+        "all leads / global"
+      ],
+      "name_ru": "Ширина QRS",
+      "operator": "between",
+      "parameter": "qrs_duration",
+      "source_ids": [
+        "litfl-qrs-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-04"
+      ],
+      "threshold": 70,
+      "threshold_high": 100,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-RBBB-FEATURES"
+      ],
+      "conditions": [
+        "QRS >=120 ms adults",
+        "rsR'/rSR' in V1-V2",
+        "wide slurred S in lateral leads"
+      ],
+      "criterion_id": "CRIT-RBBB",
+      "exceptions": [
+        "pediatric thresholds differ (age-specific)"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "I",
+        "aVL",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "Полная блокада правой ножки пучка Гиса",
+      "operator": ">=",
+      "parameter": "qrs_duration + morphology",
+      "source_ids": [
+        "aha-2009-part3",
+        "litfl-right-bundle-branch-block-rbbb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-070"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-IRBBB-FEATURES"
+      ],
+      "conditions": [
+        "RSR' pattern in V1-3 with QRS <120 ms"
+      ],
+      "criterion_id": "CRIT-IRBBB",
+      "exceptions": [
+        "normal variant in children; differential Brugada"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "name_ru": "Неполная блокада правой ножки пучка Гиса",
+      "operator": "<",
+      "parameter": "qrs_duration + morphology",
+      "source_ids": [
+        "litfl-right-bundle-branch-block-rbbb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-071"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AHA3-LBBB",
+        "CLM-LBBB-FEATURES"
+      ],
+      "conditions": [
+        "QRS >=120 ms adults",
+        "broad notched/slurred R in I, aVL, V5, V6",
+        "absent q in I, V5, V6",
+        "R peak time >60 ms in V5-V6"
+      ],
+      "criterion_id": "CRIT-LBBB",
+      "exceptions": [
+        "pediatric thresholds differ; narrow q in aVL can be present"
+      ],
+      "leads": [
+        "I",
+        "aVL",
+        "V5",
+        "V6",
+        "V1"
+      ],
+      "name_ru": "Полная блокада левой ножки пучка Гиса",
+      "operator": ">=",
+      "parameter": "qrs_duration + morphology",
+      "source_ids": [
+        "aha-2009-part3",
+        "litfl-left-bundle-branch-block-lbbb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-074"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-ILBBB-FEATURES"
+      ],
+      "conditions": [
+        "typical LBBB morphology with QRS <120 ms"
+      ],
+      "criterion_id": "CRIT-ILBBB",
+      "exceptions": [
+        "morphology must match LBBB"
+      ],
+      "leads": [
+        "I",
+        "aVL",
+        "V5",
+        "V6",
+        "V1"
+      ],
+      "name_ru": "Неполная блокада левой ножки пучка Гиса",
+      "operator": "<",
+      "parameter": "qrs_duration + morphology",
+      "source_ids": [
+        "litfl-left-bundle-branch-block-lbbb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-075"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LAFB-FEATURES"
+      ],
+      "conditions": [
+        "left axis deviation usually -45 to -90",
+        "qR in I and aVL",
+        "rS in II, III, aVF"
+      ],
+      "criterion_id": "CRIT-LAFB",
+      "exceptions": [
+        "exclude other causes of left axis deviation"
+      ],
+      "leads": [
+        "I",
+        "aVL",
+        "II",
+        "III",
+        "aVF"
+      ],
+      "name_ru": "Блокада передней ветви левой ножки",
+      "operator": "pattern",
+      "parameter": "axis + morphology",
+      "source_ids": [
+        "litfl-left-anterior-fascicular-block-lafb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-072"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LPFB-FEATURES"
+      ],
+      "conditions": [
+        "right axis deviation > +90",
+        "rS in I and aVL",
+        "qR in II, III, aVF",
+        "prolonged R peak time in aVF"
+      ],
+      "criterion_id": "CRIT-LPFB",
+      "exceptions": [
+        "must exclude RVH and other causes of right axis deviation"
+      ],
+      "leads": [
+        "I",
+        "aVL",
+        "II",
+        "III",
+        "aVF"
+      ],
+      "name_ru": "Блокада задней ветви левой ножки",
+      "operator": "pattern",
+      "parameter": "axis + morphology",
+      "source_ids": [
+        "litfl-left-posterior-fascicular-block-lpfb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-073"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": "adult criteria; limited in children",
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-LVH-SOKOLOW",
+        "CLM-LVH-NO-SINGLE",
+        "CLM-AHA5-AMPLITUDE"
+      ],
+      "conditions": [
+        "standard calibration 10 mm = 1 mV",
+        "max(R V5,V6) used"
+      ],
+      "criterion_id": "CRIT-LVH-SOKOLOW",
+      "exceptions": [
+        "high specificity low sensitivity; multiple criteria; non-voltage features supportive"
+      ],
+      "leads": [
+        "V1",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "ГЛЖ: критерий Соколова–Лайона",
+      "operator": ">=",
+      "parameter": "sv1_plus_rv5_rv6",
+      "source_ids": [
+        "aha-2009-part5",
+        "litfl-left-ventricular-hypertrophy-lvh-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-078"
+      ],
+      "threshold": 35,
+      "threshold_high": null,
+      "unit": "mm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-RVH-FEATURES",
+        "CLM-AHA5-RVH"
+      ],
+      "conditions": [
+        "axis >= +110 degrees",
+        "dominant R V1 >7 mm or R/S >1",
+        "dominant S V5/V6 >7 mm or R/S <1",
+        "QRS <120 ms"
+      ],
+      "criterion_id": "CRIT-RVH",
+      "exceptions": [
+        "voltage criteria not reliable with RBBB",
+        "low sensitivity"
+      ],
+      "leads": [
+        "I",
+        "V1",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "ЭКГ-критерии гипертрофии правого желудочка",
+      "operator": "pattern",
+      "parameter": "axis + voltage",
+      "source_ids": [
+        "aha-2009-part5",
+        "litfl-right-ventricular-hypertrophy-rvh-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-079"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-LAE-FEATURES"
+      ],
+      "conditions": [
+        "P duration >110 ms in II",
+        "bifid P with >40 ms inter-peak in II",
+        "terminal negative P in V1 >40 ms and >1 mm"
+      ],
+      "criterion_id": "CRIT-LAE",
+      "exceptions": [
+        "P-wave criteria vary; clinical context"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Признаки увеличения левого предсердия",
+      "operator": "pattern",
+      "parameter": "p_wave",
+      "source_ids": [
+        "litfl-left-atrial-enlargement-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-060"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-RAE-FEATURES"
+      ],
+      "conditions": [
+        "peaked P amplitude >2.5 mm inferior leads or >1.5 mm V1/V2"
+      ],
+      "criterion_id": "CRIT-RAE",
+      "exceptions": [
+        "overload label in dataset is mapped with limitation"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "V1",
+        "V2"
+      ],
+      "name_ru": "Признаки увеличения правого предсердия",
+      "operator": ">",
+      "parameter": "p_amplitude",
+      "source_ids": [
+        "litfl-right-atrial-enlargement-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-059"
+      ],
+      "threshold": 2.5,
+      "threshold_high": null,
+      "unit": "mm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-BIATRIAL-FEATURES"
+      ],
+      "conditions": [
+        "criteria for both LAE and RAE met in II, V1 or combination"
+      ],
+      "criterion_id": "CRIT-BIATRIAL",
+      "exceptions": [
+        "requires both sets of criteria"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Биатриальное увеличение",
+      "operator": "pattern",
+      "parameter": "p_wave",
+      "source_ids": [
+        "litfl-biatrial-enlargement-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-061"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-AXIS-RANGES"
+      ],
+      "conditions": [
+        "normal -30 to +90 degrees"
+      ],
+      "criterion_id": "CRIT-AXIS-NORMAL",
+      "exceptions": [
+        "pediatric axis shifts with age"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "aVF"
+      ],
+      "name_ru": "Нормальная электрическая ось",
+      "operator": "between",
+      "parameter": "qrs_axis",
+      "source_ids": [
+        "litfl-ecg-axis-interpretation"
+      ],
+      "taxonomy_ids": [
+        "EXT-07",
+        "DX-064",
+        "DX-065"
+      ],
+      "threshold": -30,
+      "threshold_high": 90,
+      "unit": "degrees"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-LAD-FEATURES",
+        "CLM-AXIS-RANGES"
+      ],
+      "conditions": [
+        "QRS axis less than -30 degrees"
+      ],
+      "criterion_id": "CRIT-LAD",
+      "exceptions": [
+        "axis is a finding with multiple causes"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVF"
+      ],
+      "name_ru": "Отклонение оси влево",
+      "operator": "<",
+      "parameter": "qrs_axis",
+      "source_ids": [
+        "litfl-ecg-axis-interpretation",
+        "litfl-left-axis-deviation-lad-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "threshold": -30,
+      "threshold_high": null,
+      "unit": "degrees"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-RAD-FEATURES",
+        "CLM-AXIS-RANGES"
+      ],
+      "conditions": [
+        "QRS axis greater than +90 degrees"
+      ],
+      "criterion_id": "CRIT-RAD",
+      "exceptions": [
+        "normal in some children/thin adults; multiple causes"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVF"
+      ],
+      "name_ru": "Отклонение оси вправо",
+      "operator": ">",
+      "parameter": "qrs_axis",
+      "source_ids": [
+        "litfl-ecg-axis-interpretation",
+        "litfl-right-axis-deviation-rad-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "threshold": 90,
+      "threshold_high": null,
+      "unit": "degrees"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-LOW-VOLTAGE-FEATURES"
+      ],
+      "conditions": [
+        "all limb-lead QRS complexes <5 mm"
+      ],
+      "criterion_id": "CRIT-LOW-VOLTAGE-LIMB",
+      "exceptions": [
+        "separate limb and precordial thresholds"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVR",
+        "aVL",
+        "aVF"
+      ],
+      "name_ru": "Низкая амплитуда QRS в отведениях от конечностей",
+      "operator": "<",
+      "parameter": "qrs_amplitude",
+      "source_ids": [
+        "litfl-low-qrs-voltage-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-067"
+      ],
+      "threshold": 5,
+      "threshold_high": null,
+      "unit": "mm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-LOW-VOLTAGE-FEATURES"
+      ],
+      "conditions": [
+        "all precordial QRS complexes <10 mm"
+      ],
+      "criterion_id": "CRIT-LOW-VOLTAGE-PRECORDIAL",
+      "exceptions": [
+        "separate limb and precordial thresholds"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "Низкая амплитуда QRS в грудных отведениях",
+      "operator": "<",
+      "parameter": "qrs_amplitude",
+      "source_ids": [
+        "litfl-low-qrs-voltage-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-068"
+      ],
+      "threshold": 10,
+      "threshold_high": null,
+      "unit": "mm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-PRWP-FEATURES"
+      ],
+      "conditions": [
+        "R wave height <=3 mm in V3"
+      ],
+      "criterion_id": "CRIT-PRWP",
+      "exceptions": [
+        "nonspecific: prior anteroseptal MI, LVH, RVH, lead misplacement"
+      ],
+      "leads": [
+        "V3"
+      ],
+      "name_ru": "Недостаточное нарастание R",
+      "operator": "<=",
+      "parameter": "r_amplitude_v3",
+      "source_ids": [
+        "litfl-poor-r-wave-progression-prwp-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-066"
+      ],
+      "threshold": 3,
+      "threshold_high": null,
+      "unit": "mm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-Q-WAVE-PATH"
+      ],
+      "conditions": [
+        "Q >40 ms wide, >2 mm deep, >25% QRS depth, or any Q in V1-3 as listed"
+      ],
+      "criterion_id": "CRIT-Q-WAVE-PATH",
+      "exceptions": [
+        "can occur in cardiomyopathy, rotation, lead misplacement"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3",
+        "lateral leads"
+      ],
+      "name_ru": "Патологический зубец Q",
+      "operator": "pattern",
+      "parameter": "q_wave",
+      "source_ids": [
+        "litfl-q-wave-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-081",
+        "DX-082",
+        "DX-083",
+        "DX-084",
+        "DX-085",
+        "DX-086",
+        "DX-087",
+        "DX-088",
+        "DX-089",
+        "DX-090",
+        "DX-091",
+        "DX-092",
+        "DX-093",
+        "DX-094"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-AHA4-QT-LIMITS",
+        "CLM-QT-NORMAL",
+        "CLM-QT-CAVEAT",
+        "CLM-AHA4-QT-LONGEST-LEAD"
+      ],
+      "conditions": [
+        "rate-corrected QT; formula and population specified",
+        "use lead with longest QT"
+      ],
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "exceptions": [
+        "thresholds differ between sources; children differ; QTc formula choice affects result; U-wave fusion"
+      ],
+      "leads": [
+        "II",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "Удлинение QT/QTc",
+      "notes": "Расхождение источников: для мужчин LITFL указывает >440 мс, AHA 2009 — >450 мс. Здесь приведены оба порога. В заключении указывайте формулу поправки на ЧСС. Требуется проверка экспертом.",
+      "operator": ">",
+      "parameter": "qtc",
+      "source_ids": [
+        "aha-2009-part4",
+        "litfl-qt-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-109"
+      ],
+      "threshold": 440,
+      "threshold_high": null,
+      "unit": "ms",
+      "variants": [
+        {
+          "claim_id": "CLM-QT-NORMAL",
+          "label": "LITFL educational",
+          "operator": ">",
+          "sex": "male",
+          "threshold": 440,
+          "unit": "ms"
+        },
+        {
+          "claim_id": "CLM-QT-NORMAL",
+          "label": "LITFL educational",
+          "operator": ">",
+          "sex": "female",
+          "threshold": 460,
+          "unit": "ms"
+        },
+        {
+          "claim_id": "CLM-AHA4-QT-LIMITS",
+          "label": "AHA/ACCF/HRS 2009",
+          "operator": ">",
+          "sex": "male",
+          "threshold": 450,
+          "unit": "ms"
+        },
+        {
+          "claim_id": "CLM-AHA4-QT-LIMITS",
+          "label": "AHA/ACCF/HRS 2009",
+          "operator": ">=",
+          "sex": "female",
+          "threshold": 460,
+          "unit": "ms"
+        }
+      ]
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-QT-NORMAL",
+        "CLM-AHA4-QT-LIMITS",
+        "CLM-SHORT-QT-DEF",
+        "CLM-SHORT-QT-VISKIN"
+      ],
+      "conditions": [
+        "rate-corrected QT",
+        "SQTS diagnosis requires symptoms/family history/ECG per source"
+      ],
+      "criterion_id": "CRIT-QT-SHORT",
+      "exceptions": [
+        "AHA 2009 uses <=390 ms as short QT practical limit; Viskin proposed <330/340 ms; no universal diagnostic criteria"
+      ],
+      "leads": [
+        "II",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "Укорочение QT/QTc",
+      "notes": "Пороги в источниках разные и неравнозначные, поэтому приведены все варианты.",
+      "operator": "<",
+      "parameter": "qtc",
+      "source_ids": [
+        "aha-2009-part4",
+        "litfl-qt-interval-ecg-library",
+        "litfl-short-qt-syndrome-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-12"
+      ],
+      "threshold": 350,
+      "threshold_high": null,
+      "unit": "ms",
+      "variants": [
+        {
+          "claim_id": "CLM-QT-NORMAL",
+          "label": "LITFL normal QTc values",
+          "operator": "<",
+          "sex": "all",
+          "threshold": 350,
+          "unit": "ms"
+        },
+        {
+          "claim_id": "CLM-AHA4-QT-LIMITS",
+          "label": "AHA/ACCF/HRS 2009 practical limit",
+          "operator": "<=",
+          "sex": "all",
+          "threshold": 390,
+          "unit": "ms"
+        },
+        {
+          "claim_id": "CLM-SHORT-QT-VISKIN",
+          "label": "Viskin proposed SQTS approach",
+          "operator": "<",
+          "sex": "male",
+          "threshold": 330,
+          "unit": "ms"
+        },
+        {
+          "claim_id": "CLM-SHORT-QT-VISKIN",
+          "label": "Viskin proposed SQTS approach",
+          "operator": "<",
+          "sex": "female",
+          "threshold": 340,
+          "unit": "ms"
+        }
+      ]
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-QT-FORMULAS",
+        "CLM-QT-CAVEAT"
+      ],
+      "conditions": [
+        "Bazett QT/sqrt(RR); Fridericia QT/cbrt(RR); Framingham QT+0.154(1-RR); Hodges QT+1.75(HR-60); RR in seconds"
+      ],
+      "criterion_id": "CRIT-QTC-FORMULAS",
+      "exceptions": [
+        "Bazett over-corrects >100 bpm and under-corrects <60 bpm per LITFL; formula choice changes classification"
+      ],
+      "leads": [],
+      "name_ru": "Формулы коррекции QT",
+      "operator": "formula",
+      "parameter": "qtc_formula",
+      "source_ids": [
+        "litfl-qt-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-08"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AHA6-STE-THRESH",
+        "CLM-AHA6-STE-MEN40"
+      ],
+      "conditions": [
+        ">=2 contiguous leads with J-point elevation above lead/age/sex threshold in source"
+      ],
+      "criterion_id": "CRIT-STE-THRESHOLD",
+      "exceptions": [
+        "AHA 2009 statement is not the only contemporary criterion set; use clinical context; age/sex/lead thresholds"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3",
+        "other leads"
+      ],
+      "name_ru": "Подъём ST (базовые пороги AHA 2009)",
+      "notes": "Пороги в источнике зависят от возраста, пола и отведения, одного для всех нет.",
+      "operator": "pattern",
+      "parameter": "st_elevation_j_point",
+      "source_ids": [
+        "aha-2009-part6"
+      ],
+      "taxonomy_ids": [
+        "DX-081",
+        "DX-083",
+        "DX-089",
+        "DX-091",
+        "DX-100"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": "mV",
+      "variants": [
+        {
+          "claim_id": "CLM-AHA6-STE-THRESH",
+          "label": "AHA 2009 general statement",
+          "leads": "V1-V3",
+          "operator": ">",
+          "threshold": 0.2,
+          "unit": "mV"
+        },
+        {
+          "claim_id": "CLM-AHA6-STE-THRESH",
+          "label": "AHA 2009 general statement",
+          "leads": "all other leads",
+          "operator": ">",
+          "threshold": 0.1,
+          "unit": "mV"
+        },
+        {
+          "claim_id": "CLM-AHA6-STE-MEN40",
+          "label": "AHA 2009 men >=40",
+          "leads": "V2-V3",
+          "operator": ">",
+          "threshold": 0.2,
+          "unit": "mV"
+        }
+      ]
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-ISCHEMIA-ST"
+      ],
+      "conditions": [
+        "horizontal or downsloping ST depression >=0.5 mm at J point in >=2 contiguous leads",
+        ">=1 mm more specific"
+      ],
+      "criterion_id": "CRIT-ISCHEMIA-ST-DEP",
+      "exceptions": [
+        "requires clinical context; secondary repolarization changes and BBB/LVH may mimic"
+      ],
+      "leads": [
+        "contiguous leads"
+      ],
+      "name_ru": "Ишемическая депрессия ST",
+      "operator": ">=",
+      "parameter": "st_depression",
+      "source_ids": [
+        "litfl-myocardial-ischaemia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-102",
+        "DX-100"
+      ],
+      "threshold": 0.5,
+      "threshold_high": null,
+      "unit": "mm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AF-FEATURES"
+      ],
+      "conditions": [
+        "irregularly irregular rhythm",
+        "no P waves",
+        "absence of isoelectric baseline",
+        "variable ventricular rate"
+      ],
+      "criterion_id": "CRIT-AF",
+      "exceptions": [
+        "QRS may be wide with BBB/accessory pathway/aberrance; artifact can mimic"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Фибрилляция предсердий",
+      "operator": "pattern",
+      "parameter": "rhythm_features",
+      "source_ids": [
+        "litfl-atrial-fibrillation-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-020"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AFL-FEATURES"
+      ],
+      "conditions": [
+        "regular atrial activity ~300 bpm",
+        "sawtooth inverted waves II/III/aVF, upright V1 in typical anticlockwise flutter",
+        "AV conduction ratio determines ventricular rate"
+      ],
+      "criterion_id": "CRIT-AFL",
+      "exceptions": [
+        "atypical patterns exist; variable block can mimic AF"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "V1"
+      ],
+      "name_ru": "Трепетание предсердий",
+      "operator": "pattern",
+      "parameter": "atrial_rate + morphology",
+      "source_ids": [
+        "litfl-atrial-flutter-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-019"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-MAT-FEATURES"
+      ],
+      "conditions": [
+        "HR >100 bpm",
+        "irregularly irregular",
+        ">=3 distinct P-wave morphologies in same lead",
+        "isoelectric baseline"
+      ],
+      "criterion_id": "CRIT-MAT",
+      "exceptions": [
+        "not every irregular rhythm; COPD/CHF context common"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Многофокусная предсердная тахикардия",
+      "operator": "pattern",
+      "parameter": "p_wave_morphology",
+      "source_ids": [
+        "litfl-multifocal-atrial-tachycardia-mat-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-014",
+        "DX-013"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PAC-NORMAL",
+        "CLM-PAC-ABERRANT-BLOCKED"
+      ],
+      "conditions": [
+        "premature abnormal P wave",
+        "normal QRS or aberrant (often RBBB) or blocked (P only)"
+      ],
+      "criterion_id": "CRIT-PAC",
+      "exceptions": [
+        "P may be hidden in preceding T wave; blocked PAC requires lead review"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Предсердная экстрасистола",
+      "operator": "pattern",
+      "parameter": "premature_p_wave",
+      "source_ids": [
+        "litfl-premature-atrial-complex-pac"
+      ],
+      "taxonomy_ids": [
+        "DX-010",
+        "DX-011",
+        "DX-012"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PVC-FEATURES",
+        "CLM-PVC-COUPLET"
+      ],
+      "conditions": [
+        "premature broad QRS >=120 ms with abnormal morphology",
+        "discordant ST-T",
+        "usually full compensatory pause",
+        "couplet = two consecutive PVCs"
+      ],
+      "criterion_id": "CRIT-PVC",
+      "exceptions": [
+        "no morphology subtype inference from unspecified labels; artifactual wide beats excluded"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Желудочковая экстрасистола",
+      "operator": "pattern",
+      "parameter": "qrs_morphology",
+      "source_ids": [
+        "litfl-premature-ventricular-complex-pvc-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028",
+        "DX-058"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-VT-FEATURES",
+        "CLM-VT-CAPTURE-FUSION"
+      ],
+      "conditions": [
+        "regular broad-complex tachycardia",
+        "uniform QRS complexes within each lead",
+        "supportive: AV dissociation, capture/fusion beats"
+      ],
+      "criterion_id": "CRIT-VT",
+      "exceptions": [
+        "broad-complex tachycardia differential includes SVT with aberrancy"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Желудочковая тахикардия (мономорфная)",
+      "operator": "pattern",
+      "parameter": "rhythm_features",
+      "source_ids": [
+        "litfl-ventricular-tachycardia-monomorphic-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-030"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PVT-TDP"
+      ],
+      "conditions": [
+        "polymorphic VT with QRS twisting around isoelectric line",
+        "QT prolongation required"
+      ],
+      "criterion_id": "CRIT-TDP",
+      "exceptions": [
+        "distinguish from polymorphic VT without QT prolongation"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Torsades de pointes",
+      "operator": "pattern",
+      "parameter": "rhythm_features + qt",
+      "source_ids": [
+        "litfl-polymorphic-vt-and-torsades-de-pointes-tdp"
+      ],
+      "taxonomy_ids": [
+        "DX-033"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-VF-FEATURES"
+      ],
+      "conditions": [
+        "chaotic irregular deflections",
+        "no identifiable P/QRS/T",
+        "rate stated 150-500/min"
+      ],
+      "criterion_id": "CRIT-VF",
+      "exceptions": [
+        "artifact can mimic VF; clinical status required"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Фибрилляция желудочков",
+      "operator": "pattern",
+      "parameter": "rhythm_features",
+      "source_ids": [
+        "litfl-ventricular-fibrillation-vf-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-032"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-MOBITZ1"
+      ],
+      "conditions": [
+        "progressive PR prolongation before non-conducted P",
+        "PR longest before dropped beat, shortest after"
+      ],
+      "criterion_id": "CRIT-AVB-MOBITZ1",
+      "exceptions": [
+        "fixed ratio block may obscure type"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Мобитц I",
+      "operator": "pattern",
+      "parameter": "pr_progression",
+      "source_ids": [
+        "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon"
+      ],
+      "taxonomy_ids": [
+        "DX-043"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-MOBITZ2",
+        "CLM-FIXED-AVB"
+      ],
+      "conditions": [
+        "intermittent non-conducted P without progressive PR prolongation",
+        "constant PR in conducted beats"
+      ],
+      "criterion_id": "CRIT-AVB-MOBITZ2",
+      "exceptions": [
+        "fixed ratio block may result from Mobitz I or II"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Мобитц II",
+      "operator": "pattern",
+      "parameter": "pr_progression",
+      "source_ids": [
+        "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+        "litfl-av-block-2nd-degree-mobitz-ii-hay-block"
+      ],
+      "taxonomy_ids": [
+        "DX-044"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-FIXED-AVB"
+      ],
+      "conditions": [
+        "fixed P:QRS ratio 2:1"
+      ],
+      "criterion_id": "CRIT-AVB-FIXED",
+      "exceptions": [
+        "type I vs II may be indeterminate; high-grade if >=3:1"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "АВ-блокада 2:1",
+      "operator": "=",
+      "parameter": "p_qrs_ratio",
+      "source_ids": [
+        "litfl-av-block-2nd-degree-fixed-ratio-blocks"
+      ],
+      "taxonomy_ids": [
+        "DX-045"
+      ],
+      "threshold": 2,
+      "threshold_high": null,
+      "unit": "ratio"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-HIGH-GRADE-AVB"
+      ],
+      "conditions": [
+        "P:QRS ratio 3:1 or higher with some P-QRS relationship"
+      ],
+      "criterion_id": "CRIT-AVB-HIGH",
+      "exceptions": [
+        "distinguish from complete heart block"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "АВ-блокада высокой степени",
+      "operator": ">=",
+      "parameter": "p_qrs_ratio",
+      "source_ids": [
+        "litfl-av-block-2nd-degree-high-grade-av-block"
+      ],
+      "taxonomy_ids": [
+        "DX-046"
+      ],
+      "threshold": 3,
+      "threshold_high": null,
+      "unit": "ratio"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-3AVB-FEATURES",
+        "CLM-AV-DISSOCIATION"
+      ],
+      "conditions": [
+        "complete AV dissociation with independent atrial and ventricular rates",
+        "no supraventricular impulse conducted"
+      ],
+      "criterion_id": "CRIT-AVB-3",
+      "exceptions": [
+        "escape rhythm may be junctional or ventricular"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Полная АВ-блокада",
+      "operator": "pattern",
+      "parameter": "av_relationship",
+      "source_ids": [
+        "litfl-av-block-3rd-degree-complete-heart-block"
+      ],
+      "taxonomy_ids": [
+        "DX-047"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-BRUGADA-TYPE1",
+        "CLM-BRUGADA-CLINICAL"
+      ],
+      "conditions": [
+        "coved ST elevation >2 mm in >1 of V1-V3 followed by negative T wave"
+      ],
+      "criterion_id": "CRIT-BRUGADA-TYPE1",
+      "exceptions": [
+        "Type 1 ECG alone not sufficient; requires clinical criteria per source; type 2/3 nondiagnostic"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "name_ru": "Бругада тип 1",
+      "operator": "pattern",
+      "parameter": "st_morphology",
+      "source_ids": [
+        "litfl-brugada-syndrome-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-11"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": "",
+      "variants": [
+        {
+          "claim_id": "CLM-BRUGADA-TYPE1",
+          "label": "Type 1 coved STE",
+          "leads": "V1-V3",
+          "operator": ">",
+          "threshold": 2,
+          "unit": "mm"
+        }
+      ]
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-HYPERK-EARLY",
+        "CLM-HYPERK-PROGRESSION"
+      ],
+      "conditions": [
+        "ECG changes may be absent until moderate hyperkalemia; earliest T-wave amplitude increase"
+      ],
+      "criterion_id": "CRIT-HYPERKALEMIA",
+      "exceptions": [
+        "ECG may be normal despite severe hyperkalemia; do not rule out"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Гиперкалиемия и ЭКГ",
+      "operator": ">",
+      "parameter": "serum_potassium",
+      "source_ids": [
+        "litfl-hyperkalaemia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-10"
+      ],
+      "threshold": 5.2,
+      "threshold_high": null,
+      "unit": "mmol/L"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-HYPOK-DEF",
+        "CLM-HYPOK-FEATURES"
+      ],
+      "conditions": [
+        "features associated with K <2.7 mmol/L in source: ST depression, T flattening/inversion, prominent U waves, apparent long QU"
+      ],
+      "criterion_id": "CRIT-HYPOKALEMIA",
+      "exceptions": [
+        "ECG changes not linearly correlated; context"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Гипокалиемия и ЭКГ",
+      "operator": "<",
+      "parameter": "serum_potassium",
+      "source_ids": [
+        "litfl-hypokalaemia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-10"
+      ],
+      "threshold": 3.5,
+      "threshold_high": null,
+      "unit": "mmol/L"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PE-FEATURES",
+        "CLM-PE-LIMITATIONS"
+      ],
+      "conditions": [
+        "sinus tachycardia most common; RV strain T inversions; S1Q3T3 classic pattern"
+      ],
+      "criterion_id": "CRIT-PE-ECG",
+      "exceptions": [
+        "neither sensitive nor specific; ECG cannot confirm/exclude PE"
+      ],
+      "leads": [
+        "I",
+        "III",
+        "aVF",
+        "V1",
+        "V2",
+        "V3",
+        "V4"
+      ],
+      "name_ru": "ЭКГ при ТЭЛА",
+      "operator": "pattern",
+      "parameter": "pattern",
+      "source_ids": [
+        "litfl-ecg-changes-in-pulmonary-embolism"
+      ],
+      "taxonomy_ids": [
+        "EXT-13"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PERICARDITIS-FEATURES",
+        "CLM-PR-SEGMENT"
+      ],
+      "conditions": [
+        "widespread concave ST elevation and PR depression",
+        "reciprocal ST depression and PR elevation in aVR"
+      ],
+      "criterion_id": "CRIT-PERICARDITIS",
+      "exceptions": [
+        "serial changes; clinical context required; mimics BER/early MI"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVL",
+        "aVF",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "aVR"
+      ],
+      "name_ru": "Перикардит: ЭКГ-изменения",
+      "operator": "pattern",
+      "parameter": "st_pr_morphology",
+      "source_ids": [
+        "litfl-pericarditis-ecg-library",
+        "litfl-pr-segment-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-105"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PACEMAKER-PATTERNS",
+        "CLM-PACEMAKER-MALFUNCTION",
+        "CLM-PACEMAKER-CAPTURE",
+        "CLM-PACEMAKER-SENSING"
+      ],
+      "conditions": [
+        "pacing spikes precede P wave and/or QRS; capture/sensing failure requires rhythm correlation"
+      ],
+      "criterion_id": "CRIT-PACEMAKER",
+      "exceptions": [
+        "Native rhythm above threshold can mask failure; subtle spikes"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Кардиостимуляция/дисфункция ЭКС",
+      "operator": "pattern",
+      "parameter": "pacing_features",
+      "source_ids": [
+        "litfl-pacemaker-malfunction-ecg-library",
+        "litfl-pacemaker-rhythms-normal-patterns"
+      ],
+      "taxonomy_ids": [
+        "DX-034",
+        "DX-035",
+        "DX-036",
+        "DX-037",
+        "DX-038",
+        "DX-039",
+        "DX-040",
+        "DX-041"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LEAD-REVERSAL"
+      ],
+      "conditions": [
+        "LA/RA reversal: lead I inversion, II/III swap, aVL/aVR swap, aVF unchanged"
+      ],
+      "criterion_id": "CRIT-LEAD-REVERSAL",
+      "exceptions": [
+        "can mimic dextrocardia; precordial R progression helps distinguish"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVR",
+        "aVL",
+        "aVF"
+      ],
+      "name_ru": "Неправильная установка электродов",
+      "operator": "pattern",
+      "parameter": "limb_lead_pattern",
+      "source_ids": [
+        "litfl-ecg-limb-lead-reversal-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-112"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-MOTION-ARTIFACT"
+      ],
+      "conditions": [
+        "baseline oscillations/tremor obscuring waveform or mimicking arrhythmia"
+      ],
+      "criterion_id": "CRIT-TREMOR-ARTIFACT",
+      "exceptions": [
+        "inspect unaffected leads and clinical context"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Артефакт тремора",
+      "operator": "pattern",
+      "parameter": "baseline_artifact",
+      "source_ids": [
+        "litfl-ecg-motion-artefacts-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-113"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-BER-FEATURES"
+      ],
+      "conditions": [
+        "widespread concave ST elevation most prominent mid-to-left precordial",
+        "J-point notch/slur",
+        "no reciprocal ST depression"
+      ],
+      "criterion_id": "CRIT-BER",
+      "exceptions": [
+        "can mimic pericarditis/MI; context and comparison"
+      ],
+      "leads": [
+        "V2",
+        "V3",
+        "V4",
+        "V5"
+      ],
+      "name_ru": "Ранняя реполяризация (BER)",
+      "operator": "pattern",
+      "parameter": "st_morphology",
+      "source_ids": [
+        "litfl-benign-early-repolarisation-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-096"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-SINUS-ARREST"
+      ],
+      "conditions": [
+        "sinus arrest pause >3 seconds per source"
+      ],
+      "criterion_id": "CRIT-ARREST-PAUSE",
+      "exceptions": [
+        "context; other causes of paused ECG"
+      ],
+      "leads": [
+        "rhythm strip"
+      ],
+      "name_ru": "Пауза/остановка синусового узла",
+      "operator": ">",
+      "parameter": "pause_duration",
+      "source_ids": [
+        "litfl-sinus-node-dysfunction-sick-sinus-syndrome"
+      ],
+      "taxonomy_ids": [
+        "DX-007"
+      ],
+      "threshold": 3000,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-SA-EXIT-BLOCK",
+        "CLM-SINUS-BRADY"
+      ],
+      "conditions": [
+        "failed propagation beyond SA node with dropped P waves; second-degree types I/II diagnosable"
+      ],
+      "criterion_id": "CRIT-SA-EXIT",
+      "exceptions": [
+        "first-degree SA block not detectable on surface ECG; sinus bradycardia may resemble type II block"
+      ],
+      "leads": [
+        "rhythm strip"
+      ],
+      "name_ru": "Блокада выхода из синусового узла",
+      "operator": "pattern",
+      "parameter": "sinoatrial_conduction",
+      "source_ids": [
+        "litfl-sinoatrial-exit-block-ecg-library",
+        "litfl-sinus-bradycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-008"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-ALTERNANS-TRIAD"
+      ],
+      "conditions": [
+        "alternating QRS amplitude; triad with low voltage and tachycardia suggests large pericardial effusion"
+      ],
+      "criterion_id": "CRIT-ELECTRICAL-ALTERNANS",
+      "exceptions": [
+        "ECG finding alone not diagnostic; urgent evaluation if triad"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Электрическая альтернация",
+      "operator": "pattern",
+      "parameter": "qrs_alternans",
+      "source_ids": [
+        "litfl-low-qrs-voltage-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-069"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AHA4-TWAVE-REPORT",
+        "CLM-AHA4-ST-DEP"
+      ],
+      "conditions": [
+        "describe T-wave abnormality and associated ST change; state indeterminate vs specific cause"
+      ],
+      "criterion_id": "CRIT-NONSPECIFIC-STT",
+      "exceptions": [
+        "must distinguish secondary changes (hypertrophy, BBB) and ischemia"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Неспецифические изменения ST-T",
+      "operator": "pattern",
+      "parameter": "st_t_description",
+      "source_ids": [
+        "aha-2009-part4"
+      ],
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-U-WAVE-NORMAL",
+        "CLM-U-INVERTED",
+        "CLM-AHA4-INVERTED-U",
+        "CLM-AHA4-UWAVE"
+      ],
+      "conditions": [
+        "prominent U >1-2 mm or >25% T; inverted U abnormal especially with upright T"
+      ],
+      "criterion_id": "CRIT-U-WAVE",
+      "exceptions": [
+        "U wave can merge with T; subtle; causes include bradycardia, hypokalemia, ischemia, LVH"
+      ],
+      "leads": [
+        "V2",
+        "V3",
+        "V5"
+      ],
+      "name_ru": "Изменения зубца U",
+      "operator": "pattern",
+      "parameter": "u_wave_amplitude_inversion",
+      "source_ids": [
+        "aha-2009-part4",
+        "litfl-u-wave-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-110",
+        "DX-111"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "mathematical",
+      "claim_ids": [
+        "CLM-PR-INTERVAL",
+        "CLM-QRS-WIDTH",
+        "CLM-QT-MEASURE",
+        "CLM-RATE-CALC",
+        "CLM-RATE-RWAVE"
+      ],
+      "conditions": [
+        "PR from P onset to QRS onset; QRS from onset to offset; QT from QRS onset to T offset; RR between consecutive R peaks; HR = 60000/RR"
+      ],
+      "criterion_id": "CRIT-MEASURE-INTERVALS",
+      "exceptions": [
+        "Digital measurements must use source samples/time coordinates, not visual estimation; document tolerance"
+      ],
+      "leads": [],
+      "name_ru": "Измерение интервалов и ЧСС по цифровой ЭКГ",
+      "operator": "formula",
+      "parameter": "interval_measurement",
+      "source_ids": [
+        "litfl-ecg-rate-interpretation",
+        "litfl-pr-interval-ecg-library",
+        "litfl-qrs-interval-ecg-library",
+        "litfl-qt-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "EXT-04",
+        "EXT-06",
+        "EXT-08",
+        "EXT-19"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LUDB-ANNOTATION",
+        "CLM-QTDB-ANNOTATION",
+        "CLM-MITDB-ANNOTATION",
+        "CLM-MITDB-ANNOTATION-REVIEW",
+        "CLM-VFDB-ANNOTATION"
+      ],
+      "conditions": [
+        "Distinguish manual per-lead delineation (LUDB), manual selected beats (QTDB q1c second pass), expert-reviewed beat annotations (MIT-BIH), rhythm-only annotations (VFDB)"
+      ],
+      "criterion_id": "CRIT-ANNOTATION-ORIGIN",
+      "exceptions": [
+        "Dataset annotations are not equivalent to a physician diagnosis for an individual case"
+      ],
+      "leads": [],
+      "name_ru": "Происхождение аннотаций датасета",
+      "operator": "pattern",
+      "parameter": "annotation_provenance",
+      "source_ids": [
+        "physionet-ludb",
+        "physionet-mitdb",
+        "physionet-qtdb",
+        "physionet-vfdb"
+      ],
+      "taxonomy_ids": [
+        "EXT-19"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "measurement_only",
+      "claim_ids": [
+        "CLM-QRS-WIDTH"
+      ],
+      "conditions": [
+        "QRS >100 ms without typical RBBB/LBBB morphology"
+      ],
+      "criterion_id": "CRIT-IVCD",
+      "exceptions": [
+        "Broad QRS may be ventricular or aberrant supraventricular conduction; specific IVCD definition not separately extracted in current source set"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Неспецифическая внутрижелудочковая задержка",
+      "operator": ">",
+      "parameter": "qrs_duration",
+      "source_ids": [
+        "litfl-qrs-interval-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-076"
+      ],
+      "threshold": 100,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-WAP-MIGRATION"
+      ],
+      "conditions": [
+        "changing P-wave configuration as pacemaker shifts between SA node and ectopic atrial/AV junction foci"
+      ],
+      "criterion_id": "CRIT-WAP",
+      "exceptions": [
+        "source wording does not provide a quantitative criterion separating within-SA-node vs toward-AV-junction migration"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "V1"
+      ],
+      "name_ru": "Миграция предсердного водителя ритма",
+      "operator": "pattern",
+      "parameter": "p_wave_morphology",
+      "source_ids": [
+        "pmc-wandering-atrial-pacemaker"
+      ],
+      "taxonomy_ids": [
+        "DX-005",
+        "DX-006"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-ECT-ATRIAL-RHYTHM"
+      ],
+      "conditions": [
+        "P-wave inversion in inferior leads indicates non-sinus origin",
+        "PR >=120 ms indicates atrial rather than AV junctional origin"
+      ],
+      "criterion_id": "CRIT-ECT-ATRIAL",
+      "exceptions": [
+        "P morphology varies with lead/focus; expert interpretation required"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "V1"
+      ],
+      "name_ru": "Эктопический предсердный ритм",
+      "notes": "Порог 120 мс в цитате источника обозначает границу между предсердным ритмом и ритмом из АВ-соединения. По нему одному ритм не классифицируют.",
+      "operator": "pattern",
+      "parameter": "p_axis + pr_interval",
+      "source_ids": [
+        "litfl-p-wave-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-009"
+      ],
+      "threshold": 120,
+      "threshold_high": null,
+      "unit": "ms"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AT-FOCAL",
+        "CLM-AT-PAROXYSMAL"
+      ],
+      "conditions": [
+        "focal atrial tachycardia from single ectopic focus",
+        "atrial rate >100 bpm",
+        "sustained or paroxysmal course per source"
+      ],
+      "criterion_id": "CRIT-AT-SUSTAINED",
+      "exceptions": [
+        "duration/sustained status cannot be confirmed from a 10-s snapshot"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Стойкая фокальная предсердная тахикардия",
+      "operator": "pattern",
+      "parameter": "rhythm_duration + p_morphology",
+      "source_ids": [
+        "litfl-atrial-tachycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-015"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AT-FOCAL",
+        "CLM-AT-PAROXYSMAL"
+      ],
+      "conditions": [
+        "paroxysmal focal atrial tachycardia; onset/offset may be abrupt"
+      ],
+      "criterion_id": "CRIT-AT-PAROXYSMAL",
+      "exceptions": [
+        "short recording may miss onset/offset; mechanism not established"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Пароксизм фокальной предсердной тахикардии",
+      "operator": "pattern",
+      "parameter": "rhythm_duration + p_morphology",
+      "source_ids": [
+        "litfl-atrial-tachycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-016"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AT-FOCAL",
+        "CLM-AT-AV-BLOCK"
+      ],
+      "conditions": [
+        "atrial tachycardia >100 bpm with AV block",
+        "AV block may be physiological except in digoxin toxicity"
+      ],
+      "criterion_id": "CRIT-AT-AV-BLOCK",
+      "exceptions": [
+        "AV block in rapid atrial tachycardia may be physiological"
+      ],
+      "leads": [
+        "II",
+        "V1",
+        "rhythm strip"
+      ],
+      "name_ru": "Предсердная тахикардия с АВ-блокадой",
+      "operator": "pattern",
+      "parameter": "av_conduction",
+      "source_ids": [
+        "litfl-atrial-tachycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-017"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-SVT-DEF"
+      ],
+      "conditions": [
+        "supraventricular tachyarrhythmia; classification by origin/regularity rather than QRS width alone"
+      ],
+      "criterion_id": "CRIT-SVT-UNDIFF",
+      "exceptions": [
+        "P waves may be hidden; mechanism undetermined"
+      ],
+      "leads": [
+        "II",
+        "V1"
+      ],
+      "name_ru": "Недифференцированная суправентрикулярная тахикардия",
+      "operator": "pattern",
+      "parameter": "svt_pattern",
+      "source_ids": [
+        "litfl-supraventricular-tachycardia-svt-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AJR-FEATURES",
+        "CLM-PJC-FEATURES"
+      ],
+      "conditions": [
+        "narrow QRS unless aberrancy/block; retrograde P may precede, coincide or follow QRS"
+      ],
+      "criterion_id": "CRIT-JUNCTIONAL-RHYTHM",
+      "exceptions": [
+        "rate terminology is arbitrary; AV dissociation may be present"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF"
+      ],
+      "name_ru": "АВ-узловой ритм",
+      "operator": "pattern",
+      "parameter": "narrow_qrs + retrograde_or_absent_p",
+      "source_ids": [
+        "litfl-accelerated-junctional-rhythm-ajr",
+        "litfl-premature-junctional-complex-pjc"
+      ],
+      "taxonomy_ids": [
+        "DX-021"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-JUNCTIONAL-ESCAPE"
+      ],
+      "conditions": [
+        "narrow QRS without related preceding atrial activity; escape context (bradycardia/pause)"
+      ],
+      "criterion_id": "CRIT-JUNCTIONAL-ESCAPE",
+      "exceptions": [
+        "requires rhythm context"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "АВ-узловой выскальзывающий ритм/комплексы",
+      "operator": "pattern",
+      "parameter": "rate + p_relationship",
+      "source_ids": [
+        "litfl-junctional-escape-rhythm-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-022",
+        "DX-024"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AJR-FEATURES"
+      ],
+      "conditions": [
+        "narrow QRS rhythm typically 60-100 bpm; retrograde P possible; AV dissociation possible"
+      ],
+      "criterion_id": "CRIT-AJR",
+      "exceptions": [
+        "rate terminology varies"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Ускоренный АВ-узловой ритм",
+      "operator": "pattern",
+      "parameter": "rate + narrow_qrs",
+      "source_ids": [
+        "litfl-accelerated-junctional-rhythm-ajr"
+      ],
+      "taxonomy_ids": [
+        "DX-023"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PJC-FEATURES"
+      ],
+      "conditions": [
+        "premature narrow QRS with retrograde or absent P; P before QRS with PR <120 ms"
+      ],
+      "criterion_id": "CRIT-PJC",
+      "exceptions": [
+        "retrograde P timing variable"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Преждевременные АВ-комплексы",
+      "operator": "pattern",
+      "parameter": "premature_narrow_qrs",
+      "source_ids": [
+        "litfl-premature-junctional-complex-pjc"
+      ],
+      "taxonomy_ids": [
+        "DX-025"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PARASYSTOLE-DEF"
+      ],
+      "conditions": [
+        "independent ectopic ventricular pacemaker due to entrance block",
+        "variable coupling intervals, at least 3 consecutive PVCs at constant intrinsic interval, occasional fusion beats"
+      ],
+      "criterion_id": "CRIT-PARASYSTOLE",
+      "exceptions": [
+        "rare; requires long rhythm analysis and expert confirmation"
+      ],
+      "leads": [
+        "all leads",
+        "rhythm strip"
+      ],
+      "name_ru": "Желудочковая парасистолия",
+      "operator": "pattern",
+      "parameter": "pvc_coupling + interectopic_interval",
+      "source_ids": [
+        "pmc-ventricular-parasystole"
+      ],
+      "taxonomy_ids": [
+        "DX-029"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AIVR-FEATURES"
+      ],
+      "conditions": [
+        "regular rhythm 50-120 bpm",
+        "three or more ventricular complexes",
+        "QRS >120 ms"
+      ],
+      "criterion_id": "CRIT-AIVR",
+      "exceptions": [
+        "overlaps VT at upper rate range"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Ускоренный идиовентрикулярный ритм",
+      "operator": "between",
+      "parameter": "rate + wide_qrs",
+      "source_ids": [
+        "litfl-accelerated-idioventricular-rhythm-aivr"
+      ],
+      "taxonomy_ids": [
+        "DX-031"
+      ],
+      "threshold": 50,
+      "threshold_high": 120,
+      "unit": "bpm"
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AT-AV-BLOCK",
+        "CLM-FIXED-AVB"
+      ],
+      "conditions": [
+        "AV block during rapid atrial tachycardia/flutter may be physiological"
+      ],
+      "criterion_id": "CRIT-AV-SLOW-PHYSIO",
+      "exceptions": [
+        "digoxin toxicity may make AV block pathological; clinical context needed"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Физиологическое замедление АВ-проведения при СВТ",
+      "operator": "pattern",
+      "parameter": "av_conduction",
+      "source_ids": [
+        "litfl-atrial-tachycardia-ecg-library",
+        "litfl-av-block-2nd-degree-fixed-ratio-blocks"
+      ],
+      "taxonomy_ids": [
+        "DX-050"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AT-AV-BLOCK"
+      ],
+      "conditions": [
+        "AV block during SVT with context suggesting pathological AV nodal suppression"
+      ],
+      "criterion_id": "CRIT-AV-SLOW-PATH",
+      "exceptions": [
+        "not established by ECG alone; requires clinical correlation"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Патологическое замедление АВ-проведения при СВТ",
+      "operator": "pattern",
+      "parameter": "av_conduction",
+      "source_ids": [
+        "litfl-atrial-tachycardia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-051"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-VENTRICULOPHASIC"
+      ],
+      "conditions": [
+        "shortening of sinus cycle length during heart block when QRS is interposed between 2 P waves"
+      ],
+      "criterion_id": "CRIT-VENTRICULOPHASIC",
+      "exceptions": [
+        "requires beat-level P-P analysis; no explicit real ECG label in current subset"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "Вентрикулофазная синусовая аритмия",
+      "operator": "pattern",
+      "parameter": "p_p_variation",
+      "source_ids": [
+        "pmc-ventriculophasic-response"
+      ],
+      "taxonomy_ids": [
+        "DX-052"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-AV-DISSOCIATION"
+      ],
+      "conditions": [
+        "independent atrial and ventricular activity without constant conduction relationship"
+      ],
+      "criterion_id": "CRIT-AV-DISSOCIATION",
+      "exceptions": [
+        "descriptive finding with variable mechanism"
+      ],
+      "leads": [
+        "II",
+        "rhythm strip"
+      ],
+      "name_ru": "АВ-диссоциация",
+      "operator": "pattern",
+      "parameter": "av_relationship",
+      "source_ids": [
+        "litfl-av-block-3rd-degree-complete-heart-block"
+      ],
+      "taxonomy_ids": [
+        "DX-053"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-RECIPROCAL-ECHO"
+      ],
+      "conditions": [
+        "retrograde P conducting antegradely through AV node producing echo/reciprocal beat"
+      ],
+      "criterion_id": "CRIT-RECIPROCAL-COMPLEX",
+      "exceptions": [
+        "requires expert electrophysiologic interpretation"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "rhythm strip"
+      ],
+      "name_ru": "Реципрокные комплексы",
+      "operator": "pattern",
+      "parameter": "retrograde_p + echo_beat",
+      "source_ids": [
+        "pmc-echo-reciprocal-beats"
+      ],
+      "taxonomy_ids": [
+        "DX-054"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-RECIPROCAL-ECHO"
+      ],
+      "conditions": [
+        "retrograde P waves following a ventricular/junctional impulse"
+      ],
+      "criterion_id": "CRIT-RETROGRADE-ATRIAL",
+      "exceptions": [
+        "algorithmic statements require confirmation"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF"
+      ],
+      "name_ru": "Ретроградная активация предсердий",
+      "operator": "pattern",
+      "parameter": "retrograde_p",
+      "source_ids": [
+        "pmc-echo-reciprocal-beats"
+      ],
+      "taxonomy_ids": [
+        "DX-055"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-CAPTURE-GENERAL",
+        "CLM-AIVR-FEATURES"
+      ],
+      "conditions": [
+        "hybrid QRS intermediate between supraventricular and ventricular complexes"
+      ],
+      "criterion_id": "CRIT-FUSION",
+      "exceptions": [
+        "annotation/algorithm label requires expert review"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Сливные комплексы",
+      "operator": "pattern",
+      "parameter": "qrs_intermediate_morphology",
+      "source_ids": [
+        "litfl-accelerated-idioventricular-rhythm-aivr",
+        "litfl-fusion-beat-dressler-beat-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-056"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-VT-CAPTURE-FUSION"
+      ],
+      "conditions": [
+        "transient sinus/atrial capture producing a QRS of normal duration in AV dissociation context"
+      ],
+      "criterion_id": "CRIT-CAPTURE",
+      "exceptions": [
+        "requires review of rhythm context"
+      ],
+      "leads": [
+        "all leads",
+        "rhythm strip"
+      ],
+      "name_ru": "Захватывающие комплексы",
+      "operator": "pattern",
+      "parameter": "qrs_narrow_in_wide_rhythm",
+      "source_ids": [
+        "litfl-ventricular-tachycardia-monomorphic-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-057"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-ATRIAL-ABNORMALITY-P"
+      ],
+      "conditions": [
+        "P-wave change not meeting specific atrial enlargement criteria; assess leads where P is prominent"
+      ],
+      "criterion_id": "CRIT-NONSPEC-ATRIAL",
+      "exceptions": [
+        "nonspecific finding; expert correlation required"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "V1"
+      ],
+      "name_ru": "Неспецифические изменения предсердий",
+      "operator": "pattern",
+      "parameter": "p_wave_morphology",
+      "source_ids": [
+        "litfl-p-wave-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-062"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PR-SEGMENT",
+        "CLM-PERICARDITIS-FEATURES"
+      ],
+      "conditions": [
+        "PR segment depression relative to TP baseline; pericarditis pattern includes widespread ST elevation and reciprocal aVR changes"
+      ],
+      "criterion_id": "CRIT-PR-DEPRESSION",
+      "exceptions": [
+        "PR changes are subtle and not specific without clinical context"
+      ],
+      "leads": [
+        "II",
+        "III",
+        "aVF",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6",
+        "aVR"
+      ],
+      "name_ru": "Депрессия сегмента PR",
+      "operator": "pattern",
+      "parameter": "pr_segment",
+      "source_ids": [
+        "litfl-pericarditis-ecg-library",
+        "litfl-pr-segment-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-063"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-PAC-ABERRANT-BLOCKED",
+        "CLM-LBBB-DISCORDANCE"
+      ],
+      "conditions": [
+        "supraventricular arrhythmia with aberrant intraventricular conduction (wide QRS)"
+      ],
+      "criterion_id": "CRIT-ABERRANT-SVT",
+      "exceptions": [
+        "must differentiate from VT; requires expert review"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Аберрантное проведение при СВТ",
+      "operator": "pattern",
+      "parameter": "qrs_width + svt_context",
+      "source_ids": [
+        "litfl-left-bundle-branch-block-lbbb-ecg-library",
+        "litfl-premature-atrial-complex-pac"
+      ],
+      "taxonomy_ids": [
+        "DX-077"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-BVH-FEATURES"
+      ],
+      "conditions": [
+        "criteria for both LVH and RVH present or biventricular hypertrophy pattern"
+      ],
+      "criterion_id": "CRIT-BIVH",
+      "exceptions": [
+        "low sensitivity; opposing forces cancel"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Бивенрикулярная гипертрофия",
+      "operator": "pattern",
+      "parameter": "combined_voltage",
+      "source_ids": [
+        "litfl-biventricular-hypertrophy-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-080"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LV-ANEURYSM"
+      ],
+      "conditions": [
+        "persistent ST elevation >2 weeks after MI with Q/QS waves"
+      ],
+      "criterion_id": "CRIT-ANEURYSM",
+      "exceptions": [
+        "requires prior ECG/imaging correlation"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3",
+        "V4",
+        "V5",
+        "V6"
+      ],
+      "name_ru": "Подозрение на аневризму желудочка",
+      "operator": "pattern",
+      "parameter": "st_elevation_persistent",
+      "source_ids": [
+        "litfl-left-ventricular-aneursym-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-095"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-J-DEPRESSION",
+        "CLM-J-DEVIATE"
+      ],
+      "conditions": [
+        "J-point depression; assess associated ST-T and clinical context"
+      ],
+      "criterion_id": "CRIT-J-DEPRESSION-ISOLATED",
+      "exceptions": [
+        "nonspecific; causes include early repolarization, ischaemia, pericarditis, BBB, hypertrophy, digitalis"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "Изолированная депрессия точки J",
+      "operator": "pattern",
+      "parameter": "j_point_deviation",
+      "source_ids": [
+        "litfl-j-point-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-097"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-IRBBB-FEATURES"
+      ],
+      "conditions": [
+        "RSR' pattern in V1-V3 with QRS <120 ms (incomplete RBBB); frequent normal variant in children"
+      ],
+      "criterion_id": "CRIT-RSR-V1",
+      "exceptions": [
+        "differential includes Brugada pattern; context required"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "name_ru": "rSr' в V1 (вариант нормы)",
+      "operator": "pattern",
+      "parameter": "qrs_morphology",
+      "source_ids": [
+        "litfl-right-bundle-branch-block-rbbb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-098"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-JUVENILE-T-PAEDIATRIC",
+        "CLM-PERSISTENT-JUVENILE-T"
+      ],
+      "conditions": [
+        "inverted T waves in V1-V3 normal in children; persistent juvenile pattern asymmetric and shallow (<3 mm) limited to V1-V3"
+      ],
+      "criterion_id": "CRIT-JUVENILE-T",
+      "exceptions": [
+        "age-dependent; anterior T inversion in adults requires evaluation"
+      ],
+      "leads": [
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "name_ru": "Ювенильная форма зубца T",
+      "operator": "pattern",
+      "parameter": "t_wave_morphology",
+      "source_ids": [
+        "litfl-t-wave-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-099"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-ISCHEMIA-ST",
+        "CLM-ISCHEMIA-T"
+      ],
+      "conditions": [
+        "reciprocal ST depression in leads electrically opposite to ST elevation; ischaemic T inversion in contiguous leads"
+      ],
+      "criterion_id": "CRIT-RECIPROCAL-ST",
+      "exceptions": [
+        "requires clinical context and comparison with prior ECG"
+      ],
+      "leads": [
+        "I",
+        "II",
+        "III",
+        "aVF",
+        "V1",
+        "V2",
+        "V3"
+      ],
+      "name_ru": "Реципрокные/ишемические изменения ST-T при остром ИМ",
+      "operator": "pattern",
+      "parameter": "st_t_reciprocal",
+      "source_ids": [
+        "litfl-myocardial-ischaemia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-101"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LVH-SOKOLOW",
+        "CLM-AHA4-TWAVE-REPORT"
+      ],
+      "conditions": [
+        "secondary ST-T changes in hypertrophy (strain pattern); interpretation must account for LVH/RVH"
+      ],
+      "criterion_id": "CRIT-ST-T-HYPERTROPHY",
+      "exceptions": [
+        "can mimic ischaemia; clinical correlation required"
+      ],
+      "leads": [
+        "I",
+        "aVL",
+        "V5",
+        "V6",
+        "V1"
+      ],
+      "name_ru": "ST-T изменения при гипертрофии желудочков",
+      "operator": "pattern",
+      "parameter": "st_t_secondary",
+      "source_ids": [
+        "aha-2009-part4",
+        "litfl-left-ventricular-hypertrophy-lvh-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-103"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-LBBB-DISCORDANCE",
+        "CLM-LBBB-FEATURES"
+      ],
+      "conditions": [
+        "secondary repolarization abnormality discordant to wide QRS in BBB/IVCD"
+      ],
+      "criterion_id": "CRIT-ST-T-IVCD",
+      "exceptions": [
+        "ischemia criteria in BBB require special rules (e.g. Sgarbossa)"
+      ],
+      "leads": [
+        "all leads"
+      ],
+      "name_ru": "ST-T изменения при нарушениях внутрижелудочкового проведения",
+      "operator": "pattern",
+      "parameter": "st_t_secondary",
+      "source_ids": [
+        "litfl-left-bundle-branch-block-lbbb-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-104"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-POSTEXTRASYSTOLIC-T"
+      ],
+      "conditions": [
+        "repolarization change in the first normal sinus beat after a PVC"
+      ],
+      "criterion_id": "CRIT-POSTEXTRASYSTOLIC-T",
+      "exceptions": [
+        "common and nonspecific; prognostic use requires expert review"
+      ],
+      "leads": [
+        "all leads",
+        "rhythm strip"
+      ],
+      "name_ru": "Постэкстрасистолические изменения T",
+      "operator": "pattern",
+      "parameter": "t_wave_change_post_pvc",
+      "source_ids": [
+        "pmc-postextrasystolic-t-wave"
+      ],
+      "taxonomy_ids": [
+        "DX-107"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    },
+    {
+      "age_sex_specific": null,
+      "automatable": "not_automatable",
+      "claim_ids": [
+        "CLM-HYPERK-EARLY",
+        "CLM-HYPERK-PROGRESSION"
+      ],
+      "conditions": [
+        "earliest hyperkalaemia ECG change is increased T wave amplitude; tall T can also be a normal variant"
+      ],
+      "criterion_id": "CRIT-TALL-T",
+      "exceptions": [
+        "correlate with potassium and clinical context; ECG may be normal in severe hyperkalaemia"
+      ],
+      "leads": [
+        "V2",
+        "V3",
+        "V4",
+        "II"
+      ],
+      "name_ru": "Высокие остроконечные T",
+      "operator": "pattern",
+      "parameter": "t_wave_amplitude",
+      "source_ids": [
+        "litfl-hyperkalaemia-ecg-library"
+      ],
+      "taxonomy_ids": [
+        "DX-108"
+      ],
+      "threshold": null,
+      "threshold_high": null,
+      "unit": ""
+    }
+  ],
+  "policy": "Criteria are machine-readable complements to text, not autonomous diagnostic rules. Only conditions safely reducible to arithmetic are marked mathematical; morphology/clinical reasoning remains non-automatable.",
+  "schema_version": "1.0.0"
+}

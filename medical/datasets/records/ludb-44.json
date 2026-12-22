@@ -1,0 +1,351 @@
+{
+  "annotation_files": [
+    "data/44.i",
+    "data/44.ii",
+    "data/44.iii",
+    "data/44.avr",
+    "data/44.avl",
+    "data/44.avf",
+    "data/44.v1",
+    "data/44.v2",
+    "data/44.v3",
+    "data/44.v4",
+    "data/44.v5",
+    "data/44.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-44.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 108,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 612,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -14.0,
+      -19.0,
+      -5.0,
+      16.0,
+      -5.0,
+      -12.0,
+      -2.0,
+      5.0,
+      6.0,
+      -1.0,
+      0.0,
+      -16.0
+    ],
+    "gain_per_mv": [
+      1200.0,
+      1436.0,
+      1525.0,
+      981.0,
+      1195.0,
+      1384.0,
+      1832.0,
+      2445.0,
+      5164.0,
+      4917.0,
+      2970.0,
+      1610.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-44",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "Complete left bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [
+      "Scar formation: apical",
+      "Scar formation: septal",
+      "Scar formation: anterior wall"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Atrial fibrillation"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "76",
+    "patient_id": "ludb-44",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial fibrillation",
+      "name_ru": "Фибрилляция предсердий",
+      "source_field": "rhythms",
+      "source_label": "Atrial fibrillation",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-020"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-014",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete left bundle branch block",
+      "name_ru": "Полная блокада левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Complete left bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-074"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-034",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anteroseptal myocardial infarction, scar or indeterminate age",
+      "name_ru": "Переднеперегородочный инфаркт, рубцовые изменения или неопределённая давность",
+      "source_field": "ischemia",
+      "source_label": "Scar formation: septal",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-082"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-033",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anterior myocardial infarction, scar or indeterminate age",
+      "name_ru": "Передний инфаркт, рубцовые изменения или неопределённая давность",
+      "source_field": "ischemia",
+      "source_label": "Scar formation: anterior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-084"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/44.hea",
+      "sha256": "67bd00382cf2f5c9935e4b4434264fdcc0f0ba69d170dd57eae688413391e095",
+      "size_bytes": 750,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.hea"
+    },
+    {
+      "path": "data/44.dat",
+      "sha256": "750f3284fd091317933d9b87f7eb5ee8a5fe253dd3c488cbb4059eacaf7798b2",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.dat"
+    },
+    {
+      "path": "data/44.i",
+      "sha256": "9cc19f5d8ab0adda0709e54f9b6f2ac4992b4f361d1dff6872bd3b49bcf827f2",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.i"
+    },
+    {
+      "path": "data/44.ii",
+      "sha256": "db424657f5232d0f189cf6be15491ebb10261fd5757c4226dbc6ade815188137",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.ii"
+    },
+    {
+      "path": "data/44.iii",
+      "sha256": "a7fc108e3651c7e00fecb04173d0c9149e50bc3e667badbca3430a2d686b72ff",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.iii"
+    },
+    {
+      "path": "data/44.avr",
+      "sha256": "ab089a271643833ffd4effc8daeaf8c2ef62fb7343b88be3b3386d5dee3ab688",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.avr"
+    },
+    {
+      "path": "data/44.avl",
+      "sha256": "8ed36772364a103b5283e21683429814afdad65bd01aa65e535840b995afea5e",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.avl"
+    },
+    {
+      "path": "data/44.avf",
+      "sha256": "ec55f0b3794f61d758b1f7667ed2eac3c062c271dac7f4898071604a17848021",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.avf"
+    },
+    {
+      "path": "data/44.v1",
+      "sha256": "8ba23ea78c75acfcf7241e491c53ea115789d395839a47b6c6dfef15ffe867fe",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.v1"
+    },
+    {
+      "path": "data/44.v2",
+      "sha256": "eb85b86076658ea7d4e7f136223604cf819c12419fde99eedfb8368228014e6e",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.v2"
+    },
+    {
+      "path": "data/44.v3",
+      "sha256": "c00c15264ec768ef8d5ab8fb7395169d7143727ca799bba42bc9fd704cd48847",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.v3"
+    },
+    {
+      "path": "data/44.v4",
+      "sha256": "498cc8695f2bc65f27cd32215ae71328889ddc97e0edc2ca62ec2c45393fa5a9",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.v4"
+    },
+    {
+      "path": "data/44.v5",
+      "sha256": "8da96de4dcf8629e69d1487e079b2763dc90aab5ad57a959eeb70fee6f1b9ffa",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.v5"
+    },
+    {
+      "path": "data/44.v6",
+      "sha256": "82260c79bcc0c263d6e5fab1eae3b316b8a744796558b40e7c77fe6cf5c11ea1",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/44.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "c7ea5970abe64c84407e8ff768602fc71f460d98b5641ec801e953e89fa55490",
+  "original_id": "44",
+  "prepared_files_fingerprint_sha256": "5535af5c947e5d47e3c9027a9771171db43b8587e5387937530bfd4233076fa6",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-44.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "750f3284fd091317933d9b87f7eb5ee8a5fe253dd3c488cbb4059eacaf7798b2",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-44.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 76",
+    "<sex>: F",
+    "<diagnoses>:",
+    "Rhythm: Atrial fibrillation.",
+    "Electric axis of the heart: left axis deviation.",
+    "Complete left bundle branch block.",
+    "Scar formation: anterior wall.",
+    "Scar formation: septal.",
+    "Scar formation: apical."
+  ],
+  "source_record_path": "data/44",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/44.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.ischemia",
+      "label": "Scar formation: apical"
+    }
+  ],
+  "verification_status": "source_verified"
+}

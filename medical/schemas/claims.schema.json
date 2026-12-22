@@ -1,0 +1,150 @@
+{
+  "$defs": {
+    "Claim": {
+      "additionalProperties": false,
+      "properties": {
+        "applicability_limits": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Applicability Limits"
+        },
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "document_title": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Document Title"
+        },
+        "document_version": {
+          "title": "Document Version"
+        },
+        "doi": {
+          "default": null,
+          "title": "Doi"
+        },
+        "expert_review_status": {
+          "title": "Expert Review Status",
+          "type": "string"
+        },
+        "license": {
+          "title": "License",
+          "type": "string"
+        },
+        "local_source_checksum_sha256": {
+          "title": "Local Source Checksum Sha256",
+          "type": "string"
+        },
+        "locator": {
+          "title": "Locator",
+          "type": "string"
+        },
+        "pmid": {
+          "default": null,
+          "title": "Pmid"
+        },
+        "publication_date": {
+          "title": "Publication Date"
+        },
+        "quote": {
+          "maxLength": 1200,
+          "minLength": 10,
+          "title": "Quote",
+          "type": "string"
+        },
+        "retrieved_date": {
+          "title": "Retrieved Date",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "verification_note": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verification Note"
+        },
+        "verification_status": {
+          "title": "Verification Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "claim_id",
+        "source_id",
+        "document_title",
+        "url",
+        "document_version",
+        "publication_date",
+        "retrieved_date",
+        "locator",
+        "quote",
+        "local_source_checksum_sha256",
+        "license",
+        "verification_status",
+        "expert_review_status",
+        "applicability_limits"
+      ],
+      "title": "Claim",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "claims": {
+      "items": {
+        "$ref": "#/$defs/Claim"
+      },
+      "title": "Claims",
+      "type": "array"
+    },
+    "note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Note"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "claims"
+  ],
+  "title": "ClaimsDoc",
+  "type": "object"
+}

@@ -1,0 +1,4356 @@
+{
+  "by_taxonomy_id": {
+    "DX-001": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00072",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426783006",
+        "source_label": "426783006 Sinus Rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11533",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426783006",
+        "source_label": "426783006 Sinus Rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12436",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426783006",
+        "source_label": "426783006 Sinus Rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12438",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426783006",
+        "source_label": "426783006 Sinus Rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS20659",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426783006",
+        "source_label": "426783006 Sinus Rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-10",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-104",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-105",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-118",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-13",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-140",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-15",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-17",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-175",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-180",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-19",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-20",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-21",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-23",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-34",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-45",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-57",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-72",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-90",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-001",
+        "source_label": "Sinus rhythm"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11571",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11896",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11944",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-12899",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-13868",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1470",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15059",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15762",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-160",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-172",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-18093",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1959",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2047",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2069",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-234",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2417",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-260",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2753",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2833",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-286",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-290",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2992",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2993",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2994",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3076",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-32",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-320",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3301",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3321",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-348",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-39",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4110",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-414",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4438",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4825",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-49",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-50",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-5028",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-514",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-5303",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-532",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6240",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6962",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-743",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-840",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8636",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8754",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-882",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SR",
+        "source_label": "SR"
+      },
+      {
+        "dataset_id": "vfdb",
+        "ecg_id": "vfdb-426",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "vfdb-rhythm-N",
+        "source_label": "N"
+      }
+    ],
+    "DX-002": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11534",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427393009",
+        "source_label": "427393009 Sinus Irregularity"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11537",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427393009",
+        "source_label": "427393009 Sinus Irregularity"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427393009",
+        "source_label": "427393009 Sinus Irregularity"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-005",
+        "source_label": "Irregular sinus rhythm"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-184",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-004",
+        "source_label": "Sinus arrhythmia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-22",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-004",
+        "source_label": "Sinus arrhythmia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-63",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-004",
+        "source_label": "Sinus arrhythmia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-99",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-004",
+        "source_label": "Sinus arrhythmia"
+      }
+    ],
+    "DX-003": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00013",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426177001",
+        "source_label": "426177001 Sinus Bradycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS09577",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426177001",
+        "source_label": "426177001 Sinus Bradycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11534",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426177001",
+        "source_label": "426177001 Sinus Bradycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11537",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426177001",
+        "source_label": "426177001 Sinus Bradycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426177001",
+        "source_label": "426177001 Sinus Bradycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426177001",
+        "source_label": "426177001 Sinus Bradycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-1",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-002",
+        "source_label": "Sinus bradycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-002",
+        "source_label": "Sinus bradycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-127",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-002",
+        "source_label": "Sinus bradycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-128",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-002",
+        "source_label": "Sinus bradycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-24",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-002",
+        "source_label": "Sinus bradycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-54",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-002",
+        "source_label": "Sinus bradycardia"
+      }
+    ],
+    "DX-004": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00217",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427084000",
+        "source_label": "427084000 Sinus Tachycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS04677",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427084000",
+        "source_label": "427084000 Sinus Tachycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10652",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427084000",
+        "source_label": "427084000 Sinus Tachycardia"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS19977",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-427084000",
+        "source_label": "427084000 Sinus Tachycardia"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-70",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-003",
+        "source_label": "Sinus tachycardia"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1528",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-STACH",
+        "source_label": "STACH"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2262",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-STACH",
+        "source_label": "STACH"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8191",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-STACH",
+        "source_label": "STACH"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-943",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-STACH",
+        "source_label": "STACH"
+      }
+    ],
+    "DX-005": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-127",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-wap",
+        "source_label": "Wandering atrial pacemaker"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-140",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-wap",
+        "source_label": "Wandering atrial pacemaker"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-184",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-wap",
+        "source_label": "Wandering atrial pacemaker"
+      }
+    ],
+    "DX-007": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-5609005",
+        "source_label": "5609005 sinus arrest"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11811",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-5609005",
+        "source_label": "5609005 sinus arrest"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-sinus-pause",
+        "source_label": "report phrase: failure of the sa node to generate an impulse"
+      }
+    ],
+    "DX-008": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11537",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-65778007",
+        "source_label": "65778007 sinoatrial block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-65778007",
+        "source_label": "65778007 sinoatrial block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-175",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-018",
+        "source_label": "Sinoatrial blockade, undefined"
+      }
+    ],
+    "DX-009": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10808",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-106068003",
+        "source_label": "106068003 atrial rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10809",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-106068003",
+        "source_label": "106068003 atrial rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11556",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-106068003",
+        "source_label": "106068003 atrial rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12437",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-106068003",
+        "source_label": "106068003 atrial rhythm"
+      }
+    ],
+    "DX-010": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11533",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-284470004",
+        "source_label": "284470004 atrial premature beats"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11551",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-284470004",
+        "source_label": "284470004 atrial premature beats"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11556",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-284470004",
+        "source_label": "284470004 atrial premature beats"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS19977",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-284470004",
+        "source_label": "284470004 atrial premature beats"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS20119",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-284470004",
+        "source_label": "284470004 atrial premature beats"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS20659",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-284470004",
+        "source_label": "284470004 atrial premature beats"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pac-04",
+        "source_label": "Atrial extrasystole: left atrial"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-22",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pac-03",
+        "source_label": "Atrial extrasystole: undefined"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pac-01",
+        "source_label": "Atrial extrasystole, type: single pac"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15762",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PAC",
+        "source_label": "PAC"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3301",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PAC",
+        "source_label": "PAC"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-882",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PAC",
+        "source_label": "PAC"
+      }
+    ],
+    "DX-011": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15762",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-pac-aberrant",
+        "source_label": "report phrase: premature atrial contractions with aberrant conduction"
+      }
+    ],
+    "DX-012": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11551",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-251170000",
+        "source_label": "251170000 blocked premature atrial contraction"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-251170000",
+        "source_label": "251170000 blocked premature atrial contraction"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4110",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-blocked-pac",
+        "source_label": "report phrase: blocked atrial premature beats"
+      }
+    ],
+    "DX-013": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-882",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-chaotic-atrial-rhythm",
+        "source_label": "report phrase: premature atrial contraction(s). sinus rhythm. possible chaotic atrial rhythm"
+      }
+    ],
+    "DX-014": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2262",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-chaotic-atrial-tachy",
+        "source_label": "report phrase: sinus tachycardia. frequent premature atrial contractions. possible chaotic atrial rhythm"
+      }
+    ],
+    "DX-016": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3301",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-brief-paroxysmal-svt",
+        "source_label": "report phrase: brief run of paroxysmal supraventricular tachycardia"
+      }
+    ],
+    "DX-017": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-9136",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-at-with-av-block",
+        "source_label": "report phrase: atrial tachycardia with 2:1 av block"
+      }
+    ],
+    "DX-018": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1919",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PSVT",
+        "source_label": "PSVT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3476",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PSVT",
+        "source_label": "PSVT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-SVTAC",
+        "source_label": "SVTAC"
+      },
+      {
+        "dataset_id": "vfdb",
+        "ecg_id": "vfdb-426",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "vfdb-rhythm-SVTA",
+        "source_label": "SVTA"
+      }
+    ],
+    "DX-019": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00288",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164890007",
+        "source_label": "164890007 Atrial Flutter"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10685",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164890007",
+        "source_label": "164890007 Atrial Flutter"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10813",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164890007",
+        "source_label": "164890007 Atrial Flutter"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-103",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-009",
+        "source_label": "Atrial flutter, typical"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-35",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-009",
+        "source_label": "Atrial flutter, typical"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-52",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-009",
+        "source_label": "Atrial flutter, typical"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-16401",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFLT",
+        "source_label": "AFLT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3306",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFLT",
+        "source_label": "AFLT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFLT",
+        "source_label": "AFLT"
+      }
+    ],
+    "DX-020": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-109",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-007",
+        "source_label": "Atrial fibrillation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-38",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-007",
+        "source_label": "Atrial fibrillation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-44",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-007",
+        "source_label": "Atrial fibrillation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-51",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-007",
+        "source_label": "Atrial fibrillation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-007",
+        "source_label": "Atrial fibrillation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1075",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFIB",
+        "source_label": "AFIB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11641",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFIB",
+        "source_label": "AFIB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3319",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFIB",
+        "source_label": "AFIB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6451",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFIB",
+        "source_label": "AFIB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-7244",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-AFIB",
+        "source_label": "AFIB"
+      }
+    ],
+    "DX-021": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10813",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-29320008",
+        "source_label": "29320008 atrioventricular junctional rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-29320008",
+        "source_label": "29320008 atrioventricular junctional rhythm"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-124",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-rhythm-NOD",
+        "source_label": "MIT-BIH rhythm segment NOD (median 62.248 bpm)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-201",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-rhythm-NOD",
+        "source_label": "MIT-BIH rhythm segment NOD"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1346",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-av-nodal-rhythm",
+        "source_label": "report phrase: av-knotenrhythmus"
+      }
+    ],
+    "DX-022": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1075",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-junctional-escape",
+        "source_label": "report phrase: junctional escape rhythm"
+      }
+    ],
+    "DX-023": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS19977",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426664006",
+        "source_label": "426664006 accelerated junctional rhythm"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS21403",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426664006",
+        "source_label": "426664006 accelerated junctional rhythm"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11602",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-accelerated-av",
+        "source_label": "report phrase: beschleunigter av-rhythmus"
+      }
+    ],
+    "DX-024": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11534",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426995002",
+        "source_label": "426995002 junctional escape beat"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11551",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426995002",
+        "source_label": "426995002 junctional escape beat"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426995002",
+        "source_label": "426995002 junctional escape beat"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12436",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426995002",
+        "source_label": "426995002 junctional escape beat"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-j",
+        "source_label": "MIT-BIH reference annotation j (count=1)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-124",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-j",
+        "source_label": "MIT-BIH reference annotation j (count=5)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-201",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-j",
+        "source_label": "MIT-BIH reference annotation j (count=10)"
+      }
+    ],
+    "DX-025": [
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-114",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-J",
+        "source_label": "MIT-BIH reference annotation J (count=2)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-124",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-J",
+        "source_label": "MIT-BIH reference annotation J (count=29)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-201",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-J",
+        "source_label": "MIT-BIH reference annotation J (count=1)"
+      }
+    ],
+    "DX-026": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-105",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pvc-single",
+        "source_label": "Ventricular extrasystole, type: single pvc"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pvc-single",
+        "source_label": "Ventricular extrasystole, type: single pvc"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-38",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pvc-single",
+        "source_label": "Ventricular extrasystole, type: single pvc"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-45",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-pvc-single",
+        "source_label": "Ventricular extrasystole, type: single pvc"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4438",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-monomorphic-pvc",
+        "source_label": "report phrase: monomorphe ventrikul"
+      }
+    ],
+    "DX-027": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-020",
+        "source_label": "Ventricular extrasystole, morphology: polymorphic"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-020",
+        "source_label": "Ventricular extrasystole, morphology: polymorphic"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2434",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PVC",
+        "source_label": "PVC"
+      }
+    ],
+    "DX-028": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-021",
+        "source_label": "Ventricular extrasystole, type: couplet"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-021",
+        "source_label": "Ventricular extrasystole, type: couplet"
+      }
+    ],
+    "DX-030": [
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-418c-vthr-2707s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vthr",
+        "source_label": "source fragment category VTHR"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-419c-vthr-29s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vthr",
+        "source_label": "source fragment category VTHR"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-420c-vthr-1047s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vthr",
+        "source_label": "source fragment category VTHR"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-421c-vthr-7819s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vthr",
+        "source_label": "source fragment category VTHR"
+      },
+      {
+        "dataset_id": "vfdb",
+        "ecg_id": "vfdb-426",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "vfdb-rhythm-VT",
+        "source_label": "VT"
+      }
+    ],
+    "DX-031": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11514",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-61277005",
+        "source_label": "61277005 accelerated idioventricular rhythm"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-124",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-rhythm-IVR",
+        "source_label": "MIT-BIH rhythm segment IVR (median 57.294 bpm)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-207",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-rhythm-IVR",
+        "source_label": "MIT-BIH rhythm segment IVR (median 61.017 bpm)"
+      }
+    ],
+    "DX-032": [
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-419c-vf-401s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vf",
+        "source_label": "source fragment category VF"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-421c-vf-9639s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vf",
+        "source_label": "source fragment category VF"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-422c-vf-951s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vf",
+        "source_label": "source fragment category VF"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-423c-vf-624s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vf",
+        "source_label": "source fragment category VF"
+      },
+      {
+        "dataset_id": "vfdb",
+        "ecg_id": "vfdb-426",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "vfdb-rhythm-VF",
+        "source_label": "VF"
+      }
+    ],
+    "DX-033": [
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-418c-vttpd-431s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vttpd",
+        "source_label": "source fragment category VTTdP"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-419c-vttdp-3998s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vttpd",
+        "source_label": "source fragment category VTTdP"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-421c-vttpd-9536s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vttpd",
+        "source_label": "source fragment category VTTdP"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-425c-vttdp-6457s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vttpd",
+        "source_label": "source fragment category VTTdP"
+      },
+      {
+        "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+        "ecg_id": "ecgfrag-427c-vttdp-7235s",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ecgfrag-vttpd",
+        "source_label": "source fragment category VTTdP"
+      }
+    ],
+    "DX-034": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-45",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-atrial",
+        "source_label": "Unipolar atrial pacing"
+      }
+    ],
+    "DX-035": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3319",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PACE",
+        "source_label": "PACE"
+      }
+    ],
+    "DX-036": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-104",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+        "source_label": "Unipolar ventricular pacing"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-34",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+        "source_label": "Unipolar ventricular pacing"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-45",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+        "source_label": "Unipolar ventricular pacing"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-90",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-ventricular-bipolar",
+        "source_label": "Bipolar ventricular pacing"
+      }
+    ],
+    "DX-037": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-104",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-029",
+        "source_label": "P-synchrony"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-72",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-pacing-029",
+        "source_label": "P-synchrony"
+      }
+    ],
+    "DX-038": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-16995",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-PACE",
+        "source_label": "PACE"
+      }
+    ],
+    "DX-042": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00013",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS09577",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11533",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11534",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11537",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11551",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11556",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11811",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-270492004",
+        "source_label": "270492004 1 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-13",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-010",
+        "source_label": "I degree av block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-15",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-010",
+        "source_label": "I degree av block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-20",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-010",
+        "source_label": "I degree av block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-1AVB",
+        "source_label": "1AVB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15059",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-1AVB",
+        "source_label": "1AVB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-234",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-1AVB",
+        "source_label": "1AVB"
+      }
+    ],
+    "DX-043": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS04677",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-54016002",
+        "source_label": "54016002 2 degree atrioventricular block(Type one)"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS09577",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-54016002",
+        "source_label": "54016002 2 degree atrioventricular block(Type one)"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10058",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-54016002",
+        "source_label": "54016002 2 degree atrioventricular block(Type one)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1222",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-2AVB",
+        "source_label": "2AVB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-14009",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-2AVB",
+        "source_label": "2AVB"
+      }
+    ],
+    "DX-044": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11533",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426183003",
+        "source_label": "426183003 mobitz type II atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11534",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426183003",
+        "source_label": "426183003 mobitz type II atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12436",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426183003",
+        "source_label": "426183003 mobitz type II atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12437",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426183003",
+        "source_label": "426183003 mobitz type II atrioventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12438",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-426183003",
+        "source_label": "426183003 mobitz type II atrioventricular block"
+      }
+    ],
+    "DX-045": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-2AVB",
+        "source_label": "2AVB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4054",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-2to1-avb",
+        "source_label": "report phrase: 2:1 av block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-9136",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-2AVB",
+        "source_label": "2AVB"
+      }
+    ],
+    "DX-046": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-16401",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-2AVB",
+        "source_label": "2AVB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8048",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-2AVB",
+        "source_label": "2AVB"
+      }
+    ],
+    "DX-047": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12436",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-27885002",
+        "source_label": "27885002 3 degree atrioventricular block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-104",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-011",
+        "source_label": "Iii degree av-block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-34",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-011",
+        "source_label": "Iii degree av-block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-90",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-011",
+        "source_label": "Iii degree av-block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2047",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-3AVB",
+        "source_label": "3AVB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8911",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-3AVB",
+        "source_label": "3AVB"
+      }
+    ],
+    "DX-048": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS20119",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-49578007",
+        "source_label": "49578007 shortened pr interval"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS20659",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-49578007",
+        "source_label": "49578007 shortened pr interval"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8754",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-short-pq",
+        "source_label": "report phrase: pq-zeit verk"
+      }
+    ],
+    "DX-049": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2145",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-WPW",
+        "source_label": "WPW"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4825",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-WPW",
+        "source_label": "WPW"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-5028",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-WPW",
+        "source_label": "WPW"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-5303",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-WPW",
+        "source_label": "WPW"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6240",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-WPW",
+        "source_label": "WPW"
+      }
+    ],
+    "DX-050": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3306",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-flutter-2to1",
+        "source_label": "report phrase: atrial flutter with 2:1 av block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-flutter-2to1",
+        "source_label": "report phrase: atrial flutter with 2:1 av block"
+      }
+    ],
+    "DX-051": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-9136",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-at-2to1-digitalis",
+        "source_label": "report phrase: atrial tachycardia with 2:1 av block. incomplete right bundle branch block. widespread st-t wave changes probably due to"
+      }
+    ],
+    "DX-053": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10813",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-50799005",
+        "source_label": "50799005 atrioventricular dissociation"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-50799005",
+        "source_label": "50799005 atrioventricular dissociation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8911",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-complete-av-dissociation",
+        "source_label": "report phrase: complete av dissociation"
+      }
+    ],
+    "DX-056": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS21403",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-13640000",
+        "source_label": "13640000 ventricular fusion wave"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-F",
+        "source_label": "MIT-BIH reference annotation F (count=2)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-114",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-F",
+        "source_label": "MIT-BIH reference annotation F (count=4)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-124",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-F",
+        "source_label": "MIT-BIH reference annotation F (count=5)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-200",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-F",
+        "source_label": "MIT-BIH reference annotation F (count=2)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-201",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-F",
+        "source_label": "MIT-BIH reference annotation F (count=2)"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-208",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-beat-F",
+        "source_label": "MIT-BIH reference annotation F (count=373)"
+      }
+    ],
+    "DX-058": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-105",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-022",
+        "source_label": "Ventricular extrasystole, type: intercalary pvc"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-38",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-extra-022",
+        "source_label": "Ventricular extrasystole, type: intercalary pvc"
+      }
+    ],
+    "DX-059": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-027",
+        "source_label": "Right atrial overload"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-027",
+        "source_label": "Right atrial overload"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-943",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-RAORAE",
+        "source_label": "RAO/RAE"
+      }
+    ],
+    "DX-060": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-10",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-105",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-118",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-127",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-13",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-15",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-17",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-180",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-19",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-20",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-22",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-23",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-24",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-54",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-57",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-70",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-026",
+        "source_label": "Left atrial overload"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-72",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-025",
+        "source_label": "Left atrial hypertrophy"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8911",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAOLAE",
+        "source_label": "LAO/LAE"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-943",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAOLAE",
+        "source_label": "LAO/LAE"
+      }
+    ],
+    "DX-061": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8048",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-biatrial-enlargement",
+        "source_label": "report phrase: biatrial enlargement"
+      }
+    ],
+    "DX-062": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-50",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-p-broadening",
+        "source_label": "report phrase: p-verbreiterung"
+      }
+    ],
+    "DX-064": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00072",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-39732003",
+        "source_label": "39732003 Axis left shift"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-1",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-10",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-109",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-118",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-13",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-15",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-19",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-21",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-23",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-38",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-44",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-51",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-54",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-lad",
+        "source_label": "Electric axis of the heart: left axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-left-axis-deviation",
+        "source_label": "report phrase: left axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1528",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-left-axis-deviation",
+        "source_label": "report phrase: left axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-260",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-left-axis-deviation",
+        "source_label": "report phrase: left axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-286",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-left-axis-deviation",
+        "source_label": "report phrase: left axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2994",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-left-axis-deviation",
+        "source_label": "report phrase: left axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6962",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-left-axis-deviation",
+        "source_label": "report phrase: left axis deviation"
+      }
+    ],
+    "DX-065": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS00217",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-47665007",
+        "source_label": "47665007 Axis right shift"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10652",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-47665007",
+        "source_label": "47665007 Axis right shift"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-180",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-rad",
+        "source_label": "Electric axis of the heart: right axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-57",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-rad",
+        "source_label": "Electric axis of the heart: right axis deviation"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-99",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-axis-rad",
+        "source_label": "Electric axis of the heart: right axis deviation"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8911",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-right-axis-deviation",
+        "source_label": "report phrase: right axis deviation"
+      }
+    ],
+    "DX-066": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10652",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-365413008",
+        "source_label": "365413008 poor R wave Progression"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10685",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-365413008",
+        "source_label": "365413008 poor R wave Progression"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-943",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-poor-r-progression",
+        "source_label": "report phrase: poor progression of r waves"
+      }
+    ],
+    "DX-067": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-348",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LVOLT",
+        "source_label": "LVOLT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8911",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-low-limb-voltage",
+        "source_label": "report phrase: low limb lead voltage"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-943",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-low-limb-voltage",
+        "source_label": "report phrase: low limb lead voltage"
+      }
+    ],
+    "DX-070": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-713427006",
+        "source_label": "713427006 complete right bundle branch block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12436",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-713427006",
+        "source_label": "713427006 complete right bundle branch block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS21403",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-713427006",
+        "source_label": "713427006 complete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-10",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-012",
+        "source_label": "Complete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-012",
+        "source_label": "Complete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-23",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-012",
+        "source_label": "Complete right bundle branch block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-172",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-CRBBB",
+        "source_label": "CRBBB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2262",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-CRBBB",
+        "source_label": "CRBBB"
+      }
+    ],
+    "DX-071": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-013",
+        "source_label": "Incomplete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-22",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-013",
+        "source_label": "Incomplete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-70",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-013",
+        "source_label": "Incomplete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-72",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-013",
+        "source_label": "Incomplete right bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-99",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-013",
+        "source_label": "Incomplete right bundle branch block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1075",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IRBBB",
+        "source_label": "IRBBB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1470",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IRBBB",
+        "source_label": "IRBBB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IRBBB",
+        "source_label": "IRBBB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-9136",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IRBBB",
+        "source_label": "IRBBB"
+      }
+    ],
+    "DX-072": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-445118002",
+        "source_label": "445118002 left anterior fascicular block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-21",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-51",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-016",
+        "source_label": "Left anterior hemiblock"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1528",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-172",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2262",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-260",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-281",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-348",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LAFB",
+        "source_label": "LAFB"
+      }
+    ],
+    "DX-073": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-32",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LPFB",
+        "source_label": "LPFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8048",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LPFB",
+        "source_label": "LPFB"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8911",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LPFB",
+        "source_label": "LPFB"
+      }
+    ],
+    "DX-074": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12438",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-733534002",
+        "source_label": "733534002 complete left bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-24",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-014",
+        "source_label": "Complete left bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-44",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-014",
+        "source_label": "Complete left bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-51",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-014",
+        "source_label": "Complete left bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-014",
+        "source_label": "Complete left bundle branch block"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-286",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-CLBBB",
+        "source_label": "CLBBB"
+      }
+    ],
+    "DX-075": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-13",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-015",
+        "source_label": "Incomplete left bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-19",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-015",
+        "source_label": "Incomplete left bundle branch block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-54",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-015",
+        "source_label": "Incomplete left bundle branch block"
+      }
+    ],
+    "DX-076": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10685",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-698252002",
+        "source_label": "698252002 Interior differences conduction / Intraventricular block"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS19977",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-698252002",
+        "source_label": "698252002 Interior differences conduction / Intraventricular block"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-103",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-conduction-017",
+        "source_label": "Non-specific intravintricular conduction delay"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2833",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IVCD",
+        "source_label": "IVCD"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-49",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IVCD",
+        "source_label": "IVCD"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-50",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IVCD",
+        "source_label": "IVCD"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8048",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-IVCD",
+        "source_label": "IVCD"
+      }
+    ],
+    "DX-077": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-109",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-rhythm-aberrant",
+        "source_label": "Aberrant conduction"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6451",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-aberrant-iv-conduction",
+        "source_label": "report phrase: aberrant intraventricular conduction"
+      }
+    ],
+    "DX-078": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-1",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-103",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-105",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-109",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-118",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-125",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-127",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-15",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-17",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-180",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-19",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-20",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-38",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-52",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-54",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-57",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-72",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-023",
+        "source_label": "Left ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2833",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LVH",
+        "source_label": "LVH"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3321",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LVH",
+        "source_label": "LVH"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6451",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LVH",
+        "source_label": "LVH"
+      }
+    ],
+    "DX-079": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-17",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-024",
+        "source_label": "Right ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-35",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-024",
+        "source_label": "Right ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-51",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-024",
+        "source_label": "Right ventricular hypertrophy"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2417",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-RVH",
+        "source_label": "RVH"
+      }
+    ],
+    "DX-080": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-17",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-hypertrophy-biventricular",
+        "source_label": "Left ventricular hypertrophy + Right ventricular hypertrophy"
+      }
+    ],
+    "DX-081": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-21",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-031",
+        "source_label": "Stemi: septal"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-24",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-031",
+        "source_label": "Stemi: septal"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-031",
+        "source_label": "Stemi: septal"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-031",
+        "source_label": "Stemi: septal"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11944",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-acute",
+        "source_label": "ASMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-acute",
+        "source_label": "ASMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-281",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-acute",
+        "source_label": "ASMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3076",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-acute",
+        "source_label": "ASMI (Stadium I)"
+      }
+    ],
+    "DX-082": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-034",
+        "source_label": "Scar formation: septal"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-44",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-034",
+        "source_label": "Scar formation: septal"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-034",
+        "source_label": "Scar formation: septal"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-034",
+        "source_label": "Scar formation: septal"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-181",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-234",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2833",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2994",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (Stadium III)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-623",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8048",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8636",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (Stadium III)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-943",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ASMI-scar",
+        "source_label": "ASMI (Stadium III)"
+      }
+    ],
+    "DX-083": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-21",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-030",
+        "source_label": "Stemi: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-24",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-030",
+        "source_label": "Stemi: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-030",
+        "source_label": "Stemi: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-030",
+        "source_label": "Stemi: anterior wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8191",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-AMI-acute",
+        "source_label": "AMI (Stadium I)"
+      }
+    ],
+    "DX-084": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-033",
+        "source_label": "Scar formation: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-44",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-033",
+        "source_label": "Scar formation: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-033",
+        "source_label": "Scar formation: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-033",
+        "source_label": "Scar formation: anterior wall"
+      }
+    ],
+    "DX-085": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-acute",
+        "source_label": "ALMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-281",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-acute",
+        "source_label": "ALMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3076",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-acute",
+        "source_label": "ALMI (Stadium I)"
+      }
+    ],
+    "DX-086": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-13868",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-scar",
+        "source_label": "ALMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-181",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-scar",
+        "source_label": "ALMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2994",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-scar",
+        "source_label": "ALMI (Stadium III)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-623",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ALMI-scar",
+        "source_label": "ALMI (unknown)"
+      }
+    ],
+    "DX-087": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1239",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-extensive-anterior-acute",
+        "source_label": "ASMI+ALMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-281",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-extensive-anterior-acute",
+        "source_label": "ASMI+ALMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3076",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-extensive-anterior-acute",
+        "source_label": "ASMI+ALMI (Stadium I)"
+      }
+    ],
+    "DX-088": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-181",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-extensive-anterior-scar",
+        "source_label": "ASMI+ALMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2994",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-extensive-anterior-scar",
+        "source_label": "ASMI+ALMI (Stadium III)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-623",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-extensive-anterior-scar",
+        "source_label": "ASMI+ALMI (unknown)"
+      }
+    ],
+    "DX-089": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-21",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-032",
+        "source_label": "Stemi: lateral wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-24",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-032",
+        "source_label": "Stemi: lateral wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-032",
+        "source_label": "Stemi: lateral wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-7",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-032",
+        "source_label": "Stemi: lateral wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2993",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPLMI-acute",
+        "source_label": "IPLMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-514",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ILMI-acute",
+        "source_label": "ILMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6962",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPLMI-acute",
+        "source_label": "IPLMI (Stadium II)"
+      }
+    ],
+    "DX-090": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-26",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-035",
+        "source_label": "Scar formation: lateral wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4712",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-LMI-scar",
+        "source_label": "LMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8048",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-LMI-scar",
+        "source_label": "LMI (unknown)"
+      }
+    ],
+    "DX-091": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-12899",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IMI-acute",
+        "source_label": "IMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15059",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IMI-acute",
+        "source_label": "IMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2047",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IMI-acute",
+        "source_label": "IMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-281",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IMI-acute",
+        "source_label": "IMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2993",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPLMI-acute",
+        "source_label": "IPLMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4824",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPMI-acute",
+        "source_label": "IPMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-514",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-ILMI-acute",
+        "source_label": "ILMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-532",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IMI-acute",
+        "source_label": "IMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6962",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPLMI-acute",
+        "source_label": "IPLMI (Stadium II)"
+      }
+    ],
+    "DX-092": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-10",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-036",
+        "source_label": "Scar formation: inferior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-13",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-036",
+        "source_label": "Scar formation: inferior wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11896",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPMI-scar",
+        "source_label": "IPMI (unknown)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-290",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IMI-scar",
+        "source_label": "IMI (Stadium III)"
+      }
+    ],
+    "DX-093": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-15059",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-PMI-acute",
+        "source_label": "PMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2993",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPLMI-acute",
+        "source_label": "IPLMI (Stadium I)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-4824",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPMI-acute",
+        "source_label": "IPMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-6962",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPLMI-acute",
+        "source_label": "IPLMI (Stadium II)"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-7244",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-PMI-acute",
+        "source_label": "PMI (Stadium I)"
+      }
+    ],
+    "DX-094": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-037",
+        "source_label": "Scar formation: posterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-127",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-037",
+        "source_label": "Scar formation: posterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-57",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-037",
+        "source_label": "Scar formation: posterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-83",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-037",
+        "source_label": "Scar formation: posterior wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11896",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-mi-IPMI-scar",
+        "source_label": "IPMI (unknown)"
+      }
+    ],
+    "DX-095": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-234",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-ANEUR",
+        "source_label": "ANEUR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2833",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-ANEUR",
+        "source_label": "ANEUR"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8636",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-ANEUR",
+        "source_label": "ANEUR"
+      }
+    ],
+    "DX-096": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11534",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-428417006",
+        "source_label": "428417006 Early repolarization of the ventricles"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-118",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-other-050",
+        "source_label": "Early repolarization syndrome"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-128",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-other-050",
+        "source_label": "Early repolarization syndrome"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-140",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-other-050",
+        "source_label": "Early repolarization syndrome"
+      }
+    ],
+    "DX-100": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1075",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-INJAL",
+        "source_label": "INJAL"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2992",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-INJAS",
+        "source_label": "INJAS"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-414",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-INJAL",
+        "source_label": "INJAL"
+      }
+    ],
+    "DX-101": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-12899",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-reciprocal-st",
+        "source_label": "report phrase: probably reciprocal"
+      }
+    ],
+    "DX-102": [
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-15",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-038",
+        "source_label": "Ischemia: anterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-20",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-039",
+        "source_label": "Ischemia: inferior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-38",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-043",
+        "source_label": "Ischemia: apical"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-55",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-ischemia-041",
+        "source_label": "Ischemia: posterior wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2833",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-ISC",
+        "source_label": "ISC_"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3321",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-ISC",
+        "source_label": "ISC_"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3505",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-ISC",
+        "source_label": "ISC_"
+      }
+    ],
+    "DX-103": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3321",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-lvh-strain",
+        "source_label": "report phrase: left ventricular hypertrophy with non-specific infero- lateral st-t abnormality. left ventricular strain"
+      }
+    ],
+    "DX-106": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS04677",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164934002",
+        "source_label": "164934002 T wave Change"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10058",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164934002",
+        "source_label": "164934002 T wave Change"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10652",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-59931005",
+        "source_label": "59931005 T wave opposite"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS10813",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-55930002",
+        "source_label": "55930002 s t changes"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11533",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164934002",
+        "source_label": "164934002 T wave Change"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11537",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-55930002",
+        "source_label": "55930002 s t changes"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11551",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164934002",
+        "source_label": "164934002 T wave Change"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11556",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-55930002",
+        "source_label": "55930002 s t changes"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11657",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-164934002",
+        "source_label": "164934002 T wave Change"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS11811",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-55930002",
+        "source_label": "55930002 s t changes"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12438",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-55930002",
+        "source_label": "55930002 s t changes"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-429622005",
+        "source_label": "429622005 ST drop down"
+      },
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS20119",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-429622005",
+        "source_label": "429622005 ST drop down"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-1",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-repol-046",
+        "source_label": "Non-specific repolarization abnormalities: posterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-106",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-repol-045",
+        "source_label": "Non-specific repolarization abnormalities: lateral wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-repol-048",
+        "source_label": "Non-specific repolarization abnormalities: apical"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-19",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-repol-046",
+        "source_label": "Non-specific repolarization abnormalities: posterior wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-22",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-repol-045",
+        "source_label": "Non-specific repolarization abnormalities: lateral wall"
+      },
+      {
+        "dataset_id": "ludb",
+        "ecg_id": "ludb-99",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ludb-repol-044",
+        "source_label": "Non-specific repolarization abnormalities: anterior wall"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11571",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NST",
+        "source_label": "NST_"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1222",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NDT",
+        "source_label": "NDT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-160",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NST",
+        "source_label": "NST_"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2434",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NDT",
+        "source_label": "NDT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-39",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NST",
+        "source_label": "NST_"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-743",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NST",
+        "source_label": "NST_"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-840",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NST",
+        "source_label": "NST_"
+      }
+    ],
+    "DX-109": [
+      {
+        "dataset_id": "chapman",
+        "ecg_id": "chapman-JS12460",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "chapman-111975006",
+        "source_label": "111975006 QT interval extension"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-260",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LNGQT",
+        "source_label": "LNGQT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-320",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LNGQT",
+        "source_label": "LNGQT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-39",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LNGQT",
+        "source_label": "LNGQT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-743",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LNGQT",
+        "source_label": "LNGQT"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-840",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-LNGQT",
+        "source_label": "LNGQT"
+      }
+    ],
+    "DX-110": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-18093",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-prominent-u",
+        "source_label": "report phrase: prominent u wave"
+      }
+    ],
+    "DX-112": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-11641",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-arm-electrodes-swapped",
+        "source_label": "report phrase: armelektroden mÖglicherweise vertauscht"
+      }
+    ],
+    "DX-113": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1528",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-report-skeletal-muscle-artifact",
+        "source_label": "report phrase: skeletal muscle artifact"
+      }
+    ],
+    "EXT-18": [
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-1346",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NORM",
+        "source_label": "NORM"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-2069",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NORM",
+        "source_label": "NORM"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-3",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NORM",
+        "source_label": "NORM"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-8754",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NORM",
+        "source_label": "NORM"
+      },
+      {
+        "dataset_id": "ptb-xl",
+        "ecg_id": "ptbxl-882",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "ptb-scp-NORM",
+        "source_label": "NORM"
+      }
+    ],
+    "EXT-19": [
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-108",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-114",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-124",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-200",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-201",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-207",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      },
+      {
+        "dataset_id": "mit-bih-arrhythmia",
+        "ecg_id": "mitbih-208",
+        "mapping_confidence": "source_label_explicit",
+        "mapping_rule_id": "mitbih-EXT-19",
+        "source_label": "MIT-BIH reference beat annotations present"
+      }
+    ]
+  },
+  "mapped_topic_count": 94,
+  "record_count": 175,
+  "rules_used": [
+    "chapman-106068003",
+    "chapman-111975006",
+    "chapman-13640000",
+    "chapman-164890007",
+    "chapman-164934002",
+    "chapman-251170000",
+    "chapman-270492004",
+    "chapman-27885002",
+    "chapman-284470004",
+    "chapman-29320008",
+    "chapman-365413008",
+    "chapman-39732003",
+    "chapman-426177001",
+    "chapman-426183003",
+    "chapman-426664006",
+    "chapman-426783006",
+    "chapman-426995002",
+    "chapman-427084000",
+    "chapman-427393009",
+    "chapman-428417006",
+    "chapman-429622005",
+    "chapman-445118002",
+    "chapman-47665007",
+    "chapman-49578007",
+    "chapman-50799005",
+    "chapman-54016002",
+    "chapman-55930002",
+    "chapman-5609005",
+    "chapman-59931005",
+    "chapman-61277005",
+    "chapman-65778007",
+    "chapman-698252002",
+    "chapman-713427006",
+    "chapman-733534002",
+    "ecgfrag-vf",
+    "ecgfrag-vthr",
+    "ecgfrag-vttpd",
+    "ludb-axis-lad",
+    "ludb-axis-rad",
+    "ludb-conduction-010",
+    "ludb-conduction-011",
+    "ludb-conduction-012",
+    "ludb-conduction-013",
+    "ludb-conduction-014",
+    "ludb-conduction-015",
+    "ludb-conduction-016",
+    "ludb-conduction-017",
+    "ludb-conduction-018",
+    "ludb-extra-020",
+    "ludb-extra-021",
+    "ludb-extra-022",
+    "ludb-extra-pac-01",
+    "ludb-extra-pac-03",
+    "ludb-extra-pac-04",
+    "ludb-extra-pvc-single",
+    "ludb-hypertrophy-023",
+    "ludb-hypertrophy-024",
+    "ludb-hypertrophy-025",
+    "ludb-hypertrophy-026",
+    "ludb-hypertrophy-027",
+    "ludb-hypertrophy-biventricular",
+    "ludb-ischemia-030",
+    "ludb-ischemia-031",
+    "ludb-ischemia-032",
+    "ludb-ischemia-033",
+    "ludb-ischemia-034",
+    "ludb-ischemia-035",
+    "ludb-ischemia-036",
+    "ludb-ischemia-037",
+    "ludb-ischemia-038",
+    "ludb-ischemia-039",
+    "ludb-ischemia-041",
+    "ludb-ischemia-043",
+    "ludb-other-050",
+    "ludb-pacing-029",
+    "ludb-pacing-atrial",
+    "ludb-pacing-ventricular-bipolar",
+    "ludb-pacing-ventricular-unipolar",
+    "ludb-repol-044",
+    "ludb-repol-045",
+    "ludb-repol-046",
+    "ludb-repol-048",
+    "ludb-rhythm-001",
+    "ludb-rhythm-002",
+    "ludb-rhythm-003",
+    "ludb-rhythm-004",
+    "ludb-rhythm-005",
+    "ludb-rhythm-007",
+    "ludb-rhythm-009",
+    "ludb-rhythm-aberrant",
+    "ludb-rhythm-wap",
+    "mitbih-EXT-19",
+    "mitbih-beat-F",
+    "mitbih-beat-J",
+    "mitbih-beat-j",
+    "mitbih-rhythm-IVR",
+    "mitbih-rhythm-NOD",
+    "ptb-mi-ALMI-acute",
+    "ptb-mi-ALMI-scar",
+    "ptb-mi-AMI-acute",
+    "ptb-mi-ASMI-acute",
+    "ptb-mi-ASMI-scar",
+    "ptb-mi-ILMI-acute",
+    "ptb-mi-IMI-acute",
+    "ptb-mi-IMI-scar",
+    "ptb-mi-IPLMI-acute",
+    "ptb-mi-IPMI-acute",
+    "ptb-mi-IPMI-scar",
+    "ptb-mi-LMI-scar",
+    "ptb-mi-PMI-acute",
+    "ptb-mi-extensive-anterior-acute",
+    "ptb-mi-extensive-anterior-scar",
+    "ptb-report-2to1-avb",
+    "ptb-report-aberrant-iv-conduction",
+    "ptb-report-accelerated-av",
+    "ptb-report-arm-electrodes-swapped",
+    "ptb-report-at-2to1-digitalis",
+    "ptb-report-at-with-av-block",
+    "ptb-report-av-nodal-rhythm",
+    "ptb-report-biatrial-enlargement",
+    "ptb-report-blocked-pac",
+    "ptb-report-brief-paroxysmal-svt",
+    "ptb-report-chaotic-atrial-rhythm",
+    "ptb-report-chaotic-atrial-tachy",
+    "ptb-report-complete-av-dissociation",
+    "ptb-report-flutter-2to1",
+    "ptb-report-junctional-escape",
+    "ptb-report-left-axis-deviation",
+    "ptb-report-low-limb-voltage",
+    "ptb-report-lvh-strain",
+    "ptb-report-monomorphic-pvc",
+    "ptb-report-p-broadening",
+    "ptb-report-pac-aberrant",
+    "ptb-report-poor-r-progression",
+    "ptb-report-prominent-u",
+    "ptb-report-reciprocal-st",
+    "ptb-report-right-axis-deviation",
+    "ptb-report-short-pq",
+    "ptb-report-sinus-pause",
+    "ptb-report-skeletal-muscle-artifact",
+    "ptb-scp-1AVB",
+    "ptb-scp-2AVB",
+    "ptb-scp-3AVB",
+    "ptb-scp-AFIB",
+    "ptb-scp-AFLT",
+    "ptb-scp-ANEUR",
+    "ptb-scp-CLBBB",
+    "ptb-scp-CRBBB",
+    "ptb-scp-INJAL",
+    "ptb-scp-INJAS",
+    "ptb-scp-IRBBB",
+    "ptb-scp-ISC",
+    "ptb-scp-IVCD",
+    "ptb-scp-LAFB",
+    "ptb-scp-LAOLAE",
+    "ptb-scp-LNGQT",
+    "ptb-scp-LPFB",
+    "ptb-scp-LVH",
+    "ptb-scp-LVOLT",
+    "ptb-scp-NDT",
+    "ptb-scp-NORM",
+    "ptb-scp-NST",
+    "ptb-scp-PAC",
+    "ptb-scp-PACE",
+    "ptb-scp-PSVT",
+    "ptb-scp-PVC",
+    "ptb-scp-RAORAE",
+    "ptb-scp-RVH",
+    "ptb-scp-SR",
+    "ptb-scp-STACH",
+    "ptb-scp-SVTAC",
+    "ptb-scp-WPW",
+    "vfdb-rhythm-N",
+    "vfdb-rhythm-SVTA",
+    "vfdb-rhythm-VF",
+    "vfdb-rhythm-VT"
+  ],
+  "schema_version": "1.0.0"
+}

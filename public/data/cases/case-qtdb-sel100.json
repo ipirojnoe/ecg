@@ -1,0 +1,272 @@
+{
+  "case_id": "case-qtdb-sel100",
+  "claim_ids": [
+    "CLM-LBBB-FEATURES",
+    "CLM-QRS-WIDTH",
+    "CLM-RBBB-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "69 лет",
+    "medications": [
+      {
+        "original": "Aldomet, Inderal",
+        "text": "метилдопа, пропранолол",
+        "translation_status": "dictionary"
+      }
+    ],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-LBBB",
+    "CRIT-MEASURE-INTERVALS",
+    "CRIT-QRS-NORMAL",
+    "CRIT-RBBB"
+  ],
+  "dataset_id": "qtdb",
+  "dataset_version": "1.0.0",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 86,
+  "ecg_id": "qtdb-sel100",
+  "ecg_summary": {
+    "duration_seconds": 900.0,
+    "leads": [
+      "MLII",
+      "V5"
+    ],
+    "n_leads": 2,
+    "n_samples": 225000,
+    "sampling_frequency_hz": 250.0,
+    "source_format": "212"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "MLII",
+    "reason": "reference annotation beat",
+    "time_ms": 604516.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: В QTDB границы отмечены вручную для записи в целом. Они показаны только на первом канале; на втором границы могут не совпадать.",
+    "Разметка: Не у каждого комплекса размечены все зубцы. Недостающие P и T не добавлены."
+  ],
+  "max_score": 150,
+  "normalized_diagnoses": [],
+  "passing_score": 70,
+  "patient_context": {
+    "age": null,
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "qtdb-sel100",
+    "sex": null
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/qtdb-sel100.json",
+              "method": "60 000 / средний RR по всем размеченным циклам, циклов: 30, отведение MLII",
+              "source": "manual_annotation",
+              "tolerance": 5.0,
+              "unit": "bpm",
+              "value": 75.1
+            }
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/qtdb-sel100.json",
+              "method": "ручная разметка, отведение MLII, комплекс на 604,5 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 180.0
+            }
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "annotation_file": "medical/annotations/qtdb-sel100.json",
+              "method": "ручная разметка, отведение MLII, комплекс на 604,5 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 76.0
+            },
+            "task_ref": "case-qtdb-sel100-measurement-qrs"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/qtdb-sel100.json",
+              "method": "ручная разметка, отведение MLII, комплекс на 604,5 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 396.0
+            }
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/qtdb-sel100.json",
+              "method": "ручная разметка, отведение MLII, комплекс на 604,5 с; формула Базетта: QT / √RR, RR в секундах",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 439.458
+            }
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/qtdb-sel100.json",
+              "method": "ручная разметка, отведение MLII, комплекс на 604,5 с; формула Фридеричиа: QT / ∛RR, RR в секундах",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 424.466
+            }
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/qtdb-sel100.json",
+    "annotation_source": "QTDB q1c manual reference boundaries (annotator 1, second pass)",
+    "dataset_doi": "10.13026/C24K53",
+    "dataset_url": "https://physionet.org/content/qtdb/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/content/qtdb/1.0.0/",
+    "measurement_source": "medical/annotations/qtdb-sel100.json",
+    "original_files_fingerprint_sha256": "6e7b76915b48f321bffacc7c9756da8e7721d6154eb1913d8a070c804328dbe3",
+    "original_id": "sel100",
+    "prepared_signal_sha256": "edcfec825d2beba71d3b227bebeed12214c5c1e4efe1fca50c6503cbb1a31b2b",
+    "source_url": "https://physionet.org/files/qtdb/1.0.0/sel100.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "annotation_source": "q1c manual P/QRS/T delineation + atr beat annotations",
+    "diagnosis_labels": null
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [],
+  "sections": [],
+  "source_ids": [
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-qrs-interval-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "answer": {
+        "tolerance": 20.0,
+        "tolerance_type": "absolute",
+        "unit": "ms",
+        "value": 76.0
+      },
+      "claim_ids": [
+        "CLM-QRS-WIDTH",
+        "CLM-RBBB-FEATURES",
+        "CLM-LBBB-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-QRS-NORMAL",
+        "CRIT-RBBB",
+        "CRIT-LBBB"
+      ],
+      "explanation": "Эталон QRS = 76 мс (отведение MLII, комплекс на 604,5 с записи): ручная разметка кардиолога. Ширину QRS измеряют от начала первого зубца комплекса до конца последнего. В норме она равна 70–100 мс; узкий комплекс имеет наджелудочковое происхождение. Допуск ±20 мс учитывает точность разметки и отметки на экране.",
+      "prompt": "Измерьте калиперами ширину комплекса QRS (мс).",
+      "reference": {
+        "annotation_file": "medical/annotations/qtdb-sel100.json",
+        "beat_index": 4,
+        "field": "qrs_ms",
+        "lead": "MLII",
+        "method": "deterministic derivation from manual reference annotation samples and published raw signal",
+        "samples": {
+          "p_offset": 151102,
+          "p_onset": 151069,
+          "p_peak": 151091,
+          "qrs_offset": 151133,
+          "qrs_onset": 151114,
+          "r_peak": 151129,
+          "t_offset": 151213,
+          "t_onset": null,
+          "t_peak": 151193
+        },
+        "times_ms": {
+          "p_offset": 604408.0,
+          "p_onset": 604276.0,
+          "p_peak": 604364.0,
+          "qrs_offset": 604532.0,
+          "qrs_onset": 604456.0,
+          "r_peak": 604516.0,
+          "t_offset": 604852.0,
+          "t_onset": null,
+          "t_peak": 604772.0
+        },
+        "tolerance_justification": "Interval tolerance 20 ms: source boundary resolution <= 4 ms (250 Hz) or 2 ms (500 Hz), manual annotation uncertainty, and integer-pixel click rounding on the standard 25 mm/s, 4 px/mm display (2 px * 10 ms/px). Amplitude tolerance 0.06 mV: 2 px at 10 mm/mV (0.025 mV/px each) plus ADC quantization. Tolerances are fixed a priori and not tuned per test."
+      },
+      "scoring": {
+        "max_score": 100,
+        "mode": "numeric_within_tolerance"
+      },
+      "task_id": "case-qtdb-sel100-measurement-qrs",
+      "type": "numeric",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 086",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

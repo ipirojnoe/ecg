@@ -1,0 +1,188 @@
+{
+  "annotation_files": [
+    "426.atr"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/vfdb-426.json",
+    "annotation_source": "VFDB .atr rhythm-change annotations (aux_note)",
+    "available": true,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 17,
+    "rhythm_labels_present": [
+      "N",
+      "NOISE",
+      "SVTA",
+      "VF",
+      "VT"
+    ]
+  },
+  "calibration": {
+    "adc_resolution": [
+      12,
+      12
+    ],
+    "adc_zero": [
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C22P44",
+  "dataset_id": "vfdb",
+  "dataset_title": "MIT-BIH Malignant Ventricular Ectopy Database",
+  "dataset_url": "https://physionet.org/content/vfdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 2100.0,
+  "ecg_id": "vfdb-426",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "annotation_source": "VFDB .atr rhythm-change annotations",
+    "rhythm_labels": [
+      "N",
+      "NOISE",
+      "SVTA",
+      "VF",
+      "VT"
+    ]
+  },
+  "leads": [
+    "ECG",
+    "ECG"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/vfdb/1.0.0/",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "header_comments": [],
+    "patient_id": "vfdb-426"
+  },
+  "n_leads": 2,
+  "n_samples": 525000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "VFDB rhythm annotation (N — normal sinus rhythm) in part of the recording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-N",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "N",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "VFDB rhythm annotation (SVTA — supraventricular tachyarrhythmia) without a stated mechanism maps to the undifferentiated SVT topic.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-SVTA",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Undifferentiated supraventricular tachycardia",
+      "name_ru": "Недифференцированная суправентрикулярная тахикардия",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "SVTA",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-018"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Explicit VT rhythm annotation in VFDB .atr aux_note.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-VT",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular tachycardia",
+      "name_ru": "Желудочковая тахикардия",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "VT",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-030"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Explicit VF rhythm annotation in VFDB .atr aux_note.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "vfdb-rhythm-VF",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular fibrillation",
+      "name_ru": "Фибрилляция желудочков",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_label": "VF",
+      "source_label_field": "labels.rhythm_labels",
+      "taxonomy_id": "DX-032"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "426.hea",
+      "sha256": "4e313d8739b1fe63695910c10767a2d4017933845942240500cb622764dabe3e",
+      "size_bytes": 94,
+      "url": "https://physionet.org/files/vfdb/1.0.0/426.hea"
+    },
+    {
+      "path": "426.dat",
+      "sha256": "c0d1e6ac70984d234ca9c0f369c52ed5dd69bbe8c185643b61c32c802d5f8e9d",
+      "size_bytes": 1575000,
+      "url": "https://physionet.org/files/vfdb/1.0.0/426.dat"
+    },
+    {
+      "path": "426.atr",
+      "sha256": "3fdb8a6cfef6d072bd607c62eaeb25b14eb9d3272e10f68a49dcd06f79604a50",
+      "size_bytes": 256,
+      "url": "https://physionet.org/files/vfdb/1.0.0/426.atr"
+    }
+  ],
+  "original_files_fingerprint_sha256": "f8fb6034b3efc58842c2851efbfbb79c815ca320c38d2805d5c72c7346d5726a",
+  "original_id": "426",
+  "prepared_files_fingerprint_sha256": "b6a7893b35edce9ddc87292d2a66c700567d5bbb5c6c872eb5f59fde976d5a9e",
+  "prepared_signal": {
+    "file": "data/ecg/signals/vfdb-426.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "77386511b716774e1e41735d7564b4fe88bbe9adbf5e1b7b001b980af654062d",
+    "size_bytes": 2100000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/vfdb-426.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 525000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_header_comments": [],
+  "source_record_path": "426",
+  "source_url": "https://physionet.org/files/vfdb/1.0.0/426.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.rhythm_labels",
+      "label": "NOISE"
+    }
+  ],
+  "verification_status": "source_verified"
+}

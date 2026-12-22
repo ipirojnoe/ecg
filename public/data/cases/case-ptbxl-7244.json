@@ -1,0 +1,663 @@
+{
+  "case_id": "case-ptbxl-7244",
+  "claim_ids": [
+    "CLM-AF-COMPLICATIONS",
+    "CLM-AF-FEATURES",
+    "CLM-AF-MECHANISM",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AHA6-POSTERIOR-TERM",
+    "CLM-AHA6-RECIPROCAL-LEAD-PAIRS",
+    "CLM-AHA6-V1V2-STD-POST-LAT",
+    "CLM-ESC-ACS-EXTRA-LEADS",
+    "CLM-ESC-ACS-POSTERIOR-RV",
+    "CLM-ESC-AF-2020-CRITERIA",
+    "CLM-ESC-AF-DEF-ECG",
+    "CLM-ESC-AF-DURATION",
+    "CLM-ESC-AF-TEMPORAL",
+    "CLM-ESC-AF-WPW",
+    "CLM-INFERIOR-MI",
+    "CLM-ISCHEMIA-ST",
+    "CLM-MAT-EXCLUDE",
+    "CLM-MAT-FEATURES",
+    "CLM-PAC-NORMAL",
+    "CLM-POSTERIOR-MI",
+    "CLM-POSTERIOR-MIRROR",
+    "CLM-POSTERIOR-MISSED",
+    "CLM-RBBB-FEATURES",
+    "CLM-RU-AF-CLASSIFICATION",
+    "CLM-RU-AF-DEF",
+    "CLM-RU-AF-DURATION",
+    "CLM-RU-AF-ECG-CRITERIA",
+    "CLM-RU-AF-HYPERTENSION",
+    "CLM-RU-AF-TRIGGER",
+    "CLM-RU-AF-WPW-RR",
+    "CLM-RU-STEMI-EXTRA-LEADS",
+    "CLM-RU-STEMI-LOCALIZATION",
+    "CLM-RU-STEMI-NECROSIS",
+    "CLM-RU-STEMI-NONDIAG-ECG",
+    "CLM-RU-STEMI-REPERFUSION",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-PREEXCITED-AF",
+    "CLM-RVH-FEATURES",
+    "CLM-TREMOR-AF-MIMIC",
+    "CLM-UDMI4-POSTERIOR-LEADS",
+    "CLM-UDMI4-POSTERIOR-V1V3"
+  ],
+  "clinical_context": {
+    "age_display": "72 года",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [
+      {
+        "original": "static_noise=, alles, noisy recording,",
+        "text": "Постоянный шум: все отведения, запись с шумом",
+        "translation_status": "dictionary"
+      }
+    ],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AF",
+    "CRIT-Q-WAVE-PATH"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 148,
+  "ecg_id": "ptbxl-7244",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "STACH",
+        "original": "Sinus tachycardia",
+        "text_ru": "Синусовая тахикардия"
+      },
+      {
+        "code": "PSVC",
+        "original": "premature supraventricular complexes",
+        "text_ru": "Наджелудочковые экстрасистолы"
+      },
+      {
+        "code": "ASBINJ",
+        "original": "Marked ST abnormality, possible anterior subendocardial injury",
+        "text_ru": "Выраженные изменения ST, возможно субэндокардиальное повреждение передней стенки"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-AFIB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial fibrillation",
+      "name_ru": "Фибрилляция предсердий",
+      "scp_acceptance": "likelihood_unknown_confirmed_by_report",
+      "scp_likelihood": 0.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "AFIB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-020"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "infarction_stadium1": "Stadium I",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-mi-PMI-acute",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Posterior myocardial infarction, acute or subacute",
+      "name_ru": "Задний инфаркт, острая или подострая стадия",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_label": "PMI (Stadium I)",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-093"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "72.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "17069",
+    "sex": "0"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-020"
+              ],
+              "evidence": "labels.scp_codes: AFIB",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-7244-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-7244.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "19af6a678164461bd32f4a1389a22778a676a8e52aaf444a5243ca2aa877fc36",
+    "original_id": "7244",
+    "prepared_signal_sha256": "1f4e4711936a7d86090b776cabba78fda4422601407cd071916feb7e67e40fdf",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/07000/07244_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": "LAD",
+    "infarction_stadium1": "Stadium I",
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "STACH",
+        "$SWITH",
+        "PSVC",
+        "ASBINJ",
+        "AB"
+      ],
+      "statements_ext": [
+        "('STACH', 100.0)",
+        "('PSVC', 100.0)",
+        "('ASBINJ', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "llt tachykardes vorhofflimmern subakuter posteriorer infarkt mÖglich st-senkung desz./ muldenf. in v2-v6 neg. t-veraenderungen in v1-v6 pathologisches ekg",
+    "scp_codes": {
+      "AFIB": 0.0,
+      "PMI": 100.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Инфаркт миокарда с зубцом Q",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "VIII"
+  ],
+  "source_ids": [
+    "aha-2009-part3",
+    "aha-2009-part6",
+    "esc-2023-acs",
+    "esc-2024-af",
+    "litfl-atrial-fibrillation-ecg-library",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-inferior-stemi-ecg-library",
+    "litfl-multifocal-atrial-tachycardia-mat-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-posterior-myocardial-infarction-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+    "minzdrav-2024-stemi",
+    "rko-2025-af",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AF-COMPLICATIONS",
+        "CLM-AF-FEATURES",
+        "CLM-AF-MECHANISM",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA6-POSTERIOR-TERM",
+        "CLM-AHA6-RECIPROCAL-LEAD-PAIRS",
+        "CLM-AHA6-V1V2-STD-POST-LAT",
+        "CLM-ESC-ACS-EXTRA-LEADS",
+        "CLM-ESC-ACS-POSTERIOR-RV",
+        "CLM-ESC-AF-2020-CRITERIA",
+        "CLM-ESC-AF-DEF-ECG",
+        "CLM-ESC-AF-DURATION",
+        "CLM-ESC-AF-TEMPORAL",
+        "CLM-ESC-AF-WPW",
+        "CLM-INFERIOR-MI",
+        "CLM-ISCHEMIA-ST",
+        "CLM-MAT-EXCLUDE",
+        "CLM-MAT-FEATURES",
+        "CLM-PAC-NORMAL",
+        "CLM-POSTERIOR-MI",
+        "CLM-POSTERIOR-MIRROR",
+        "CLM-POSTERIOR-MISSED",
+        "CLM-RBBB-FEATURES",
+        "CLM-RU-AF-CLASSIFICATION",
+        "CLM-RU-AF-DEF",
+        "CLM-RU-AF-DURATION",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-AF-HYPERTENSION",
+        "CLM-RU-AF-TRIGGER",
+        "CLM-RU-AF-WPW-RR",
+        "CLM-RU-STEMI-EXTRA-LEADS",
+        "CLM-RU-STEMI-LOCALIZATION",
+        "CLM-RU-STEMI-NECROSIS",
+        "CLM-RU-STEMI-NONDIAG-ECG",
+        "CLM-RU-STEMI-REPERFUSION",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-PREEXCITED-AF",
+        "CLM-RVH-FEATURES",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-UDMI4-POSTERIOR-LEADS",
+        "CLM-UDMI4-POSTERIOR-V1V3"
+      ],
+      "criteria_ids": [
+        "CRIT-AF",
+        "CRIT-Q-WAVE-PATH"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Фибрилляция предсердий». Абсолютно нерегулярные интервалы RR. Нет отчётливых зубцов P; изолиния заменена волнами фибрилляции. «Задний инфаркт, острая или подострая стадия». В V1–V3 горизонтальная депрессия ST и положительные T. В V2 преобладает широкий R. Подъём ST в V7–V9 подтверждает диагноз. Типичная ошибка: принять крупные волны фибрилляции за зубцы P.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-020"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-019",
+              "label": "Трепетание предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-SVT-AFL-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF."
+              }
+            },
+            {
+              "id": "DX-021",
+              "label": "АВ-узловой ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AJR-FEATURES",
+                  "CLM-ECT-ATRIAL-RHYTHM"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: узкий QRS без P либо с отрицательным P в нижних отведениях и PR короче 120 мс."
+              }
+            },
+            {
+              "id": "DX-018",
+              "label": "Недифференцированная суправентрикулярная тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SVT-PAROXYSMAL",
+                  "CLM-RU-SVT-AVNRT-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: регулярная тахикардия с узкими QRS и внезапным началом, зубцы P скрыты или видны сразу после QRS."
+              }
+            },
+            {
+              "id": "DX-020",
+              "label": "Фибрилляция предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-AF-ECG-CRITERIA",
+                  "CLM-AF-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: абсолютно нерегулярные интервалы RR. Нет отчётливых зубцов P; изолиния заменена волнами фибрилляции."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-AF-ECG-CRITERIA"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Фибрилляция предсердий» (интервалы RR абсолютно нерегулярны, зубцов P нет)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-080",
+              "label": "Гипертрофия обоих желудочков",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA5-BVH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: критерии гипертрофии левого желудочка вместе с осью вправо или глубоким S в V5–V6."
+              }
+            },
+            {
+              "id": "DX-078",
+              "label": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LVH-SOKOLOW"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: высокий вольтаж: S в V1 + R в V5 35 мм или больше."
+              }
+            },
+            {
+              "id": "DX-063",
+              "label": "Депрессия сегмента PR",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PR-SEGMENT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: сегмент PR ниже линии TP."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA5-BVH",
+                  "CLM-LVH-SOKOLOW",
+                  "CLM-PR-SEGMENT"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Гипертрофия обоих желудочков» (критерии гипертрофии левого желудочка вместе с осью вправо или глубоким S в V5–V6); «Гипертрофия левого желудочка с изменениями ST-T или без них» (высокий вольтаж: S в V1 + R в V5 35 мм или больше); «Депрессия сегмента PR» (сегмент PR ниже линии TP)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-093"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-092",
+              "label": "Нижний инфаркт, рубцовые изменения или неопределённая давность",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-TABLE3"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: патологический Q не менее чем в двух из отведений II, III, aVF."
+              }
+            },
+            {
+              "id": "DX-094",
+              "label": "Задний инфаркт, рубцовые изменения или неопределённая давность",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-TABLE3"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: широкий высокий R и положительный T в V1–V2 без острых изменений ST."
+              }
+            },
+            {
+              "id": "DX-093",
+              "label": "Задний инфаркт, острая или подострая стадия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-POSTERIOR-MI",
+                  "CLM-POSTERIOR-MIRROR",
+                  "CLM-ESC-ACS-POSTERIOR-RV"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: В V1–V3 горизонтальная депрессия ST и положительные T. В V2 преобладает широкий R. Подъём ST в V7–V9 подтверждает диагноз."
+              }
+            },
+            {
+              "id": "DX-091",
+              "label": "Нижний инфаркт, острая или подострая стадия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-INFERIOR-MI"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: подъём ST в II, III, aVF с депрессией в aVL."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-POSTERIOR-MI",
+                  "CLM-POSTERIOR-MIRROR"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Задний инфаркт, острая или подострая стадия» (депрессия ST, высокий R и положительный T в V1–V3, подъём ST в V7–V9)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-18",
+              "label": "Нормальная ЭКГ",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°."
+              }
+            },
+            {
+              "id": "DX-113",
+              "label": "Артефакты, обусловленные тремором",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-TREMOR-AF-MIMIC"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: изолиния дрожит, но ритм регулярный и в части отведений видны P."
+              }
+            },
+            {
+              "id": "DX-112",
+              "label": "Неправильная установка электродов",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: в I перевёрнуты и P, и QRS, а V6 выглядит обычно."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES",
+                  "CLM-TREMOR-AF-MIMIC",
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Нормальная ЭКГ» (синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°); «Артефакты, обусловленные тремором» (изолиния дрожит, но ритм регулярный и в части отведений видны P); «Неправильная установка электродов» (в I перевёрнуты и P, и QRS, а V6 выглядит обычно)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-ptbxl-7244-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 148",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

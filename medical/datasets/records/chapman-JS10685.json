@@ -1,0 +1,241 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS10685.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS10685",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "IDC / IVB",
+        "code": "698252002",
+        "name": "Interior differences conduction / Intraventricular block"
+      },
+      {
+        "acronym": "AF",
+        "code": "164890007",
+        "name": "Atrial Flutter"
+      },
+      {
+        "acronym": "PRWP",
+        "code": "365413008",
+        "name": "poor R wave Progression"
+      }
+    ],
+    "snomed_codes": [
+      "698252002",
+      "164890007",
+      "365413008"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "80",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS10685",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164890007: Atrial Flutter",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164890007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164890007 Atrial Flutter",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 365413008: poor R wave Progression. poor R wave progression.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-365413008",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Poor R-wave progression",
+      "name_ru": "Недостаточное нарастание амплитуды зубца R",
+      "source_field": "labels.conditions[].code",
+      "source_label": "365413008 poor R wave Progression",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-066"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 698252002: Interior differences conduction / Intraventricular block. IDC/IVB nonspecific intraventricular conduction disorder, as PTB-XL IVCD.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-698252002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific intraventricular conduction delay",
+      "name_ru": "Неспецифическое замедление внутрижелудочкового проведения",
+      "source_field": "labels.conditions[].code",
+      "source_label": "698252002 Interior differences conduction / Intraventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-076"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/11/112/JS10685.hea",
+      "sha256": "2498cfd1681863ce15d17d7bc942edda73e4a56076b78d1ca05c2383a0709cc2",
+      "size_bytes": 685,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/112/JS10685.hea"
+    },
+    {
+      "path": "WFDBRecords/11/112/JS10685.mat",
+      "sha256": "c814aed07d4cc7e92d3308343a84a1393a59c7eb060bdf5f53992909d9f9b757",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/112/JS10685.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "8757deb6f9195e2eb23f8a4ea6ed1253a52d16f767c4b40f4d974c5b4ecb64ac",
+  "original_id": "JS10685",
+  "prepared_files_fingerprint_sha256": "c80275e1a2cb6ea3d6731bd2f8c5b3be98219587618a9a8a803bd2398dc0fbfe",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS10685.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "4ab472c1943541b9586b8c7bbf6f6748632f853fe65ef57e9b171c787a01756f",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS10685.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 80",
+    "Sex: Male",
+    "Dx: 698252002,164890007,365413008",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/11/112/JS10685",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/112/JS10685.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

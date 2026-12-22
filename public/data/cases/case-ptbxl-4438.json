@@ -1,0 +1,415 @@
+{
+  "case_id": "case-ptbxl-4438",
+  "claim_ids": [
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PVC-COUPLET",
+    "CLM-PVC-FEATURES",
+    "CLM-PVC-MECHANISM",
+    "CLM-PVC-MULTIFOCAL",
+    "CLM-PVC-SIGNIFICANCE",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-VA-CLASS-TYPES",
+    "CLM-RU-VA-COMMON-ECG-SIGNS",
+    "CLM-RU-VA-FREQUENT-PVC",
+    "CLM-RU-VA-MECHANISMS",
+    "CLM-RU-VA-PVC-DEF",
+    "CLM-RU-VA-PVC-MORPHOLOGY",
+    "CLM-RU-VA-PVC-SHORT-COUPLING",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY",
+    "CLM-TREMOR-AF-MIMIC"
+  ],
+  "clinical_context": {
+    "age_display": "73 года",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-NSR-RATE",
+    "CRIT-PVC"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 72,
+  "ecg_id": "ptbxl-4438",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "SBRAD",
+        "original": "Sinus bradycardia",
+        "text_ru": "Синусовая брадикардия"
+      },
+      {
+        "code": "PO AMI AU",
+        "original": "Possible Anterior infarct , age undetermined",
+        "text_ru": "Возможно: передний инфаркт, давность не определена"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-SR",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "scp_acceptance": "likelihood_unknown_confirmed_by_report",
+      "scp_likelihood": 0.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "SR",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "PTB-XL German report explicitly describes monomorphic ventricular extrasystoles; translated and mapped with limitation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-report-monomorphic-pvc",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Monomorphic premature ventricular complexes",
+      "name_ru": "Мономорфные желудочковые экстрасистолы",
+      "source_field": "labels.report",
+      "source_label": "report phrase: monomorphe ventrikul",
+      "source_label_field": "labels.report",
+      "taxonomy_id": "DX-026"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "73.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "12413",
+    "sex": "0"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-001"
+              ],
+              "evidence": "labels.scp_codes: SR",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-4438-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-4438.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "253c9ac2d03707d0c13d60c6d12badcf1e359fa460da73c1963bfe9b5b562690",
+    "original_id": "4438",
+    "prepared_signal_sha256": "29410c60eda1421f098b2898cc372a1e7675120b924a6d05d16146e9bc80dae1",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/04000/04438_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": "VES",
+    "heart_axis": null,
+    "infarction_stadium1": "unknown",
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "SBRAD",
+        "PO",
+        "AMI",
+        "AU",
+        "AB"
+      ],
+      "statements_ext": [
+        "('SBRAD', 100.0)",
+        "('AMI;AU', 50.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "sinusrhythmus links-antrik Überlastung monomorphe ventrikulÄre extrasystolen 2/min fehlende r-progression in v1-v3 q in v4 nicht signifikantes q in ii,iii,avf,v5,v6 pathologisches ekg",
+    "scp_codes": {
+      "ASMI": 15.0,
+      "QWAVE": 0.0,
+      "SR": 0.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "aha-2007-part2",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-premature-ventricular-complex-pvc-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PVC-COUPLET",
+        "CLM-PVC-FEATURES",
+        "CLM-PVC-MECHANISM",
+        "CLM-PVC-MULTIFOCAL",
+        "CLM-PVC-SIGNIFICANCE",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-VA-CLASS-TYPES",
+        "CLM-RU-VA-COMMON-ECG-SIGNS",
+        "CLM-RU-VA-FREQUENT-PVC",
+        "CLM-RU-VA-MECHANISMS",
+        "CLM-RU-VA-PVC-DEF",
+        "CLM-RU-VA-PVC-MORPHOLOGY",
+        "CLM-RU-VA-PVC-SHORT-COUPLING",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-TREMOR-AF-MIMIC"
+      ],
+      "correct_ids": [
+        "DX-001",
+        "DX-026"
+      ],
+      "criteria_ids": [
+        "CRIT-NSR-RATE",
+        "CRIT-PVC"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовый ритм». Регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки. «Мономорфные желудочковые экстрасистолы». Преждевременный QRS шириной 120 мс или больше, зубца P перед ним нет. Зубец T направлен противоположно главному зубцу QRS. Форма всех экстрасистол одинакова. Типичная ошибка: считать ритм синусовым только потому, что зубцы P есть. Отрицательные P в нижних отведениях указывают на несинусовый источник.",
+      "options": [
+        {
+          "id": "DX-027",
+          "label": "Полиморфные желудочковые экстрасистолы",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PVC-MULTIFOCAL"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: экстрасистолы двух или более форм в одном отведении."
+          }
+        },
+        {
+          "id": "DX-001",
+          "label": "Синусовый ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+          }
+        },
+        {
+          "id": "DX-025",
+          "label": "Экстрасистолы из АВ-соединения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PJC-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: преждевременный узкий QRS без P или с отрицательным P и PR короче 120 мс."
+          }
+        },
+        {
+          "id": "DX-026",
+          "label": "Мономорфные желудочковые экстрасистолы",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-VA-PVC-DEF",
+              "CLM-RU-VA-PVC-MORPHOLOGY"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: преждевременный QRS шириной 120 мс или больше, зубца P перед ним нет. Зубец T направлен противоположно главному зубцу QRS. Форма всех экстрасистол одинакова."
+          }
+        },
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARRHYTHMIA"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-4438-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 072",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.scp_codes",
+      "label": "ASMI:15.0 (likelihood_below_100)"
+    },
+    {
+      "field": "labels.scp_codes",
+      "label": "QWAVE:0.0 (likelihood_below_100)"
+    }
+  ],
+  "verification_status": "source_verified"
+}

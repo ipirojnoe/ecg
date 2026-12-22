@@ -1,0 +1,374 @@
+{
+  "annotation_files": [
+    "data/24.i",
+    "data/24.ii",
+    "data/24.iii",
+    "data/24.avr",
+    "data/24.avl",
+    "data/24.avf",
+    "data/24.v1",
+    "data/24.v2",
+    "data/24.v3",
+    "data/24.v4",
+    "data/24.v5",
+    "data/24.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-24.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 84,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 684,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      3.0,
+      2.0,
+      -2.0,
+      -4.0,
+      2.0,
+      0.0,
+      -2.0,
+      0.0,
+      -3.0,
+      2.0,
+      5.0,
+      6.0
+    ],
+    "gain_per_mv": [
+      1012.0,
+      1280.0,
+      930.0,
+      988.0,
+      692.0,
+      1086.0,
+      2834.0,
+      2867.0,
+      2817.0,
+      1715.0,
+      2102.0,
+      1842.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-24",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: horizontal"
+    ],
+    "conduction": [
+      "Complete left bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy"
+    ],
+    "ischemia": [
+      "Stemi: lateral wall",
+      "Stemi: anterior wall",
+      "Stemi: septal",
+      "Stemi: apical"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus bradycardia"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "64",
+    "patient_id": "ludb-24",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "rhythms",
+      "source_label": "Sinus bradycardia",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-014",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete left bundle branch block",
+      "name_ru": "Полная блокада левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Complete left bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-074"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-031",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anteroseptal myocardial infarction, acute or subacute",
+      "name_ru": "Переднеперегородочный инфаркт, острая или подострая стадия",
+      "source_field": "ischemia",
+      "source_label": "Stemi: septal",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-081"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-030",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anterior myocardial infarction, acute or subacute",
+      "name_ru": "Передний инфаркт, острая или подострая стадия",
+      "source_field": "ischemia",
+      "source_label": "Stemi: anterior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-083"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-032",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Lateral or high-lateral myocardial infarction, acute or subacute",
+      "name_ru": "Боковой или высокобоковой инфаркт, острая или подострая стадия",
+      "source_field": "ischemia",
+      "source_label": "Stemi: lateral wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-089"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/24.hea",
+      "sha256": "d1e3947d3fb09f96ccea2d56da07f7f93f15ab8669c9b49d2e7e45bdb821ce0c",
+      "size_bytes": 744,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.hea"
+    },
+    {
+      "path": "data/24.dat",
+      "sha256": "b9bc33cb3e6b0eab4a37c12d58c97f156d73570d25d205d720bb93ff97c34086",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.dat"
+    },
+    {
+      "path": "data/24.i",
+      "sha256": "f941f7e1d710d0c600ba04323d2892f836f8bb30dcf0f14b48ac7cbe607eddac",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.i"
+    },
+    {
+      "path": "data/24.ii",
+      "sha256": "39888e033e7217166d9dcfe2f71ce4108e1e749f935bd208ea2b69f0542068cc",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.ii"
+    },
+    {
+      "path": "data/24.iii",
+      "sha256": "84e80436e0150c618ecc62d627b893afcbb5f01d40c9bd79a6e9811a93a3fba2",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.iii"
+    },
+    {
+      "path": "data/24.avr",
+      "sha256": "43e7c9a4eb1fd9dc5c0aa76051b58df08db04f518093bb512d3496bf7bc24f68",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.avr"
+    },
+    {
+      "path": "data/24.avl",
+      "sha256": "1135e46517e11876517571b0cc32eec5d05265cdce48e46b520f5aec3bd7456b",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.avl"
+    },
+    {
+      "path": "data/24.avf",
+      "sha256": "51dce87824efca380fdc15f44521db643bbc18a8ee579fedb20e41e881d801fa",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.avf"
+    },
+    {
+      "path": "data/24.v1",
+      "sha256": "ce7195c24532a7ac081e156d4abbf754209513dd168132cb33302c673608e768",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.v1"
+    },
+    {
+      "path": "data/24.v2",
+      "sha256": "fd7fa9d0869cf6859d2c73a4c68e3bdf776b1b1729dac7a40817fee9a7a4b996",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.v2"
+    },
+    {
+      "path": "data/24.v3",
+      "sha256": "452997073b9fb347a00b28ef1ce58f9f7faad14294bd0589fec43a0a40510fe9",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.v3"
+    },
+    {
+      "path": "data/24.v4",
+      "sha256": "88eb731f4d5e0089f731d7ce21ffeb858d724e4d1f79ba255f0505bb2f2ef31e",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.v4"
+    },
+    {
+      "path": "data/24.v5",
+      "sha256": "e4406469ecfa54ab8a077d154d7815c5259cfcc59ec81596d6bd9886fa5506b1",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.v5"
+    },
+    {
+      "path": "data/24.v6",
+      "sha256": "e640147021c38eef7be5ef16de1b06aef2145052fc1e676b384f02d3dffc1241",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/24.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "56bd443922efa9d456569637e9de3f04830b51405351e67200ead75595a9bd99",
+  "original_id": "24",
+  "prepared_files_fingerprint_sha256": "ad174be060c68fd600d7a6b98705a54fcb802f31c5f02c20800ac6bcf7b7ca49",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-24.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "b9bc33cb3e6b0eab4a37c12d58c97f156d73570d25d205d720bb93ff97c34086",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-24.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 64",
+    "<sex>: M",
+    "<diagnoses>:",
+    "Rhythm: Sinus bradycardia.",
+    "Electric axis of the heart: horizontal.",
+    "Complete left bundle branch block.",
+    "Left atrial hypertrophy.",
+    "STEMI: anterior wall.",
+    "STEMI: lateral wall.",
+    "STEMI: septal.",
+    "STEMI: apical."
+  ],
+  "source_record_path": "data/24",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/24.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: horizontal"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Stemi: apical"
+    }
+  ],
+  "verification_status": "source_verified"
+}

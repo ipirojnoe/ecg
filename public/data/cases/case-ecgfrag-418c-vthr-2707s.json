@@ -1,0 +1,295 @@
+{
+  "case_id": "case-ecgfrag-418c-vthr-2707s",
+  "claim_ids": [
+    "CLM-AIVR-FEATURES",
+    "CLM-AV-DISSOCIATION",
+    "CLM-PAC-ABERRANT-BLOCKED",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PVT-TDP",
+    "CLM-RU-VA-AIVR-DEF",
+    "CLM-RU-VA-ARREST",
+    "CLM-RU-VA-CLASS-QRS-MORPH",
+    "CLM-RU-VA-CLASS-RATE",
+    "CLM-RU-VA-CLASS-TYPES",
+    "CLM-RU-VA-COMMON-ECG-SIGNS",
+    "CLM-RU-VA-MECHANISMS",
+    "CLM-RU-VA-PREEXCITED-AF-MIMIC",
+    "CLM-RU-VA-SUBSTRATE",
+    "CLM-RU-VA-VT-DEF",
+    "CLM-RU-VA-VT-DURATION",
+    "CLM-RU-VA-VT-MORPHOLOGY",
+    "CLM-RU-VA-WCT-AS-VT",
+    "CLM-TREMOR-AF-MIMIC",
+    "CLM-VT-CAPTURE-FUSION",
+    "CLM-VT-FEATURES",
+    "CLM-VT-SIGNIFICANCE",
+    "CLM-WCT-DIFFERENTIATION"
+  ],
+  "clinical_context": {
+    "age_display": "не указан",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "не указан",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-VT"
+  ],
+  "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 89,
+  "ecg_id": "ecgfrag-418c-vthr-2707s",
+  "ecg_summary": {
+    "duration_seconds": 2.884,
+    "leads": [
+      "col 1"
+    ],
+    "n_leads": 1,
+    "n_samples": 721,
+    "sampling_frequency_hz": 250.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Source folder/filename category 3_Threatening_VT, code VTHR (ventricular tachycardia, high rate), labels a short single-lead fragment cut from a VFDB rhythm episode; morphology subtype and 12-lead features are not available.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ecgfrag-vthr",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular tachycardia",
+      "name_ru": "Желудочковая тахикардия",
+      "source_field": "labels.source_label_codes[]",
+      "source_label": "source fragment category VTHR",
+      "source_label_field": "labels.source_label_codes",
+      "taxonomy_id": "DX-030"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": null,
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": null,
+    "sex": null
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": false,
+            "input": "task",
+            "task_ref": "case-ecgfrag-418c-vthr-2707s-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ecgfrag-418c-vthr-2707s.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kpfg-xs25",
+    "dataset_url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "e54a47ab35e8c068221817681df36e4ae95c7b3218203ff6d62c41ba7261c6c2",
+    "original_id": "418_C_VTHR_270_7s_frag",
+    "prepared_signal_sha256": "0fddc218f544d8c492a7dfe37335657cabb3f589ecbf9e01e5ca08f230c7f1cc",
+    "source_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/3_Threatening_VT/frag/418_C_VTHR_270_7s_frag.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "annotation_source": "Source dataset folder/filename category label; no beat annotations",
+    "diagnosis_labels": [
+      "Ventricular tachycardia, high rate (VTHR fragments of category 3_Threatening_VT)"
+    ],
+    "filename": "418_C_VTHR_270_7s_frag.hea",
+    "folder": "3_Threatening_VT",
+    "source_label_codes": [
+      "VTHR"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "litfl-accelerated-idioventricular-rhythm-aivr",
+    "litfl-av-block-3rd-degree-complete-heart-block",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "litfl-vt-versus-svt-ecg-library",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AIVR-FEATURES",
+        "CLM-AV-DISSOCIATION",
+        "CLM-PAC-ABERRANT-BLOCKED",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PVT-TDP",
+        "CLM-RU-VA-AIVR-DEF",
+        "CLM-RU-VA-ARREST",
+        "CLM-RU-VA-CLASS-QRS-MORPH",
+        "CLM-RU-VA-CLASS-RATE",
+        "CLM-RU-VA-CLASS-TYPES",
+        "CLM-RU-VA-COMMON-ECG-SIGNS",
+        "CLM-RU-VA-MECHANISMS",
+        "CLM-RU-VA-PREEXCITED-AF-MIMIC",
+        "CLM-RU-VA-SUBSTRATE",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-RU-VA-VT-DURATION",
+        "CLM-RU-VA-VT-MORPHOLOGY",
+        "CLM-RU-VA-WCT-AS-VT",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-VT-CAPTURE-FUSION",
+        "CLM-VT-FEATURES",
+        "CLM-VT-SIGNIFICANCE",
+        "CLM-WCT-DIFFERENTIATION"
+      ],
+      "correct_ids": [
+        "DX-030"
+      ],
+      "criteria_ids": [
+        "CRIT-VT"
+      ],
+      "explanation": "По метке набора данных на записи есть: «Желудочковая тахикардия». Три и более желудочковых комплекса подряд с частотой более 100 в мин. QRS широкие; при мономорфной форме одинаковы в каждом отведении, кроме сливных и захватов. Типичная ошибка: решить, что тахикардия наджелудочковая, только потому, что давление стабильно.",
+      "options": [
+        {
+          "id": "DX-029",
+          "label": "Желудочковая парасистолия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PARASYSTOLE-DEF"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: расстояние до предыдущего QRS меняется, а собственный интервал между экстрасистолами постоянен."
+          }
+        },
+        {
+          "id": "DX-031",
+          "label": "Ускоренный идиовентрикулярный ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AIVR-FEATURES",
+              "CLM-RU-VA-AIVR-DEF"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: широкие желудочковые комплексы с частотой до 100–120 в мин, часто со сливными."
+          }
+        },
+        {
+          "id": "DX-030",
+          "label": "Желудочковая тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-VA-VT-DEF",
+              "CLM-VT-FEATURES",
+              "CLM-RU-VA-COMMON-ECG-SIGNS"
+            ],
+            "text": "По метке набора данных эта находка есть. Признаки: три и более желудочковых комплекса подряд с частотой более 100 в мин. QRS широкие; при мономорфной форме одинаковы в каждом отведении, кроме сливных и захватов."
+          }
+        },
+        {
+          "id": "DX-028",
+          "label": "Парные желудочковые экстрасистолы",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PVC-COUPLET"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: две желудочковые экстрасистолы подряд."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ecgfrag-418c-vthr-2707s-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 089",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

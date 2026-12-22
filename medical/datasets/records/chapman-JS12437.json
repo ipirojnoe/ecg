@@ -1,0 +1,250 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS12437.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS12437",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-070"
+    },
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-071"
+    },
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-074"
+    },
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-075"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "BBB",
+        "code": "6374002",
+        "name": "bundle branch block"
+      },
+      {
+        "acronym": "ARH",
+        "code": "106068003",
+        "name": "atrial rhythm"
+      },
+      {
+        "acronym": "IIAVBII",
+        "code": "426183003",
+        "name": "mobitz type II atrioventricular block"
+      }
+    ],
+    "snomed_codes": [
+      "6374002",
+      "106068003",
+      "426183003"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "78",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS12437",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 106068003: atrial rhythm. 'atrial rhythm': a non-sinus atrial rhythm in the dataset's diagnostic vocabulary; mapped to ectopic atrial rhythm and queued for expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-106068003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ectopic atrial rhythm",
+      "name_ru": "Эктопический предсердный ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "106068003 atrial rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-009"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426183003: mobitz type II atrioventricular block. Mobitz type II atrioventricular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426183003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block, Mobitz type II",
+      "name_ru": "АВ-блокада II степени типа Мобитц II",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426183003 mobitz type II atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-044"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/13/130/JS12437.hea",
+      "sha256": "986ff43a33d9a309b87ee999105284ea227722c612e56e476ff996acb6c8e383",
+      "size_bytes": 651,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12437.hea"
+    },
+    {
+      "path": "WFDBRecords/13/130/JS12437.mat",
+      "sha256": "b49c85dc0b5553b6dda91baaee69053ce29e32ce7c69000c95158bcfd6458300",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12437.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "02fb0820b53babe64a76221ccc7adc09e854cf075596921b0bf602e0e8c753ec",
+  "original_id": "JS12437",
+  "prepared_files_fingerprint_sha256": "0f051894b49fc9273f95b9034dae6f1aa44f75708f2515f8d11b64103dcf20f5",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS12437.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "1806f1834d96b63603ec6d7740aa161f3d258ade29a80fa0b37fc6512ded704c",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS12437.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 78",
+    "Sex: Male",
+    "Dx: 6374002,106068003,426183003",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/13/130/JS12437",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12437.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "6374002 bundle branch block"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,310 @@
+{
+  "case_id": "case-chapman-JS10809",
+  "claim_ids": [
+    "CLM-AHA1-LA-RA-SWITCH",
+    "CLM-AJR-FEATURES",
+    "CLM-AT-FOCAL",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-ECTOPIC-ORIGIN",
+    "CLM-LEAD-REVERSAL",
+    "CLM-LEAD-REVERSAL-CLUES",
+    "CLM-WAP-MIGRATION",
+    "CLM-WAP-VS-MAT"
+  ],
+  "clinical_context": {
+    "age_display": "5 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-ECT-ATRIAL"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 158,
+  "ecg_id": "chapman-JS10809",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 106068003: atrial rhythm. 'atrial rhythm': a non-sinus atrial rhythm in the dataset's diagnostic vocabulary; mapped to ectopic atrial rhythm and queued for expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-106068003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ectopic atrial rhythm",
+      "name_ru": "Эктопический предсердный ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "106068003 atrial rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-009"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "5",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS10809",
+    "sex": "Female"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "ATRIAL_RHYTHM"
+              ],
+              "evidence": "labels.conditions: 106068003 atrial rhythm",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS10809-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS10809.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "d4d206dea787205b9ddacf0ce9dbeb4c181796cfbdf9875c39c1130eac7e2a35",
+    "original_id": "JS10809",
+    "prepared_signal_sha256": "c62d1cbfaf2cff37ec31916581f0c96c3de34e18ff8fcb04c53d042299b9b813",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/114/JS10809.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "ARH",
+        "code": "106068003",
+        "name": "atrial rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "106068003"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "aha-2007-part1",
+    "litfl-accelerated-junctional-rhythm-ajr",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-ecg-limb-lead-reversal-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "pmc-wandering-atrial-pacemaker"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA1-LA-RA-SWITCH",
+        "CLM-AJR-FEATURES",
+        "CLM-AT-FOCAL",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-ECTOPIC-ORIGIN",
+        "CLM-LEAD-REVERSAL",
+        "CLM-LEAD-REVERSAL-CLUES",
+        "CLM-WAP-MIGRATION",
+        "CLM-WAP-VS-MAT"
+      ],
+      "correct_ids": [
+        "DX-009"
+      ],
+      "criteria_ids": [
+        "CRIT-ECT-ATRIAL"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Эктопический предсердный ритм». Зубец P несинусовый: например, отрицательный в нижних отведениях. Интервал PR 120 мс или больше: источник в предсердиях, а не в АВ-соединении. Типичная ошибка: не проверить положение электродов: ошибка наложения имитирует эктопический предсердный ритм.",
+      "options": [
+        {
+          "id": "DX-008",
+          "label": "Блокада выхода из синусового узла",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SA-EXIT-BLOCK",
+              "CLM-SA-BLOCK-PATTERNS"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: выпадает зубец P вместе с QRS, пауза кратна обычному интервалу P–P."
+          }
+        },
+        {
+          "id": "DX-007",
+          "label": "Остановка (пауза) синусового узла",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARREST",
+              "CLM-SA-PT-CELLS"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: пауза более 3 секунд без зубцов P."
+          }
+        },
+        {
+          "id": "DX-009",
+          "label": "Эктопический предсердный ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-ECT-ATRIAL-RHYTHM"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: зубец P несинусовый: например, отрицательный в нижних отведениях. Интервал PR 120 мс или больше: источник в предсердиях, а не в АВ-соединении."
+          }
+        },
+        {
+          "id": "DX-010",
+          "label": "Предсердные экстрасистолы с нормальным проведением",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PAC-NORMAL"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: преждевременный зубец P другой формы, затем узкий QRS."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-chapman-JS10809-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 158",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

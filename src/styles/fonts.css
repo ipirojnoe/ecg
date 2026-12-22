@@ -1,0 +1,22 @@
+/* Bundled font for Russian and English text (decision D-38). Built by scripts/design/build_fonts.py. */
+@font-face {
+  font-family: 'Ubuntu derivative ECG Trainer';
+  src: url('/fonts/ubuntu-derivative-ecg-trainer.woff2') format('woff2');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/*
+ * Place holder while the bundled font loads: a local Arial-compatible font with the metrics of Ubuntu, so the text
+ * does not move when the real font arrives. Measured in Chrome on the Russian lesson texts: width ratio 1.001,
+ * ascent 93 %, descent 19 %.
+ */
+@font-face {
+  font-family: 'ECG Trainer Fallback';
+  src: local('Arial'), local('Liberation Sans');
+  size-adjust: 100.1%;
+  ascent-override: 93%;
+  descent-override: 19%;
+  line-gap-override: 0%;
+}

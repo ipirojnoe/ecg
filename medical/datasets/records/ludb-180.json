@@ -1,0 +1,329 @@
+{
+  "annotation_files": [
+    "data/180.i",
+    "data/180.ii",
+    "data/180.iii",
+    "data/180.avr",
+    "data/180.avl",
+    "data/180.avf",
+    "data/180.v1",
+    "data/180.v2",
+    "data/180.v3",
+    "data/180.v4",
+    "data/180.v5",
+    "data/180.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-180.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 120,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 1008,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      2.0,
+      1.0,
+      -2.0,
+      -3.0,
+      1.0,
+      0.0,
+      -2.0,
+      0.0,
+      -1.0,
+      -1.0,
+      1.0,
+      -1.0
+    ],
+    "gain_per_mv": [
+      1863.0,
+      1354.0,
+      742.0,
+      1570.0,
+      1253.0,
+      748.0,
+      1862.0,
+      1596.0,
+      1729.0,
+      1849.0,
+      1857.0,
+      2129.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-180",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: right axis deviation"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "34",
+    "patient_id": "ludb-180",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-rad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Right axis deviation",
+      "name_ru": "Отклонение электрической оси вправо",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: right axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-065"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/180.hea",
+      "sha256": "fcc96fc63bdeb611c57f4e0eb493f4065f0570d4fae864cf1fb25e231e22c263",
+      "size_bytes": 680,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.hea"
+    },
+    {
+      "path": "data/180.dat",
+      "sha256": "2e9d77d12a1d980ab27b237e18cc3ebfec5741b6b8c36e3a315b6cc1b3488f4b",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.dat"
+    },
+    {
+      "path": "data/180.i",
+      "sha256": "3b4cb4f32a8f14d809ee7fbe8476573bfc86ee6d430e91c4a9edefcaccfb7821",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.i"
+    },
+    {
+      "path": "data/180.ii",
+      "sha256": "72bf4e446bf26d2e3df79ed343c4a336bf0e58c86df20d08a79380d99ccc22d5",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.ii"
+    },
+    {
+      "path": "data/180.iii",
+      "sha256": "dced0eb8aabf10d4be46552638e1590773bdb901f531357035ea9e518eb43153",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.iii"
+    },
+    {
+      "path": "data/180.avr",
+      "sha256": "397265cae37eaec8b8034a01245c689d9c5ac5cf6267d975b31c994f29eb4b36",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.avr"
+    },
+    {
+      "path": "data/180.avl",
+      "sha256": "87d1d3d5fce2b2789679881eda11bae05bb4a34db052659e2088810f78ed31a4",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.avl"
+    },
+    {
+      "path": "data/180.avf",
+      "sha256": "9a8c32d76dd6109add2c044a4c8db47b54eb104b5c5502aeafeda067ef338f67",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.avf"
+    },
+    {
+      "path": "data/180.v1",
+      "sha256": "e8618c23134b6612e2f659b2c3318b3f17c72931f17d0b0b84eedf17539acd23",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.v1"
+    },
+    {
+      "path": "data/180.v2",
+      "sha256": "00ed043f60be381865636bd08511448c70bc60da58505fc056d2b2a16778532a",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.v2"
+    },
+    {
+      "path": "data/180.v3",
+      "sha256": "63921230f0f06c8332aa5f0a36d86300ad04ea778cb6ac6342e61c19940da0ce",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.v3"
+    },
+    {
+      "path": "data/180.v4",
+      "sha256": "2724af6c434a3fc9327e9271dab5a0fdabbd5102e6bc740ae8aa82539aa8a903",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.v4"
+    },
+    {
+      "path": "data/180.v5",
+      "sha256": "f6743944bd4bae8df23f30ea04d4e7e7599162f6b3e55748695193ced3c537d3",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.v5"
+    },
+    {
+      "path": "data/180.v6",
+      "sha256": "f5a2b5d3c4b00e4b7db4b7554eacefe686290f4c43b4dc93118b66825d2efd09",
+      "size_bytes": 170,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/180.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "4c1c5064151a40f6de8e9a10be3288ba06364dfee372750542313059cad4438d",
+  "original_id": "180",
+  "prepared_files_fingerprint_sha256": "54379dd24bd83aaf19cc814eb9a8750e6ddaf496008f7727efdebd670b36e6d0",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-180.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "2e9d77d12a1d980ab27b237e18cc3ebfec5741b6b8c36e3a315b6cc1b3488f4b",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-180.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 34",
+    "<sex>: F",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "Electric axis of the heart: right axis deviation.",
+    "Left atrial hypertrophy.",
+    "Left ventricular hypertrophy."
+  ],
+  "source_record_path": "data/180",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/180.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

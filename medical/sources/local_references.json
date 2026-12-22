@@ -1,0 +1,15 @@
+{
+  "references": [
+    {
+      "file_path": ".cache/sources/local/Tsimmerman_Klinicheskaya_elektrokardiografia.pdf",
+      "id": "local-zimmermann-clinical-electrocardiography",
+      "license": "Copyrighted book supplied locally; stored only in gitignored .cache; NOT redistributed; used only for TOC structure verification; no long quotations published.",
+      "pages": 415,
+      "retrieved_at": "2026-12-19",
+      "sha256": "6d8082ade32aa905400370f79d1680dc4ac67a7922f75e2fea37a43d0ece739d",
+      "title": "Циммерман Ф. Клиническая электрокардиография (OCR PDF, локальная копия пользователя)",
+      "used_for": "Verify 113-topic TOC numbering/categories; medical facts remain backed by AHA/LITFL/PhysioNet claims."
+    }
+  ],
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,280 @@
+.workstation {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: var(--space-5);
+  align-items: start;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  min-width: 0;
+}
+
+/* Its own scroll: the ECG stays on the screen while the protocol or the review is read. */
+.panel {
+  position: sticky;
+  top: calc(var(--topbar-height) + var(--space-4));
+  min-width: 0;
+  max-height: calc(100dvh - var(--topbar-height) - 2 * var(--space-4));
+  overflow-y: auto;
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.panelAction {
+  position: sticky;
+  bottom: calc(-1 * var(--space-4));
+  margin: var(--space-4) calc(-1 * var(--space-4)) calc(-1 * var(--space-4));
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface);
+}
+
+.panelAction > button {
+  width: 100%;
+}
+
+.provenance {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-sunken);
+}
+
+/* The text of the button stands on the edge of the column. */
+.provenanceToggle {
+  margin-inline: calc(-1 * var(--space-4));
+}
+
+.context {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-6);
+}
+
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1) var(--space-6);
+  margin: 0;
+}
+
+.facts > div {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+}
+
+.facts dt {
+  flex: none;
+  color: var(--color-text-muted);
+}
+
+.facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Protocol */
+.step {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.stepTitle {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.stepTitle > span {
+  flex: none;
+  color: var(--color-text-muted);
+}
+
+/* Two numbers in a row; a list or a text takes the whole width. */
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  align-items: start;
+}
+
+.fields > :has(select, textarea),
+.fields > :only-child {
+  grid-column: 1 / -1;
+}
+
+.task,
+.taskGroup {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.task legend {
+  padding: 0;
+  font-weight: 600;
+}
+
+/* Margin, not padding: the legend stands on the border line, above any padding of the fieldset. */
+.task + .task,
+.taskGroup {
+  margin-top: var(--space-4);
+}
+
+.task label:has(input[type='checkbox']) {
+  margin-inline: calc(-1 * var(--space-2));
+}
+
+.hint {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-info-bg);
+  color: var(--color-info-text);
+}
+
+/* Review */
+.review {
+  min-width: 0;
+  scroll-margin-top: calc(var(--topbar-height) + var(--space-3));
+}
+
+.review:focus {
+  outline: none;
+}
+
+.score {
+  font-size: var(--text-3xl);
+  line-height: var(--leading-3xl);
+  font-weight: 600;
+}
+
+.disputed {
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-warning-bg);
+  color: var(--color-warning-text);
+}
+
+.taskResult {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+.prompt {
+  color: var(--color-text-muted);
+  font-size: var(--text-md);
+  line-height: var(--leading-md);
+  font-weight: 400;
+  text-wrap: pretty;
+}
+
+.taskResult [data-status='correct'] strong,
+.mark[data-correct='true'] {
+  color: var(--color-success-text);
+}
+
+.taskResult [data-status='partial'] strong {
+  color: var(--color-warning-text);
+}
+
+.taskResult [data-status='incorrect'] strong,
+.mark[data-correct='false'] {
+  color: var(--color-danger-text);
+}
+
+.mark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.rationales .mark {
+  margin-left: var(--space-2);
+}
+
+/* The rows of both columns are shared, so an answer stands next to its reference. */
+.answers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-2) var(--space-4);
+  overflow-wrap: break-word;
+}
+
+.answerColumn {
+  display: grid;
+  grid-row: span 6;
+  grid-template-rows: subgrid;
+  align-content: start;
+}
+
+.rationales {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: 0;
+  list-style: none;
+}
+
+.rationales > li {
+  margin: 0;
+}
+
+.selfCheck {
+  margin: 0;
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.selfCheck > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.selfCheck dd {
+  margin: 0;
+  text-align: right;
+}
+
+.rawScroll {
+  max-height: 320px;
+}
+
+.rawLabels {
+  margin: 0;
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 1199.98px) {
+  .workstation {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panel {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .panelAction {
+    position: static;
+  }
+}

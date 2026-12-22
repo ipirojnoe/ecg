@@ -1,0 +1,2929 @@
+{
+  "checked_answers": 128,
+  "counts": {
+    "consistent": 84,
+    "contradicted": 14,
+    "inconclusive": 8,
+    "not_measured": 18,
+    "single_source": 4
+  },
+  "disclaimer": "Автоматическая сверка ключей ответов с измерениями. Не является экспертной проверкой; ключи ответов не меняет.",
+  "generated_by": "scripts/medical/crosscheck_answer_keys.py",
+  "guard_validation": {
+    "heart_rate": {
+      "enabled": true,
+      "guard": 5,
+      "median_pairwise_difference": 0.349,
+      "p95_pairwise_difference": 16.082,
+      "pairwise_differences": 622,
+      "unit": "bpm"
+    },
+    "pr_interval": {
+      "enabled": true,
+      "guard": 20,
+      "median_pairwise_difference": 4.0,
+      "p95_pairwise_difference": 30.0,
+      "pairwise_differences": 61,
+      "unit": "ms"
+    },
+    "qrs_amplitude_limb": {
+      "enabled": true,
+      "guard": 0.2,
+      "median_pairwise_difference": 0.028,
+      "p95_pairwise_difference": 0.242,
+      "pairwise_differences": 240,
+      "unit": "mV"
+    },
+    "qrs_amplitude_precordial": {
+      "enabled": true,
+      "guard": 0.2,
+      "median_pairwise_difference": 0.027,
+      "p95_pairwise_difference": 0.331,
+      "pairwise_differences": 240,
+      "unit": "mV"
+    },
+    "qrs_axis": {
+      "enabled": true,
+      "guard": 15,
+      "median_pairwise_difference": 6.389,
+      "p95_pairwise_difference": 28.434,
+      "pairwise_differences": 114,
+      "unit": "degrees"
+    },
+    "qrs_duration": {
+      "enabled": true,
+      "guard": 10,
+      "median_pairwise_difference": 6.0,
+      "p95_pairwise_difference": 24.0,
+      "pairwise_differences": 81,
+      "unit": "ms"
+    },
+    "qtc": {
+      "enabled": true,
+      "guard": 20,
+      "median_pairwise_difference": 12.0,
+      "p95_pairwise_difference": 91.0,
+      "pairwise_differences": 81,
+      "unit": "ms"
+    }
+  },
+  "measurers": {
+    "12sl": "PTB-XL+: алгоритм GE 12SL",
+    "gqrs": "сигнал: ЧСС по детектору GQRS",
+    "manual": "ручная разметка из набора данных",
+    "signal": "сигнал: амплитуда и ось по комплексам (детектор XQRS)",
+    "unig": "PTB-XL+: алгоритм Uni-G (Глазго)",
+    "xqrs": "сигнал: ЧСС по детектору XQRS"
+  },
+  "results": [
+    {
+      "case_id": "case-chapman-JS00013",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 1,
+      "ecg_id": "chapman-JS00013",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 57.887,
+        "xqrs": 57.742
+      }
+    },
+    {
+      "case_id": "case-chapman-JS00013",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 1,
+      "ecg_id": "chapman-JS00013",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS00072",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 2,
+      "ecg_id": "chapman-JS00072",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -32.234
+      }
+    },
+    {
+      "case_id": "case-chapman-JS00217",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 3,
+      "ecg_id": "chapman-JS00217",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "gqrs": 116.732,
+        "xqrs": 116.732
+      }
+    },
+    {
+      "case_id": "case-chapman-JS00217",
+      "criterion_id": "CRIT-RAD",
+      "display_number": 3,
+      "ecg_id": "chapman-JS00217",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-065",
+      "threshold": {
+        "claim_ids": [
+          "CLM-RAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": ">",
+        "unit": "degrees",
+        "value": 90
+      },
+      "values": {
+        "signal": 111.656
+      }
+    },
+    {
+      "case_id": "case-chapman-JS04677",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 152,
+      "ecg_id": "chapman-JS04677",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "gqrs": 126.977,
+        "xqrs": 124.611
+      }
+    },
+    {
+      "case_id": "case-chapman-JS09577",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 153,
+      "ecg_id": "chapman-JS09577",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 54.364,
+        "xqrs": 49.775
+      }
+    },
+    {
+      "case_id": "case-chapman-JS09577",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 153,
+      "ecg_id": "chapman-JS09577",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS10652",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 155,
+      "ecg_id": "chapman-JS10652",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "gqrs": 116.988,
+        "xqrs": 116.934
+      }
+    },
+    {
+      "case_id": "case-chapman-JS10652",
+      "criterion_id": "CRIT-RAD",
+      "display_number": 155,
+      "ecg_id": "chapman-JS10652",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-065",
+      "threshold": {
+        "claim_ids": [
+          "CLM-RAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": ">",
+        "unit": "degrees",
+        "value": 90
+      },
+      "values": {
+        "signal": 98.927
+      }
+    },
+    {
+      "case_id": "case-chapman-JS10685",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 156,
+      "ecg_id": "chapman-JS10685",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "not_measured",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11533",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 161,
+      "ecg_id": "chapman-JS11533",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11534",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 162,
+      "ecg_id": "chapman-JS11534",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 36.832,
+        "xqrs": 37.244
+      }
+    },
+    {
+      "case_id": "case-chapman-JS11534",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 162,
+      "ecg_id": "chapman-JS11534",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11537",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 163,
+      "ecg_id": "chapman-JS11537",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 58.14,
+        "xqrs": 55.147
+      }
+    },
+    {
+      "case_id": "case-chapman-JS11537",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 163,
+      "ecg_id": "chapman-JS11537",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11551",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 164,
+      "ecg_id": "chapman-JS11551",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11556",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 165,
+      "ecg_id": "chapman-JS11556",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11657",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 166,
+      "ecg_id": "chapman-JS11657",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 58.594,
+        "xqrs": 56.457
+      }
+    },
+    {
+      "case_id": "case-chapman-JS11657",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 166,
+      "ecg_id": "chapman-JS11657",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11657",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 166,
+      "ecg_id": "chapman-JS11657",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "not_measured",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS11811",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 167,
+      "ecg_id": "chapman-JS11811",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS12436",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 168,
+      "ecg_id": "chapman-JS12436",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "not_measured",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS12438",
+      "criterion_id": "CRIT-LBBB",
+      "display_number": 170,
+      "ecg_id": "chapman-JS12438",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "not_measured",
+      "taxonomy_id": "DX-074",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-LBBB",
+          "CLM-LBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS12460",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 171,
+      "ecg_id": "chapman-JS12460",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 40.214,
+        "xqrs": 40.193
+      }
+    },
+    {
+      "case_id": "case-chapman-JS12460",
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "display_number": 171,
+      "ecg_id": "chapman-JS12460",
+      "guard": 20,
+      "parameter": "qtc",
+      "status": "not_measured",
+      "taxonomy_id": "DX-109",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA4-QT-LIMITS",
+          "CLM-QT-NORMAL",
+          "CLM-QT-CAVEAT",
+          "CLM-AHA4-QT-LONGEST-LEAD"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 440
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS12460",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 171,
+      "ecg_id": "chapman-JS12460",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -48.023
+      }
+    },
+    {
+      "case_id": "case-chapman-JS19977",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 172,
+      "ecg_id": "chapman-JS19977",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "gqrs": 111.888,
+        "xqrs": 111.063
+      }
+    },
+    {
+      "case_id": "case-chapman-JS19977",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 172,
+      "ecg_id": "chapman-JS19977",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "not_measured",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS20119",
+      "criterion_id": "CRIT-PR-SHORT",
+      "display_number": 173,
+      "ecg_id": "chapman-JS20119",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-048",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SHORT-PR"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS20659",
+      "criterion_id": "CRIT-PR-SHORT",
+      "display_number": 174,
+      "ecg_id": "chapman-JS20659",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "not_measured",
+      "taxonomy_id": "DX-048",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SHORT-PR"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-chapman-JS21403",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 175,
+      "ecg_id": "chapman-JS21403",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "not_measured",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {}
+    },
+    {
+      "case_id": "case-ludb-1",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 7,
+      "ecg_id": "ludb-1",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 45.358,
+        "manual": 45.358,
+        "xqrs": 45.42
+      }
+    },
+    {
+      "case_id": "case-ludb-1",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 7,
+      "ecg_id": "ludb-1",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 20.431,
+        "signal": 17.584
+      }
+    },
+    {
+      "case_id": "case-ludb-10",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 100,
+      "ecg_id": "ludb-10",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 122.0
+      }
+    },
+    {
+      "case_id": "case-ludb-10",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 100,
+      "ecg_id": "ludb-10",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -65.601,
+        "signal": -39.803
+      }
+    },
+    {
+      "case_id": "case-ludb-103",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 101,
+      "ecg_id": "ludb-103",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {
+        "manual": 110.0
+      }
+    },
+    {
+      "case_id": "case-ludb-106",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 103,
+      "ecg_id": "ludb-106",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -20.95,
+        "signal": -15.304
+      }
+    },
+    {
+      "case_id": "case-ludb-108",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 104,
+      "ecg_id": "ludb-108",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "single_source",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 74.0
+      }
+    },
+    {
+      "case_id": "case-ludb-108",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 104,
+      "ecg_id": "ludb-108",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -131.11,
+        "signal": -49.273
+      }
+    },
+    {
+      "case_id": "case-ludb-108",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 104,
+      "ecg_id": "ludb-108",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -131.11,
+        "signal": -49.273
+      }
+    },
+    {
+      "case_id": "case-ludb-109",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 105,
+      "ecg_id": "ludb-109",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 3.278,
+        "signal": 3.011
+      }
+    },
+    {
+      "case_id": "case-ludb-118",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 9,
+      "ecg_id": "ludb-118",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 24.076,
+        "signal": 31.918
+      }
+    },
+    {
+      "case_id": "case-ludb-125",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 10,
+      "ecg_id": "ludb-125",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 56.657,
+        "manual": 56.657,
+        "xqrs": 39.714
+      }
+    },
+    {
+      "case_id": "case-ludb-125",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 10,
+      "ecg_id": "ludb-125",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "single_source",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 134.0
+      }
+    },
+    {
+      "case_id": "case-ludb-125",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 10,
+      "ecg_id": "ludb-125",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -38.444,
+        "signal": -38.516
+      }
+    },
+    {
+      "case_id": "case-ludb-125",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 10,
+      "ecg_id": "ludb-125",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -38.444,
+        "signal": -38.516
+      }
+    },
+    {
+      "case_id": "case-ludb-127",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 11,
+      "ecg_id": "ludb-127",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "manual": 40.0,
+        "xqrs": 41.143
+      }
+    },
+    {
+      "case_id": "case-ludb-128",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 106,
+      "ecg_id": "ludb-128",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 53.428,
+        "manual": 53.113,
+        "xqrs": 56.121
+      }
+    },
+    {
+      "case_id": "case-ludb-13",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 12,
+      "ecg_id": "ludb-13",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {
+        "manual": 242.0
+      }
+    },
+    {
+      "case_id": "case-ludb-13",
+      "criterion_id": "CRIT-ILBBB",
+      "display_number": 12,
+      "ecg_id": "ludb-13",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "single_source",
+      "taxonomy_id": "DX-075",
+      "threshold": {
+        "claim_ids": [
+          "CLM-ILBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 160.0
+      }
+    },
+    {
+      "case_id": "case-ludb-13",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 12,
+      "ecg_id": "ludb-13",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 22.92,
+        "signal": 0.968
+      }
+    },
+    {
+      "case_id": "case-ludb-15",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 108,
+      "ecg_id": "ludb-15",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {
+        "manual": 204.0
+      }
+    },
+    {
+      "case_id": "case-ludb-15",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 108,
+      "ecg_id": "ludb-15",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -37.217,
+        "signal": -9.634
+      }
+    },
+    {
+      "case_id": "case-ludb-180",
+      "criterion_id": "CRIT-RAD",
+      "display_number": 109,
+      "ecg_id": "ludb-180",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-065",
+      "threshold": {
+        "claim_ids": [
+          "CLM-RAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": ">",
+        "unit": "degrees",
+        "value": 90
+      },
+      "values": {
+        "manual": 38.541,
+        "signal": 35.061
+      }
+    },
+    {
+      "case_id": "case-ludb-19",
+      "criterion_id": "CRIT-ILBBB",
+      "display_number": 110,
+      "ecg_id": "ludb-19",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "single_source",
+      "taxonomy_id": "DX-075",
+      "threshold": {
+        "claim_ids": [
+          "CLM-ILBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 130.0
+      }
+    },
+    {
+      "case_id": "case-ludb-19",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 110,
+      "ecg_id": "ludb-19",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 44.062,
+        "signal": 38.37
+      }
+    },
+    {
+      "case_id": "case-ludb-20",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 111,
+      "ecg_id": "ludb-20",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {
+        "manual": 208.0
+      }
+    },
+    {
+      "case_id": "case-ludb-21",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 16,
+      "ecg_id": "ludb-21",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -14.965,
+        "signal": -21.232
+      }
+    },
+    {
+      "case_id": "case-ludb-21",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 16,
+      "ecg_id": "ludb-21",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -14.965,
+        "signal": -21.232
+      }
+    },
+    {
+      "case_id": "case-ludb-22",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 17,
+      "ecg_id": "ludb-22",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 92.0
+      }
+    },
+    {
+      "case_id": "case-ludb-23",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 18,
+      "ecg_id": "ludb-23",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 146.0
+      }
+    },
+    {
+      "case_id": "case-ludb-23",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 18,
+      "ecg_id": "ludb-23",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -45.951,
+        "signal": -20.652
+      }
+    },
+    {
+      "case_id": "case-ludb-24",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 19,
+      "ecg_id": "ludb-24",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 50.661,
+        "manual": 50.661,
+        "xqrs": 50.542
+      }
+    },
+    {
+      "case_id": "case-ludb-24",
+      "criterion_id": "CRIT-LBBB",
+      "display_number": 19,
+      "ecg_id": "ludb-24",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-074",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-LBBB",
+          "CLM-LBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 150.0
+      }
+    },
+    {
+      "case_id": "case-ludb-26",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 112,
+      "ecg_id": "ludb-26",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 4.275,
+        "signal": -10.008
+      }
+    },
+    {
+      "case_id": "case-ludb-26",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 112,
+      "ecg_id": "ludb-26",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 4.275,
+        "signal": -10.008
+      }
+    },
+    {
+      "case_id": "case-ludb-38",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 22,
+      "ecg_id": "ludb-38",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -9.778,
+        "signal": 0.895
+      }
+    },
+    {
+      "case_id": "case-ludb-44",
+      "criterion_id": "CRIT-LBBB",
+      "display_number": 23,
+      "ecg_id": "ludb-44",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-074",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-LBBB",
+          "CLM-LBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 128.0
+      }
+    },
+    {
+      "case_id": "case-ludb-44",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 23,
+      "ecg_id": "ludb-44",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 64.839,
+        "signal": 63.29
+      }
+    },
+    {
+      "case_id": "case-ludb-51",
+      "criterion_id": "CRIT-LBBB",
+      "display_number": 113,
+      "ecg_id": "ludb-51",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-074",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-LBBB",
+          "CLM-LBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 160.0
+      }
+    },
+    {
+      "case_id": "case-ludb-51",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 113,
+      "ecg_id": "ludb-51",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -44.593,
+        "signal": -36.112
+      }
+    },
+    {
+      "case_id": "case-ludb-51",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 113,
+      "ecg_id": "ludb-51",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -44.593,
+        "signal": -36.112
+      }
+    },
+    {
+      "case_id": "case-ludb-54",
+      "criterion_id": "CRIT-SINUS-BRADY",
+      "display_number": 115,
+      "ecg_id": "ludb-54",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-003",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-BRADY"
+        ],
+        "operator": "<",
+        "unit": "bpm",
+        "value": 60
+      },
+      "values": {
+        "gqrs": 54.005,
+        "manual": 53.989,
+        "xqrs": 53.971
+      }
+    },
+    {
+      "case_id": "case-ludb-54",
+      "criterion_id": "CRIT-ILBBB",
+      "display_number": 115,
+      "ecg_id": "ludb-54",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-075",
+      "threshold": {
+        "claim_ids": [
+          "CLM-ILBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 84.0
+      }
+    },
+    {
+      "case_id": "case-ludb-54",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 115,
+      "ecg_id": "ludb-54",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": 43.351,
+        "signal": 34.234
+      }
+    },
+    {
+      "case_id": "case-ludb-55",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 116,
+      "ecg_id": "ludb-55",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -20.986,
+        "signal": -30.546
+      }
+    },
+    {
+      "case_id": "case-ludb-55",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 116,
+      "ecg_id": "ludb-55",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -20.986,
+        "signal": -30.546
+      }
+    },
+    {
+      "case_id": "case-ludb-57",
+      "criterion_id": "CRIT-RAD",
+      "display_number": 117,
+      "ecg_id": "ludb-57",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "contradicted",
+      "taxonomy_id": "DX-065",
+      "threshold": {
+        "claim_ids": [
+          "CLM-RAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": ">",
+        "unit": "degrees",
+        "value": 90
+      },
+      "values": {
+        "manual": 7.415,
+        "signal": 18.753
+      }
+    },
+    {
+      "case_id": "case-ludb-70",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 119,
+      "ecg_id": "ludb-70",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "contradicted",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "gqrs": 90.339,
+        "manual": 90.361,
+        "xqrs": 89.945
+      }
+    },
+    {
+      "case_id": "case-ludb-70",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 119,
+      "ecg_id": "ludb-70",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 90.0
+      }
+    },
+    {
+      "case_id": "case-ludb-72",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 26,
+      "ecg_id": "ludb-72",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 124.0
+      }
+    },
+    {
+      "case_id": "case-ludb-83",
+      "criterion_id": "CRIT-LBBB",
+      "display_number": 27,
+      "ecg_id": "ludb-83",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-074",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-LBBB",
+          "CLM-LBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 140.0
+      }
+    },
+    {
+      "case_id": "case-ludb-83",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 27,
+      "ecg_id": "ludb-83",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -76.001
+      }
+    },
+    {
+      "case_id": "case-ludb-83",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 27,
+      "ecg_id": "ludb-83",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "manual": -76.001
+      }
+    },
+    {
+      "case_id": "case-ludb-99",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 120,
+      "ecg_id": "ludb-99",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "manual": 84.0
+      }
+    },
+    {
+      "case_id": "case-ludb-99",
+      "criterion_id": "CRIT-RAD",
+      "display_number": 120,
+      "ecg_id": "ludb-99",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-065",
+      "threshold": {
+        "claim_ids": [
+          "CLM-RAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": ">",
+        "unit": "degrees",
+        "value": 90
+      },
+      "values": {
+        "manual": 103.978,
+        "signal": 109.09
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1075",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 32,
+      "ecg_id": "ptbxl-1075",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 100.0,
+        "unig": 100.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1239",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 125,
+      "ecg_id": "ptbxl-1239",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {
+        "12sl": 218.0,
+        "unig": 216.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1239",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 125,
+      "ecg_id": "ptbxl-1239",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -55.654,
+        "unig": -60.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1239",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 125,
+      "ecg_id": "ptbxl-1239",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -55.654,
+        "unig": -60.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1470",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 42,
+      "ecg_id": "ptbxl-1470",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 96.0,
+        "unig": 102.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-15059",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 43,
+      "ecg_id": "ptbxl-15059",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {
+        "12sl": 264.0,
+        "unig": 242.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1528",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 44,
+      "ecg_id": "ptbxl-1528",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "12sl": 109.0,
+        "gqrs": 108.349,
+        "unig": 108.0,
+        "xqrs": 121.535
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1528",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 44,
+      "ecg_id": "ptbxl-1528",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -51.554,
+        "unig": -47.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-1528",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 44,
+      "ecg_id": "ptbxl-1528",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -51.554,
+        "unig": -47.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-172",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 128,
+      "ecg_id": "ptbxl-172",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 136.0,
+        "unig": 134.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-172",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 128,
+      "ecg_id": "ptbxl-172",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -40.681,
+        "unig": -49.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-2262",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 54,
+      "ecg_id": "ptbxl-2262",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "12sl": 134.0,
+        "gqrs": 78.802,
+        "unig": 133.0,
+        "xqrs": 79.342
+      }
+    },
+    {
+      "case_id": "case-ptbxl-2262",
+      "criterion_id": "CRIT-RBBB",
+      "display_number": 54,
+      "ecg_id": "ptbxl-2262",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-070",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-RBBB-QRS",
+          "CLM-RBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 142.0,
+        "unig": 140.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-2262",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 54,
+      "ecg_id": "ptbxl-2262",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -71.5,
+        "unig": -79.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-234",
+      "criterion_id": "CRIT-PR-LONG",
+      "display_number": 130,
+      "ecg_id": "ptbxl-234",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-042",
+      "threshold": {
+        "claim_ids": [
+          "CLM-1AVB",
+          "CLM-PR-INTERVAL"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 200
+      },
+      "values": {
+        "12sl": 264.0,
+        "unig": 282.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-260",
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "display_number": 132,
+      "ecg_id": "ptbxl-260",
+      "guard": 20,
+      "parameter": "qtc",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-109",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA4-QT-LIMITS",
+          "CLM-QT-NORMAL",
+          "CLM-QT-CAVEAT",
+          "CLM-AHA4-QT-LONGEST-LEAD"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 440
+      },
+      "values": {
+        "12sl": 446.0,
+        "unig": 414.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-260",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 132,
+      "ecg_id": "ptbxl-260",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -51.996,
+        "unig": -33.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-260",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 132,
+      "ecg_id": "ptbxl-260",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -51.996,
+        "unig": -33.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-281",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 133,
+      "ecg_id": "ptbxl-281",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -65.262,
+        "unig": -67.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-2833",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 134,
+      "ecg_id": "ptbxl-2833",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {
+        "12sl": 118.0,
+        "unig": 130.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-286",
+      "criterion_id": "CRIT-LBBB",
+      "display_number": 135,
+      "ecg_id": "ptbxl-286",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-074",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA3-LBBB",
+          "CLM-LBBB-FEATURES"
+        ],
+        "operator": ">=",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 152.0,
+        "unig": 148.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-286",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 135,
+      "ecg_id": "ptbxl-286",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -51.772,
+        "unig": -42.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-2994",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 59,
+      "ecg_id": "ptbxl-2994",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": 4.014,
+        "unig": -26.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-320",
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "display_number": 63,
+      "ecg_id": "ptbxl-320",
+      "guard": 20,
+      "parameter": "qtc",
+      "status": "consistent",
+      "taxonomy_id": "DX-109",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA4-QT-LIMITS",
+          "CLM-QT-NORMAL",
+          "CLM-QT-CAVEAT",
+          "CLM-AHA4-QT-LONGEST-LEAD"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 440
+      },
+      "values": {
+        "12sl": 493.0,
+        "unig": 490.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-348",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 69,
+      "ecg_id": "ptbxl-348",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-072",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -23.444,
+        "unig": -29.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-348",
+      "criterion_id": "CRIT-LOW-VOLTAGE-LIMB",
+      "display_number": 69,
+      "ecg_id": "ptbxl-348",
+      "guard": 0.2,
+      "parameter": "qrs_amplitude_limb",
+      "status": "consistent",
+      "taxonomy_id": "DX-067",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LOW-VOLTAGE-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "mm",
+        "value": 5
+      },
+      "values": {
+        "12sl": 0.488,
+        "signal": 0.548,
+        "unig": 0.499
+      }
+    },
+    {
+      "case_id": "case-ptbxl-39",
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "display_number": 138,
+      "ecg_id": "ptbxl-39",
+      "guard": 20,
+      "parameter": "qtc",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-109",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA4-QT-LIMITS",
+          "CLM-QT-NORMAL",
+          "CLM-QT-CAVEAT",
+          "CLM-AHA4-QT-LONGEST-LEAD"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 440
+      },
+      "values": {
+        "12sl": 577.0,
+        "unig": 379.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-49",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 74,
+      "ecg_id": "ptbxl-49",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {
+        "12sl": 108.0,
+        "unig": 106.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-50",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 75,
+      "ecg_id": "ptbxl-50",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {
+        "12sl": 102.0,
+        "unig": 108.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-6962",
+      "criterion_id": "CRIT-LAD",
+      "display_number": 147,
+      "ecg_id": "ptbxl-6962",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-064",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": "<",
+        "unit": "degrees",
+        "value": -30
+      },
+      "values": {
+        "signal": -58.54,
+        "unig": -43.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-743",
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "display_number": 149,
+      "ecg_id": "ptbxl-743",
+      "guard": 20,
+      "parameter": "qtc",
+      "status": "contradicted",
+      "taxonomy_id": "DX-109",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA4-QT-LIMITS",
+          "CLM-QT-NORMAL",
+          "CLM-QT-CAVEAT",
+          "CLM-AHA4-QT-LONGEST-LEAD"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 440
+      },
+      "values": {
+        "12sl": 411.0,
+        "unig": 417.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-8048",
+      "criterion_id": "CRIT-IVCD",
+      "display_number": 78,
+      "ecg_id": "ptbxl-8048",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-076",
+      "threshold": {
+        "claim_ids": [
+          "CLM-QRS-WIDTH"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 100
+      },
+      "values": {
+        "12sl": 132.0,
+        "unig": 130.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-8191",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 150,
+      "ecg_id": "ptbxl-8191",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "12sl": 113.0,
+        "gqrs": 113.448,
+        "unig": 113.0,
+        "xqrs": 113.384
+      }
+    },
+    {
+      "case_id": "case-ptbxl-840",
+      "criterion_id": "CRIT-QT-PROLONGED",
+      "display_number": 151,
+      "ecg_id": "ptbxl-840",
+      "guard": 20,
+      "parameter": "qtc",
+      "status": "consistent",
+      "taxonomy_id": "DX-109",
+      "threshold": {
+        "claim_ids": [
+          "CLM-AHA4-QT-LIMITS",
+          "CLM-QT-NORMAL",
+          "CLM-QT-CAVEAT",
+          "CLM-AHA4-QT-LONGEST-LEAD"
+        ],
+        "operator": ">",
+        "unit": "ms",
+        "value": 440
+      },
+      "values": {
+        "12sl": 532.0,
+        "unig": 483.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-8505",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 79,
+      "ecg_id": "ptbxl-8505",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "inconclusive",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 128.0,
+        "unig": 132.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-8754",
+      "criterion_id": "CRIT-PR-SHORT",
+      "display_number": 81,
+      "ecg_id": "ptbxl-8754",
+      "guard": 20,
+      "parameter": "pr_interval",
+      "status": "consistent",
+      "taxonomy_id": "DX-048",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SHORT-PR"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 130.0,
+        "unig": 128.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-8911",
+      "criterion_id": "CRIT-RAD",
+      "display_number": 83,
+      "ecg_id": "ptbxl-8911",
+      "guard": 15,
+      "parameter": "qrs_axis",
+      "status": "consistent",
+      "taxonomy_id": "DX-065",
+      "threshold": {
+        "claim_ids": [
+          "CLM-RAD-FEATURES",
+          "CLM-AXIS-RANGES"
+        ],
+        "operator": ">",
+        "unit": "degrees",
+        "value": 90
+      },
+      "values": {
+        "signal": 125.463,
+        "unig": 116.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-8911",
+      "criterion_id": "CRIT-LOW-VOLTAGE-LIMB",
+      "display_number": 83,
+      "ecg_id": "ptbxl-8911",
+      "guard": 0.2,
+      "parameter": "qrs_amplitude_limb",
+      "status": "consistent",
+      "taxonomy_id": "DX-067",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LOW-VOLTAGE-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "mm",
+        "value": 5
+      },
+      "values": {
+        "12sl": 0.473,
+        "signal": 0.526,
+        "unig": 0.488
+      }
+    },
+    {
+      "case_id": "case-ptbxl-9136",
+      "criterion_id": "CRIT-IRBBB",
+      "display_number": 84,
+      "ecg_id": "ptbxl-9136",
+      "guard": 10,
+      "parameter": "qrs_duration",
+      "status": "consistent",
+      "taxonomy_id": "DX-071",
+      "threshold": {
+        "claim_ids": [
+          "CLM-IRBBB-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "ms",
+        "value": 120
+      },
+      "values": {
+        "12sl": 98.0,
+        "unig": 102.0
+      }
+    },
+    {
+      "case_id": "case-ptbxl-943",
+      "criterion_id": "CRIT-SINUS-TACHY",
+      "display_number": 85,
+      "ecg_id": "ptbxl-943",
+      "guard": 5,
+      "parameter": "heart_rate",
+      "status": "consistent",
+      "taxonomy_id": "DX-004",
+      "threshold": {
+        "claim_ids": [
+          "CLM-SINUS-TACHY"
+        ],
+        "operator": ">",
+        "unit": "bpm",
+        "value": 100
+      },
+      "values": {
+        "12sl": 121.0,
+        "gqrs": 121.054,
+        "unig": 121.0,
+        "xqrs": 121.457
+      }
+    },
+    {
+      "case_id": "case-ptbxl-943",
+      "criterion_id": "CRIT-LOW-VOLTAGE-LIMB",
+      "display_number": 85,
+      "ecg_id": "ptbxl-943",
+      "guard": 0.2,
+      "parameter": "qrs_amplitude_limb",
+      "status": "consistent",
+      "taxonomy_id": "DX-067",
+      "threshold": {
+        "claim_ids": [
+          "CLM-LOW-VOLTAGE-FEATURES"
+        ],
+        "operator": "<",
+        "unit": "mm",
+        "value": 5
+      },
+      "values": {
+        "12sl": 0.536,
+        "signal": 0.649,
+        "unig": 0.607
+      }
+    }
+  ],
+  "schema_version": "1.0.0"
+}

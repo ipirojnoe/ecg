@@ -1,0 +1,407 @@
+{
+  "annotation_files": [
+    "data/7.i",
+    "data/7.ii",
+    "data/7.iii",
+    "data/7.avr",
+    "data/7.avl",
+    "data/7.avf",
+    "data/7.v1",
+    "data/7.v2",
+    "data/7.v3",
+    "data/7.v4",
+    "data/7.v5",
+    "data/7.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-7.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 78,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 645,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -1.0,
+      11.0,
+      12.0,
+      -6.0,
+      -7.0,
+      11.0,
+      0.0,
+      -5.0,
+      -2.0,
+      -2.0,
+      -3.0,
+      -2.0
+    ],
+    "gain_per_mv": [
+      481.0,
+      704.0,
+      934.0,
+      509.0,
+      645.0,
+      762.0,
+      1279.0,
+      1561.0,
+      1955.0,
+      1184.0,
+      856.0,
+      872.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-7",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: horizontal"
+    ],
+    "conduction": [],
+    "extrasystoles": [
+      "Atrial extrasystole, type: single pac",
+      "Atrial extrasystole: sa-nodal extrasystole"
+    ],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Right atrial overload",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [
+      "Stemi: lateral wall",
+      "Stemi: anterior wall",
+      "Stemi: septal",
+      "Stemi: apical"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "50",
+    "patient_id": "ludb-7",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-pac-01",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "extrasystoles",
+      "source_label": "Atrial extrasystole, type: single pac",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-027",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Right atrial abnormality",
+      "name_ru": "Изменения правого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Right atrial overload",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-059"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-031",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anteroseptal myocardial infarction, acute or subacute",
+      "name_ru": "Переднеперегородочный инфаркт, острая или подострая стадия",
+      "source_field": "ischemia",
+      "source_label": "Stemi: septal",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-081"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-030",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anterior myocardial infarction, acute or subacute",
+      "name_ru": "Передний инфаркт, острая или подострая стадия",
+      "source_field": "ischemia",
+      "source_label": "Stemi: anterior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-083"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-032",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Lateral or high-lateral myocardial infarction, acute or subacute",
+      "name_ru": "Боковой или высокобоковой инфаркт, острая или подострая стадия",
+      "source_field": "ischemia",
+      "source_label": "Stemi: lateral wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-089"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/7.hea",
+      "sha256": "719747bfb7a66e9f56c72e38c33f8f39208b805b38049f28ef6adebf4f6a541a",
+      "size_bytes": 849,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.hea"
+    },
+    {
+      "path": "data/7.dat",
+      "sha256": "2f547082da4e4ae80d1251ca4a5a7dd1e95af59856f787066dcabbdb2fffc712",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.dat"
+    },
+    {
+      "path": "data/7.i",
+      "sha256": "0d50b58ba95ec9194c8d5ae2130b30e8667d63a3987534d422fea99a3dcd0a8d",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.i"
+    },
+    {
+      "path": "data/7.ii",
+      "sha256": "41f5e963dabb84200ef3e3f66d9986a57e03aaec3e5f9483a37a4753476a588b",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.ii"
+    },
+    {
+      "path": "data/7.iii",
+      "sha256": "5d2ace8b89c141ece20806087d2b778b2793e73e599c3ea9aaa4e8a4b6636f58",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.iii"
+    },
+    {
+      "path": "data/7.avr",
+      "sha256": "d107b12a3cfd074c19395024d84b437e6e454943246f784faf64af8805303d71",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.avr"
+    },
+    {
+      "path": "data/7.avl",
+      "sha256": "a3a2393a17837106a0b4649c58f255c5767bce0ef1b0ce20baec0109d3f054d1",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.avl"
+    },
+    {
+      "path": "data/7.avf",
+      "sha256": "1e4ff9022140c017b7aced0cc358df9abd89b2c0b7afc5f6f4cc88bba7b3eb17",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.avf"
+    },
+    {
+      "path": "data/7.v1",
+      "sha256": "6b4539850f2bdec9512963c5b9228636aca359e17c255176c26f217ab11184f6",
+      "size_bytes": 124,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.v1"
+    },
+    {
+      "path": "data/7.v2",
+      "sha256": "55b15422c7eebf84a3d196d954ae87cb036138f2b7d89a5ea7533d006ef1901c",
+      "size_bytes": 128,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.v2"
+    },
+    {
+      "path": "data/7.v3",
+      "sha256": "edc4137419e7f03f5d7fa0516c1fe51b1d02ce565945f07a13c4bfa8854d2967",
+      "size_bytes": 130,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.v3"
+    },
+    {
+      "path": "data/7.v4",
+      "sha256": "49545cb00db8b3d929cda269aef8e12252fbcf2f2ac6fa26300872c81b9d60db",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.v4"
+    },
+    {
+      "path": "data/7.v5",
+      "sha256": "45b29d387864de70eabd909b537acd243d3f9a93572f1310ffa790045494b025",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.v5"
+    },
+    {
+      "path": "data/7.v6",
+      "sha256": "4eeaa15bfdc26dae5338db820074175cea391ecc8cdd4646e06f4d903bfbc338",
+      "size_bytes": 134,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/7.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "ca782355bb03a335b9644df2c85014b64718d292b4eae3d44157e1d5d9622e1e",
+  "original_id": "7",
+  "prepared_files_fingerprint_sha256": "71afa6b9fab1738a9dfb5bd62c6eba763b86456a44ea809fa2bcd51be587b1f8",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-7.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "2f547082da4e4ae80d1251ca4a5a7dd1e95af59856f787066dcabbdb2fffc712",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-7.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 50",
+    "<sex>: M",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "Electric axis of the heart: horizontal.",
+    "Atrial extrasystole: SA-nodal extrasystole.",
+    "Atrial extrasystole, type: single PAC.",
+    "Left atrial hypertrophy.",
+    "Right atrial overload.",
+    "Left ventricular hypertrophy.",
+    "STEMI: anterior wall.",
+    "STEMI: lateral wall.",
+    "STEMI: septal.",
+    "STEMI: apical."
+  ],
+  "source_record_path": "data/7",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/7.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: horizontal"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Stemi: apical"
+    }
+  ],
+  "verification_status": "source_verified"
+}

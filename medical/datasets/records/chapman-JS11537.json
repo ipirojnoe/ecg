@@ -1,0 +1,295 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS11537.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11537",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=55827005 left ventricular high voltage",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      },
+      {
+        "acronym": "LVHV",
+        "code": "55827005",
+        "name": "left ventricular high voltage"
+      },
+      {
+        "acronym": "SB",
+        "code": "426177001",
+        "name": "Sinus Bradycardia"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "SAB",
+        "code": "65778007",
+        "name": "sinoatrial block"
+      },
+      {
+        "acronym": "SA",
+        "code": "427393009",
+        "name": "Sinus Irregularity"
+      }
+    ],
+    "snomed_codes": [
+      "270492004",
+      "55827005",
+      "426177001",
+      "55930002",
+      "65778007",
+      "427393009"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "89",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11537",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 427393009: Sinus Irregularity. SA sinus irregularity (sinus arrhythmia).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-427393009",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus arrhythmia",
+      "name_ru": "Синусовая аритмия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "427393009 Sinus Irregularity",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-002"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426177001: Sinus Bradycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426177001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426177001 Sinus Bradycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 65778007: sinoatrial block. sinoatrial block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-65778007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinoatrial exit block",
+      "name_ru": "Блокада выхода из синусового узла",
+      "source_field": "labels.conditions[].code",
+      "source_label": "65778007 sinoatrial block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-008"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 55930002: s t changes. 's t changes', as PTB-XL NST_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-55930002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "55930002 s t changes",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/12/121/JS11537.hea",
+      "sha256": "a50a038ee38f605f0da8717702f49a3be0e41797543c4e9a5549e7d1481bc751",
+      "size_bytes": 710,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11537.hea"
+    },
+    {
+      "path": "WFDBRecords/12/121/JS11537.mat",
+      "sha256": "8dc395fa379df255ff25791770859bd6ab77b5023f822457c7d167c59b5c7657",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11537.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "1ffc4b59205ab03a819a58db041ec480d3b474e8951e1e661bc547860628a2ea",
+  "original_id": "JS11537",
+  "prepared_files_fingerprint_sha256": "a0590ece39b41b5296e805edafc34b6ba9c5797fb4538e019ebac733bc27bb35",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS11537.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "7b9cb7f7a2239d6135d42499265399b2dfba46804c481cfd7e29b29a0b59ed4e",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11537.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 89",
+    "Sex: Male",
+    "Dx: 270492004,55827005,426177001,55930002,65778007,427393009",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/12/121/JS11537",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11537.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "55827005 left ventricular high voltage"
+    }
+  ],
+  "verification_status": "source_verified"
+}

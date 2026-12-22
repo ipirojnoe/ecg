@@ -1,0 +1,483 @@
+{
+  "case_id": "case-ptbxl-172",
+  "claim_ids": [
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-AHA3-IRBBB-HEALTHY",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AHA3-TERMS-NOT-REC",
+    "CLM-AHA5-LVH-LAFB",
+    "CLM-AHA5-LVH-RBBB",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-IRBBB-FEATURES",
+    "CLM-LAD-CAUSE-LIST",
+    "CLM-LAD-CAUSES",
+    "CLM-LAD-FEATURES",
+    "CLM-LAFB-FEATURES",
+    "CLM-LAFB-MECHANISM",
+    "CLM-LBBB-MECHANISM",
+    "CLM-LVH-SOKOLOW",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-RBBB-FEATURES",
+    "CLM-RBBB-MECHANISM",
+    "CLM-RU-BRADY-ALTERNATING-BBB",
+    "CLM-RU-BRADY-ECG-FASCICLES",
+    "CLM-RU-BRADY-FASCICULAR-CLASS",
+    "CLM-RU-BRADY-IHD",
+    "CLM-RU-BRADY-MASKED-BBB",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RVH-FEATURES",
+    "CLM-RVH-RBBB-CAUSES",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY",
+    "CLM-UDMI4-TABLE3"
+  ],
+  "clinical_context": {
+    "age_display": "62 года",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-LAFB",
+    "CRIT-NSR-RATE",
+    "CRIT-RBBB"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 128,
+  "ecg_id": "ptbxl-172",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "NSR",
+        "original": "Normal sinus rhythm",
+        "text_ru": "Синусовый ритм, частота в норме"
+      },
+      {
+        "code": "RBBB",
+        "original": "Right bundle branch block",
+        "text_ru": "Блокада правой ножки пучка Гиса"
+      },
+      {
+        "code": "AFB",
+        "original": "Left anterior fascicular block",
+        "text_ru": "Блокада передней ветви левой ножки пучка Гиса"
+      },
+      {
+        "code": "BIFB",
+        "original": "*** Bifascicular block ***",
+        "text_ru": "Двухпучковая блокада"
+      },
+      {
+        "code": "LT",
+        "original": "T wave abnormality, consider lateral ischemia",
+        "text_ru": "Изменения T, возможна ишемия боковой стенки"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-SR",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "scp_acceptance": "likelihood_unknown_confirmed_by_report",
+      "scp_likelihood": 0.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "SR",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-CRBBB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete right bundle branch block",
+      "name_ru": "Полная блокада правой ножки пучка Гиса",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "CRBBB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-070"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-LAFB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "LAFB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-072"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "62.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "20766",
+    "sex": "0"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-001"
+              ],
+              "evidence": "labels.scp_codes: SR",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-172-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-172.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "97f90afd0756e9bcf69da96e27efec768c3fd4160dc20182609029bb1b1c053e",
+    "original_id": "172",
+    "prepared_signal_sha256": "67936a95107482aa640cdffe444387f6bbee03f6dd5110cb7c8ad1fa378b24df",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/00000/00172_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": null,
+    "infarction_stadium1": null,
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "NSR",
+        "RBBB",
+        "AFB",
+        "BIFB",
+        "LT",
+        "AB"
+      ],
+      "statements_ext": [
+        "('NSR', 100.0)",
+        "('RBBB', 100.0)",
+        "('AFB', 100.0)",
+        "('BIFB', 100.0)",
+        "('LT', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "sinusrytm svÅrbestÄmmbar el-axel lÅga qrs amplituder i extremitetsavledningarna hÖgersidigt skÄnkelblock",
+    "scp_codes": {
+      "CRBBB": 100.0,
+      "LAFB": 100.0,
+      "SR": 0.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения внутрижелудочкового проведения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "VI"
+  ],
+  "source_ids": [
+    "aha-2007-part2",
+    "aha-2009-part3",
+    "aha-2009-part5",
+    "litfl-left-anterior-fascicular-block-lafb-ecg-library",
+    "litfl-left-axis-deviation-lad-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-AHA3-IRBBB-HEALTHY",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA3-TERMS-NOT-REC",
+        "CLM-AHA5-LVH-LAFB",
+        "CLM-AHA5-LVH-RBBB",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-IRBBB-FEATURES",
+        "CLM-LAD-CAUSE-LIST",
+        "CLM-LAD-CAUSES",
+        "CLM-LAD-FEATURES",
+        "CLM-LAFB-FEATURES",
+        "CLM-LAFB-MECHANISM",
+        "CLM-LBBB-MECHANISM",
+        "CLM-LVH-SOKOLOW",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-RBBB-FEATURES",
+        "CLM-RBBB-MECHANISM",
+        "CLM-RU-BRADY-ALTERNATING-BBB",
+        "CLM-RU-BRADY-ECG-FASCICLES",
+        "CLM-RU-BRADY-FASCICULAR-CLASS",
+        "CLM-RU-BRADY-IHD",
+        "CLM-RU-BRADY-MASKED-BBB",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RVH-FEATURES",
+        "CLM-RVH-RBBB-CAUSES",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-UDMI4-TABLE3"
+      ],
+      "correct_ids": [
+        "DX-001",
+        "DX-070",
+        "DX-072"
+      ],
+      "criteria_ids": [
+        "CRIT-LAFB",
+        "CRIT-NSR-RATE",
+        "CRIT-RBBB"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовый ритм» — нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин; «Полная блокада правой ножки пучка Гиса» — QRS 120 мс и шире, RSR' в V1, широкий S в I и V6; «Блокада передней ветви левой ножки пучка Гиса» — ось от −45° до −90°, rS в II, III, aVF и qR в I, aVL.",
+      "options": [
+        {
+          "id": "DX-003",
+          "label": "Синусовая брадикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-BRADY",
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм реже 60 в мин, каждый зубец P проведён."
+          }
+        },
+        {
+          "id": "DX-072",
+          "label": "Блокада передней ветви левой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-LAFB-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: ось отклонена влево, обычно от −45° до −90°. qR в I и aVL, rS в II, III, aVF."
+          }
+        },
+        {
+          "id": "DX-070",
+          "label": "Полная блокада правой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AHA3-RBBB-QRS",
+              "CLM-RBBB-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: QRS 120 мс или шире у взрослых. RSR' в V1–V3 и широкий сглаженный S в I, aVL, V5–V6."
+          }
+        },
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARRHYTHMIA"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+          }
+        },
+        {
+          "id": "DX-073",
+          "label": "Блокада задней ветви левой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-LPFB-FEATURES",
+              "CLM-LPFB-MECH-EXCLUDE"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: ось правее +90°, rS в I и aVL, qR в нижних отведениях, других причин нет."
+          }
+        },
+        {
+          "id": "DX-001",
+          "label": "Синусовый ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-172-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 128",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

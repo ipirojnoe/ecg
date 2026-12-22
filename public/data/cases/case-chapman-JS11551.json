@@ -1,0 +1,729 @@
+{
+  "case_id": "case-chapman-JS11551",
+  "claim_ids": [
+    "CLM-1AVB",
+    "CLM-1AVB-BENIGN",
+    "CLM-AHA4-ISOLATED-T",
+    "CLM-AHA4-MINOR-T",
+    "CLM-AHA4-PRIMARY-REPOL",
+    "CLM-AHA4-ST-DEP",
+    "CLM-AHA4-T-LATERAL-NEG",
+    "CLM-AHA4-T-LOW",
+    "CLM-AHA4-TWAVE-REPORT",
+    "CLM-ECTOPIC-ORIGIN",
+    "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+    "CLM-ESCAPE-MECHANISM",
+    "CLM-FIXED-AVB",
+    "CLM-ISCHEMIA-ST",
+    "CLM-J-DEPRESSION",
+    "CLM-JUNCTIONAL-ESCAPE",
+    "CLM-MOBITZ1",
+    "CLM-MOBITZ2",
+    "CLM-NSR-FEATURES",
+    "CLM-PAC-ABERRANT-BLOCKED",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PAC-NORMAL",
+    "CLM-PAC-SIGNIFICANCE",
+    "CLM-PERSISTENT-JUVENILE-T",
+    "CLM-PJC-FEATURES",
+    "CLM-PJC-TIMING",
+    "CLM-PR-INTERVAL",
+    "CLM-RU-BRADY-ATROPINE-TEST",
+    "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+    "CLM-RU-BRADY-AVB-1-DEF",
+    "CLM-RU-BRADY-AVB-DEF",
+    "CLM-RU-BRADY-AVB-LEVEL",
+    "CLM-RU-BRADY-CAUSES",
+    "CLM-RU-BRADY-CLINICAL",
+    "CLM-RU-BRADY-DX-CRITERIA",
+    "CLM-RU-BRADY-ECG-12-LEAD",
+    "CLM-RU-BRADY-FUNCTIONAL-1AVB",
+    "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+    "CLM-RU-NSTE-NONSPECIFIC",
+    "CLM-RU-NSTE-SERIAL-ECG",
+    "CLM-RU-SVT-FOCAL-AT-MECH",
+    "CLM-RU-SVT-PAC-BURDEN",
+    "CLM-RU-SVT-PAC-PR-JUMP",
+    "CLM-RU-VA-PVC-DEF",
+    "CLM-RU-VA-PVC-MORPHOLOGY",
+    "CLM-SA-BLOCK-PATTERNS",
+    "CLM-SA-EXIT-BLOCK",
+    "CLM-SA-PT-CELLS",
+    "CLM-SINUS-ARREST"
+  ],
+  "clinical_context": {
+    "age_display": "86 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-JUNCTIONAL-ESCAPE",
+    "CRIT-NONSPECIFIC-STT",
+    "CRIT-PAC",
+    "CRIT-PR-LONG"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 164,
+  "ecg_id": "chapman-JS11551",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-284470004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "labels.conditions[].code",
+      "source_label": "284470004 atrial premature beats",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 251170000: blocked premature atrial contraction. blocked premature atrial contraction.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-251170000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Blocked premature atrial complexes",
+      "name_ru": "Блокированные предсердные экстрасистолы",
+      "source_field": "labels.conditions[].code",
+      "source_label": "251170000 blocked premature atrial contraction",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-012"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426995002: junctional escape beat. JEB junctional escape beat.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426995002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional escape complexes",
+      "name_ru": "АВ-узловые выскальзывающие комплексы",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426995002 junctional escape beat",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-024"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164934002: T wave Change",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164934002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164934002 T wave Change",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "86",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS11551",
+    "sex": "Male"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS11551-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS11551.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "ad814f0a48b65b0c90a9dfd1b86b43f7b65f062f937b2a82cc8209cdf6c18344",
+    "original_id": "JS11551",
+    "prepared_signal_sha256": "46280fce4dc2ef09e10a2ad5f66218d4572a414ae1a66696467d7e2dfe91d773",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11551.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "APB",
+        "code": "284470004",
+        "name": "atrial premature beats"
+      },
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      },
+      {
+        "acronym": "TWC",
+        "code": "164934002",
+        "name": "T wave Change"
+      },
+      {
+        "acronym": "JEB",
+        "code": "426995002",
+        "name": "junctional escape beat"
+      },
+      {
+        "acronym": "BPAC",
+        "code": "251170000",
+        "name": "blocked premature atrial contraction"
+      }
+    ],
+    "snomed_codes": [
+      "284470004",
+      "270492004",
+      "164934002",
+      "426995002",
+      "251170000"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии проведения в АВ-соединении",
+    "Изменения сегмента ST, зубцов T и U",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "II",
+    "IX"
+  ],
+  "source_ids": [
+    "aha-2009-part4",
+    "esc-2023-acs",
+    "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+    "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon",
+    "litfl-av-block-2nd-degree-mobitz-ii-hay-block",
+    "litfl-first-degree-heart-block-ecg-library",
+    "litfl-j-point-ecg-library",
+    "litfl-junctional-escape-rhythm-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-pr-interval-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-premature-junctional-complex-pjc",
+    "litfl-sinoatrial-exit-block-ecg-library",
+    "litfl-sinus-node-dysfunction-sick-sinus-syndrome",
+    "litfl-t-wave-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "rko-2024-nste-acs",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-1AVB",
+        "CLM-1AVB-BENIGN",
+        "CLM-AHA4-ISOLATED-T",
+        "CLM-AHA4-MINOR-T",
+        "CLM-AHA4-PRIMARY-REPOL",
+        "CLM-AHA4-ST-DEP",
+        "CLM-AHA4-T-LATERAL-NEG",
+        "CLM-AHA4-T-LOW",
+        "CLM-AHA4-TWAVE-REPORT",
+        "CLM-ECTOPIC-ORIGIN",
+        "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+        "CLM-ESCAPE-MECHANISM",
+        "CLM-FIXED-AVB",
+        "CLM-ISCHEMIA-ST",
+        "CLM-J-DEPRESSION",
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-MOBITZ1",
+        "CLM-MOBITZ2",
+        "CLM-NSR-FEATURES",
+        "CLM-PAC-ABERRANT-BLOCKED",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PAC-NORMAL",
+        "CLM-PAC-SIGNIFICANCE",
+        "CLM-PERSISTENT-JUVENILE-T",
+        "CLM-PJC-FEATURES",
+        "CLM-PJC-TIMING",
+        "CLM-PR-INTERVAL",
+        "CLM-RU-BRADY-ATROPINE-TEST",
+        "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+        "CLM-RU-BRADY-AVB-1-DEF",
+        "CLM-RU-BRADY-AVB-DEF",
+        "CLM-RU-BRADY-AVB-LEVEL",
+        "CLM-RU-BRADY-CAUSES",
+        "CLM-RU-BRADY-CLINICAL",
+        "CLM-RU-BRADY-DX-CRITERIA",
+        "CLM-RU-BRADY-ECG-12-LEAD",
+        "CLM-RU-BRADY-FUNCTIONAL-1AVB",
+        "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+        "CLM-RU-NSTE-NONSPECIFIC",
+        "CLM-RU-NSTE-SERIAL-ECG",
+        "CLM-RU-SVT-FOCAL-AT-MECH",
+        "CLM-RU-SVT-PAC-BURDEN",
+        "CLM-RU-SVT-PAC-PR-JUMP",
+        "CLM-RU-VA-PVC-DEF",
+        "CLM-RU-VA-PVC-MORPHOLOGY",
+        "CLM-SA-BLOCK-PATTERNS",
+        "CLM-SA-EXIT-BLOCK",
+        "CLM-SA-PT-CELLS",
+        "CLM-SINUS-ARREST"
+      ],
+      "criteria_ids": [
+        "CRIT-JUNCTIONAL-ESCAPE",
+        "CRIT-NONSPECIFIC-STT",
+        "CRIT-PAC",
+        "CRIT-PR-LONG"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Предсердные экстрасистолы с нормальным проведением» — преждевременный зубец P другой формы, затем узкий QRS; «Блокированные предсердные экстрасистолы» — пауза начинается с преждевременного зубца P, часто скрытого в T; «АВ-узловые выскальзывающие комплексы» — узкий QRS приходит поздно, после паузы, без связанного зубца P; «АВ-блокада I степени» — PR более 200 мс, каждый P проведён; «Неспецифические изменения ST-T» — изменения ST и T ниже порогов ишемии, причина не видна.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-010",
+            "DX-012",
+            "DX-024",
+            "DX-042"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-042",
+              "label": "АВ-блокада I степени",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-1AVB",
+                  "CLM-RU-BRADY-AVB-1-DEF"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: интервал PR более 200 мс. За каждым зубцом P следует QRS, выпадений нет."
+              }
+            },
+            {
+              "id": "DX-011",
+              "label": "Предсердные экстрасистолы с аберрантным проведением",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PAC-HIDDEN-ABERRANT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: изменённому QRS предшествует преждевременный зубец P."
+              }
+            },
+            {
+              "id": "DX-024",
+              "label": "АВ-узловые выскальзывающие комплексы",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-ESCAPE-MECHANISM",
+                  "CLM-JUNCTIONAL-ESCAPE"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: комплекс появляется поздно, после паузы: импульс сверху не пришёл вовремя. QRS обычно узкий, менее 120 мс, без связанного с ним предшествующего зубца P."
+              }
+            },
+            {
+              "id": "DX-013",
+              "label": "Многофокусный предсердный ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-MAT-FEATURES",
+                  "CLM-MAT-EXCLUDE"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: не менее трёх форм P в одном отведении, изолиния между ними сохранена."
+              }
+            },
+            {
+              "id": "DX-009",
+              "label": "Эктопический предсердный ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-ECT-ATRIAL-RHYTHM"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P отрицательный в нижних отведениях, PR 120 мс или больше."
+              }
+            },
+            {
+              "id": "DX-012",
+              "label": "Блокированные предсердные экстрасистолы",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PAC-ABERRANT-BLOCKED",
+                  "CLM-PAC-HIDDEN-ABERRANT"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: преждевременный зубец P другой формы без следующего за ним QRS. После него обычно пауза: синусовый узел перезапускается."
+              }
+            },
+            {
+              "id": "DX-010",
+              "label": "Предсердные экстрасистолы с нормальным проведением",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PAC-NORMAL"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: преждевременный зубец P, отличающийся по форме от синусового. После него обычный узкий QRS, менее 120 мс."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PAC-NORMAL",
+                  "CLM-PAC-HIDDEN-ABERRANT",
+                  "CLM-JUNCTIONAL-ESCAPE",
+                  "CLM-ESCAPE-MECHANISM",
+                  "CLM-1AVB",
+                  "CLM-RU-BRADY-AVB-1-DEF"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Предсердные экстрасистолы с нормальным проведением» (преждевременный зубец P другой формы, затем узкий QRS); «Блокированные предсердные экстрасистолы» (пауза начинается с преждевременного зубца P, часто скрытого в T); «АВ-узловые выскальзывающие комплексы» (узкий QRS приходит поздно, после паузы, без связанного зубца P); «АВ-блокада I степени» (PR более 200 мс, каждый P проведён)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-068",
+              "label": "Низкая амплитуда в грудных отведениях",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в V1–V6 меньше 10 мм."
+              }
+            },
+            {
+              "id": "DX-059",
+              "label": "Изменения правого предсердия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P высокий и острый, более 2,5 мм в нижних отведениях."
+              }
+            },
+            {
+              "id": "DX-067",
+              "label": "Низкая амплитуда в отведениях от конечностей",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в отведениях от конечностей меньше 5 мм."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES",
+                  "CLM-RAE-FEATURES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Низкая амплитуда в грудных отведениях» (все QRS в V1–V6 меньше 10 мм); «Изменения правого предсердия» (P высокий и острый, более 2,5 мм в нижних отведениях); «Низкая амплитуда в отведениях от конечностей» (все QRS в отведениях от конечностей меньше 5 мм)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-106"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-107",
+              "label": "Постэкстрасистолические изменения зубца T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-POSTEXTRASYSTOLIC-T"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: T изменён только в первом комплексе после экстрасистолы."
+              }
+            },
+            {
+              "id": "DX-104",
+              "label": "Изменения ST-T, связанные с нарушениями внутрижелудочкового проведения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA4-SECONDARY-DIRECTION",
+                  "CLM-AHA4-SECONDARY-REPOL"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: QRS расширен, ST и T направлены противоположно ему."
+              }
+            },
+            {
+              "id": "DX-106",
+              "label": "Неспецифические изменения ST-T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: смещение ST меньше 0,05 мВ или инверсия T меньше 0,1 мВ. Причину по форме изменений назвать нельзя."
+              }
+            },
+            {
+              "id": "DX-105",
+              "label": "Изменения ST-T при подозрении на острый перикардит",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PERICARDITIS-FEATURES",
+                  "CLM-PR-SEGMENT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: распространённый вогнутый подъём ST с депрессией PR, реципрокная депрессия только в aVR и V1."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Неспецифические изменения ST-T» (изменения ST и T ниже порогов ишемии, причина не видна)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "EXT-18",
+              "label": "Нормальная ЭКГ",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°."
+              }
+            },
+            {
+              "id": "DX-112",
+              "label": "Неправильная установка электродов",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: в I перевёрнуты и P, и QRS, а V6 выглядит обычно."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1",
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES",
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3); «Нормальная ЭКГ» (синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°); «Неправильная установка электродов» (в I перевёрнуты и P, и QRS, а V6 выглядит обычно)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-chapman-JS11551-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 164",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

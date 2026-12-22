@@ -1,0 +1,23 @@
+{
+  "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+  "annotator": null,
+  "available": false,
+  "beats": [],
+  "dataset_id": "ptb-xl",
+  "ecg_id": "ptbxl-2047",
+  "events": [],
+  "lead_scope": null,
+  "limits": [
+    "No reference interval or waveform-marker measurements are available for this record."
+  ],
+  "n_samples": null,
+  "rhythm_annotations": [],
+  "sampling_frequency_hz": null,
+  "schema_version": "1.0.0",
+  "source_files": [],
+  "summary": {
+    "beat_count": 0,
+    "event_count": 0
+  },
+  "verification_status": "source_verified_no_annotations_provided"
+}

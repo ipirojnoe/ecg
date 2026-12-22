@@ -1,0 +1,441 @@
+{
+  "annotation_files": [
+    "124.atr"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/mitbih-124.json",
+    "annotation_source": "MIT-BIH .atr reference beat annotations",
+    "available": true,
+    "beat_count": 1619,
+    "beat_symbol_counts": {
+      "A": 2,
+      "F": 5,
+      "J": 29,
+      "R": 1531,
+      "V": 47,
+      "j": 5
+    },
+    "beat_symbols_present": [
+      "Atrial premature beat",
+      "Fusion of ventricular and normal beat",
+      "Nodal (junctional) escape beat",
+      "Nodal (junctional) premature beat",
+      "Premature ventricular contraction",
+      "Right bundle branch block beat"
+    ],
+    "event_count": 1634,
+    "rhythm_labels_present": [
+      "IVR",
+      "N",
+      "NOD",
+      "T"
+    ]
+  },
+  "calibration": {
+    "adc_resolution": [
+      11,
+      11
+    ],
+    "adc_zero": [
+      1024,
+      1024
+    ],
+    "baseline": [
+      1024.0,
+      1024.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C2F305",
+  "dataset_id": "mit-bih-arrhythmia",
+  "dataset_title": "MIT-BIH Arrhythmia Database",
+  "dataset_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 1805.5555555555557,
+  "ecg_id": "mitbih-124",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "MIT-BIH rhythm annotation N",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "source": "MIT-BIH beat annotation A",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "source": "MIT-BIH beat annotation A",
+      "taxonomy_id": "DX-011"
+    },
+    {
+      "source": "MIT-BIH beat annotation A",
+      "taxonomy_id": "DX-012"
+    },
+    {
+      "source": "MIT-BIH beat annotation V",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "source": "MIT-BIH rhythm annotation T",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "source": "MIT-BIH beat annotation V",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "source": "MIT-BIH rhythm annotation T",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "source": "MIT-BIH beat annotation V",
+      "taxonomy_id": "DX-028"
+    },
+    {
+      "source": "MIT-BIH beat annotation R",
+      "taxonomy_id": "DX-070"
+    },
+    {
+      "source": "MIT-BIH beat annotation R",
+      "taxonomy_id": "DX-071"
+    }
+  ],
+  "labels": {
+    "annotation_source": "MIT-BIH .atr beat and rhythm annotations (reference annotations)",
+    "beat_symbol_counts": {
+      "A": 2,
+      "F": 5,
+      "J": 29,
+      "R": 1531,
+      "V": 47,
+      "j": 5
+    },
+    "beat_symbols": [
+      "Atrial premature beat",
+      "Fusion of ventricular and normal beat",
+      "Nodal (junctional) escape beat",
+      "Nodal (junctional) premature beat",
+      "Premature ventricular contraction",
+      "Right bundle branch block beat"
+    ],
+    "rhythm_labels": [
+      "IVR",
+      "N",
+      "NOD",
+      "T"
+    ],
+    "rhythm_segments": [
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 238,
+        "end_ms": 286897.222222,
+        "end_sample": 103283,
+        "median_rate_bpm": 49.541,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 277.777778,
+        "start_sample": 100
+      },
+      {
+        "aux_note_raw": "(NOD",
+        "beat_count": 25,
+        "end_ms": 311000.0,
+        "end_sample": 111960,
+        "median_rate_bpm": 62.248,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "NOD",
+        "start_ms": 286897.222222,
+        "start_sample": 103283
+      },
+      {
+        "aux_note_raw": "(IVR",
+        "beat_count": 20,
+        "end_ms": 332219.444444,
+        "end_sample": 119599,
+        "median_rate_bpm": 57.294,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "IVR",
+        "start_ms": 311000.0,
+        "start_sample": 111960
+      },
+      {
+        "aux_note_raw": "(NOD",
+        "beat_count": 6,
+        "end_ms": 338555.555556,
+        "end_sample": 121880,
+        "median_rate_bpm": 55.959,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "NOD",
+        "start_ms": 332219.444444,
+        "start_sample": 119599
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 262,
+        "end_ms": 629536.111111,
+        "end_sample": 226633,
+        "median_rate_bpm": 54.135,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 338555.555556,
+        "start_sample": 121880
+      },
+      {
+        "aux_note_raw": "(IVR",
+        "beat_count": 8,
+        "end_ms": 638444.444444,
+        "end_sample": 229840,
+        "median_rate_bpm": 54.0,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "IVR",
+        "start_ms": 629536.111111,
+        "start_sample": 226633
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 356,
+        "end_ms": 1043858.333333,
+        "end_sample": 375789,
+        "median_rate_bpm": 52.683,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 638444.444444,
+        "start_sample": 229840
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 1055280.555556,
+        "end_sample": 379901,
+        "median_rate_bpm": 54.135,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1043858.333333,
+        "start_sample": 375789
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 4,
+        "end_ms": 1059775.0,
+        "end_sample": 381519,
+        "median_rate_bpm": 53.071,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1055280.555556,
+        "start_sample": 379901
+      },
+      {
+        "aux_note_raw": "(IVR",
+        "beat_count": 6,
+        "end_ms": 1066777.777778,
+        "end_sample": 384040,
+        "median_rate_bpm": 60.674,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "IVR",
+        "start_ms": 1059775.0,
+        "start_sample": 381519
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 296,
+        "end_ms": 1403913.888889,
+        "end_sample": 505409,
+        "median_rate_bpm": 52.174,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1066777.777778,
+        "start_sample": 384040
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 1414600.0,
+        "end_sample": 509256,
+        "median_rate_bpm": 57.909,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1403913.888889,
+        "start_sample": 505409
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 378,
+        "end_ms": 1805555.555556,
+        "end_sample": 650000,
+        "median_rate_bpm": 57.909,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1414600.0,
+        "start_sample": 509256
+      }
+    ]
+  },
+  "leads": [
+    "MLII",
+    "V4"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "header_comments": [
+      "77 M 1199 653 x2",
+      "Digoxin, Isordil, Quinidine",
+      "The PVCs are multiform.  The junctional escape beats follow PVCs."
+    ],
+    "patient_id": "mitbih-124"
+  },
+  "n_leads": 2,
+  "n_samples": 650000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference rhythm annotation NOD (nodal/AV junctional rhythm); rhythm annotation segment, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-rhythm-NOD",
+      "mapping_status": "source_label_mapped",
+      "median_rate_bpm": 62.248,
+      "name_en": "AV junctional rhythm",
+      "name_ru": "АВ-узловой ритм",
+      "rhythm_end_ms": 311000.0,
+      "rhythm_start_ms": 286897.222222,
+      "source_field": "labels.rhythm_segments",
+      "source_label": "MIT-BIH rhythm segment NOD (median 62.248 bpm)",
+      "source_label_field": "labels.rhythm_segments",
+      "taxonomy_id": "DX-021"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation j (nodal/junctional escape beat); expert beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-j",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional escape complexes",
+      "name_ru": "АВ-узловые выскальзывающие комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation j (count=5)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-024"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation J (nodal/junctional premature beat); expert beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-J",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature junctional complexes",
+      "name_ru": "Экстрасистолы из АВ-соединения",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation J (count=29)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-025"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference rhythm annotation IVR (idioventricular rhythm); mapped to AIVR only when annotated beat spacing within the segment is 50-120 bpm; accelerated rate is derived and requires expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-rhythm-IVR",
+      "mapping_status": "source_label_mapped",
+      "median_rate_bpm": 57.294,
+      "name_en": "Accelerated idioventricular rhythm",
+      "name_ru": "Ускоренный идиовентрикулярный ритм",
+      "rhythm_end_ms": 332219.444444,
+      "rhythm_start_ms": 311000.0,
+      "source_field": "labels.rhythm_segments",
+      "source_label": "MIT-BIH rhythm segment IVR (median 57.294 bpm)",
+      "source_label_field": "labels.rhythm_segments",
+      "taxonomy_id": "DX-031"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation F (fusion of ventricular and normal beat); beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-F",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Fusion complexes",
+      "name_ru": "Сливные комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation F (count=5)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-056"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Maps presence of reference beat annotations to the project data-literacy topic; no mono/polymorphic PVC inference.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-EXT-19",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Annotated beat and rhythm types in digital datasets",
+      "name_ru": "Аннотированные типы ударов и ритмов в цифровых датасетах",
+      "source_field": "annotations[].kind=beat",
+      "source_label": "MIT-BIH reference beat annotations present",
+      "source_label_field": "annotations.beats",
+      "taxonomy_id": "EXT-19"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "124.hea",
+      "sha256": "2200f917fe7a1fa817b79069a274d3291a6fa66289521af5e7d38edeb3e82bce",
+      "size_bytes": 219,
+      "url": "https://physionet.org/files/mitdb/1.0.0/124.hea"
+    },
+    {
+      "path": "124.dat",
+      "sha256": "296988e49d2653eb499ad0b17c46826b4296b7eaf94df3f76f1ba2dcdf6bc48b",
+      "size_bytes": 1950000,
+      "url": "https://physionet.org/files/mitdb/1.0.0/124.dat"
+    },
+    {
+      "path": "124.atr",
+      "sha256": "f9c8cac368f1f6ba8895ae47f5771c82597374c1e6b030385ca2eb186454677c",
+      "size_bytes": 3360,
+      "url": "https://physionet.org/files/mitdb/1.0.0/124.atr"
+    }
+  ],
+  "original_files_fingerprint_sha256": "38fe42cc95ce0a36a6e9b9c61f443f14914f0571c89840362b80b8d33c48859d",
+  "original_id": "124",
+  "prepared_files_fingerprint_sha256": "ce240210a4e3ffcfb87e00e4038896b75ef9416704f0b4428e9ee3b423405255",
+  "prepared_signal": {
+    "file": "data/ecg/signals/mitbih-124.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "d1bfa1c31b3606226be09d22095a3a576096a6b80ee987d3ffd457694414ab1e",
+    "size_bytes": 2600000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 360.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/mitbih-124.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 650000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_header_comments": [
+    "77 M 1199 653 x2",
+    "Digoxin, Isordil, Quinidine",
+    "The PVCs are multiform.  The junctional escape beats follow PVCs."
+  ],
+  "source_record_path": "124",
+  "source_url": "https://physionet.org/files/mitdb/1.0.0/124.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

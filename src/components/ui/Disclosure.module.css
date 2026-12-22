@@ -1,0 +1,35 @@
+.summary {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  width: fit-content;
+  min-height: calc(var(--target-size) - 8px);
+  padding: var(--space-1) 0;
+  color: var(--color-primary);
+  font-size: var(--text-sm);
+  line-height: var(--leading-md);
+  cursor: pointer;
+}
+
+.summary:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+/* The browser's own triangle gives way to the icon. */
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary svg {
+  flex: none;
+  transition: transform var(--motion-fast) ease;
+}
+
+details[open] > .summary svg {
+  transform: rotate(90deg);
+}
+
+.body {
+  padding: var(--space-2) 0 var(--space-1);
+}

@@ -1,0 +1,385 @@
+{
+  "case_id": "case-chapman-JS00013",
+  "claim_ids": [
+    "CLM-1AVB",
+    "CLM-1AVB-BENIGN",
+    "CLM-FIXED-AVB",
+    "CLM-JUNCTIONAL-ESCAPE",
+    "CLM-MOBITZ1",
+    "CLM-NSR-FEATURES",
+    "CLM-PR-INTERVAL",
+    "CLM-RU-BRADY-ATHLETE-BRADY",
+    "CLM-RU-BRADY-ATROPINE-TEST",
+    "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+    "CLM-RU-BRADY-AVB-1-DEF",
+    "CLM-RU-BRADY-AVB-2-DEF",
+    "CLM-RU-BRADY-AVB-DEF",
+    "CLM-RU-BRADY-AVB-LEVEL",
+    "CLM-RU-BRADY-CAROTID-SINUS-PAUSE",
+    "CLM-RU-BRADY-CAUSES",
+    "CLM-RU-BRADY-CLINICAL",
+    "CLM-RU-BRADY-DX-CRITERIA",
+    "CLM-RU-BRADY-DX-FORMULATION",
+    "CLM-RU-BRADY-ECG-12-LEAD",
+    "CLM-RU-BRADY-FUNCTIONAL-1AVB",
+    "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+    "CLM-RU-BRADY-PHYSIOLOGICAL-SINUS-BRADY",
+    "CLM-RU-BRADY-SND-DEF",
+    "CLM-SA-BLOCK-PATTERNS",
+    "CLM-SA-EXIT-BLOCK",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-BRADY-SA2"
+  ],
+  "clinical_context": {
+    "age_display": "54 года",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-PR-LONG",
+    "CRIT-SINUS-BRADY"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 1,
+  "ecg_id": "chapman-JS00013",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426177001: Sinus Bradycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426177001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426177001 Sinus Bradycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "54",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS00013",
+    "sex": "Male"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-003"
+              ],
+              "evidence": "labels.conditions: 426177001 Sinus Bradycardia",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS00013-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS00013.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "82a85d6805587660557e079d361866e0a03ed02827632cb9d4bc2f925bf4bb50",
+    "original_id": "JS00013",
+    "prepared_signal_sha256": "742bd885acdc4b8f926415d9c0a02bce57d4419c75e9c297d033de43e357cefb",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/01/010/JS00013.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "SB",
+        "code": "426177001",
+        "name": "Sinus Bradycardia"
+      },
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      }
+    ],
+    "snomed_codes": [
+      "426177001",
+      "270492004"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии проведения в АВ-соединении",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "II"
+  ],
+  "source_ids": [
+    "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+    "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon",
+    "litfl-first-degree-heart-block-ecg-library",
+    "litfl-junctional-escape-rhythm-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-pr-interval-ecg-library",
+    "litfl-sinoatrial-exit-block-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "minzdrav-2025-bradyarrhythmias"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-1AVB",
+        "CLM-1AVB-BENIGN",
+        "CLM-FIXED-AVB",
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-MOBITZ1",
+        "CLM-NSR-FEATURES",
+        "CLM-PR-INTERVAL",
+        "CLM-RU-BRADY-ATHLETE-BRADY",
+        "CLM-RU-BRADY-ATROPINE-TEST",
+        "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+        "CLM-RU-BRADY-AVB-1-DEF",
+        "CLM-RU-BRADY-AVB-2-DEF",
+        "CLM-RU-BRADY-AVB-DEF",
+        "CLM-RU-BRADY-AVB-LEVEL",
+        "CLM-RU-BRADY-CAROTID-SINUS-PAUSE",
+        "CLM-RU-BRADY-CAUSES",
+        "CLM-RU-BRADY-CLINICAL",
+        "CLM-RU-BRADY-DX-CRITERIA",
+        "CLM-RU-BRADY-DX-FORMULATION",
+        "CLM-RU-BRADY-ECG-12-LEAD",
+        "CLM-RU-BRADY-FUNCTIONAL-1AVB",
+        "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+        "CLM-RU-BRADY-PHYSIOLOGICAL-SINUS-BRADY",
+        "CLM-RU-BRADY-SND-DEF",
+        "CLM-SA-BLOCK-PATTERNS",
+        "CLM-SA-EXIT-BLOCK",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-BRADY-SA2"
+      ],
+      "correct_ids": [
+        "DX-003",
+        "DX-042"
+      ],
+      "criteria_ids": [
+        "CRIT-PR-LONG",
+        "CRIT-SINUS-BRADY"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовая брадикардия». Частота менее 60 в мин у взрослых в покое, у детей — ниже возрастной нормы. Ритм синусовый: нормальный зубец P перед каждым QRS, интервал PR постоянный. «АВ-блокада I степени». Интервал PR более 200 мс. За каждым зубцом P следует QRS, выпадений нет. Типичная ошибка: не заметить синоатриальную блокаду II степени типа II: на записи она бывает неотличима от синусовой брадикардии.",
+      "options": [
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARRHYTHMIA"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+          }
+        },
+        {
+          "id": "DX-043",
+          "label": "АВ-блокада II степени типа Мобитц I",
+          "rationale": {
+            "claim_ids": [
+              "CLM-MOBITZ1"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: PR нарастает перед выпадением QRS и укорочен сразу после него."
+          }
+        },
+        {
+          "id": "DX-004",
+          "label": "Синусовая тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-TACHY",
+              "CLM-RU-SVT-SINUS-TACHY-ECG"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание."
+          }
+        },
+        {
+          "id": "DX-003",
+          "label": "Синусовая брадикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-BRADY",
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота менее 60 в мин у взрослых в покое, у детей — ниже возрастной нормы. Ритм синусовый: нормальный зубец P перед каждым QRS, интервал PR постоянный."
+          }
+        },
+        {
+          "id": "DX-042",
+          "label": "АВ-блокада I степени",
+          "rationale": {
+            "claim_ids": [
+              "CLM-1AVB",
+              "CLM-RU-BRADY-AVB-1-DEF"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: интервал PR более 200 мс. За каждым зубцом P следует QRS, выпадений нет."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-chapman-JS00013-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 001",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

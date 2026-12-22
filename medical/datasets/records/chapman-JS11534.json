@@ -1,0 +1,328 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS11534.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11534",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=164930006 ST extension",
+      "taxonomy_id": "DX-106"
+    },
+    {
+      "source": "excluded label labels.conditions=77867006 decreased qt interval",
+      "taxonomy_id": "EXT-12"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "STE",
+        "code": "164930006",
+        "name": "ST extension"
+      },
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      },
+      {
+        "acronym": "IIAVBII",
+        "code": "426183003",
+        "name": "mobitz type II atrioventricular block"
+      },
+      {
+        "acronym": "SB",
+        "code": "426177001",
+        "name": "Sinus Bradycardia"
+      },
+      {
+        "acronym": "SQT",
+        "code": "77867006",
+        "name": "decreased qt interval"
+      },
+      {
+        "acronym": "ERV",
+        "code": "428417006",
+        "name": "Early repolarization of the ventricles"
+      },
+      {
+        "acronym": "JEB",
+        "code": "426995002",
+        "name": "junctional escape beat"
+      },
+      {
+        "acronym": "SA",
+        "code": "427393009",
+        "name": "Sinus Irregularity"
+      }
+    ],
+    "snomed_codes": [
+      "164930006",
+      "270492004",
+      "426183003",
+      "426177001",
+      "77867006",
+      "428417006",
+      "426995002",
+      "427393009"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "79",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11534",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 427393009: Sinus Irregularity. SA sinus irregularity (sinus arrhythmia).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-427393009",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus arrhythmia",
+      "name_ru": "Синусовая аритмия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "427393009 Sinus Irregularity",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-002"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426177001: Sinus Bradycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426177001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426177001 Sinus Bradycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426995002: junctional escape beat. JEB junctional escape beat.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426995002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional escape complexes",
+      "name_ru": "АВ-узловые выскальзывающие комплексы",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426995002 junctional escape beat",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-024"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426183003: mobitz type II atrioventricular block. Mobitz type II atrioventricular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426183003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block, Mobitz type II",
+      "name_ru": "АВ-блокада II степени типа Мобитц II",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426183003 mobitz type II atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-044"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 428417006: Early repolarization of the ventricles. ERV early repolarization.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-428417006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Isolated J-point elevation, early repolarization pattern",
+      "name_ru": "Изолированная элевация точки J, феномен ранней реполяризации",
+      "source_field": "labels.conditions[].code",
+      "source_label": "428417006 Early repolarization of the ventricles",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-096"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/12/121/JS11534.hea",
+      "sha256": "8ca58b4a588c8b8123471dd671b9656869b000c24921159658435d2aefdad848",
+      "size_bytes": 740,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11534.hea"
+    },
+    {
+      "path": "WFDBRecords/12/121/JS11534.mat",
+      "sha256": "adbe3d0af64d5fe60b311768d943121dd3b22f4f65724303300af6f2e68ede6e",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11534.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "ce20fcb3183d41042a0d5d441eee786f80391109da7e770bd19b0b6085f82bcd",
+  "original_id": "JS11534",
+  "prepared_files_fingerprint_sha256": "f2a624ec692bb92ff30d1b3a75c529568d1dc53ad997ea0b6779d86544a3ea21",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS11534.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "2742bc85e64e809d3687a2b6a506013013c011827b61b30a3f55c18e0fb91844",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11534.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 79",
+    "Sex: Male",
+    "Dx: 164930006,270492004,426183003,426177001,77867006,428417006,426995002,427393009",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/12/121/JS11534",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11534.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "164930006 ST extension"
+    },
+    {
+      "field": "labels.conditions",
+      "label": "77867006 decreased qt interval"
+    }
+  ],
+  "verification_status": "source_verified"
+}

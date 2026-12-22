@@ -1,0 +1,208 @@
+{
+  "annotation_files": [
+    "data/103.i",
+    "data/103.ii",
+    "data/103.iii",
+    "data/103.avr",
+    "data/103.avl",
+    "data/103.avf",
+    "data/103.v1",
+    "data/103.v2",
+    "data/103.v3",
+    "data/103.v4",
+    "data/103.v5",
+    "data/103.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -16.0,
+      -6.0,
+      10.0,
+      10.0,
+      -14.0,
+      2.0,
+      -3.0,
+      -3.0,
+      1.0,
+      -4.0,
+      -3.0,
+      -8.0
+    ],
+    "gain_per_mv": [
+      820.0,
+      854.0,
+      613.0,
+      770.0,
+      636.0,
+      660.0,
+      1155.0,
+      2100.0,
+      1420.0,
+      1615.0,
+      1920.0,
+      1915.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-103",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: horizontal"
+    ],
+    "conduction": [
+      "Non-specific intravintricular conduction delay"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Atrial flutter, typical"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "69",
+    "patient_id": "ludb-103",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-009",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "rhythms",
+      "source_label": "Atrial flutter, typical",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-017",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific intraventricular conduction delay",
+      "name_ru": "Неспецифическое замедление внутрижелудочкового проведения",
+      "source_field": "conduction",
+      "source_label": "Non-specific intravintricular conduction delay",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-076"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "original_files_fingerprint_sha256": "3705e11250d3c23354f6a3583f47d58d6b347681c113cc03d2a4f2917029ae11",
+  "original_id": "103",
+  "prepared_files_fingerprint_sha256": "f66d37c2aa48c1b0d2bc340be05f41a7b9d89c45da9b0f1d9be76686476aef68",
+  "prepared_signal_sha256": "c25f78701e2f6ace553774c0ab2f8410d4e1a5a1ea2ce11411e8a008ca1a2823",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-103.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/103.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: horizontal"
+    }
+  ],
+  "verification_status": "source_verified"
+}

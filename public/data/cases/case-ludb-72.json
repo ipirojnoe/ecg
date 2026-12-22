@@ -1,0 +1,810 @@
+{
+  "case_id": "case-ludb-72",
+  "claim_ids": [
+    "CLM-AHA1-V5V6-LOW",
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-AHA3-BRUGADA-TERM",
+    "CLM-AHA3-IRBBB-HEALTHY",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AHA5-AMPLITUDE",
+    "CLM-AHA5-ATRIAL-RECS",
+    "CLM-AHA5-BVH",
+    "CLM-AHA5-LAA",
+    "CLM-AHA5-LVH-ACCURACY",
+    "CLM-AHA5-LVH-AGE",
+    "CLM-AHA5-LVH-ILBBB",
+    "CLM-AHA5-LVH-LAA-SUPPORT",
+    "CLM-AHA5-LVH-LAD",
+    "CLM-AHA5-LVH-LAFB",
+    "CLM-AHA5-LVH-LBBB",
+    "CLM-AHA5-LVH-RBBB",
+    "CLM-AHA5-LVH-SOKOLOW-CORNELL",
+    "CLM-AHA5-LVH-ST-RISK",
+    "CLM-AHA5-LVH-STT",
+    "CLM-AHA5-LVH-VOLTAGE",
+    "CLM-AHA5-RVH-PATTERNS",
+    "CLM-BIATRIAL-FEATURES",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-IRBBB-FEATURES",
+    "CLM-ISCHEMIA-ST",
+    "CLM-LAE-CAUSE",
+    "CLM-LAE-FEATURES",
+    "CLM-LAFB-FEATURES",
+    "CLM-LBBB-MECHANISM",
+    "CLM-LVH-INSENSITIVE",
+    "CLM-LVH-NO-SINGLE",
+    "CLM-LVH-PATHO",
+    "CLM-LVH-SOKOLOW",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-P-WAVE-FORMATION",
+    "CLM-PACEMAKER-CAPTURE",
+    "CLM-PACEMAKER-DUAL",
+    "CLM-PACEMAKER-PATTERNS",
+    "CLM-PACING-MODES",
+    "CLM-PR-INTERVAL",
+    "CLM-RAE-FEATURES",
+    "CLM-RATE-CALC",
+    "CLM-RATE-RWAVE",
+    "CLM-RBBB-FEATURES",
+    "CLM-RBBB-MECHANISM",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RVH-FEATURES",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY"
+  ],
+  "clinical_context": {
+    "age_display": "75 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-IRBBB",
+    "CRIT-LAE",
+    "CRIT-LVH-SOKOLOW",
+    "CRIT-MEASURE-INTERVALS",
+    "CRIT-NSR-RATE",
+    "CRIT-PACEMAKER"
+  ],
+  "dataset_id": "ludb",
+  "dataset_version": "1.0.1",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 26,
+  "ecg_id": "ludb-72",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "i",
+      "ii",
+      "iii",
+      "avr",
+      "avl",
+      "avf",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "ii",
+    "reason": "reference annotation beat",
+    "time_ms": 5666.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Если в примечаниях о качестве указаны группы разметки с ошибками, эти группы исключены, а не исправлены.",
+    "Разметка: Показаны только зубцы, размеченные в источнике. Автоматической разметки и разметки зубца U нет.",
+    "Разметка: Ручные границы размечены в каждом отведении независимо и могут различаться между отведениями."
+  ],
+  "max_score": 140,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label P-synchrony is interpreted as atrial-sensing/ventricular-pacing (P-synchronous ventricular pacing); dataset does not specify full NBG mode.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-029",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Dual-chamber pacemaker: atrial sensing and ventricular pacing",
+      "name_ru": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+      "source_field": "pacing",
+      "source_label": "P-synchrony",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-013",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Incomplete right bundle branch block",
+      "name_ru": "Неполная блокада правой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Incomplete right bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-071"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "75",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "ludb-72",
+    "sex": "F"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-72.json",
+              "method": "60 000 / средний RR по всем размеченным циклам, циклов: 7, отведение II",
+              "source": "manual_annotation",
+              "tolerance": 5.0,
+              "unit": "bpm",
+              "value": 62.6
+            }
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-72.json",
+              "method": "ручная разметка, отведение II, комплекс на 5,7 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 178.0
+            }
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-72.json",
+              "method": "ручная разметка, отведение II, комплекс на 5,7 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 124.0
+            }
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-72.json",
+              "method": "ручная разметка, отведение II, комплекс на 5,7 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 396.0
+            }
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ludb-72-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ludb-72.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "dataset_doi": "10.13026/eegm-h675",
+    "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+    "measurement_source": "medical/annotations/ludb-72.json",
+    "original_files_fingerprint_sha256": "d555ef54a3c74568f31ab8b7ceb5d54408e88dabdff18e5b836a092f47ebb562",
+    "original_id": "72",
+    "prepared_signal_sha256": "2b4b4c6b33c21ad82e03b3cf5f32c7d2bf2446f6dfefb519a5cc221830786269",
+    "source_url": "https://physionet.org/files/ludb/1.0.1/data/72.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "axis": [],
+    "conduction": [
+      "Incomplete right bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [
+      "P-synchrony"
+    ],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Гипертрофия и увеличение желудочков",
+    "Изменения зубца P",
+    "Нарушения внутрижелудочкового проведения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "IV",
+    "VI",
+    "VII"
+  ],
+  "source_ids": [
+    "aha-2007-part1",
+    "aha-2007-part2",
+    "aha-2009-part3",
+    "aha-2009-part5",
+    "litfl-biatrial-enlargement-ecg-library",
+    "litfl-ecg-rate-interpretation",
+    "litfl-left-anterior-fascicular-block-lafb-ecg-library",
+    "litfl-left-atrial-enlargement-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-pacemaker-malfunction-ecg-library",
+    "litfl-pacemaker-rhythms-normal-patterns",
+    "litfl-pr-interval-ecg-library",
+    "litfl-right-atrial-enlargement-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "rko-2025-svt"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA1-V5V6-LOW",
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-AHA3-BRUGADA-TERM",
+        "CLM-AHA3-IRBBB-HEALTHY",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA5-AMPLITUDE",
+        "CLM-AHA5-ATRIAL-RECS",
+        "CLM-AHA5-BVH",
+        "CLM-AHA5-LAA",
+        "CLM-AHA5-LVH-ACCURACY",
+        "CLM-AHA5-LVH-AGE",
+        "CLM-AHA5-LVH-ILBBB",
+        "CLM-AHA5-LVH-LAA-SUPPORT",
+        "CLM-AHA5-LVH-LAD",
+        "CLM-AHA5-LVH-LAFB",
+        "CLM-AHA5-LVH-LBBB",
+        "CLM-AHA5-LVH-RBBB",
+        "CLM-AHA5-LVH-SOKOLOW-CORNELL",
+        "CLM-AHA5-LVH-ST-RISK",
+        "CLM-AHA5-LVH-STT",
+        "CLM-AHA5-LVH-VOLTAGE",
+        "CLM-AHA5-RVH-PATTERNS",
+        "CLM-BIATRIAL-FEATURES",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-IRBBB-FEATURES",
+        "CLM-ISCHEMIA-ST",
+        "CLM-LAE-CAUSE",
+        "CLM-LAE-FEATURES",
+        "CLM-LAFB-FEATURES",
+        "CLM-LBBB-MECHANISM",
+        "CLM-LVH-INSENSITIVE",
+        "CLM-LVH-NO-SINGLE",
+        "CLM-LVH-PATHO",
+        "CLM-LVH-SOKOLOW",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-P-WAVE-FORMATION",
+        "CLM-PACEMAKER-CAPTURE",
+        "CLM-PACEMAKER-DUAL",
+        "CLM-PACEMAKER-PATTERNS",
+        "CLM-PACING-MODES",
+        "CLM-RAE-FEATURES",
+        "CLM-RBBB-FEATURES",
+        "CLM-RBBB-MECHANISM",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RVH-FEATURES",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY"
+      ],
+      "criteria_ids": [
+        "CRIT-IRBBB",
+        "CRIT-LAE",
+        "CRIT-LVH-SOKOLOW",
+        "CRIT-NSR-RATE",
+        "CRIT-PACEMAKER"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовый ритм» — нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин; «Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков» — спайк только перед QRS, и каждому предшествует собственный P; «Изменения левого предсердия» — P широкий и двугорбый в II, глубокая отрицательная часть в V1; «Неполная блокада правой ножки пучка Гиса» — RSR' в V1–V3 при QRS уже 120 мс; «Гипертрофия левого желудочка с изменениями ST-T или без них» — высокий вольтаж: S в V1 + R в V5 35 мм или больше. По ручной разметке отведения II: средняя ЧСС 63 в мин, PR 178 мс, QRS 124 мс, QT 396 мс.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-001",
+            "DX-037",
+            "DX-071"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-036",
+              "label": "Однокамерный стимулятор: стимуляция с эффективным захватом желудочков",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PACEMAKER-PATTERNS",
+                  "CLM-PACEMAKER-CAPTURE"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: за каждым спайком следует QRS."
+              }
+            },
+            {
+              "id": "DX-037",
+              "label": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PACEMAKER-DUAL",
+                  "CLM-PACING-MODES",
+                  "CLM-PACEMAKER-PATTERNS"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: собственный зубец P без спайка перед ним. После P спайк и стимулированный QRS."
+              }
+            },
+            {
+              "id": "DX-071",
+              "label": "Неполная блокада правой ножки пучка Гиса",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-IRBBB-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: RSR' в V1–V3. QRS менее 120 мс."
+              }
+            },
+            {
+              "id": "DX-002",
+              "label": "Синусовая аритмия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-ARRHYTHMIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+              }
+            },
+            {
+              "id": "DX-038",
+              "label": "Двухкамерный стимулятор: детекция и стимуляция предсердий и желудочков",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PACEMAKER-DUAL"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: спайки и перед P, и перед QRS."
+              }
+            },
+            {
+              "id": "DX-001",
+              "label": "Синусовый ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PACEMAKER-DUAL",
+                  "CLM-PACING-MODES",
+                  "CLM-IRBBB-FEATURES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Синусовый ритм» (нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин); «Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков» (спайк только перед QRS, и каждому предшествует собственный P); «Неполная блокада правой ножки пучка Гиса» (RSR' в V1–V3 при QRS уже 120 мс)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-060",
+            "DX-078"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-061",
+              "label": "Изменения обоих предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BIATRIAL-FEATURES",
+                  "CLM-RAE-FEATURES",
+                  "CLM-LAE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P одновременно высокий и широкий."
+              }
+            },
+            {
+              "id": "DX-078",
+              "label": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LVH-SOKOLOW",
+                  "CLM-LVH-NO-SINGLE"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: выполнен хотя бы один проверенный критерий, например Соколова–Лайона: S в V1 + R в V5 35 мм или больше. Депрессия ST и инверсия T в V5 поддерживают диагноз, но не обязательны."
+              }
+            },
+            {
+              "id": "DX-060",
+              "label": "Изменения левого предсердия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAE-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: В II зубец P шире 110 мс, двугорбый, расстояние между вершинами более 40 мс. В V1 конечная отрицательная часть P длиннее 40 мс и глубже 1 мм."
+              }
+            },
+            {
+              "id": "DX-059",
+              "label": "Изменения правого предсердия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P высокий и острый, более 2,5 мм в нижних отведениях."
+              }
+            },
+            {
+              "id": "DX-079",
+              "label": "Гипертрофия правого желудочка",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RVH-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось +110° или больше и преобладающий R в V1 при узком QRS."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAE-FEATURES",
+                  "CLM-LVH-SOKOLOW"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Изменения левого предсердия» (P широкий и двугорбый в II, глубокая отрицательная часть в V1); «Гипертрофия левого желудочка с изменениями ST-T или без них» (высокий вольтаж: S в V1 + R в V5 35 мм или больше)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-094",
+              "label": "Задний инфаркт, рубцовые изменения или неопределённая давность",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-TABLE3"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: широкий высокий R и положительный T в V1–V2 без острых изменений ST."
+              }
+            },
+            {
+              "id": "DX-099",
+              "label": "Ювенильная форма зубца T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PERSISTENT-JUVENILE-T"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: неглубокие несимметричные отрицательные T только в V1–V3."
+              }
+            },
+            {
+              "id": "DX-084",
+              "label": "Передний инфаркт, рубцовые изменения или неопределённая давность",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-TABLE3",
+                  "CLM-Q-WAVE-PATH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: Q или QS в передних отведениях без острого подъёма ST."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-TABLE3",
+                  "CLM-PERSISTENT-JUVENILE-T",
+                  "CLM-Q-WAVE-PATH"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Задний инфаркт, рубцовые изменения или неопределённая давность» (широкий высокий R и положительный T в V1–V2 без острых изменений ST); «Ювенильная форма зубца T» (неглубокие несимметричные отрицательные T только в V1–V3); «Передний инфаркт, рубцовые изменения или неопределённая давность» (Q или QS в передних отведениях без острого подъёма ST)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-10",
+              "label": "Электролитные нарушения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке."
+              }
+            },
+            {
+              "id": "EXT-13",
+              "label": "ЭКГ-признаки ТЭЛА и ограничения диагностической значимости",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо."
+              }
+            },
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES",
+                  "CLM-PE-FEATURES",
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Электролитные нарушения» (высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке); «ЭКГ-признаки ТЭЛА и ограничения диагностической значимости» (синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо); «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 60,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-ludb-72-diagnosis",
+      "type": "grouped_select",
+      "weight": 60
+    },
+    {
+      "answer": {
+        "tolerance": 20.0,
+        "tolerance_type": "absolute",
+        "unit": "ms",
+        "value": 1000.0
+      },
+      "claim_ids": [
+        "CLM-RATE-CALC",
+        "CLM-RATE-RWAVE",
+        "CLM-PR-INTERVAL"
+      ],
+      "criteria_ids": [
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-NSR-RATE"
+      ],
+      "explanation": "Эталон RR = 1000 мс (отведение II, комплекс на 5,7 с записи): ручная разметка кардиолога. Интервал RR измеряют между вершинами двух соседних зубцов R. При скорости 25 мм/с малый квадрат сетки равен 40 мс, большой — 200 мс. Здесь это соответствует 60 в мин (60 000 / RR). Допуск ±20 мс учитывает точность разметки и отметки на экране.",
+      "prompt": "Измерьте калиперами интервал RR (мс) между двумя соседними зубцами R.",
+      "reference": {
+        "annotation_file": "medical/annotations/ludb-72.json",
+        "beat_index": 4,
+        "field": "rr_ms",
+        "lead": "ii",
+        "method": "deterministic derivation from manual reference annotation samples and published raw signal",
+        "samples": {
+          "p_offset": 2779,
+          "p_onset": 2716,
+          "p_peak": 2744,
+          "qrs_offset": 2867,
+          "qrs_onset": 2805,
+          "r_peak": 2833,
+          "t_offset": 3003,
+          "t_onset": 2905,
+          "t_peak": 2964
+        },
+        "times_ms": {
+          "p_offset": 5558.0,
+          "p_onset": 5432.0,
+          "p_peak": 5488.0,
+          "qrs_offset": 5734.0,
+          "qrs_onset": 5610.0,
+          "r_peak": 5666.0,
+          "t_offset": 6006.0,
+          "t_onset": 5810.0,
+          "t_peak": 5928.0
+        },
+        "tolerance_justification": "Interval tolerance 20 ms: source boundary resolution <= 4 ms (250 Hz) or 2 ms (500 Hz), manual annotation uncertainty, and integer-pixel click rounding on the standard 25 mm/s, 4 px/mm display (2 px * 10 ms/px). Amplitude tolerance 0.06 mV: 2 px at 10 mm/mV (0.025 mV/px each) plus ADC quantization. Tolerances are fixed a priori and not tuned per test."
+      },
+      "scoring": {
+        "max_score": 40,
+        "mode": "numeric_within_tolerance"
+      },
+      "task_id": "case-ludb-72-measurement-rr",
+      "type": "numeric",
+      "weight": 40
+    }
+  ],
+  "title": "ЭКГ № 026",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

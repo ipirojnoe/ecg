@@ -1,0 +1,161 @@
+/*
+ * Design tokens: the only place for interface colours (CHK-UI-01, CHK-TS-06).
+ * Values come from the Stitch design system with the fixes of plan section 3.3.
+ * `src/ecg/theme.ts` mirrors the --ecg-* values for the canvas; tests/unit/ecgTheme.test.ts keeps both equal.
+ */
+:root {
+  color-scheme: light;
+
+  --color-bg: #f7f9fc;
+  --color-surface: #ffffff;
+  --color-surface-raised: #ffffff;
+  --color-surface-sunken: #eef1f4;
+  --color-overlay: rgba(16, 20, 22, 0.48);
+
+  --color-text: #181c1e;
+  --color-text-muted: #4a555b;
+  --color-on-primary: #ffffff;
+
+  --color-primary: #00526d;
+  --color-primary-hover: #003e54;
+  --color-primary-container: #dceef7;
+
+  --color-success: #15803d;
+  --color-success-text: #14532d;
+  --color-success-bg: #dcfce7;
+  --color-warning: #b45309;
+  --color-warning-text: #78350f;
+  --color-warning-bg: #fef3c7;
+  --color-danger: #ba1a1a;
+  --color-danger-text: #93000a;
+  --color-danger-bg: #ffdad6;
+  --color-info-text: #193340;
+  --color-info-bg: #dceaf2;
+
+  --color-border: #d5dce1;
+  --color-border-strong: #70787e;
+  --color-focus-ring: #0e6b8c;
+
+  --ecg-paper: #fffdfb;
+  --ecg-grid-minor: #f5d0d0;
+  --ecg-grid-major: #e39b9b;
+  --ecg-trace: #14181b;
+  --ecg-label: #4a5a64;
+  --ecg-caliper: #00526d;
+  --ecg-caliper-alt: #b45309;
+  --ecg-annotation-p: #1d4ed8;
+  --ecg-annotation-qrs: #a21caf;
+  --ecg-annotation-t: #15803d;
+  --ecg-highlight: #b45309;
+
+  /* One bundled font for all text (D-38). The second family only holds the place while the file loads. */
+  --font-base: 'Ubuntu derivative ECG Trainer', 'ECG Trainer Fallback', system-ui, sans-serif;
+  --text-xs: 13px;
+  --text-sm: 14px;
+  --text-md: 16px;
+  --text-lg: 17px;
+  --text-xl: 19px;
+  --text-2xl: 23px;
+  --text-3xl: 32px;
+  --leading-xs: 18px;
+  --leading-sm: 20px;
+  --leading-md: 24px;
+  --leading-lg: 24px;
+  --leading-xl: 26px;
+  --leading-2xl: 30px;
+  --leading-3xl: 38px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 48px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-1: 0 2px 8px rgba(16, 20, 22, 0.14);
+  --shadow-2: 0 12px 32px rgba(16, 20, 22, 0.22);
+
+  --motion-fast: 120ms;
+  --motion-base: 200ms;
+
+  --topbar-height: 56px;
+  --mobile-nav-height: 0px;
+  --target-size: 36px;
+}
+
+/* prettier-ignore */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --color-bg: #101416;
+  --color-surface: #181c1e;
+  --color-surface-raised: #1f2325;
+  --color-surface-sunken: #0b0f11;
+  --color-overlay: rgba(0, 0, 0, 0.62);
+
+  --color-text: #e0e3e5;
+  --color-text-muted: #aab5bb;
+  --color-on-primary: #003548;
+
+  --color-primary: #87d0f5;
+  --color-primary-hover: #bbe6ff;
+  --color-primary-container: #12384a;
+
+  --color-success: #4ade80;
+  --color-success-text: #bbf7d0;
+  --color-success-bg: #14351f;
+  --color-warning: #fbbf24;
+  --color-warning-text: #fde68a;
+  --color-warning-bg: #3b2a0a;
+  --color-danger: #ffb4ab;
+  --color-danger-text: #ffdad6;
+  --color-danger-bg: #5c1010;
+  --color-info-text: #cbe6f7;
+  --color-info-bg: #1d323d;
+
+  --color-border: #323a3f;
+  --color-border-strong: #899298;
+  --color-focus-ring: #87d0f5;
+
+  --ecg-paper: #14191c;
+  --ecg-grid-minor: #1f2930;
+  --ecg-grid-major: #2d3c46;
+  --ecg-trace: #5eead4;
+  --ecg-label: #c3cbd0;
+  --ecg-caliper: #87d0f5;
+  --ecg-caliper-alt: #fbbf24;
+  --ecg-annotation-p: #60a5fa;
+  --ecg-annotation-qrs: #f0abfc;
+  --ecg-annotation-t: #a3e635;
+  --ecg-highlight: #fbbf24;
+
+  --shadow-1: 0 2px 8px rgba(0, 0, 0, 0.5);
+  --shadow-2: 0 12px 32px rgba(0, 0, 0, 0.6);
+}
+
+:root[data-reduce-motion='true'] {
+  --motion-fast: 0ms;
+  --motion-base: 0ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-fast: 0ms;
+    --motion-base: 0ms;
+  }
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    --text-3xl: 26px;
+    --leading-3xl: 32px;
+    --topbar-height: 48px;
+    --mobile-nav-height: 64px;
+    --target-size: 44px;
+  }
+}

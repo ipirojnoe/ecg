@@ -1,0 +1,94 @@
+{
+  "expert_review_status": "not_expert_reviewed",
+  "note": "What distinguishes each beat type of the MIT-BIH annotation; symbol names come from medical/mappings/metadata_terms_ru.json.",
+  "schema_version": "1.0.0",
+  "symbols": [
+    {
+      "claim_ids": [
+        "CLM-QRS-WIDTH"
+      ],
+      "symbol": "N",
+      "text": "комплекс без признаков экстрасистолы и блокады ножки; узкий QRS говорит о наджелудочковом происхождении"
+    },
+    {
+      "claim_ids": [
+        "CLM-AHA3-LBBB"
+      ],
+      "symbol": "L",
+      "text": "QRS 120 мс и шире, широкий зазубренный R без q в I и V6"
+    },
+    {
+      "claim_ids": [
+        "CLM-RBBB-FEATURES"
+      ],
+      "symbol": "R",
+      "text": "QRS шире 120 мс, RSR' в V1–V3, широкий S в I и V6"
+    },
+    {
+      "claim_ids": [
+        "CLM-PAC-NORMAL"
+      ],
+      "symbol": "A",
+      "text": "преждевременный зубец P другой формы, за ним обычно узкий QRS"
+    },
+    {
+      "claim_ids": [
+        "CLM-PAC-HIDDEN-ABERRANT"
+      ],
+      "symbol": "a",
+      "text": "преждевременный зубец P, за ним изменённый по форме QRS"
+    },
+    {
+      "claim_ids": [
+        "CLM-PJC-FEATURES"
+      ],
+      "symbol": "J",
+      "text": "преждевременный узкий QRS без зубца P или с отрицательным P и PR короче 120 мс"
+    },
+    {
+      "claim_ids": [
+        "CLM-QRS-WIDTH",
+        "CLM-PAC-NORMAL"
+      ],
+      "symbol": "S",
+      "text": "преждевременный комплекс из источника выше желудочков, поэтому QRS обычно узкий"
+    },
+    {
+      "claim_ids": [
+        "CLM-RU-VA-PVC-DEF"
+      ],
+      "symbol": "V",
+      "text": "преждевременный QRS 120 мс и шире без зубца P перед ним"
+    },
+    {
+      "claim_ids": [
+        "CLM-CAPTURE-GENERAL"
+      ],
+      "symbol": "F",
+      "text": "QRS промежуточный по форме и ширине между синусовым и желудочковым"
+    },
+    {
+      "claim_ids": [
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-ESCAPE-MECHANISM"
+      ],
+      "symbol": "j",
+      "text": "узкий QRS, который приходит с опозданием, после паузы, без связанного с ним зубца P"
+    },
+    {
+      "claim_ids": [
+        "CLM-ESCAPE-MECHANISM",
+        "CLM-QRS-WIDTH"
+      ],
+      "symbol": "E",
+      "text": "широкий QRS из желудочков, который приходит с опозданием, когда импульсы сверху слишком редки"
+    },
+    {
+      "claim_ids": [
+        "CLM-MITDB-ANNOTATION-REVIEW"
+      ],
+      "symbol": "Q",
+      "text": "комплекс, который при разметке не удалось отнести к определённому типу"
+    }
+  ]
+}

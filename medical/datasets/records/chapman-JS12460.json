@@ -1,0 +1,394 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS12460.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS12460",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-070"
+    },
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-071"
+    },
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-074"
+    },
+    {
+      "source": "excluded label labels.conditions=6374002 bundle branch block",
+      "taxonomy_id": "DX-075"
+    },
+    {
+      "source": "excluded label labels.conditions=164937009 U wave",
+      "taxonomy_id": "DX-110"
+    },
+    {
+      "source": "excluded label labels.conditions=164937009 U wave",
+      "taxonomy_id": "DX-111"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "UW",
+        "code": "164937009",
+        "name": "U wave"
+      },
+      {
+        "acronym": "LAnFB",
+        "code": "445118002",
+        "name": "left anterior fascicular block"
+      },
+      {
+        "acronym": "AVD",
+        "code": "50799005",
+        "name": "atrioventricular dissociation"
+      },
+      {
+        "acronym": "AVJR",
+        "code": "29320008",
+        "name": "atrioventricular junctional rhythm"
+      },
+      {
+        "acronym": "QTIE",
+        "code": "111975006",
+        "name": "QT interval extension"
+      },
+      {
+        "acronym": "BBB",
+        "code": "6374002",
+        "name": "bundle branch block"
+      },
+      {
+        "acronym": "STDD",
+        "code": "429622005",
+        "name": "ST drop down"
+      },
+      {
+        "acronym": "TWO",
+        "code": "59931005",
+        "name": "T wave opposite"
+      },
+      {
+        "acronym": "SB",
+        "code": "426177001",
+        "name": "Sinus Bradycardia"
+      },
+      {
+        "acronym": "SAB",
+        "code": "65778007",
+        "name": "sinoatrial block"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "BPAC",
+        "code": "251170000",
+        "name": "blocked premature atrial contraction"
+      }
+    ],
+    "snomed_codes": [
+      "164937009",
+      "445118002",
+      "50799005",
+      "29320008",
+      "111975006",
+      "6374002",
+      "429622005",
+      "59931005",
+      "426177001",
+      "65778007",
+      "55930002",
+      "251170000"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "89",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS12460",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426177001: Sinus Bradycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426177001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426177001 Sinus Bradycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 65778007: sinoatrial block. sinoatrial block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-65778007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinoatrial exit block",
+      "name_ru": "Блокада выхода из синусового узла",
+      "source_field": "labels.conditions[].code",
+      "source_label": "65778007 sinoatrial block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-008"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 251170000: blocked premature atrial contraction. blocked premature atrial contraction.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-251170000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Blocked premature atrial complexes",
+      "name_ru": "Блокированные предсердные экстрасистолы",
+      "source_field": "labels.conditions[].code",
+      "source_label": "251170000 blocked premature atrial contraction",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-012"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 29320008: atrioventricular junctional rhythm. atrioventricular junctional rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-29320008",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional rhythm",
+      "name_ru": "АВ-узловой ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "29320008 atrioventricular junctional rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-021"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 50799005: atrioventricular dissociation. atrioventricular dissociation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-50799005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV dissociation",
+      "name_ru": "АВ-диссоциация",
+      "source_field": "labels.conditions[].code",
+      "source_label": "50799005 atrioventricular dissociation",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-053"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 445118002: left anterior fascicular block. left anterior fascicular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-445118002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "source_field": "labels.conditions[].code",
+      "source_label": "445118002 left anterior fascicular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-072"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 429622005: ST drop down. STDD ST depression, as PTB-XL STD_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-429622005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "429622005 ST drop down",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 111975006: QT interval extension. QTIE prolonged QT interval, as PTB-XL LNGQT.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-111975006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "QT prolongation",
+      "name_ru": "Удлинение интервала QT",
+      "source_field": "labels.conditions[].code",
+      "source_label": "111975006 QT interval extension",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-109"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/13/130/JS12460.hea",
+      "sha256": "551df9653fc7207019f2206dece62bf862069ea8bbba15b327a170562f903ac8",
+      "size_bytes": 770,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12460.hea"
+    },
+    {
+      "path": "WFDBRecords/13/130/JS12460.mat",
+      "sha256": "a02a386e456d48e8498eb27b81037d33c6df62704e7460be1806513ba400dfc1",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12460.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "25d83dbc3867042a6eead88853ebcda499c5b05f0d37e7a3a907c6786a71e3a4",
+  "original_id": "JS12460",
+  "prepared_files_fingerprint_sha256": "a3f032adbaab0077547fb4a2e70a840886dd3afe02563eb984e3e4c015f3fddb",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS12460.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "4f24f0ff406fa877a8a9a9a26718231d6954408632ac12587c54fb21d0d66022",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS12460.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 89",
+    "Sex: Male",
+    "Dx: 164937009,445118002,50799005,29320008,111975006,6374002,429622005,59931005,426177001,65778007,55930002,251170000",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/13/130/JS12460",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12460.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "164937009 U wave"
+    },
+    {
+      "field": "labels.conditions",
+      "label": "6374002 bundle branch block"
+    }
+  ],
+  "verification_status": "source_verified"
+}

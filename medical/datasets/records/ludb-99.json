@@ -1,0 +1,330 @@
+{
+  "annotation_files": [
+    "data/99.i",
+    "data/99.ii",
+    "data/99.iii",
+    "data/99.avr",
+    "data/99.avl",
+    "data/99.avf",
+    "data/99.v1",
+    "data/99.v2",
+    "data/99.v3",
+    "data/99.v4",
+    "data/99.v5",
+    "data/99.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-99.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 144,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 1224,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -10.0,
+      -10.0,
+      -1.0,
+      9.0,
+      -5.0,
+      -6.0,
+      -18.0,
+      -17.0,
+      -9.0,
+      -2.0,
+      -5.0,
+      -9.0
+    ],
+    "gain_per_mv": [
+      730.0,
+      2280.0,
+      2465.0,
+      1288.0,
+      1443.0,
+      2372.0,
+      1815.0,
+      4321.0,
+      5245.0,
+      3075.0,
+      2725.0,
+      1455.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-99",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: right axis deviation"
+    ],
+    "conduction": [
+      "Incomplete right bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [
+      "Non-specific repolarization abnormalities: anterior wall",
+      "Non-specific repolarization abnormalities: septal"
+    ],
+    "rhythms": [
+      "Sinus arrhythmia"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "28",
+    "patient_id": "ludb-99",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus arrhythmia",
+      "name_ru": "Синусовая аритмия",
+      "source_field": "rhythms",
+      "source_label": "Sinus arrhythmia",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-002"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-rad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Right axis deviation",
+      "name_ru": "Отклонение электрической оси вправо",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: right axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-065"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-013",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Incomplete right bundle branch block",
+      "name_ru": "Неполная блокада правой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Incomplete right bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-071"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-repol-044",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "repolarization",
+      "source_label": "Non-specific repolarization abnormalities: anterior wall",
+      "source_label_field": "labels.repolarization",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/99.hea",
+      "sha256": "3ee992f8a3fdcfd043680c4439ca68a613fba47ce3f7b30c65a992d846200356",
+      "size_bytes": 784,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.hea"
+    },
+    {
+      "path": "data/99.dat",
+      "sha256": "e8168c7ef27d6c4a200466893cd45a6fe49ea6c524fa7aa645e7513c9f7b0ba1",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.dat"
+    },
+    {
+      "path": "data/99.i",
+      "sha256": "db4b8cea02d55267c811ac7a42c8b296546be599959fa9c492fbab39d46c4e74",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.i"
+    },
+    {
+      "path": "data/99.ii",
+      "sha256": "62576759da93344d2ba1b0a0b6a9861eee545942679b4e94f006f828becafd5a",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.ii"
+    },
+    {
+      "path": "data/99.iii",
+      "sha256": "a824a000ac4f8e9cf5ef5f4d88acdbe70949c65e3328977da6d72d6dee3c76b3",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.iii"
+    },
+    {
+      "path": "data/99.avr",
+      "sha256": "d42480298385740fc7533a4f32489c97d6301667a9f1580a65e6e0a88ecefe53",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.avr"
+    },
+    {
+      "path": "data/99.avl",
+      "sha256": "fe7d911bd6426f08ec11d64554c37783bed8f8a1fb1ec1bd7799549798f4683f",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.avl"
+    },
+    {
+      "path": "data/99.avf",
+      "sha256": "7b2571ab0a2a4c21582c23ed2770f543c2d327ebedc85b09f286903144dcea8f",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.avf"
+    },
+    {
+      "path": "data/99.v1",
+      "sha256": "234eae17707a0a034639b7fb6232c8949931128bd65b15749b5eb66dd0f5bb8d",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.v1"
+    },
+    {
+      "path": "data/99.v2",
+      "sha256": "13592fdae0eb7cfb5ec509361b3b8762e4c61d48250020bcbbe395db0ae19ba9",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.v2"
+    },
+    {
+      "path": "data/99.v3",
+      "sha256": "84bdc9bc32f7135c10b4d0eb26ef4af49efa0ca2112f4a10a32696e9ef025335",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.v3"
+    },
+    {
+      "path": "data/99.v4",
+      "sha256": "dc1134ccb543e43dc5bb72a95106da5c4cae41ad6ad50d215aa3e4390dc19481",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.v4"
+    },
+    {
+      "path": "data/99.v5",
+      "sha256": "05e44052f5820268b2f18599257e62a1cb907832409721fc520d0d03815b7a95",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.v5"
+    },
+    {
+      "path": "data/99.v6",
+      "sha256": "86511a0df12e59366e3081a07d445dd149ece36651c9035d47318b902d558eee",
+      "size_bytes": 206,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/99.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "4085d7a3a6e4e363ce2932585d71af49987bc476adacd20f795edd01b7886639",
+  "original_id": "99",
+  "prepared_files_fingerprint_sha256": "93f62e2bae8b570a8c3a4c28b87442d71101e849bd949d2fdbabb8cca77d614f",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-99.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "e8168c7ef27d6c4a200466893cd45a6fe49ea6c524fa7aa645e7513c9f7b0ba1",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-99.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 28",
+    "<sex>: M",
+    "<diagnoses>:",
+    "Rhythm: Sinus arrhythmia.",
+    "Electric axis of the heart: right axis deviation.",
+    "Incomplete right bundle branch block.",
+    "Non-specific repolarization abnormalities: anterior wall.",
+    "Non-specific repolarization abnormalities: septal."
+  ],
+  "source_record_path": "data/99",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/99.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

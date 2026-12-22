@@ -1,0 +1,543 @@
+{
+  "case_id": "case-ptbxl-2262",
+  "claim_ids": [
+    "CLM-AFL-MECH-RATES",
+    "CLM-AHA3-IRBBB-HEALTHY",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AHA3-TERMS-NOT-REC",
+    "CLM-AHA5-LVH-LAFB",
+    "CLM-AHA5-LVH-RBBB",
+    "CLM-AT-FOCAL",
+    "CLM-IRBBB-FEATURES",
+    "CLM-LAD-CAUSE-LIST",
+    "CLM-LAD-CAUSES",
+    "CLM-LAD-FEATURES",
+    "CLM-LAFB-FEATURES",
+    "CLM-LAFB-MECHANISM",
+    "CLM-LBBB-MECHANISM",
+    "CLM-LVH-SOKOLOW",
+    "CLM-MAT-CONTEXT",
+    "CLM-MAT-EXCLUDE",
+    "CLM-MAT-FEATURES",
+    "CLM-RBBB-FEATURES",
+    "CLM-RBBB-MECHANISM",
+    "CLM-RU-AF-ECG-CRITERIA",
+    "CLM-RU-BRADY-ALTERNATING-BBB",
+    "CLM-RU-BRADY-ECG-FASCICLES",
+    "CLM-RU-BRADY-FASCICULAR-CLASS",
+    "CLM-RU-BRADY-IHD",
+    "CLM-RU-BRADY-MASKED-BBB",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AFL-HIDDEN-F",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-INAPPROPRIATE-ST",
+    "CLM-RU-SVT-MAT-CONTEXT",
+    "CLM-RU-SVT-MAT-DEF",
+    "CLM-RU-SVT-MAT-ECG",
+    "CLM-RU-SVT-SINUS-TACHY-DEF",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-SVT-ST-COMPENSATORY",
+    "CLM-RU-SVT-ST-TRIGGERS",
+    "CLM-RVH-FEATURES",
+    "CLM-RVH-RBBB-CAUSES",
+    "CLM-SINUS-TACHY",
+    "CLM-SINUS-TACHY-SECONDARY",
+    "CLM-SVT-PAROXYSMAL",
+    "CLM-UDMI4-TABLE3",
+    "CLM-WAP-MIGRATION",
+    "CLM-WAP-VS-MAT"
+  ],
+  "clinical_context": {
+    "age_display": "67 лет",
+    "height_cm": 173,
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": [],
+    "weight_kg": 60
+  },
+  "criteria_ids": [
+    "CRIT-LAFB",
+    "CRIT-MAT",
+    "CRIT-RBBB",
+    "CRIT-SINUS-TACHY"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 54,
+  "ecg_id": "ptbxl-2262",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "disputed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "AFIB RVR",
+        "original": "Atrial fibrillation with rapid ventricular response",
+        "text_ru": "Фибрилляция предсердий, с частым желудочковым ответом"
+      },
+      {
+        "code": "RBBB",
+        "original": "Right bundle branch block",
+        "text_ru": "Блокада правой ножки пучка Гиса"
+      },
+      {
+        "code": "AFB",
+        "original": "Left anterior fascicular block",
+        "text_ru": "Блокада передней ветви левой ножки пучка Гиса"
+      },
+      {
+        "code": "BIFB",
+        "original": "*** Bifascicular block ***",
+        "text_ru": "Двухпучковая блокада"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-STACH",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus tachycardia",
+      "name_ru": "Синусовая тахикардия",
+      "scp_acceptance": "likelihood_unknown_confirmed_by_report",
+      "scp_likelihood": 0.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "STACH",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-004"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "PTB-XL report raises possible chaotic atrial rhythm in a report of sinus tachycardia; not a confirmed multifocal atrial tachycardia and 12SL algorithm may disagree; expert review required.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-report-chaotic-atrial-tachy",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Multifocal atrial tachycardia",
+      "name_ru": "Многофокусная предсердная тахикардия",
+      "source_field": "labels.report",
+      "source_label": "report phrase: sinus tachycardia. frequent premature atrial contractions. possible chaotic atrial rhythm",
+      "source_label_field": "labels.report",
+      "taxonomy_id": "DX-014"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-CRBBB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete right bundle branch block",
+      "name_ru": "Полная блокада правой ножки пучка Гиса",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "CRBBB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-070"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-LAFB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "LAFB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-072"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "67.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "800",
+    "sex": "0"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-2262-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-2262.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "5137e811cc32fbac1dc8c92f02bcdfcb297a7d7ef2e84842d9ebf30ec983d376",
+    "original_id": "2262",
+    "prepared_signal_sha256": "dbde8dc457a89a5706c53307022fc4058683c1bc6ad7720242d146caf07a247d",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/02000/02262_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": null,
+    "infarction_stadium1": "unknown",
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "AFIB",
+        "RVR",
+        "RBBB",
+        "AFB",
+        "BIFB",
+        "AB"
+      ],
+      "statements_ext": [
+        "('AFIB', 100.0)",
+        "('RVR', 100.0)",
+        "('RBBB', 100.0)",
+        "('AFB', 100.0)",
+        "('BIFB', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "sinus tachycardia. frequent premature atrial contractions. possible chaotic atrial rhythm. right superior axis deviation. left anterior fascicular block. right bundle branch block. bifascicular block.",
+    "scp_codes": {
+      "ASMI": 15.0,
+      "CRBBB": 100.0,
+      "LAFB": 100.0,
+      "PRC(S)": 0.0,
+      "STACH": 0.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "review_note": "Требует проверки экспертом. Многофокусная предсердная тахикардия указана в заключении предположительно («possible chaotic atrial rhythm»); засчитываемый ответ требует проверки.",
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения внутрижелудочкового проведения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "VI"
+  ],
+  "source_ids": [
+    "aha-2009-part3",
+    "aha-2009-part5",
+    "litfl-atrial-flutter-ecg-library",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-left-anterior-fascicular-block-lafb-ecg-library",
+    "litfl-left-axis-deviation-lad-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-multifocal-atrial-tachycardia-mat-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "litfl-supraventricular-tachycardia-svt-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "pmc-wandering-atrial-pacemaker",
+    "rko-2025-af",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AFL-MECH-RATES",
+        "CLM-AHA3-IRBBB-HEALTHY",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA3-TERMS-NOT-REC",
+        "CLM-AHA5-LVH-LAFB",
+        "CLM-AHA5-LVH-RBBB",
+        "CLM-AT-FOCAL",
+        "CLM-IRBBB-FEATURES",
+        "CLM-LAD-CAUSE-LIST",
+        "CLM-LAD-CAUSES",
+        "CLM-LAD-FEATURES",
+        "CLM-LAFB-FEATURES",
+        "CLM-LAFB-MECHANISM",
+        "CLM-LBBB-MECHANISM",
+        "CLM-LVH-SOKOLOW",
+        "CLM-MAT-CONTEXT",
+        "CLM-MAT-EXCLUDE",
+        "CLM-MAT-FEATURES",
+        "CLM-RBBB-FEATURES",
+        "CLM-RBBB-MECHANISM",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-BRADY-ALTERNATING-BBB",
+        "CLM-RU-BRADY-ECG-FASCICLES",
+        "CLM-RU-BRADY-FASCICULAR-CLASS",
+        "CLM-RU-BRADY-IHD",
+        "CLM-RU-BRADY-MASKED-BBB",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-INAPPROPRIATE-ST",
+        "CLM-RU-SVT-MAT-CONTEXT",
+        "CLM-RU-SVT-MAT-DEF",
+        "CLM-RU-SVT-MAT-ECG",
+        "CLM-RU-SVT-SINUS-TACHY-DEF",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-SVT-ST-COMPENSATORY",
+        "CLM-RU-SVT-ST-TRIGGERS",
+        "CLM-RVH-FEATURES",
+        "CLM-RVH-RBBB-CAUSES",
+        "CLM-SINUS-TACHY",
+        "CLM-SINUS-TACHY-SECONDARY",
+        "CLM-SVT-PAROXYSMAL",
+        "CLM-UDMI4-TABLE3",
+        "CLM-WAP-MIGRATION",
+        "CLM-WAP-VS-MAT"
+      ],
+      "correct_ids": [
+        "DX-004",
+        "DX-014",
+        "DX-070",
+        "DX-072"
+      ],
+      "criteria_ids": [
+        "CRIT-LAFB",
+        "CRIT-MAT",
+        "CRIT-RBBB",
+        "CRIT-SINUS-TACHY"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовая тахикардия» — синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание; «Многофокусная предсердная тахикардия» — частота более 100 в мин и не менее трёх форм P в одном отведении; «Полная блокада правой ножки пучка Гиса» — QRS 120 мс и шире, RSR' в V1, широкий S в I и V6; «Блокада передней ветви левой ножки пучка Гиса» — ось от −45° до −90°, rS в II, III, aVF и qR в I, aVL. Часть ответов этого случая спорна и ждёт проверки экспертом.",
+      "options": [
+        {
+          "id": "DX-072",
+          "label": "Блокада передней ветви левой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-LAFB-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: ось отклонена влево, обычно от −45° до −90°. qR в I и aVL, rS в II, III, aVF."
+          }
+        },
+        {
+          "id": "DX-014",
+          "label": "Многофокусная предсердная тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-MAT-FEATURES",
+              "CLM-MAT-EXCLUDE"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота более 100 в мин, ритм нерегулярный: меняются интервалы PP, PR и RR. Не менее трёх форм зубца P в одном отведении; преобладающего водителя нет."
+          }
+        },
+        {
+          "id": "DX-005",
+          "label": "Миграция водителя ритма предсердий в пределах синусового узла",
+          "rationale": {
+            "claim_ids": [
+              "CLM-WAP-MIGRATION",
+              "CLM-WAP-VS-MAT"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: форма зубцов P меняется при частоте менее 100 в мин."
+          }
+        },
+        {
+          "id": "DX-003",
+          "label": "Синусовая брадикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-BRADY",
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм реже 60 в мин, каждый зубец P проведён."
+          }
+        },
+        {
+          "id": "DX-004",
+          "label": "Синусовая тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-TACHY",
+              "CLM-RU-SVT-SINUS-TACHY-ECG"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота более 100 в мин у взрослых в покое, у детей — выше возрастной нормы. Зубец P синусовый: положительный в I, II и aVF, двухфазный или отрицательный в V1."
+          }
+        },
+        {
+          "id": "DX-070",
+          "label": "Полная блокада правой ножки пучка Гиса",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AHA3-RBBB-QRS",
+              "CLM-RBBB-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: QRS 120 мс или шире у взрослых. RSR' в V1–V3 и широкий сглаженный S в I, aVL, V5–V6."
+          }
+        },
+        {
+          "id": "DX-013",
+          "label": "Многофокусный предсердный ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-MAT-FEATURES",
+              "CLM-MAT-EXCLUDE"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: не менее трёх форм P в одном отведении, изолиния между ними сохранена."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-2262-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 054",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.scp_codes",
+      "label": "ASMI:15.0 (likelihood_below_100)"
+    },
+    {
+      "field": "labels.scp_codes",
+      "label": "PRC(S):0.0 (likelihood_below_100)"
+    }
+  ],
+  "verification_status": "source_verified"
+}

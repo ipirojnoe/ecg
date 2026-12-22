@@ -1,0 +1,360 @@
+{
+  "schema_version": "1.0.0",
+  "policy": "Canonical answer groups for every diagnostic grouped_select task (task T1.4, CHK-CASE-02): all four groups are always shown in the same order, each with at least four options including the null option, so the presence of a group never reveals a finding. Groups cover classifier sections; methodological topics are never answer options.",
+  "groups": [
+    {
+      "id": "rhythm_conduction",
+      "label": "Ритм и проводимость",
+      "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+      "sections": [
+        "I",
+        "II",
+        "III",
+        "VI"
+      ]
+    },
+    {
+      "id": "morphology",
+      "label": "Предсердия, ось, вольтаж и гипертрофия",
+      "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+      "sections": [
+        "IV",
+        "V",
+        "VII"
+      ]
+    },
+    {
+      "id": "ischemia_repolarization",
+      "label": "Ишемия, инфаркт и реполяризация",
+      "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+      "sections": [
+        "VIII",
+        "IX"
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Прочее",
+      "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+      "sections": [
+        "X",
+        "EXT"
+      ]
+    }
+  ],
+  "null_option": {
+    "id": "NONE",
+    "label": "Нет признаков в этой группе"
+  },
+  "non_answer_topics": {
+    "description": "Methodological / educational topics (plan finding A-CNT-06): never offered as answer options, neither correct nor wrong.",
+    "ids": [
+      "EXT-01",
+      "EXT-02",
+      "EXT-03",
+      "EXT-04",
+      "EXT-05",
+      "EXT-06",
+      "EXT-07",
+      "EXT-08",
+      "EXT-09",
+      "EXT-14",
+      "EXT-15",
+      "EXT-16",
+      "EXT-17",
+      "EXT-19"
+    ]
+  },
+  "distractors": {
+    "count": 3,
+    "rule": "Wrong options are topics of the same classifier section as the correct answer, nearest in classifier order (ties: lower number), excluding correct answers, topics suggested by any label of the record (12SL, hedged report wording, unresolved or excluded labels) and non-answer topics; if fewer than three remain, the same canonical group is used. A group without findings gets wrong options from its sections in a case-seeded order. Option order is seeded by the case id.",
+    "never_wrong_together": {
+      "description": "Topics that are not mutually exclusive with the key: when the key contains all topics of when_all, the topics of not_wrong are never offered as wrong answers (they may be true or unlabelled).",
+      "rules": [
+        {
+          "when_all": [
+            "DX-002"
+          ],
+          "not_wrong": [
+            "DX-001"
+          ],
+          "reason": "синусовая аритмия — тоже синусовый ритм"
+        },
+        {
+          "when_all": [
+            "DX-003"
+          ],
+          "not_wrong": [
+            "DX-001"
+          ],
+          "reason": "синусовая брадикардия — тоже синусовый ритм"
+        },
+        {
+          "when_all": [
+            "DX-004"
+          ],
+          "not_wrong": [
+            "DX-001"
+          ],
+          "reason": "синусовая тахикардия — тоже синусовый ритм"
+        },
+        {
+          "when_all": [
+            "DX-059",
+            "DX-060"
+          ],
+          "not_wrong": [
+            "DX-061"
+          ],
+          "reason": "изменения правого и левого предсердий вместе — изменения обоих предсердий"
+        },
+        {
+          "when_all": [
+            "DX-061"
+          ],
+          "not_wrong": [
+            "DX-059",
+            "DX-060"
+          ],
+          "reason": "изменения обоих предсердий включают изменения каждого из них"
+        },
+        {
+          "when_all": [
+            "DX-078",
+            "DX-079"
+          ],
+          "not_wrong": [
+            "DX-080"
+          ],
+          "reason": "гипертрофия обоих желудочков"
+        },
+        {
+          "when_all": [
+            "DX-080"
+          ],
+          "not_wrong": [
+            "DX-078",
+            "DX-079"
+          ],
+          "reason": "гипертрофия обоих желудочков включает гипертрофию каждого"
+        },
+        {
+          "when_all": [
+            "DX-078"
+          ],
+          "not_wrong": [
+            "DX-103"
+          ],
+          "reason": "при гипертрофии вторичные изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-079"
+          ],
+          "not_wrong": [
+            "DX-103"
+          ],
+          "reason": "при гипертрофии вторичные изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-070"
+          ],
+          "not_wrong": [
+            "DX-104"
+          ],
+          "reason": "при блокаде ножки вторичные изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-074"
+          ],
+          "not_wrong": [
+            "DX-104"
+          ],
+          "reason": "при блокаде ножки вторичные изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-076"
+          ],
+          "not_wrong": [
+            "DX-104"
+          ],
+          "reason": "при нарушении внутрижелудочкового проведения вторичные изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-047"
+          ],
+          "not_wrong": [
+            "DX-053"
+          ],
+          "reason": "полная АВ-блокада сопровождается АВ-диссоциацией"
+        },
+        {
+          "when_all": [
+            "DX-019"
+          ],
+          "not_wrong": [
+            "DX-050"
+          ],
+          "reason": "при трепетании предсердий АВ-узел физиологически проводит не все импульсы"
+        },
+        {
+          "when_all": [
+            "DX-020"
+          ],
+          "not_wrong": [
+            "DX-050"
+          ],
+          "reason": "при фибрилляции предсердий АВ-узел физиологически проводит не все импульсы"
+        },
+        {
+          "when_all": [
+            "DX-017"
+          ],
+          "not_wrong": [
+            "DX-050",
+            "DX-051"
+          ],
+          "reason": "характер блокады при предсердной тахикардии по метке не определить"
+        },
+        {
+          "when_all": [
+            "DX-081",
+            "DX-085"
+          ],
+          "not_wrong": [
+            "DX-087"
+          ],
+          "reason": "переднеперегородочный и переднебоковой инфаркт вместе — обширный передний"
+        },
+        {
+          "when_all": [
+            "DX-081",
+            "DX-089"
+          ],
+          "not_wrong": [
+            "DX-087"
+          ],
+          "reason": "переднеперегородочный и боковой инфаркт вместе — обширный передний"
+        },
+        {
+          "when_all": [
+            "DX-082",
+            "DX-086"
+          ],
+          "not_wrong": [
+            "DX-088"
+          ],
+          "reason": "переднеперегородочный и переднебоковой инфаркт вместе — обширный передний"
+        },
+        {
+          "when_all": [
+            "DX-082",
+            "DX-090"
+          ],
+          "not_wrong": [
+            "DX-088"
+          ],
+          "reason": "переднеперегородочный и боковой инфаркт вместе — обширный передний"
+        },
+        {
+          "when_all": [
+            "DX-087"
+          ],
+          "not_wrong": [
+            "DX-081",
+            "DX-083",
+            "DX-085",
+            "DX-089"
+          ],
+          "reason": "обширный передний инфаркт включает эти локализации"
+        },
+        {
+          "when_all": [
+            "DX-088"
+          ],
+          "not_wrong": [
+            "DX-082",
+            "DX-084",
+            "DX-086",
+            "DX-090"
+          ],
+          "reason": "обширный передний инфаркт включает эти локализации"
+        },
+        {
+          "when_all": [
+            "DX-081"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-083"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-085"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-087"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-089"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-091"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        },
+        {
+          "when_all": [
+            "DX-093"
+          ],
+          "not_wrong": [
+            "DX-100",
+            "DX-101"
+          ],
+          "reason": "при остром инфаркте реципрокные и ишемические изменения ST-T могут быть не размечены"
+        }
+      ]
+    }
+  }
+}

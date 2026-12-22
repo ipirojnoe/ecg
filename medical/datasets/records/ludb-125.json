@@ -1,0 +1,421 @@
+{
+  "annotation_files": [
+    "data/125.i",
+    "data/125.ii",
+    "data/125.iii",
+    "data/125.avr",
+    "data/125.avl",
+    "data/125.avf",
+    "data/125.v1",
+    "data/125.v2",
+    "data/125.v3",
+    "data/125.v4",
+    "data/125.v5",
+    "data/125.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-125.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 84,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 609,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -21.0,
+      -7.0,
+      13.0,
+      13.0,
+      -18.0,
+      3.0,
+      -27.0,
+      -13.0,
+      -10.0,
+      -5.0,
+      -13.0,
+      -6.0
+    ],
+    "gain_per_mv": [
+      1679.0,
+      1950.0,
+      3239.0,
+      1185.0,
+      2367.0,
+      2497.0,
+      2970.0,
+      5607.0,
+      7945.0,
+      10380.0,
+      5559.0,
+      3599.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-125",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.extrasystoles=Ventricular extrasystole, localisation: lv, undefined",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "source": "excluded label labels.extrasystoles=Ventricular extrasystole, localisation: rvot, anterior wall",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "source": "excluded label labels.hypertrophies=Left ventricular overload",
+      "taxonomy_id": "DX-103"
+    }
+  ],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "Left anterior hemiblock",
+      "Incomplete right bundle branch block"
+    ],
+    "extrasystoles": [
+      "Ventricular extrasystole, localisation: rvot, anterior wall",
+      "Ventricular extrasystole, type: couplet",
+      "Ventricular extrasystole, localisation: lv, undefined",
+      "Ventricular extrasystole, morphology: polymorphic"
+    ],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular overload",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus bradycardia"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "67",
+    "patient_id": "ludb-125",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "rhythms",
+      "source_label": "Sinus bradycardia",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-020",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Polymorphic premature ventricular complexes",
+      "name_ru": "Полиморфные желудочковые экстрасистолы",
+      "source_field": "extrasystoles",
+      "source_label": "Ventricular extrasystole, morphology: polymorphic",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-021",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular couplets (paired PVCs)",
+      "name_ru": "Парные желудочковые экстрасистолы",
+      "source_field": "extrasystoles",
+      "source_label": "Ventricular extrasystole, type: couplet",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-028"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-013",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Incomplete right bundle branch block",
+      "name_ru": "Неполная блокада правой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Incomplete right bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-071"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-016",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Left anterior hemiblock",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-072"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/125.hea",
+      "sha256": "ad1b4cf564ecfb822d8cfcce89fe0a7ebba51650b9c3a3a2eca1ebde0cea8fed",
+      "size_bytes": 1014,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.hea"
+    },
+    {
+      "path": "data/125.dat",
+      "sha256": "315387ade94ccdca7a30bec742b576f903b402f311f2dc6200abcf5c4a95a22e",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.dat"
+    },
+    {
+      "path": "data/125.i",
+      "sha256": "e4e0fa48c6278829b37fc4fad77cdf6abdaf78882708b1274a96a803f902dd2e",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.i"
+    },
+    {
+      "path": "data/125.ii",
+      "sha256": "bebcf4435037fe7707a084fccfb01067a6d249c68deb74f9324a891a873ebb49",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.ii"
+    },
+    {
+      "path": "data/125.iii",
+      "sha256": "8b374502ef79557484a49dcb250002571d7f55aaa52462a1f0f0c972de4e5c1a",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.iii"
+    },
+    {
+      "path": "data/125.avr",
+      "sha256": "544257ff6925685cf033ba796c4be093391a7e3a6e26cf599851bbc18573c026",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.avr"
+    },
+    {
+      "path": "data/125.avl",
+      "sha256": "07bfaa282a750b566e3815147b04d7799cbcdb9bc2179181f41a0ec5cb3fceed",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.avl"
+    },
+    {
+      "path": "data/125.avf",
+      "sha256": "5a25c0549d0135847c8e452ffd9ce731628639403387eed4c9b7b83ec079901a",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.avf"
+    },
+    {
+      "path": "data/125.v1",
+      "sha256": "07291ed2120879ba27ef471a41cf72c53ea343c03b4f8b8dda546fa5160d1fe0",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.v1"
+    },
+    {
+      "path": "data/125.v2",
+      "sha256": "1cd9c2eae129f621076ee2801da0b8fbae7b276000e8b63aed4b5c76366842e9",
+      "size_bytes": 98,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.v2"
+    },
+    {
+      "path": "data/125.v3",
+      "sha256": "5e69d1cf693ddc63567afa8bac0a72eb5d3679fd8c0e14f89cfd04ec6ce9fae2",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.v3"
+    },
+    {
+      "path": "data/125.v4",
+      "sha256": "156c168c128fbc71a400f16c4ca319002b10a3ffcb4e8161f96db3bcd7a7b7b3",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.v4"
+    },
+    {
+      "path": "data/125.v5",
+      "sha256": "54cbd055df06552e742f1c5254bce8fbd4be9760eb57b741eaabb07452d55cad",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.v5"
+    },
+    {
+      "path": "data/125.v6",
+      "sha256": "c76dd97dd1f51e0bddc2c5b1056e49edab3584cee69e546844da88014bf9d302",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/125.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "e6c8ecc44fd3575233f5f1684d091b3fe8bd1ec62aec24757e36e6966433af07",
+  "original_id": "125",
+  "prepared_files_fingerprint_sha256": "9e3786535e8b4c69f53d63570c903a09a23791116f35df7fc7e7487848ba3d1c",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-125.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "315387ade94ccdca7a30bec742b576f903b402f311f2dc6200abcf5c4a95a22e",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-125.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 67",
+    "<sex>: M",
+    "<diagnoses>:",
+    "Rhythm: Sinus bradycardia.",
+    "Electric axis of the heart: left axis deviation.",
+    "Incomplete right bundle branch block.",
+    "Left anterior hemiblock.",
+    "Ventricular extrasystole, morphology: polymorphic.",
+    "Ventricular extrasystole, localisation: RVOT, anterior wall.",
+    "Ventricular extrasystole, localisation: LV, undefined.",
+    "Ventricular extrasystole, type: couplet.",
+    "Left atrial hypertrophy.",
+    "Left ventricular hypertrophy.",
+    "Left ventricular overload."
+  ],
+  "source_record_path": "data/125",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/125.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: lv, undefined"
+    },
+    {
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: rvot, anterior wall"
+    },
+    {
+      "field": "labels.hypertrophies",
+      "label": "Left ventricular overload"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,221 @@
+{
+  "annotation_files": [
+    "data/104.i",
+    "data/104.ii",
+    "data/104.iii",
+    "data/104.avr",
+    "data/104.avl",
+    "data/104.avf",
+    "data/104.v1",
+    "data/104.v2",
+    "data/104.v3",
+    "data/104.v4",
+    "data/104.v5",
+    "data/104.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      13.0,
+      -23.0,
+      -36.0,
+      4.0,
+      24.0,
+      -29.0,
+      -12.0,
+      -12.0,
+      -21.0,
+      -27.0,
+      -18.0,
+      -17.0
+    ],
+    "gain_per_mv": [
+      3700.0,
+      1745.0,
+      5200.0,
+      1110.0,
+      4440.0,
+      3370.0,
+      2880.0,
+      2840.0,
+      3475.0,
+      1555.0,
+      1739.0,
+      1639.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-104",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [],
+    "conduction": [
+      "Iii degree av-block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [
+      "Pacemaker presence, undefined",
+      "P-synchrony",
+      "Unipolar ventricular pacing"
+    ],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "75",
+    "patient_id": "ludb-104",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label records unipolar ventricular pacing; effective capture is not separately annotated per beat and requires expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Single-chamber pacemaker: ventricular pacing with effective capture",
+      "name_ru": "Однокамерный стимулятор: стимуляция с эффективным захватом желудочков",
+      "source_field": "pacing",
+      "source_label": "Unipolar ventricular pacing",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-036"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label P-synchrony is interpreted as atrial-sensing/ventricular-pacing (P-synchronous ventricular pacing); dataset does not specify full NBG mode.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-029",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Dual-chamber pacemaker: atrial sensing and ventricular pacing",
+      "name_ru": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+      "source_field": "pacing",
+      "source_label": "P-synchrony",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-011",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete third-degree AV block",
+      "name_ru": "Полная АВ-блокада III степени",
+      "source_field": "conduction",
+      "source_label": "Iii degree av-block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-047"
+    }
+  ],
+  "original_files_fingerprint_sha256": "edfb5227d94c19910efecfeda34103938ae2cde7f305b2b9f7e3ed65f2961fe7",
+  "original_id": "104",
+  "prepared_files_fingerprint_sha256": "863433af953da82c881818f34d536c7c44dd1d841d929c1289d1671db4c3ac51",
+  "prepared_signal_sha256": "e5f4bec2fbd0e2c0ce695f5d85a3ccb8db4fbe48bdb4ee1ae5528f2333054e32",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-104.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/104.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.pacing",
+      "label": "Pacemaker presence, undefined"
+    }
+  ],
+  "verification_status": "source_verified"
+}

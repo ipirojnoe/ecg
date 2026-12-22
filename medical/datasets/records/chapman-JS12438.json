@@ -1,0 +1,260 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS12438.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS12438",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "SR",
+        "code": "426783006",
+        "name": "Sinus Rhythm"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "IIAVBII",
+        "code": "426183003",
+        "name": "mobitz type II atrioventricular block"
+      },
+      {
+        "acronym": "CLBBB",
+        "code": "733534002",
+        "name": "complete left bundle branch block"
+      }
+    ],
+    "snomed_codes": [
+      "426783006",
+      "55930002",
+      "426183003",
+      "733534002"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "81",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS12438",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426783006: Sinus Rhythm",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426783006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426783006 Sinus Rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426183003: mobitz type II atrioventricular block. Mobitz type II atrioventricular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426183003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block, Mobitz type II",
+      "name_ru": "АВ-блокада II степени типа Мобитц II",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426183003 mobitz type II atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-044"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 733534002: complete left bundle branch block. complete left bundle branch block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-733534002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete left bundle branch block",
+      "name_ru": "Полная блокада левой ножки пучка Гиса",
+      "source_field": "labels.conditions[].code",
+      "source_label": "733534002 complete left bundle branch block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-074"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 55930002: s t changes. 's t changes', as PTB-XL NST_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-55930002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "55930002 s t changes",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/13/130/JS12438.hea",
+      "sha256": "0d45c5b12848c0eee3a280becacfd6437a9e39e4f20ea32bd5b981a0720b1ff9",
+      "size_bytes": 704,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12438.hea"
+    },
+    {
+      "path": "WFDBRecords/13/130/JS12438.mat",
+      "sha256": "47da4c8e1f72c25381cfb495519a90a8a8e0a9cb032ebb10fdaba60d039a9079",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12438.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "a125c4ba38a03ad85e1df3f60b5730cb216ea88ba1e5396ab1805b78a4f3881b",
+  "original_id": "JS12438",
+  "prepared_files_fingerprint_sha256": "8b02be8c119a2e7ca903123a36ecefe5cab34644290994e979142eabc86b0c4c",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS12438.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "6a5cdb9f9dda33d92e5efa8ec3fb7f2dde17df7d84acb024ca464b4c263909d2",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS12438.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 81",
+    "Sex: Male",
+    "Dx: 426783006,55930002,426183003,733534002",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/13/130/JS12438",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12438.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

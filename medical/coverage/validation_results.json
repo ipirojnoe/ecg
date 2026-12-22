@@ -1,0 +1,149 @@
+{
+  "annotations": {
+    "counts": {
+      "records_checked": 175
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "annotations"
+  },
+  "cases": {
+    "counts": {
+      "cases_checked": 175,
+      "tasks": 230
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "cases"
+  },
+  "coverage": {
+    "counts": {
+      "additional_topics": 19,
+      "draft_topics": 0,
+      "expert_reviewed_topics": 0,
+      "mandatory_topics": 113,
+      "mandatory_with_real_ecg": 92,
+      "mandatory_with_tasks": 92,
+      "publishable_topics": 132,
+      "source_linked_topics": 0,
+      "source_verified_topics": 0,
+      "total_topics": 132,
+      "validation_flags": {
+        "annotations": true,
+        "cases": true,
+        "curriculum": true,
+        "duplicates": true,
+        "knowledge": true,
+        "licenses": true,
+        "measurements": true,
+        "public_sync": true,
+        "schemas": true,
+        "signals": true,
+        "sources": true
+      }
+    },
+    "errors": [],
+    "missing_summary": {
+      "additional_topics_without_real_ecg": 17,
+      "draft_topics": 0,
+      "expert_review_required_topics": 132,
+      "expert_reviewed_topics": 0,
+      "mandatory_topics_without_real_ecg": 21,
+      "topics_without_criteria": 9,
+      "topics_without_expert_annotation": 80,
+      "topics_without_structured_criteria": 92,
+      "topics_without_tasks": 35
+    },
+    "passed": true,
+    "validator": "coverage"
+  },
+  "curriculum": {
+    "counts": {
+      "levels": 5,
+      "modules": 10,
+      "quiz_questions": 85
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "curriculum"
+  },
+  "duplicates": {
+    "counts": {
+      "records_checked": 175,
+      "repeated_patient_groups": 0
+    },
+    "errors": [],
+    "passed": true,
+    "repeated_patients": {},
+    "validator": "duplicates"
+  },
+  "knowledge": {
+    "counts": {
+      "cards": 132,
+      "criteria": 94,
+      "mapping_rules": 285
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "knowledge"
+  },
+  "licenses": {
+    "counts": {
+      "claims": 491,
+      "datasets": 8,
+      "sources": 119
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "licenses"
+  },
+  "measurements": {
+    "counts": {
+      "records_checked": 175,
+      "records_with_measurements": 52
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "measurements"
+  },
+  "public_sync": {
+    "counts": {
+      "files_checked": 183,
+      "records_checked": 175
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "public_sync"
+  },
+  "schemas": {
+    "counts": {
+      "annotations": 175,
+      "cases": 175,
+      "measurements": 175,
+      "records": 175
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "schemas"
+  },
+  "signals": {
+    "counts": {
+      "records_checked": 175,
+      "selected_records": 175,
+      "total_samples": 6294373
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "signals"
+  },
+  "sources": {
+    "claims": 491,
+    "counts": {
+      "claims": 491,
+      "sources": 119
+    },
+    "errors": [],
+    "passed": true,
+    "validator": "sources"
+  }
+}

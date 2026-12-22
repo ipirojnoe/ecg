@@ -1,0 +1,183 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "annotation_source": {
+      "title": "Annotation Source",
+      "type": "string"
+    },
+    "annotator": {
+      "default": null,
+      "title": "Annotator"
+    },
+    "available": {
+      "title": "Available",
+      "type": "boolean"
+    },
+    "beat_symbol_counts": {
+      "additionalProperties": {
+        "type": "integer"
+      },
+      "default": {},
+      "title": "Beat Symbol Counts",
+      "type": "object"
+    },
+    "beat_symbols_present": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Beat Symbols Present",
+      "type": "array"
+    },
+    "beats": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Beats",
+      "type": "array"
+    },
+    "dataset_id": {
+      "title": "Dataset Id",
+      "type": "string"
+    },
+    "ecg_id": {
+      "title": "Ecg Id",
+      "type": "string"
+    },
+    "events": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Events",
+      "type": "array"
+    },
+    "lead_scope": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Lead Scope"
+    },
+    "limits": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limits",
+      "type": "array"
+    },
+    "n_samples": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "N Samples"
+    },
+    "quality_notes": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Quality Notes"
+    },
+    "reference_time_axis": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Reference Time Axis"
+    },
+    "rhythm_annotations": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Rhythm Annotations",
+      "type": "array"
+    },
+    "rhythm_labels_present": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Rhythm Labels Present",
+      "type": "array"
+    },
+    "sampling_frequency_hz": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sampling Frequency Hz"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source_files": {
+      "default": [],
+      "items": {},
+      "title": "Source Files",
+      "type": "array"
+    },
+    "summary": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Summary"
+    },
+    "verification_status": {
+      "title": "Verification Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "ecg_id",
+    "dataset_id",
+    "available",
+    "annotation_source",
+    "events",
+    "beats",
+    "rhythm_annotations",
+    "limits",
+    "verification_status"
+  ],
+  "title": "AnnotationDoc",
+  "type": "object"
+}

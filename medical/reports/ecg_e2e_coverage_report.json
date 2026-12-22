@@ -1,0 +1,1081 @@
+{
+  "coverage_plan": {
+    "actual_playwright": null,
+    "by_diagnosis": {
+      "DX-001": {
+        "rare_all_included": null,
+        "selected_records": 42,
+        "total_records": 80
+      },
+      "DX-002": {
+        "rare_all_included": null,
+        "selected_records": 5,
+        "total_records": 8
+      },
+      "DX-003": {
+        "rare_all_included": null,
+        "selected_records": 9,
+        "total_records": 12
+      },
+      "DX-004": {
+        "rare_all_included": null,
+        "selected_records": 5,
+        "total_records": 9
+      },
+      "DX-005": {
+        "rare_all_included": null,
+        "selected_records": 1,
+        "total_records": 3
+      },
+      "DX-007": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-008": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-009": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 4
+      },
+      "DX-010": {
+        "rare_all_included": null,
+        "selected_records": 8,
+        "total_records": 12
+      },
+      "DX-011": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-012": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-013": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-014": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-016": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-017": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-018": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 4
+      },
+      "DX-019": {
+        "rare_all_included": null,
+        "selected_records": 7,
+        "total_records": 9
+      },
+      "DX-020": {
+        "rare_all_included": null,
+        "selected_records": 9,
+        "total_records": 10
+      },
+      "DX-021": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 5
+      },
+      "DX-022": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-023": {
+        "rare_all_included": null,
+        "selected_records": 1,
+        "total_records": 3
+      },
+      "DX-024": {
+        "rare_all_included": null,
+        "selected_records": 7,
+        "total_records": 7
+      },
+      "DX-025": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 3
+      },
+      "DX-026": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 5
+      },
+      "DX-027": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-028": {
+        "rare_all_included": true,
+        "selected_records": 2,
+        "total_records": 2
+      },
+      "DX-030": {
+        "rare_all_included": null,
+        "selected_records": 4,
+        "total_records": 5
+      },
+      "DX-031": {
+        "rare_all_included": null,
+        "selected_records": 1,
+        "total_records": 3
+      },
+      "DX-032": {
+        "rare_all_included": null,
+        "selected_records": 4,
+        "total_records": 5
+      },
+      "DX-033": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 5
+      },
+      "DX-034": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-035": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-036": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 4
+      },
+      "DX-037": {
+        "rare_all_included": true,
+        "selected_records": 2,
+        "total_records": 2
+      },
+      "DX-038": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-042": {
+        "rare_all_included": null,
+        "selected_records": 7,
+        "total_records": 15
+      },
+      "DX-043": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 5
+      },
+      "DX-044": {
+        "rare_all_included": null,
+        "selected_records": 4,
+        "total_records": 5
+      },
+      "DX-045": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-046": {
+        "rare_all_included": true,
+        "selected_records": 2,
+        "total_records": 2
+      },
+      "DX-047": {
+        "rare_all_included": null,
+        "selected_records": 5,
+        "total_records": 6
+      },
+      "DX-048": {
+        "rare_all_included": null,
+        "selected_records": 1,
+        "total_records": 3
+      },
+      "DX-049": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 5
+      },
+      "DX-050": {
+        "rare_all_included": true,
+        "selected_records": 2,
+        "total_records": 2
+      },
+      "DX-051": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-053": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-056": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 7
+      },
+      "DX-058": {
+        "rare_all_included": true,
+        "selected_records": 2,
+        "total_records": 2
+      },
+      "DX-059": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 3
+      },
+      "DX-060": {
+        "rare_all_included": null,
+        "selected_records": 17,
+        "total_records": 24
+      },
+      "DX-061": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-062": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-064": {
+        "rare_all_included": null,
+        "selected_records": 18,
+        "total_records": 26
+      },
+      "DX-065": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 6
+      },
+      "DX-066": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-067": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 3
+      },
+      "DX-070": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 8
+      },
+      "DX-071": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 9
+      },
+      "DX-072": {
+        "rare_all_included": null,
+        "selected_records": 12,
+        "total_records": 15
+      },
+      "DX-073": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-074": {
+        "rare_all_included": null,
+        "selected_records": 5,
+        "total_records": 6
+      },
+      "DX-075": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-076": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 7
+      },
+      "DX-077": {
+        "rare_all_included": true,
+        "selected_records": 2,
+        "total_records": 2
+      },
+      "DX-078": {
+        "rare_all_included": null,
+        "selected_records": 19,
+        "total_records": 23
+      },
+      "DX-079": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 4
+      },
+      "DX-080": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-081": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 8
+      },
+      "DX-082": {
+        "rare_all_included": null,
+        "selected_records": 10,
+        "total_records": 12
+      },
+      "DX-083": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 5
+      },
+      "DX-084": {
+        "rare_all_included": null,
+        "selected_records": 4,
+        "total_records": 4
+      },
+      "DX-085": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-086": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 4
+      },
+      "DX-087": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-088": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-089": {
+        "rare_all_included": null,
+        "selected_records": 5,
+        "total_records": 7
+      },
+      "DX-090": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 3
+      },
+      "DX-091": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 9
+      },
+      "DX-092": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 4
+      },
+      "DX-093": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 5
+      },
+      "DX-094": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 5
+      },
+      "DX-095": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 3
+      },
+      "DX-096": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 4
+      },
+      "DX-100": {
+        "rare_all_included": null,
+        "selected_records": 1,
+        "total_records": 3
+      },
+      "DX-101": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-102": {
+        "rare_all_included": null,
+        "selected_records": 6,
+        "total_records": 7
+      },
+      "DX-103": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-106": {
+        "rare_all_included": null,
+        "selected_records": 9,
+        "total_records": 26
+      },
+      "DX-109": {
+        "rare_all_included": null,
+        "selected_records": 3,
+        "total_records": 6
+      },
+      "DX-110": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-112": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "DX-113": {
+        "rare_all_included": true,
+        "selected_records": 1,
+        "total_records": 1
+      },
+      "EXT-18": {
+        "rare_all_included": null,
+        "selected_records": 2,
+        "total_records": 5
+      },
+      "EXT-19": {
+        "rare_all_included": null,
+        "selected_records": 8,
+        "total_records": 9
+      }
+    },
+    "constraints": {
+      "all_annotation_types_represented": true,
+      "all_medical_sections_represented": true,
+      "boundary_duration_both_ends": true,
+      "boundary_fs_both_ends": true,
+      "boundary_leads_both_ends": true,
+      "min_20_percent": true,
+      "one_per_dataset": true,
+      "one_per_lead_layout": true,
+      "one_per_represented_diagnosis": true,
+      "one_per_source_format": true,
+      "rare_diagnoses_all_records_included": true
+    },
+    "manifest_version": "1.0.0",
+    "required_min_percent": 20.0,
+    "schema_version": "1.0.0",
+    "seed": "ecg-e2e-manifest-v1",
+    "selected_ecg_ids": [
+      "chapman-JS00072",
+      "chapman-JS00217",
+      "chapman-JS00288",
+      "chapman-JS09577",
+      "chapman-JS10685",
+      "chapman-JS11534",
+      "chapman-JS11537",
+      "chapman-JS11551",
+      "chapman-JS11556",
+      "chapman-JS11657",
+      "chapman-JS12436",
+      "chapman-JS12437",
+      "chapman-JS12438",
+      "chapman-JS12460",
+      "chapman-JS19977",
+      "ecgfrag-418c-vthr-2707s",
+      "ecgfrag-419c-vf-401s",
+      "ecgfrag-419c-vthr-29s",
+      "ecgfrag-419c-vttdp-3998s",
+      "ecgfrag-420c-vthr-1047s",
+      "ecgfrag-421c-vf-9639s",
+      "ecgfrag-421c-vttpd-9536s",
+      "ecgfrag-422c-vf-951s",
+      "ecgfrag-425c-vttdp-6457s",
+      "ludb-10",
+      "ludb-103",
+      "ludb-104",
+      "ludb-105",
+      "ludb-108",
+      "ludb-109",
+      "ludb-118",
+      "ludb-125",
+      "ludb-127",
+      "ludb-15",
+      "ludb-17",
+      "ludb-180",
+      "ludb-19",
+      "ludb-24",
+      "ludb-26",
+      "ludb-38",
+      "ludb-44",
+      "ludb-45",
+      "ludb-51",
+      "ludb-52",
+      "ludb-54",
+      "ludb-55",
+      "ludb-63",
+      "ludb-7",
+      "ludb-72",
+      "ludb-83",
+      "ludb-90",
+      "mitbih-108",
+      "mitbih-114",
+      "mitbih-124",
+      "mitbih-200",
+      "mitbih-201",
+      "mitbih-208",
+      "ptbxl-1075",
+      "ptbxl-11641",
+      "ptbxl-11896",
+      "ptbxl-11944",
+      "ptbxl-12899",
+      "ptbxl-14009",
+      "ptbxl-1470",
+      "ptbxl-1528",
+      "ptbxl-15762",
+      "ptbxl-16401",
+      "ptbxl-16995",
+      "ptbxl-172",
+      "ptbxl-18093",
+      "ptbxl-181",
+      "ptbxl-1919",
+      "ptbxl-2047",
+      "ptbxl-2145",
+      "ptbxl-2262",
+      "ptbxl-281",
+      "ptbxl-2833",
+      "ptbxl-2993",
+      "ptbxl-2994",
+      "ptbxl-3076",
+      "ptbxl-320",
+      "ptbxl-3301",
+      "ptbxl-3306",
+      "ptbxl-3319",
+      "ptbxl-3321",
+      "ptbxl-348",
+      "ptbxl-3505",
+      "ptbxl-39",
+      "ptbxl-4712",
+      "ptbxl-4824",
+      "ptbxl-50",
+      "ptbxl-5303",
+      "ptbxl-6451",
+      "ptbxl-6962",
+      "ptbxl-8048",
+      "ptbxl-8505",
+      "ptbxl-8636",
+      "ptbxl-8754",
+      "ptbxl-882",
+      "ptbxl-8911",
+      "ptbxl-9136",
+      "ptbxl-943",
+      "qtdb-sel100",
+      "qtdb-sel233",
+      "vfdb-426"
+    ],
+    "selected_for_e2e_count": 105,
+    "selected_percent": 60.0,
+    "total_unique_ecgs": 175
+  },
+  "diagnosis_coverage": {
+    "DX-001": {
+      "rare_all_included": null,
+      "selected_records": 42,
+      "total_records": 80
+    },
+    "DX-002": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 8
+    },
+    "DX-003": {
+      "rare_all_included": null,
+      "selected_records": 9,
+      "total_records": 12
+    },
+    "DX-004": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 9
+    },
+    "DX-005": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-007": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-008": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-009": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-010": {
+      "rare_all_included": null,
+      "selected_records": 8,
+      "total_records": 12
+    },
+    "DX-011": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-012": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-013": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-014": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-016": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-017": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-018": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 4
+    },
+    "DX-019": {
+      "rare_all_included": null,
+      "selected_records": 7,
+      "total_records": 9
+    },
+    "DX-020": {
+      "rare_all_included": null,
+      "selected_records": 9,
+      "total_records": 10
+    },
+    "DX-021": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-022": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-023": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-024": {
+      "rare_all_included": null,
+      "selected_records": 7,
+      "total_records": 7
+    },
+    "DX-025": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-026": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-027": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-028": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-030": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 5
+    },
+    "DX-031": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-032": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 5
+    },
+    "DX-033": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-034": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-035": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-036": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 4
+    },
+    "DX-037": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-038": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-042": {
+      "rare_all_included": null,
+      "selected_records": 7,
+      "total_records": 15
+    },
+    "DX-043": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 5
+    },
+    "DX-044": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 5
+    },
+    "DX-045": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-046": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-047": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 6
+    },
+    "DX-048": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-049": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 5
+    },
+    "DX-050": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-051": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-053": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-056": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 7
+    },
+    "DX-058": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-059": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-060": {
+      "rare_all_included": null,
+      "selected_records": 17,
+      "total_records": 24
+    },
+    "DX-061": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-062": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-064": {
+      "rare_all_included": null,
+      "selected_records": 18,
+      "total_records": 26
+    },
+    "DX-065": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 6
+    },
+    "DX-066": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-067": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-070": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 8
+    },
+    "DX-071": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 9
+    },
+    "DX-072": {
+      "rare_all_included": null,
+      "selected_records": 12,
+      "total_records": 15
+    },
+    "DX-073": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-074": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 6
+    },
+    "DX-075": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-076": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 7
+    },
+    "DX-077": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-078": {
+      "rare_all_included": null,
+      "selected_records": 19,
+      "total_records": 23
+    },
+    "DX-079": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-080": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-081": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 8
+    },
+    "DX-082": {
+      "rare_all_included": null,
+      "selected_records": 10,
+      "total_records": 12
+    },
+    "DX-083": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-084": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 4
+    },
+    "DX-085": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-086": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-087": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-088": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-089": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 7
+    },
+    "DX-090": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-091": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 9
+    },
+    "DX-092": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-093": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-094": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-095": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-096": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-100": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-101": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-102": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 7
+    },
+    "DX-103": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-106": {
+      "rare_all_included": null,
+      "selected_records": 9,
+      "total_records": 26
+    },
+    "DX-109": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 6
+    },
+    "DX-110": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-112": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-113": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "EXT-18": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 5
+    },
+    "EXT-19": {
+      "rare_all_included": null,
+      "selected_records": 8,
+      "total_records": 9
+    }
+  },
+  "explanation": "The ECG E2E coverage check uses the committed stratified manifest. Actual Playwright pass counts are attached by generate_report.py --playwright-json after the browser run.",
+  "manifest": "1.0.0",
+  "schema_version": "1.0.0",
+  "seed": "ecg-e2e-manifest-v1",
+  "total_real_ecgs": 175
+}

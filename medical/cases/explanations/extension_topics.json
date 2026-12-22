@@ -1,0 +1,116 @@
+{
+  "expert_review_status": "not_expert_reviewed",
+  "note": "Distinguishing marks of the additional topics that can be answer options. The 113 mandatory topics take theirs from medical/knowledge/card_sections.json.",
+  "schema_version": "1.0.0",
+  "topics": [
+    {
+      "distinguishing_mark": {
+        "claim_ids": [
+          "CLM-HYPERK-EARLY",
+          "CLM-HYPOK-FEATURES"
+        ],
+        "text": "высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке"
+      },
+      "features": [
+        {
+          "claim_ids": [
+            "CLM-HYPERK-EARLY"
+          ],
+          "text": "При избытке калия раньше всего растёт амплитуда зубца T."
+        },
+        {
+          "claim_ids": [
+            "CLM-HYPOK-FEATURES"
+          ],
+          "text": "При недостатке калия видны депрессия ST, плоские или отрицательные T и заметные зубцы U."
+        }
+      ],
+      "taxonomy_id": "EXT-10"
+    },
+    {
+      "distinguishing_mark": {
+        "claim_ids": [
+          "CLM-BRUGADA-TYPE1"
+        ],
+        "text": "куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3"
+      },
+      "features": [
+        {
+          "claim_ids": [
+            "CLM-BRUGADA-TYPE1"
+          ],
+          "text": "Куполообразный подъём ST более 2 мм более чем в одном из отведений V1–V3, за ним отрицательный зубец T."
+        }
+      ],
+      "taxonomy_id": "EXT-11"
+    },
+    {
+      "distinguishing_mark": {
+        "claim_ids": [
+          "CLM-SHORT-QT-VISKIN"
+        ],
+        "text": "резко укороченный QT: QTc менее 330 мс у мужчин или 340 мс у женщин"
+      },
+      "features": [
+        {
+          "claim_ids": [
+            "CLM-SHORT-QT-VISKIN"
+          ],
+          "text": "QTc менее 330 мс у мужчин или менее 340 мс у женщин."
+        }
+      ],
+      "taxonomy_id": "EXT-12"
+    },
+    {
+      "distinguishing_mark": {
+        "claim_ids": [
+          "CLM-PE-FEATURES"
+        ],
+        "text": "синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо"
+      },
+      "features": [
+        {
+          "claim_ids": [
+            "CLM-PE-FEATURES"
+          ],
+          "text": "Синусовая тахикардия — самая частая находка."
+        },
+        {
+          "claim_ids": [
+            "CLM-PE-FEATURES"
+          ],
+          "text": "Перегрузка правого желудочка: отрицательные T в V1–V4, иногда и в нижних отведениях."
+        }
+      ],
+      "taxonomy_id": "EXT-13"
+    },
+    {
+      "distinguishing_mark": {
+        "claim_ids": [
+          "CLM-NSR-FEATURES",
+          "CLM-PR-INTERVAL",
+          "CLM-QRS-WIDTH",
+          "CLM-AXIS-RANGES"
+        ],
+        "text": "синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°"
+      },
+      "features": [
+        {
+          "claim_ids": [
+            "CLM-NSR-FEATURES"
+          ],
+          "text": "Синусовый ритм 60–100 в мин: перед каждым QRS обычный зубец P."
+        },
+        {
+          "claim_ids": [
+            "CLM-PR-INTERVAL",
+            "CLM-QRS-WIDTH",
+            "CLM-AXIS-RANGES"
+          ],
+          "text": "PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°."
+        }
+      ],
+      "taxonomy_id": "EXT-18"
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "datasets": [
+    {
+      "dataset_id": "ptb-xl",
+      "doi": "10.13026/kfzx-aw45",
+      "imported": true,
+      "imported_record_count": 81,
+      "license": "CC-BY-4.0",
+      "source_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+      "version": "1.0.3"
+    },
+    {
+      "dataset_id": "ptb-xl-plus",
+      "doi": "10.13026/g6h6-7g88",
+      "imported": true,
+      "imported_record_count": 81,
+      "license": "CC-BY-4.0",
+      "source_url": "https://physionet.org/content/ptb-xl-plus/1.0.1/",
+      "version": "1.0.1"
+    },
+    {
+      "dataset_id": "chapman",
+      "doi": "10.13026/wgex-er52",
+      "imported": true,
+      "imported_record_count": 28,
+      "license": "CC-BY-4.0",
+      "source_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "dataset_id": "ludb",
+      "doi": "10.13026/eegm-h675",
+      "imported": true,
+      "imported_record_count": 43,
+      "license": "ODC-By-1.0",
+      "source_url": "https://physionet.org/content/ludb/1.0.1/",
+      "version": "1.0.1"
+    },
+    {
+      "dataset_id": "mit-bih-arrhythmia",
+      "doi": "10.13026/C2F305",
+      "imported": true,
+      "imported_record_count": 7,
+      "license": "ODC-By-1.0",
+      "source_url": "https://physionet.org/content/mitdb/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "dataset_id": "vfdb",
+      "doi": "10.13026/C22P44",
+      "imported": true,
+      "imported_record_count": 1,
+      "license": "ODC-By-1.0",
+      "source_url": "https://physionet.org/content/vfdb/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "dataset_id": "qtdb",
+      "doi": "10.13026/C24K53",
+      "imported": true,
+      "imported_record_count": 2,
+      "license": "ODC-By-1.0",
+      "source_url": "https://physionet.org/content/qtdb/1.0.0/",
+      "version": "1.0.0"
+    },
+    {
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "doi": "10.13026/kpfg-xs25",
+      "imported": true,
+      "imported_record_count": 13,
+      "license": "ODC-By-1.0",
+      "source_url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+      "version": "1.0.0"
+    }
+  ],
+  "generated_from": "scripts/medical/validate_*.py independent checks",
+  "note": "100% of published ECG binaries and annotations are checked. Independent raw WFDB decoding is used for signal comparison.",
+  "published_records": 175,
+  "published_signal_bytes": 40358746,
+  "records_checked_percent": 100.0,
+  "schema_version": "1.0.0",
+  "validators": {
+    "annotations": {
+      "counts": {
+        "records_checked": 175
+      },
+      "errors": [],
+      "passed": true
+    },
+    "cases": {
+      "counts": {
+        "cases_checked": 175,
+        "tasks": 230
+      },
+      "errors": [],
+      "passed": true
+    },
+    "coverage": {
+      "counts": {
+        "additional_topics": 19,
+        "draft_topics": 0,
+        "expert_reviewed_topics": 0,
+        "mandatory_topics": 113,
+        "mandatory_with_real_ecg": 92,
+        "mandatory_with_tasks": 92,
+        "publishable_topics": 132,
+        "source_linked_topics": 0,
+        "source_verified_topics": 0,
+        "total_topics": 132,
+        "validation_flags": {
+          "annotations": true,
+          "cases": true,
+          "curriculum": true,
+          "duplicates": true,
+          "knowledge": true,
+          "licenses": true,
+          "measurements": true,
+          "public_sync": true,
+          "schemas": true,
+          "signals": true,
+          "sources": true
+        }
+      },
+      "errors": [],
+      "passed": true
+    },
+    "curriculum": {
+      "counts": {
+        "levels": 5,
+        "modules": 10,
+        "quiz_questions": 85
+      },
+      "errors": [],
+      "passed": true
+    },
+    "duplicates": {
+      "counts": {
+        "records_checked": 175,
+        "repeated_patient_groups": 0
+      },
+      "errors": [],
+      "passed": true
+    },
+    "knowledge": {
+      "counts": {
+        "cards": 132,
+        "criteria": 94,
+        "mapping_rules": 285
+      },
+      "errors": [],
+      "passed": true
+    },
+    "licenses": {
+      "counts": {
+        "claims": 491,
+        "datasets": 8,
+        "sources": 119
+      },
+      "errors": [],
+      "passed": true
+    },
+    "measurements": {
+      "counts": {
+        "records_checked": 175,
+        "records_with_measurements": 52
+      },
+      "errors": [],
+      "passed": true
+    },
+    "public_sync": {
+      "counts": {
+        "files_checked": 183,
+        "records_checked": 175
+      },
+      "errors": [],
+      "passed": true
+    },
+    "schemas": {
+      "counts": {
+        "annotations": 175,
+        "cases": 175,
+        "measurements": 175,
+        "records": 175
+      },
+      "errors": [],
+      "passed": true
+    },
+    "signals": {
+      "counts": {
+        "records_checked": 175,
+        "selected_records": 175,
+        "total_samples": 6294373
+      },
+      "errors": [],
+      "passed": true
+    },
+    "sources": {
+      "counts": {
+        "claims": 491,
+        "sources": 119
+      },
+      "errors": [],
+      "passed": true
+    }
+  }
+}

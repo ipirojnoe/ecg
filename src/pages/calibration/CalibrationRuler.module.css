@@ -1,0 +1,30 @@
+.ruler {
+  box-sizing: border-box;
+  height: 28px;
+  border: 1px solid var(--color-text);
+  background: repeating-linear-gradient(90deg, var(--color-text) 0 1px, transparent 1px 10%);
+}
+
+/* Proportions of a bank card (ISO/IEC 7810 ID-1): 85.6 × 53.98 mm. */
+.card {
+  box-sizing: border-box;
+  aspect-ratio: 85.6 / 53.98;
+  border: 2px solid var(--color-primary);
+  border-radius: 4%;
+  background: var(--color-surface-raised);
+}
+
+.grid {
+  height: calc(var(--mm) * 20);
+  border: 1px solid var(--ecg-grid-major);
+  background-image:
+    linear-gradient(90deg, var(--ecg-grid-major) 1px, transparent 1px),
+    linear-gradient(var(--ecg-grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--ecg-grid-minor) 1px, transparent 1px),
+    linear-gradient(var(--ecg-grid-minor) 1px, transparent 1px);
+  background-size:
+    calc(var(--mm) * 5) calc(var(--mm) * 5),
+    calc(var(--mm) * 5) calc(var(--mm) * 5),
+    var(--mm) var(--mm),
+    var(--mm) var(--mm);
+}

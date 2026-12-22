@@ -1,0 +1,969 @@
+{
+  "case_id": "case-chapman-JS12460",
+  "claim_ids": [
+    "CLM-3AVB-FEATURES",
+    "CLM-3AVB-SIGNIFICANCE",
+    "CLM-AHA3-TERMS-NOT-REC",
+    "CLM-AHA4-ISOLATED-T",
+    "CLM-AHA4-MINOR-T",
+    "CLM-AHA4-PRIMARY-REPOL",
+    "CLM-AHA4-QT-DEF",
+    "CLM-AHA4-QT-LIMITS",
+    "CLM-AHA4-QT-LONGEST-LEAD",
+    "CLM-AHA4-QT-QRS-CORRECTION",
+    "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+    "CLM-AHA4-QTC-RECOMMEND",
+    "CLM-AHA4-ST-DEP",
+    "CLM-AHA4-T-LATERAL-NEG",
+    "CLM-AHA4-T-LOW",
+    "CLM-AHA4-TWAVE-REPORT",
+    "CLM-AHA5-LVH-LAFB",
+    "CLM-AJR-CAUSES",
+    "CLM-AJR-FEATURES",
+    "CLM-AJR-MECHANISM",
+    "CLM-AV-DISSOCIATION",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+    "CLM-ESCAPE-MECHANISM",
+    "CLM-FIXED-AVB",
+    "CLM-ISCHEMIA-ST",
+    "CLM-J-DEPRESSION",
+    "CLM-JUNCTIONAL-ESCAPE",
+    "CLM-JUNCTIONAL-RATES",
+    "CLM-LAD-CAUSE-LIST",
+    "CLM-LAD-CAUSES",
+    "CLM-LAD-FEATURES",
+    "CLM-LAFB-FEATURES",
+    "CLM-LAFB-MECHANISM",
+    "CLM-LVH-SOKOLOW",
+    "CLM-MOBITZ2",
+    "CLM-NSR-FEATURES",
+    "CLM-PAC-ABERRANT-BLOCKED",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PAC-SIGNIFICANCE",
+    "CLM-PERSISTENT-JUVENILE-T",
+    "CLM-PJC-FEATURES",
+    "CLM-QT-CAVEAT",
+    "CLM-QT-MEASURE",
+    "CLM-QT-NORMAL",
+    "CLM-QT-RISK-CAUSES",
+    "CLM-RU-AF-ECG-CRITERIA",
+    "CLM-RU-BRADY-ATHLETE-BRADY",
+    "CLM-RU-BRADY-ATROPINE-TEST",
+    "CLM-RU-BRADY-AVB-2-DEF",
+    "CLM-RU-BRADY-AVB-3-DEF",
+    "CLM-RU-BRADY-CAROTID-SINUS-PAUSE",
+    "CLM-RU-BRADY-CAUSES",
+    "CLM-RU-BRADY-CLINICAL",
+    "CLM-RU-BRADY-DX-CRITERIA",
+    "CLM-RU-BRADY-DX-FORMULATION",
+    "CLM-RU-BRADY-ECG-12-LEAD",
+    "CLM-RU-BRADY-ECG-FASCICLES",
+    "CLM-RU-BRADY-FASCICULAR-CLASS",
+    "CLM-RU-BRADY-IHD",
+    "CLM-RU-BRADY-MASKED-BBB",
+    "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+    "CLM-RU-BRADY-PHYSIOLOGICAL-SINUS-BRADY",
+    "CLM-RU-BRADY-SA-BLOCK-GRADES",
+    "CLM-RU-BRADY-SND-DEF",
+    "CLM-RU-BRADY-SND-FIBROSIS",
+    "CLM-RU-NSTE-NONSPECIFIC",
+    "CLM-RU-NSTE-SERIAL-ECG",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+    "CLM-RU-VA-ECG-INHERITED",
+    "CLM-RU-VA-LQTS",
+    "CLM-RU-VA-LQTS-DX-CRITERIA",
+    "CLM-RU-VA-QT-DEF",
+    "CLM-RU-VA-QTC-EXERCISE",
+    "CLM-RU-VA-SCHWARTZ-SCORE",
+    "CLM-RU-VA-TDP-DEF",
+    "CLM-RU-VA-VT-DEF",
+    "CLM-SA-BLOCK-PATTERNS",
+    "CLM-SA-BLOCK-VISIBLE",
+    "CLM-SA-EXIT-BLOCK",
+    "CLM-SA-PT-CELLS",
+    "CLM-SINUS-ARREST",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-BRADY-SA2",
+    "CLM-TDP-MECHANISM",
+    "CLM-U-PROMINENT",
+    "CLM-U-WAVE-NORMAL",
+    "CLM-UDMI4-TABLE3",
+    "CLM-VT-CAPTURE-FUSION",
+    "CLM-VT-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "89 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AV-DISSOCIATION",
+    "CRIT-JUNCTIONAL-RHYTHM",
+    "CRIT-LAFB",
+    "CRIT-NONSPECIFIC-STT",
+    "CRIT-PAC",
+    "CRIT-QT-PROLONGED",
+    "CRIT-SA-EXIT",
+    "CRIT-SINUS-BRADY"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 171,
+  "ecg_id": "chapman-JS12460",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426177001: Sinus Bradycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426177001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426177001 Sinus Bradycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 65778007: sinoatrial block. sinoatrial block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-65778007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinoatrial exit block",
+      "name_ru": "Блокада выхода из синусового узла",
+      "source_field": "labels.conditions[].code",
+      "source_label": "65778007 sinoatrial block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-008"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 251170000: blocked premature atrial contraction. blocked premature atrial contraction.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-251170000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Blocked premature atrial complexes",
+      "name_ru": "Блокированные предсердные экстрасистолы",
+      "source_field": "labels.conditions[].code",
+      "source_label": "251170000 blocked premature atrial contraction",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-012"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 29320008: atrioventricular junctional rhythm. atrioventricular junctional rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-29320008",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional rhythm",
+      "name_ru": "АВ-узловой ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "29320008 atrioventricular junctional rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-021"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 50799005: atrioventricular dissociation. atrioventricular dissociation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-50799005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV dissociation",
+      "name_ru": "АВ-диссоциация",
+      "source_field": "labels.conditions[].code",
+      "source_label": "50799005 atrioventricular dissociation",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-053"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 445118002: left anterior fascicular block. left anterior fascicular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-445118002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "source_field": "labels.conditions[].code",
+      "source_label": "445118002 left anterior fascicular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-072"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 429622005: ST drop down. STDD ST depression, as PTB-XL STD_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-429622005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "429622005 ST drop down",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 111975006: QT interval extension. QTIE prolonged QT interval, as PTB-XL LNGQT.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-111975006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "QT prolongation",
+      "name_ru": "Удлинение интервала QT",
+      "source_field": "labels.conditions[].code",
+      "source_label": "111975006 QT interval extension",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-109"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "89",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS12460",
+    "sex": "Male"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS12460-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS12460.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "25d83dbc3867042a6eead88853ebcda499c5b05f0d37e7a3a907c6786a71e3a4",
+    "original_id": "JS12460",
+    "prepared_signal_sha256": "4f24f0ff406fa877a8a9a9a26718231d6954408632ac12587c54fb21d0d66022",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12460.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "UW",
+        "code": "164937009",
+        "name": "U wave"
+      },
+      {
+        "acronym": "LAnFB",
+        "code": "445118002",
+        "name": "left anterior fascicular block"
+      },
+      {
+        "acronym": "AVD",
+        "code": "50799005",
+        "name": "atrioventricular dissociation"
+      },
+      {
+        "acronym": "AVJR",
+        "code": "29320008",
+        "name": "atrioventricular junctional rhythm"
+      },
+      {
+        "acronym": "QTIE",
+        "code": "111975006",
+        "name": "QT interval extension"
+      },
+      {
+        "acronym": "BBB",
+        "code": "6374002",
+        "name": "bundle branch block"
+      },
+      {
+        "acronym": "STDD",
+        "code": "429622005",
+        "name": "ST drop down"
+      },
+      {
+        "acronym": "TWO",
+        "code": "59931005",
+        "name": "T wave opposite"
+      },
+      {
+        "acronym": "SB",
+        "code": "426177001",
+        "name": "Sinus Bradycardia"
+      },
+      {
+        "acronym": "SAB",
+        "code": "65778007",
+        "name": "sinoatrial block"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "BPAC",
+        "code": "251170000",
+        "name": "blocked premature atrial contraction"
+      }
+    ],
+    "snomed_codes": [
+      "164937009",
+      "445118002",
+      "50799005",
+      "29320008",
+      "111975006",
+      "6374002",
+      "429622005",
+      "59931005",
+      "426177001",
+      "65778007",
+      "55930002",
+      "251170000"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Изменения сегмента ST, зубцов T и U",
+    "Комбинированные аритмии с участием АВ-соединения",
+    "Нарушения внутрижелудочкового проведения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "III",
+    "IX",
+    "VI"
+  ],
+  "source_ids": [
+    "aha-2009-part3",
+    "aha-2009-part4",
+    "aha-2009-part5",
+    "esc-2023-acs",
+    "litfl-accelerated-junctional-rhythm-ajr",
+    "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+    "litfl-av-block-2nd-degree-mobitz-ii-hay-block",
+    "litfl-av-block-3rd-degree-complete-heart-block",
+    "litfl-ecg-differential-diagnosis-ecg-library",
+    "litfl-j-point-ecg-library",
+    "litfl-junctional-escape-rhythm-ecg-library",
+    "litfl-left-anterior-fascicular-block-lafb-ecg-library",
+    "litfl-left-axis-deviation-lad-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-polymorphic-vt-and-torsades-de-pointes-tdp",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-premature-junctional-complex-pjc",
+    "litfl-qt-interval-ecg-library",
+    "litfl-sinoatrial-exit-block-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-node-dysfunction-sick-sinus-syndrome",
+    "litfl-t-wave-ecg-library",
+    "litfl-u-wave-ecg-library",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "rko-2024-nste-acs",
+    "rko-2025-af",
+    "rko-2025-svt",
+    "rko-2025-va",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-3AVB-FEATURES",
+        "CLM-3AVB-SIGNIFICANCE",
+        "CLM-AHA3-TERMS-NOT-REC",
+        "CLM-AHA4-ISOLATED-T",
+        "CLM-AHA4-MINOR-T",
+        "CLM-AHA4-PRIMARY-REPOL",
+        "CLM-AHA4-QT-DEF",
+        "CLM-AHA4-QT-LIMITS",
+        "CLM-AHA4-QT-LONGEST-LEAD",
+        "CLM-AHA4-QT-QRS-CORRECTION",
+        "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+        "CLM-AHA4-QTC-RECOMMEND",
+        "CLM-AHA4-ST-DEP",
+        "CLM-AHA4-T-LATERAL-NEG",
+        "CLM-AHA4-T-LOW",
+        "CLM-AHA4-TWAVE-REPORT",
+        "CLM-AHA5-LVH-LAFB",
+        "CLM-AJR-CAUSES",
+        "CLM-AJR-FEATURES",
+        "CLM-AJR-MECHANISM",
+        "CLM-AV-DISSOCIATION",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+        "CLM-ESCAPE-MECHANISM",
+        "CLM-FIXED-AVB",
+        "CLM-ISCHEMIA-ST",
+        "CLM-J-DEPRESSION",
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-JUNCTIONAL-RATES",
+        "CLM-LAD-CAUSE-LIST",
+        "CLM-LAD-CAUSES",
+        "CLM-LAD-FEATURES",
+        "CLM-LAFB-FEATURES",
+        "CLM-LAFB-MECHANISM",
+        "CLM-LVH-SOKOLOW",
+        "CLM-MOBITZ2",
+        "CLM-NSR-FEATURES",
+        "CLM-PAC-ABERRANT-BLOCKED",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PAC-SIGNIFICANCE",
+        "CLM-PERSISTENT-JUVENILE-T",
+        "CLM-PJC-FEATURES",
+        "CLM-QT-CAVEAT",
+        "CLM-QT-MEASURE",
+        "CLM-QT-NORMAL",
+        "CLM-QT-RISK-CAUSES",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-BRADY-ATHLETE-BRADY",
+        "CLM-RU-BRADY-ATROPINE-TEST",
+        "CLM-RU-BRADY-AVB-2-DEF",
+        "CLM-RU-BRADY-AVB-3-DEF",
+        "CLM-RU-BRADY-CAROTID-SINUS-PAUSE",
+        "CLM-RU-BRADY-CAUSES",
+        "CLM-RU-BRADY-CLINICAL",
+        "CLM-RU-BRADY-DX-CRITERIA",
+        "CLM-RU-BRADY-DX-FORMULATION",
+        "CLM-RU-BRADY-ECG-12-LEAD",
+        "CLM-RU-BRADY-ECG-FASCICLES",
+        "CLM-RU-BRADY-FASCICULAR-CLASS",
+        "CLM-RU-BRADY-IHD",
+        "CLM-RU-BRADY-MASKED-BBB",
+        "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+        "CLM-RU-BRADY-PHYSIOLOGICAL-SINUS-BRADY",
+        "CLM-RU-BRADY-SA-BLOCK-GRADES",
+        "CLM-RU-BRADY-SND-DEF",
+        "CLM-RU-BRADY-SND-FIBROSIS",
+        "CLM-RU-NSTE-NONSPECIFIC",
+        "CLM-RU-NSTE-SERIAL-ECG",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+        "CLM-RU-VA-ECG-INHERITED",
+        "CLM-RU-VA-LQTS",
+        "CLM-RU-VA-LQTS-DX-CRITERIA",
+        "CLM-RU-VA-QT-DEF",
+        "CLM-RU-VA-QTC-EXERCISE",
+        "CLM-RU-VA-SCHWARTZ-SCORE",
+        "CLM-RU-VA-TDP-DEF",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-SA-BLOCK-PATTERNS",
+        "CLM-SA-BLOCK-VISIBLE",
+        "CLM-SA-EXIT-BLOCK",
+        "CLM-SA-PT-CELLS",
+        "CLM-SINUS-ARREST",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-BRADY-SA2",
+        "CLM-TDP-MECHANISM",
+        "CLM-U-PROMINENT",
+        "CLM-U-WAVE-NORMAL",
+        "CLM-UDMI4-TABLE3",
+        "CLM-VT-CAPTURE-FUSION",
+        "CLM-VT-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-AV-DISSOCIATION",
+        "CRIT-JUNCTIONAL-RHYTHM",
+        "CRIT-LAFB",
+        "CRIT-NONSPECIFIC-STT",
+        "CRIT-PAC",
+        "CRIT-QT-PROLONGED",
+        "CRIT-SA-EXIT",
+        "CRIT-SINUS-BRADY"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовая брадикардия» — синусовый ритм реже 60 в мин, каждый зубец P проведён; «Блокада выхода из синусового узла» — выпадает зубец P вместе с QRS, пауза кратна обычному интервалу P–P; «Блокированные предсердные экстрасистолы» — пауза начинается с преждевременного зубца P, часто скрытого в T; «АВ-узловой ритм» — узкий QRS без P либо с отрицательным P в нижних отведениях и PR короче 120 мс; «АВ-диссоциация» — P и QRS независимы, но это не всегда из-за блокады: желудочковый ритм может быть чаще предсердного; «Блокада передней ветви левой ножки пучка Гиса» — ось от −45° до −90°, rS в II, III, aVF и qR в I, aVL; «Неспецифические изменения ST-T» — изменения ST и T ниже порогов ишемии, причина не видна; «Удлинение интервала QT» — QTc выше порога, зубец T заканчивается поздно.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-003",
+            "DX-008",
+            "DX-012",
+            "DX-021",
+            "DX-053",
+            "DX-072"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-007",
+              "label": "Остановка (пауза) синусового узла",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-ARREST",
+                  "CLM-SA-PT-CELLS"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: пауза более 3 секунд без зубцов P."
+              }
+            },
+            {
+              "id": "DX-012",
+              "label": "Блокированные предсердные экстрасистолы",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PAC-ABERRANT-BLOCKED",
+                  "CLM-PAC-HIDDEN-ABERRANT"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: преждевременный зубец P другой формы без следующего за ним QRS. После него обычно пауза: синусовый узел перезапускается."
+              }
+            },
+            {
+              "id": "DX-072",
+              "label": "Блокада передней ветви левой ножки пучка Гиса",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAFB-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: ось отклонена влево, обычно от −45° до −90°. qR в I и aVL, rS в II, III, aVF."
+              }
+            },
+            {
+              "id": "DX-021",
+              "label": "АВ-узловой ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AJR-FEATURES",
+                  "CLM-PJC-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: QRS узкий, менее 120 мс, если нет блокады ножки или аберрантного проведения. Зубец P отсутствует или ретроградный: до, во время или после QRS, отрицательный в II, III, aVF."
+              }
+            },
+            {
+              "id": "DX-004",
+              "label": "Синусовая тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-TACHY",
+                  "CLM-RU-SVT-SINUS-TACHY-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание."
+              }
+            },
+            {
+              "id": "DX-003",
+              "label": "Синусовая брадикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-BRADY",
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: частота менее 60 в мин у взрослых в покое, у детей — ниже возрастной нормы. Ритм синусовый: нормальный зубец P перед каждым QRS, интервал PR постоянный."
+              }
+            },
+            {
+              "id": "DX-002",
+              "label": "Синусовая аритмия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-ARRHYTHMIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+              }
+            },
+            {
+              "id": "DX-053",
+              "label": "АВ-диссоциация",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AV-DISSOCIATION",
+                  "CLM-RU-BRADY-AVB-3-DEF"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: зубцы P и комплексы QRS идут с разной частотой. Интервал PR всё время меняется без закономерности: связи между P и QRS нет."
+              }
+            },
+            {
+              "id": "DX-008",
+              "label": "Блокада выхода из синусового узла",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SA-EXIT-BLOCK",
+                  "CLM-SA-BLOCK-PATTERNS"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: периодически выпадают зубец P и следующий за ним QRS. Тип II: пауза кратна предыдущему интервалу P–P. Тип I: перед выпадением интервал P–P постепенно укорачивается."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-BRADY",
+                  "CLM-NSR-FEATURES",
+                  "CLM-SA-EXIT-BLOCK",
+                  "CLM-SA-BLOCK-PATTERNS",
+                  "CLM-PAC-HIDDEN-ABERRANT",
+                  "CLM-AJR-FEATURES",
+                  "CLM-ECT-ATRIAL-RHYTHM",
+                  "CLM-3AVB-SIGNIFICANCE",
+                  "CLM-AV-DISSOCIATION",
+                  "CLM-LAFB-FEATURES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Синусовая брадикардия» (синусовый ритм реже 60 в мин, каждый зубец P проведён); «Блокада выхода из синусового узла» (выпадает зубец P вместе с QRS, пауза кратна обычному интервалу P–P); «Блокированные предсердные экстрасистолы» (пауза начинается с преждевременного зубца P, часто скрытого в T); «АВ-узловой ритм» (узкий QRS без P либо с отрицательным P в нижних отведениях и PR короче 120 мс); «АВ-диссоциация» (P и QRS независимы, но это не всегда из-за блокады: желудочковый ритм может быть чаще предсердного); «Блокада передней ветви левой ножки пучка Гиса» (ось от −45° до −90°, rS в II, III, aVF и qR в I, aVL)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-060",
+              "label": "Изменения левого предсердия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P широкий и двугорбый в II, глубокая отрицательная часть в V1."
+              }
+            },
+            {
+              "id": "DX-067",
+              "label": "Низкая амплитуда в отведениях от конечностей",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в отведениях от конечностей меньше 5 мм."
+              }
+            },
+            {
+              "id": "DX-065",
+              "label": "Отклонение электрической оси вправо",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAD-FEATURES",
+                  "CLM-RAD-CAUSES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось правее +90°: QRS отрицательный в I, положительный в aVF."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAE-FEATURES",
+                  "CLM-LOW-VOLTAGE-FEATURES",
+                  "CLM-RAD-FEATURES",
+                  "CLM-RAD-CAUSES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Изменения левого предсердия» (P широкий и двугорбый в II, глубокая отрицательная часть в V1); «Низкая амплитуда в отведениях от конечностей» (все QRS в отведениях от конечностей меньше 5 мм); «Отклонение электрической оси вправо» (ось правее +90°: QRS отрицательный в I, положительный в aVF)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-106",
+            "DX-109"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-108",
+              "label": "Высокие остроконечные зубцы T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-T-PEAKED-HYPERACUTE"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: узкие симметричные острые T."
+              }
+            },
+            {
+              "id": "DX-109",
+              "label": "Удлинение интервала QT",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA4-QT-LIMITS",
+                  "CLM-QT-NORMAL",
+                  "CLM-AHA4-QT-LONGEST-LEAD",
+                  "CLM-AHA4-QT-DEF",
+                  "CLM-QT-MEASURE"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: QTc выше порога: по AHA 2009 более 450 мс у мужчин и от 460 мс у женщин; в других источниках более 440 и 460 мс. QT измерен в отведении, где он самый длинный, от начала QRS до конца T."
+              }
+            },
+            {
+              "id": "DX-106",
+              "label": "Неспецифические изменения ST-T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: смещение ST меньше 0,05 мВ или инверсия T меньше 0,1 мВ. Причину по форме изменений назвать нельзя."
+              }
+            },
+            {
+              "id": "DX-107",
+              "label": "Постэкстрасистолические изменения зубца T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-POSTEXTRASYSTOLIC-T"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: T изменён только в первом комплексе после экстрасистолы."
+              }
+            },
+            {
+              "id": "DX-105",
+              "label": "Изменения ST-T при подозрении на острый перикардит",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PERICARDITIS-FEATURES",
+                  "CLM-PR-SEGMENT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: распространённый вогнутый подъём ST с депрессией PR, реципрокная депрессия только в aVR и V1."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T",
+                  "CLM-QT-NORMAL",
+                  "CLM-AHA4-QT-LIMITS"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Неспецифические изменения ST-T» (изменения ST и T ниже порогов ишемии, причина не видна); «Удлинение интервала QT» (QTc выше порога, зубец T заканчивается поздно)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "EXT-12",
+              "label": "Синдром короткого QT",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SHORT-QT-VISKIN"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: резко укороченный QT: QTc менее 330 мс у мужчин или 340 мс у женщин."
+              }
+            },
+            {
+              "id": "DX-113",
+              "label": "Артефакты, обусловленные тремором",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-TREMOR-AF-MIMIC"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: изолиния дрожит, но ритм регулярный и в части отведений видны P."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1",
+                  "CLM-SHORT-QT-VISKIN",
+                  "CLM-TREMOR-AF-MIMIC"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3); «Синдром короткого QT» (резко укороченный QT: QTc менее 330 мс у мужчин или 340 мс у женщин); «Артефакты, обусловленные тремором» (изолиния дрожит, но ритм регулярный и в части отведений видны P)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-chapman-JS12460-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 171",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "164937009 U wave"
+    },
+    {
+      "field": "labels.conditions",
+      "label": "6374002 bundle branch block"
+    }
+  ],
+  "verification_status": "source_verified"
+}

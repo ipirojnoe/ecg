@@ -1,0 +1,487 @@
+{
+  "case_id": "case-chapman-JS19977",
+  "claim_ids": [
+    "CLM-AFL-MECH-RATES",
+    "CLM-AHA3-IVCD-DEF",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA3-NIVCD",
+    "CLM-AHA3-QRS-NORMAL",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AIVR-FEATURES",
+    "CLM-AJR-CAUSES",
+    "CLM-AJR-FEATURES",
+    "CLM-AJR-MECHANISM",
+    "CLM-AJR-VS-AIVR",
+    "CLM-AT-FOCAL",
+    "CLM-ECTOPIC-ORIGIN",
+    "CLM-HYPERK-MECHANISM",
+    "CLM-HYPERK-PROGRESSION",
+    "CLM-JUNCTIONAL-ESCAPE",
+    "CLM-JUNCTIONAL-RATES",
+    "CLM-LBBB-FEATURES",
+    "CLM-LBBB-MECHANISM",
+    "CLM-NSR-FEATURES",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PAC-NORMAL",
+    "CLM-PAC-SIGNIFICANCE",
+    "CLM-PJC-FEATURES",
+    "CLM-QRS-WIDTH",
+    "CLM-RBBB-FEATURES",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AFL-HIDDEN-F",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-FOCAL-AT-MECH",
+    "CLM-RU-SVT-INAPPROPRIATE-ST",
+    "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+    "CLM-RU-SVT-JUNCTIONAL-TACHY",
+    "CLM-RU-SVT-PAC-BURDEN",
+    "CLM-RU-SVT-PAC-PR-JUMP",
+    "CLM-RU-SVT-SINUS-TACHY-DEF",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-SVT-ST-COMPENSATORY",
+    "CLM-RU-SVT-ST-TRIGGERS",
+    "CLM-RU-VA-AIVR-DEF",
+    "CLM-RU-VA-PVC-DEF",
+    "CLM-RU-VA-PVC-MORPHOLOGY",
+    "CLM-SINUS-TACHY",
+    "CLM-SINUS-TACHY-SECONDARY",
+    "CLM-SVT-PAROXYSMAL",
+    "CLM-WPW-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "73 года",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AJR",
+    "CRIT-IVCD",
+    "CRIT-PAC",
+    "CRIT-SINUS-TACHY"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 172,
+  "ecg_id": "chapman-JS19977",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 427084000: Sinus Tachycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-427084000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus tachycardia",
+      "name_ru": "Синусовая тахикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "427084000 Sinus Tachycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-004"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-284470004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "labels.conditions[].code",
+      "source_label": "284470004 atrial premature beats",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426664006: accelerated junctional rhythm. accelerated junctional rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426664006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Accelerated AV junctional rhythm",
+      "name_ru": "Ускоренный АВ-узловой ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426664006 accelerated junctional rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-023"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 698252002: Interior differences conduction / Intraventricular block. IDC/IVB nonspecific intraventricular conduction disorder, as PTB-XL IVCD.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-698252002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific intraventricular conduction delay",
+      "name_ru": "Неспецифическое замедление внутрижелудочкового проведения",
+      "source_field": "labels.conditions[].code",
+      "source_label": "698252002 Interior differences conduction / Intraventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-076"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "73",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS19977",
+    "sex": "Female"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS19977-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS19977.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "82234715a4dd6c40acb8852e7971003d95cf2e540e8917ba6450584efb417d78",
+    "original_id": "JS19977",
+    "prepared_signal_sha256": "450738caebdcd917b635b1fa0c57ca4b77c641ff0b2999c70d0def0fc91d1f89",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/205/JS19977.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "APB",
+        "code": "284470004",
+        "name": "atrial premature beats"
+      },
+      {
+        "acronym": "ST",
+        "code": "427084000",
+        "name": "Sinus Tachycardia"
+      },
+      {
+        "acronym": "IDC / IVB",
+        "code": "698252002",
+        "name": "Interior differences conduction / Intraventricular block"
+      },
+      {
+        "acronym": "AJR",
+        "code": "426664006",
+        "name": "accelerated junctional rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "284470004",
+      "427084000",
+      "698252002",
+      "426664006"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения внутрижелудочкового проведения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "VI"
+  ],
+  "source_ids": [
+    "aha-2009-part3",
+    "litfl-accelerated-idioventricular-rhythm-aivr",
+    "litfl-accelerated-junctional-rhythm-ajr",
+    "litfl-atrial-flutter-ecg-library",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-hyperkalaemia-ecg-library",
+    "litfl-junctional-escape-rhythm-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-pre-excitation-syndromes-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-premature-junctional-complex-pjc",
+    "litfl-qrs-interval-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "litfl-supraventricular-tachycardia-svt-ecg-library",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AFL-MECH-RATES",
+        "CLM-AHA3-IVCD-DEF",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-NIVCD",
+        "CLM-AHA3-QRS-NORMAL",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AIVR-FEATURES",
+        "CLM-AJR-CAUSES",
+        "CLM-AJR-FEATURES",
+        "CLM-AJR-MECHANISM",
+        "CLM-AJR-VS-AIVR",
+        "CLM-AT-FOCAL",
+        "CLM-ECTOPIC-ORIGIN",
+        "CLM-HYPERK-MECHANISM",
+        "CLM-HYPERK-PROGRESSION",
+        "CLM-JUNCTIONAL-ESCAPE",
+        "CLM-JUNCTIONAL-RATES",
+        "CLM-LBBB-FEATURES",
+        "CLM-LBBB-MECHANISM",
+        "CLM-NSR-FEATURES",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PAC-NORMAL",
+        "CLM-PAC-SIGNIFICANCE",
+        "CLM-PJC-FEATURES",
+        "CLM-QRS-WIDTH",
+        "CLM-RBBB-FEATURES",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-FOCAL-AT-MECH",
+        "CLM-RU-SVT-INAPPROPRIATE-ST",
+        "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+        "CLM-RU-SVT-JUNCTIONAL-TACHY",
+        "CLM-RU-SVT-PAC-BURDEN",
+        "CLM-RU-SVT-PAC-PR-JUMP",
+        "CLM-RU-SVT-SINUS-TACHY-DEF",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-SVT-ST-COMPENSATORY",
+        "CLM-RU-SVT-ST-TRIGGERS",
+        "CLM-RU-VA-AIVR-DEF",
+        "CLM-RU-VA-PVC-DEF",
+        "CLM-RU-VA-PVC-MORPHOLOGY",
+        "CLM-SINUS-TACHY",
+        "CLM-SINUS-TACHY-SECONDARY",
+        "CLM-SVT-PAROXYSMAL",
+        "CLM-WPW-FEATURES"
+      ],
+      "correct_ids": [
+        "DX-004",
+        "DX-010",
+        "DX-023",
+        "DX-076"
+      ],
+      "criteria_ids": [
+        "CRIT-AJR",
+        "CRIT-IVCD",
+        "CRIT-PAC",
+        "CRIT-SINUS-TACHY"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовая тахикардия» — синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание; «Предсердные экстрасистолы с нормальным проведением» — преждевременный зубец P другой формы, затем узкий QRS; «Ускоренный АВ-узловой ритм» — узкие QRS 60–100 в мин, P ретроградные или не связаны с QRS; «Неспецифическое замедление внутрижелудочкового проведения» — QRS шире 110 мс без типичной картины блокады ножки.",
+      "options": [
+        {
+          "id": "DX-023",
+          "label": "Ускоренный АВ-узловой ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AJR-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота обычно 60–100 в мин. QRS менее 120 мс, если нет блокады ножки или аберрантного проведения. P ретроградный до, во время или после QRS либо не связан с ним."
+          }
+        },
+        {
+          "id": "DX-009",
+          "label": "Эктопический предсердный ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-ECT-ATRIAL-RHYTHM"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: P отрицательный в нижних отведениях, PR 120 мс или больше."
+          }
+        },
+        {
+          "id": "DX-003",
+          "label": "Синусовая брадикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-BRADY",
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм реже 60 в мин, каждый зубец P проведён."
+          }
+        },
+        {
+          "id": "DX-076",
+          "label": "Неспецифическое замедление внутрижелудочкового проведения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AHA3-NIVCD"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: QRS более 110 мс у взрослых. Критерии блокады правой или левой ножки не выполнены."
+          }
+        },
+        {
+          "id": "DX-010",
+          "label": "Предсердные экстрасистолы с нормальным проведением",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PAC-NORMAL"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: преждевременный зубец P, отличающийся по форме от синусового. После него обычный узкий QRS, менее 120 мс."
+          }
+        },
+        {
+          "id": "DX-005",
+          "label": "Миграция водителя ритма предсердий в пределах синусового узла",
+          "rationale": {
+            "claim_ids": [
+              "CLM-WAP-MIGRATION",
+              "CLM-WAP-VS-MAT"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: форма зубцов P меняется при частоте менее 100 в мин."
+          }
+        },
+        {
+          "id": "DX-004",
+          "label": "Синусовая тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-TACHY",
+              "CLM-RU-SVT-SINUS-TACHY-ECG"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: частота более 100 в мин у взрослых в покое, у детей — выше возрастной нормы. Зубец P синусовый: положительный в I, II и aVF, двухфазный или отрицательный в V1."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-chapman-JS19977-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 172",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

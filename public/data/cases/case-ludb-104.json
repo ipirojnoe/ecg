@@ -1,0 +1,556 @@
+{
+  "case_id": "case-ludb-104",
+  "claim_ids": [
+    "CLM-3AVB-FEATURES",
+    "CLM-3AVB-MECHANISM",
+    "CLM-3AVB-SIGNIFICANCE",
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-AHA3-LBBB",
+    "CLM-AV-DISSOCIATION",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-HIGH-AVB-RELATION",
+    "CLM-HIGH-GRADE-AVB",
+    "CLM-LBBB-MECHANISM",
+    "CLM-MOBITZ2",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-PACEMAKER-CAPTURE",
+    "CLM-PACEMAKER-DUAL",
+    "CLM-PACEMAKER-PATTERNS",
+    "CLM-PACING-MODES",
+    "CLM-PR-INTERVAL",
+    "CLM-RATE-CALC",
+    "CLM-RATE-RWAVE",
+    "CLM-RU-BRADY-ALTERNATING-BBB",
+    "CLM-RU-BRADY-AVB-3-DEF",
+    "CLM-RU-BRADY-AVB-DEF",
+    "CLM-RU-BRADY-AVB-LEVEL",
+    "CLM-RU-BRADY-CAUSES",
+    "CLM-RU-BRADY-CLINICAL",
+    "CLM-RU-BRADY-DEMAND-PACING-PRINCIPLE",
+    "CLM-RU-BRADY-DX-CRITERIA",
+    "CLM-RU-BRADY-ECG-12-LEAD",
+    "CLM-RU-BRADY-IHD",
+    "CLM-RU-BRADY-LENEGRE",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY"
+  ],
+  "clinical_context": {
+    "age_display": "75 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AVB-3",
+    "CRIT-MEASURE-INTERVALS",
+    "CRIT-NSR-RATE",
+    "CRIT-PACEMAKER"
+  ],
+  "dataset_id": "ludb",
+  "dataset_version": "1.0.1",
+  "difficulty": 2,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 102,
+  "ecg_id": "ludb-104",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "i",
+      "ii",
+      "iii",
+      "avr",
+      "avl",
+      "avf",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "i",
+    "reason": "reference annotation beat",
+    "time_ms": 5198.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Если в примечаниях о качестве указаны группы разметки с ошибками, эти группы исключены, а не исправлены.",
+    "Разметка: Показаны только зубцы, размеченные в источнике. Автоматической разметки и разметки зубца U нет.",
+    "Разметка: Ручные границы размечены в каждом отведении независимо и могут различаться между отведениями."
+  ],
+  "max_score": 150,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label records unipolar ventricular pacing; effective capture is not separately annotated per beat and requires expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Single-chamber pacemaker: ventricular pacing with effective capture",
+      "name_ru": "Однокамерный стимулятор: стимуляция с эффективным захватом желудочков",
+      "source_field": "pacing",
+      "source_label": "Unipolar ventricular pacing",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-036"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label P-synchrony is interpreted as atrial-sensing/ventricular-pacing (P-synchronous ventricular pacing); dataset does not specify full NBG mode.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-029",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Dual-chamber pacemaker: atrial sensing and ventricular pacing",
+      "name_ru": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+      "source_field": "pacing",
+      "source_label": "P-synchrony",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-011",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete third-degree AV block",
+      "name_ru": "Полная АВ-блокада III степени",
+      "source_field": "conduction",
+      "source_label": "Iii degree av-block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-047"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "75",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "ludb-104",
+    "sex": "F"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-104.json",
+              "method": "60 000 / средний RR по всем размеченным циклам, циклов: 8, отведение I",
+              "source": "manual_annotation",
+              "tolerance": 5.0,
+              "unit": "bpm",
+              "value": 65.1
+            }
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-104.json",
+              "method": "ручная разметка, отведение I, комплекс на 5,2 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 138.0
+            }
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-104.json",
+              "method": "ручная разметка, отведение I, комплекс на 5,2 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 410.0
+            }
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-104.json",
+              "method": "ручная разметка, отведение I, комплекс на 5,2 с; формула Базетта: QT / √RR, RR в секундах",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 425.15
+            }
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-104.json",
+              "method": "ручная разметка, отведение I, комплекс на 5,2 с; формула Фридеричиа: QT / ∛RR, RR в секундах",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 420.039
+            }
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ludb-104-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ludb-104.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "dataset_doi": "10.13026/eegm-h675",
+    "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+    "measurement_source": "medical/annotations/ludb-104.json",
+    "original_files_fingerprint_sha256": "edfb5227d94c19910efecfeda34103938ae2cde7f305b2b9f7e3ed65f2961fe7",
+    "original_id": "104",
+    "prepared_signal_sha256": "e5f4bec2fbd0e2c0ce695f5d85a3ccb8db4fbe48bdb4ee1ae5528f2333054e32",
+    "source_url": "https://physionet.org/files/ludb/1.0.1/data/104.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "axis": [],
+    "conduction": [
+      "Iii degree av-block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [
+      "Pacemaker presence, undefined",
+      "P-synchrony",
+      "Unipolar ventricular pacing"
+    ],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии проведения в АВ-соединении",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "II"
+  ],
+  "source_ids": [
+    "aha-2007-part2",
+    "aha-2009-part3",
+    "litfl-av-block-2nd-degree-high-grade-av-block",
+    "litfl-av-block-2nd-degree-mobitz-ii-hay-block",
+    "litfl-av-block-3rd-degree-complete-heart-block",
+    "litfl-ecg-rate-interpretation",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-pacemaker-malfunction-ecg-library",
+    "litfl-pacemaker-rhythms-normal-patterns",
+    "litfl-pr-interval-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "rko-2025-svt"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-3AVB-FEATURES",
+        "CLM-3AVB-MECHANISM",
+        "CLM-3AVB-SIGNIFICANCE",
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-AHA3-LBBB",
+        "CLM-AV-DISSOCIATION",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-HIGH-AVB-RELATION",
+        "CLM-HIGH-GRADE-AVB",
+        "CLM-LBBB-MECHANISM",
+        "CLM-MOBITZ2",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-PACEMAKER-CAPTURE",
+        "CLM-PACEMAKER-DUAL",
+        "CLM-PACEMAKER-PATTERNS",
+        "CLM-PACING-MODES",
+        "CLM-RU-BRADY-ALTERNATING-BBB",
+        "CLM-RU-BRADY-AVB-3-DEF",
+        "CLM-RU-BRADY-AVB-DEF",
+        "CLM-RU-BRADY-AVB-LEVEL",
+        "CLM-RU-BRADY-CAUSES",
+        "CLM-RU-BRADY-CLINICAL",
+        "CLM-RU-BRADY-DEMAND-PACING-PRINCIPLE",
+        "CLM-RU-BRADY-DX-CRITERIA",
+        "CLM-RU-BRADY-ECG-12-LEAD",
+        "CLM-RU-BRADY-IHD",
+        "CLM-RU-BRADY-LENEGRE",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY"
+      ],
+      "correct_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-037",
+        "DX-047"
+      ],
+      "criteria_ids": [
+        "CRIT-AVB-3",
+        "CRIT-NSR-RATE",
+        "CRIT-PACEMAKER"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовый ритм» — нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин; «Однокамерный стимулятор: стимуляция с эффективным захватом желудочков» — за каждым спайком следует QRS; «Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков» — спайк только перед QRS, и каждому предшествует собственный P; «Полная АВ-блокада III степени» — P и QRS полностью независимы, ритм желудочков редкий. По ручной разметке отведения I: средняя ЧСС 65 в мин, QRS 138 мс, QT 410 мс.",
+      "options": [
+        {
+          "id": "DX-036",
+          "label": "Однокамерный стимулятор: стимуляция с эффективным захватом желудочков",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PACEMAKER-PATTERNS",
+              "CLM-PACEMAKER-CAPTURE"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: спайк стоит перед QRS. Ни один спайк не остаётся без ответа желудочков."
+          }
+        },
+        {
+          "id": "DX-046",
+          "label": "АВ-блокада высокой степени",
+          "rationale": {
+            "claim_ids": [
+              "CLM-HIGH-GRADE-AVB",
+              "CLM-HIGH-AVB-RELATION"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: не проводятся два или более P подряд, но часть импульсов доходит до желудочков."
+          }
+        },
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARRHYTHMIA"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+          }
+        },
+        {
+          "id": "DX-001",
+          "label": "Синусовый ритм",
+          "rationale": {
+            "claim_ids": [
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+          }
+        },
+        {
+          "id": "DX-048",
+          "label": "Укорочение интервала PR при нормальной продолжительности QRS",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SHORT-PR"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: PR менее 120 мс при узком QRS без дельта-волны."
+          }
+        },
+        {
+          "id": "DX-047",
+          "label": "Полная АВ-блокада III степени",
+          "rationale": {
+            "claim_ids": [
+              "CLM-3AVB-FEATURES",
+              "CLM-RU-BRADY-AVB-3-DEF",
+              "CLM-3AVB-MECHANISM"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: ни один зубец P не проводится: P и QRS идут каждый своим ритмом. Желудочки сокращаются редко, за счёт выскальзывающего ритма."
+          }
+        },
+        {
+          "id": "DX-037",
+          "label": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+          "rationale": {
+            "claim_ids": [
+              "CLM-PACEMAKER-DUAL",
+              "CLM-PACING-MODES",
+              "CLM-PACEMAKER-PATTERNS"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: собственный зубец P без спайка перед ним. После P спайк и стимулированный QRS."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 60,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ludb-104-diagnosis",
+      "type": "multi_select",
+      "weight": 60
+    },
+    {
+      "answer": {
+        "tolerance": 20.0,
+        "tolerance_type": "absolute",
+        "unit": "ms",
+        "value": 930.0
+      },
+      "claim_ids": [
+        "CLM-RATE-CALC",
+        "CLM-RATE-RWAVE",
+        "CLM-PR-INTERVAL"
+      ],
+      "criteria_ids": [
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-NSR-RATE"
+      ],
+      "explanation": "Эталон RR = 930 мс (отведение I, комплекс на 5,2 с записи): ручная разметка кардиолога. Интервал RR измеряют между вершинами двух соседних зубцов R. При скорости 25 мм/с малый квадрат сетки равен 40 мс, большой — 200 мс. Здесь это соответствует 65 в мин (60 000 / RR). Допуск ±20 мс учитывает точность разметки и отметки на экране.",
+      "prompt": "Измерьте калиперами интервал RR (мс) между двумя соседними зубцами R.",
+      "reference": {
+        "annotation_file": "medical/annotations/ludb-104.json",
+        "beat_index": 4,
+        "field": "rr_ms",
+        "lead": "i",
+        "method": "deterministic derivation from manual reference annotation samples and published raw signal",
+        "samples": {
+          "p_offset": null,
+          "p_onset": null,
+          "p_peak": null,
+          "qrs_offset": 2644,
+          "qrs_onset": 2575,
+          "r_peak": 2599,
+          "t_offset": 2780,
+          "t_onset": 2695,
+          "t_peak": 2740
+        },
+        "times_ms": {
+          "p_offset": null,
+          "p_onset": null,
+          "p_peak": null,
+          "qrs_offset": 5288.0,
+          "qrs_onset": 5150.0,
+          "r_peak": 5198.0,
+          "t_offset": 5560.0,
+          "t_onset": 5390.0,
+          "t_peak": 5480.0
+        },
+        "tolerance_justification": "Interval tolerance 20 ms: source boundary resolution <= 4 ms (250 Hz) or 2 ms (500 Hz), manual annotation uncertainty, and integer-pixel click rounding on the standard 25 mm/s, 4 px/mm display (2 px * 10 ms/px). Amplitude tolerance 0.06 mV: 2 px at 10 mm/mV (0.025 mV/px each) plus ADC quantization. Tolerances are fixed a priori and not tuned per test."
+      },
+      "scoring": {
+        "max_score": 40,
+        "mode": "numeric_within_tolerance"
+      },
+      "task_id": "case-ludb-104-measurement-rr",
+      "type": "numeric",
+      "weight": 40
+    }
+  ],
+  "title": "ЭКГ № 102",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.pacing",
+      "label": "Pacemaker presence, undefined"
+    }
+  ],
+  "verification_status": "source_verified"
+}

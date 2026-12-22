@@ -1,0 +1,259 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11533",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "APB",
+        "code": "284470004",
+        "name": "atrial premature beats"
+      },
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      },
+      {
+        "acronym": "IIAVBII",
+        "code": "426183003",
+        "name": "mobitz type II atrioventricular block"
+      },
+      {
+        "acronym": "BBB",
+        "code": "6374002",
+        "name": "bundle branch block"
+      },
+      {
+        "acronym": "SR",
+        "code": "426783006",
+        "name": "Sinus Rhythm"
+      },
+      {
+        "acronym": "VEB",
+        "code": "75532003",
+        "name": "ventricular escape beat"
+      },
+      {
+        "acronym": "TWC",
+        "code": "164934002",
+        "name": "T wave Change"
+      }
+    ],
+    "snomed_codes": [
+      "284470004",
+      "270492004",
+      "426183003",
+      "6374002",
+      "426783006",
+      "75532003",
+      "164934002"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "metadata": {
+    "age": "67",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11533",
+    "rx": "Unknown",
+    "sex": "Female",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426783006: Sinus Rhythm",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426783006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426783006 Sinus Rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-284470004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "labels.conditions[].code",
+      "source_label": "284470004 atrial premature beats",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426183003: mobitz type II atrioventricular block. Mobitz type II atrioventricular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426183003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block, Mobitz type II",
+      "name_ru": "АВ-блокада II степени типа Мобитц II",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426183003 mobitz type II atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-044"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164934002: T wave Change",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164934002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164934002 T wave Change",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files_fingerprint_sha256": "2a333ff869c666e5871f8472059c30b873da0c8a1c0d40445b2ce07e6b4c533b",
+  "original_id": "JS11533",
+  "prepared_files_fingerprint_sha256": "e7225db602e333ba04569068f9abd77583c7e647d327f48c522a359955071e2c",
+  "prepared_signal_sha256": "248aa4af55d59954a38f9090315acc5a023a43fb45d39428d152cbadfbb7eab5",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11533.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11533.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "6374002 bundle branch block"
+    },
+    {
+      "field": "labels.conditions",
+      "label": "75532003 ventricular escape beat"
+    }
+  ],
+  "verification_status": "source_verified"
+}

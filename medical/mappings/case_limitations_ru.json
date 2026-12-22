@@ -1,0 +1,61 @@
+{
+  "limitations": [
+    {
+      "original": "No beat-level reference annotations are provided by this dataset; no medical measurements are invented.",
+      "text_ru": "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "No reference interval or waveform-marker measurements are available for this record.",
+      "text_ru": "Для этой записи нет эталонных измерений интервалов и отметок зубцов.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "A small number of malformed source groups (if reported in quality_notes) are excluded rather than repaired.",
+      "text_ru": "Если в примечаниях о качестве указаны группы разметки с ошибками, эти группы исключены, а не исправлены.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "Manual boundaries are independent per lead and can differ between leads.",
+      "text_ru": "Ручные границы размечены в каждом отведении независимо и могут различаться между отведениями.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "Only supplied annotated waves are represented; no automatic detection or U-wave annotation is added.",
+      "text_ru": "Показаны только зубцы, размеченные в источнике. Автоматической разметки и разметки зубца U нет.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "Beat annotations are record-level and displayed on both channels without claiming separate per-channel detection.",
+      "text_ru": "Разметка комплексов относится ко всей записи и показана на обоих каналах. По отдельным каналам её не делали.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "MIT-BIH beat symbols encode beat annotations, not an overall clinical diagnosis; no mono/polymorphic PVC subtype is inferred.",
+      "text_ru": "Символ разметки MIT-BIH обозначает тип отдельного комплекса, а не общий клинический диагноз. Мономорфные экстрасистолы или полиморфные, по нему не узнать.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "Not every beat has all waves annotated; missing P/T waves are left absent rather than inferred.",
+      "text_ru": "Не у каждого комплекса размечены все зубцы. Недостающие P и T не добавлены.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "QTDB annotations are record-level manual reference boundaries; the app displays them on signal 0 only and does not claim per-lead simultaneous boundaries for signal 1.",
+      "text_ru": "В QTDB границы отмечены вручную для записи в целом. Они показаны только на первом канале; на втором границы могут не совпадать.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "NOISE and N labels are preserved as source rhythm states; only explicit VF/VT labels are mapped to diagnosis topics.",
+      "text_ru": "Метки NOISE и N оставлены как в источнике. С темами справочника связаны только явные метки VF и VT.",
+      "translation_status": "unreviewed"
+    },
+    {
+      "original": "The prefix before the first rhythm annotation is unannotated and is not assigned a label.",
+      "text_ru": "Участок до первой метки ритма не размечен.",
+      "translation_status": "unreviewed"
+    }
+  ],
+  "policy": "Служебные ограничения измерений и разметки (на английском, из import_annotations.py и calculate_measurements.py) показываются студенту только через этот перевод. Неизвестная строка останавливает сборку кейсов. Перевод не проверен экспертом (CHK-EXP-06).",
+  "schema_version": "1.0.0"
+}

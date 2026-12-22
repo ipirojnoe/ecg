@@ -1,0 +1,404 @@
+{
+  "annotation_files": [
+    "207.atr"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      11,
+      11
+    ],
+    "adc_zero": [
+      1024,
+      1024
+    ],
+    "baseline": [
+      1024.0,
+      1024.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C2F305",
+  "dataset_id": "mit-bih-arrhythmia",
+  "dataset_title": "MIT-BIH Arrhythmia Database",
+  "dataset_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 1805.5555555555557,
+  "ecg_id": "mitbih-207",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "annotation_source": "MIT-BIH .atr beat and rhythm annotations (reference annotations)",
+    "beat_symbol_counts": {
+      "A": 107,
+      "E": 105,
+      "L": 1457,
+      "R": 86,
+      "V": 105
+    },
+    "beat_symbols": [
+      "Atrial premature beat",
+      "Left bundle branch block beat",
+      "Premature ventricular contraction",
+      "Right bundle branch block beat",
+      "Ventricular escape beat"
+    ],
+    "rhythm_labels": [
+      "B",
+      "IVR",
+      "N",
+      "SVTA",
+      "VFL",
+      "VT"
+    ],
+    "rhythm_segments": [
+      {
+        "aux_note_raw": "(B",
+        "beat_count": 38,
+        "end_ms": 38522.222222,
+        "end_sample": 13868,
+        "median_rate_bpm": 81.818,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "B",
+        "start_ms": 25.0,
+        "start_sample": 9
+      },
+      {
+        "aux_note_raw": "(VT",
+        "beat_count": 3,
+        "end_ms": 40038.888889,
+        "end_sample": 14414,
+        "median_rate_bpm": 136.709,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "VT",
+        "start_ms": 38522.222222,
+        "start_sample": 13868
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 1,
+        "end_ms": 40802.777778,
+        "end_sample": 14689,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "N",
+        "start_ms": 40038.888889,
+        "start_sample": 14414
+      },
+      {
+        "aux_note_raw": "(VFL",
+        "beat_count": 0,
+        "end_ms": 51100.0,
+        "end_sample": 18396,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "VFL",
+        "start_ms": 40802.777778,
+        "start_sample": 14689
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 3,
+        "end_ms": 54888.888889,
+        "end_sample": 19760,
+        "median_rate_bpm": 42.436,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 51100.0,
+        "start_sample": 18396
+      },
+      {
+        "aux_note_raw": "(VFL",
+        "beat_count": 0,
+        "end_ms": 60630.555556,
+        "end_sample": 21827,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "VFL",
+        "start_ms": 54888.888889,
+        "start_sample": 19760
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 1,
+        "end_ms": 61838.888889,
+        "end_sample": 22262,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "N",
+        "start_ms": 60630.555556,
+        "start_sample": 21827
+      },
+      {
+        "aux_note_raw": "(VT",
+        "beat_count": 3,
+        "end_ms": 63261.111111,
+        "end_sample": 22774,
+        "median_rate_bpm": 142.105,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "VT",
+        "start_ms": 61838.888889,
+        "start_sample": 22262
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 9,
+        "end_ms": 71186.111111,
+        "end_sample": 25627,
+        "median_rate_bpm": 65.854,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 63261.111111,
+        "start_sample": 22774
+      },
+      {
+        "aux_note_raw": "(B",
+        "beat_count": 5,
+        "end_ms": 75711.111111,
+        "end_sample": 27256,
+        "median_rate_bpm": 53.202,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "B",
+        "start_ms": 71186.111111,
+        "start_sample": 25627
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 63,
+        "end_ms": 133702.777778,
+        "end_sample": 48133,
+        "median_rate_bpm": 63.343,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 75711.111111,
+        "start_sample": 27256
+      },
+      {
+        "aux_note_raw": "(B",
+        "beat_count": 109,
+        "end_ms": 240388.888889,
+        "end_sample": 86540,
+        "median_rate_bpm": 51.185,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "B",
+        "start_ms": 133702.777778,
+        "start_sample": 48133
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 2,
+        "end_ms": 242261.111111,
+        "end_sample": 87214,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "N",
+        "start_ms": 240388.888889,
+        "start_sample": 86540
+      },
+      {
+        "aux_note_raw": "(VFL",
+        "beat_count": 0,
+        "end_ms": 246633.333333,
+        "end_sample": 88788,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "VFL",
+        "start_ms": 242261.111111,
+        "start_sample": 87214
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 1,
+        "end_ms": 248111.111111,
+        "end_sample": 89320,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "N",
+        "start_ms": 246633.333333,
+        "start_sample": 88788
+      },
+      {
+        "aux_note_raw": "(VFL",
+        "beat_count": 0,
+        "end_ms": 261722.222222,
+        "end_sample": 94220,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "VFL",
+        "start_ms": 248111.111111,
+        "start_sample": 89320
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 8,
+        "end_ms": 269586.111111,
+        "end_sample": 97051,
+        "median_rate_bpm": 61.017,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 261722.222222,
+        "start_sample": 94220
+      },
+      {
+        "aux_note_raw": "(VFL",
+        "beat_count": 0,
+        "end_ms": 281069.444444,
+        "end_sample": 101185,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "VFL",
+        "start_ms": 269586.111111,
+        "start_sample": 97051
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 1390,
+        "end_ms": 1532777.777778,
+        "end_sample": 551800,
+        "median_rate_bpm": 64.095,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 281069.444444,
+        "start_sample": 101185
+      },
+      {
+        "aux_note_raw": "(B",
+        "beat_count": 8,
+        "end_ms": 1540944.444444,
+        "end_sample": 554740,
+        "median_rate_bpm": 46.352,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "B",
+        "start_ms": 1532777.777778,
+        "start_sample": 551800
+      },
+      {
+        "aux_note_raw": "(VFL",
+        "beat_count": 0,
+        "end_ms": 1639302.777778,
+        "end_sample": 590149,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "VFL",
+        "start_ms": 1540944.444444,
+        "start_sample": 554740
+      },
+      {
+        "aux_note_raw": "(IVR",
+        "beat_count": 105,
+        "end_ms": 1748561.111111,
+        "end_sample": 629482,
+        "median_rate_bpm": 61.017,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "IVR",
+        "start_ms": 1639302.777778,
+        "start_sample": 590149
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 7,
+        "end_ms": 1753780.555556,
+        "end_sample": 631361,
+        "median_rate_bpm": 76.596,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1748561.111111,
+        "start_sample": 629482
+      },
+      {
+        "aux_note_raw": "(SVTA",
+        "beat_count": 104,
+        "end_ms": 1805555.555556,
+        "end_sample": 650000,
+        "median_rate_bpm": 120.67,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "SVTA",
+        "start_ms": 1753780.555556,
+        "start_sample": 631361
+      }
+    ]
+  },
+  "leads": [
+    "MLII",
+    "V1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "metadata": {
+    "header_comments": [
+      "89 F 859 694 x1",
+      "Digoxin, Quinaglute",
+      "This is an extremely difficult record.  The predominant rhythm is normal",
+      "sinus with first degree AV block and left bundle branch block.  There are",
+      "periods when the conduction block changes to a right bundle branch block",
+      "pattern.  The PVCs are multiform.  Idioventricular rhythm appears following",
+      "the longest episode of ventricular flutter.  The record ends during the",
+      "episode of SVTA."
+    ],
+    "patient_id": "mitbih-207"
+  },
+  "n_leads": 2,
+  "n_samples": 650000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference rhythm annotation IVR (idioventricular rhythm); mapped to AIVR only when annotated beat spacing within the segment is 50-120 bpm; accelerated rate is derived and requires expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-rhythm-IVR",
+      "mapping_status": "source_label_mapped",
+      "median_rate_bpm": 61.017,
+      "name_en": "Accelerated idioventricular rhythm",
+      "name_ru": "Ускоренный идиовентрикулярный ритм",
+      "rhythm_end_ms": 1748561.111111,
+      "rhythm_start_ms": 1639302.777778,
+      "source_field": "labels.rhythm_segments",
+      "source_label": "MIT-BIH rhythm segment IVR (median 61.017 bpm)",
+      "source_label_field": "labels.rhythm_segments",
+      "taxonomy_id": "DX-031"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Maps presence of reference beat annotations to the project data-literacy topic; no mono/polymorphic PVC inference.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-EXT-19",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Annotated beat and rhythm types in digital datasets",
+      "name_ru": "Аннотированные типы ударов и ритмов в цифровых датасетах",
+      "source_field": "annotations[].kind=beat",
+      "source_label": "MIT-BIH reference beat annotations present",
+      "source_label_field": "annotations.beats",
+      "taxonomy_id": "EXT-19"
+    }
+  ],
+  "original_files_fingerprint_sha256": "1b83b2dc6e866f2d15c0e7041677db8218c225d90a9e704befb1b942727d300b",
+  "original_id": "207",
+  "prepared_files_fingerprint_sha256": "33c0585a221a10ffee920f616d97a46340df26fb312ef3447443dcc6d85a91eb",
+  "prepared_signal_sha256": "118a0249739caea4d65cebc335dd47e96857155504806789356ca0aec121e0cf",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 360.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/mitbih-207.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 650000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_url": "https://physionet.org/files/mitdb/1.0.0/207.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

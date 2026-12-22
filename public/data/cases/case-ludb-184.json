@@ -1,0 +1,461 @@
+{
+  "case_id": "case-ludb-184",
+  "claim_ids": [
+    "CLM-AHA4-QT-DEF",
+    "CLM-AHA4-QT-LONGEST-LEAD",
+    "CLM-MAT-FEATURES",
+    "CLM-MOBITZ1",
+    "CLM-PAC-NORMAL",
+    "CLM-QT-CAVEAT",
+    "CLM-QT-MEASURE",
+    "CLM-QT-NORMAL",
+    "CLM-RU-SVT-FOCAL-AT-MECH",
+    "CLM-SA-BLOCK-PATTERNS",
+    "CLM-SA-EXIT-BLOCK",
+    "CLM-SINUS-ARR-DDX",
+    "CLM-SINUS-ARR-PHYSIOLOGY",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-WAP-BENIGN",
+    "CLM-WAP-MIGRATION",
+    "CLM-WAP-PATIENTS",
+    "CLM-WAP-VS-MAT"
+  ],
+  "clinical_context": {
+    "age_display": "11 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-MEASURE-INTERVALS",
+    "CRIT-QT-PROLONGED",
+    "CRIT-QTC-FORMULAS",
+    "CRIT-SINUS-ARRHYTHMIA-VAR",
+    "CRIT-WAP"
+  ],
+  "dataset_id": "ludb",
+  "dataset_version": "1.0.1",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 15,
+  "ecg_id": "ludb-184",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "i",
+      "ii",
+      "iii",
+      "avr",
+      "avl",
+      "avf",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "ii",
+    "reason": "reference annotation beat",
+    "time_ms": 4432.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Если в примечаниях о качестве указаны группы разметки с ошибками, эти группы исключены, а не исправлены.",
+    "Разметка: Показаны только зубцы, размеченные в источнике. Автоматической разметки и разметки зубца U нет.",
+    "Разметка: Ручные границы размечены в каждом отведении независимо и могут различаться между отведениями."
+  ],
+  "max_score": 140,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus arrhythmia",
+      "name_ru": "Синусовая аритмия",
+      "source_field": "rhythms",
+      "source_label": "Sinus arrhythmia",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-002"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label does not specify whether migration is within the SA node or toward the AV junction; conservatively mapped to the within-SA-node topic only.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-wap",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Wandering atrial pacemaker within the SA node",
+      "name_ru": "Миграция водителя ритма предсердий в пределах синусового узла",
+      "source_field": "rhythms",
+      "source_label": "Wandering atrial pacemaker",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-005"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "11",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "ludb-184",
+    "sex": "M"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-184.json",
+              "method": "60 000 / средний RR по всем размеченным циклам, циклов: 8, отведение II",
+              "source": "manual_annotation",
+              "tolerance": 5.0,
+              "unit": "bpm",
+              "value": 68.6
+            }
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_axis",
+            "reference": {
+              "correct_ids": [
+                "AXIS_NORMAL"
+              ],
+              "evidence": "labels.axis: Electric axis of the heart: normal",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-184.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,4 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 152.0
+            }
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-184.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,4 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 82.0
+            }
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-184.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,4 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 384.0
+            },
+            "task_ref": "case-ludb-184-measurement-qt"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ludb-184-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ludb-184.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "dataset_doi": "10.13026/eegm-h675",
+    "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+    "measurement_source": "medical/annotations/ludb-184.json",
+    "original_files_fingerprint_sha256": "1864073cdf9634a29976b5ef24acda2ff7e42900434c1855a44e13d9dc8946ab",
+    "original_id": "184",
+    "prepared_signal_sha256": "5e6a6e92903bd6e4282444a7624e5e59002e82c70a6af9371302b7f4c7c50fe3",
+    "source_url": "https://physionet.org/files/ludb/1.0.1/data/184.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "axis": [
+      "Electric axis of the heart: normal"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus arrhythmia",
+      "Wandering atrial pacemaker"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "aha-2009-part4",
+    "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon",
+    "litfl-multifocal-atrial-tachycardia-mat-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-qt-interval-ecg-library",
+    "litfl-sinoatrial-exit-block-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "pmc-wandering-atrial-pacemaker",
+    "rko-2025-svt"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-MAT-FEATURES",
+        "CLM-MOBITZ1",
+        "CLM-PAC-NORMAL",
+        "CLM-RU-SVT-FOCAL-AT-MECH",
+        "CLM-SA-BLOCK-PATTERNS",
+        "CLM-SA-EXIT-BLOCK",
+        "CLM-SINUS-ARR-DDX",
+        "CLM-SINUS-ARR-PHYSIOLOGY",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-WAP-BENIGN",
+        "CLM-WAP-MIGRATION",
+        "CLM-WAP-PATIENTS",
+        "CLM-WAP-VS-MAT"
+      ],
+      "correct_ids": [
+        "DX-002",
+        "DX-005"
+      ],
+      "criteria_ids": [
+        "CRIT-SINUS-ARRHYTHMIA-VAR",
+        "CRIT-WAP"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовая аритмия». Интервалы P–P различаются более чем на 120 мс и меняются плавно, циклически. Зубцы P синусовые, одной формы; интервал PR постоянный. «Миграция водителя ритма предсердий в пределах синусового узла». Форма зубцов P меняется, потому что источник ритма смещается. Частота менее 100 в мин: этим миграция отличается от многофокусной предсердной тахикардии. По ручной разметке отведения II: средняя ЧСС 69 в мин, PR 152 мс, QRS 82 мс, QT 384 мс. Типичная ошибка: принять за синусовую аритмию синоатриальную блокаду II степени типа I: там интервал P–P укорачивается, а затем зубец P выпадает.",
+      "options": [
+        {
+          "id": "DX-006",
+          "label": "Миграция водителя ритма предсердий к АВ-соединению",
+          "rationale": {
+            "claim_ids": [
+              "CLM-WAP-MIGRATION",
+              "CLM-ECT-ATRIAL-RHYTHM"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: форма P меняется, часть комплексов имеет PR короче 120 мс и отрицательный P в нижних отведениях."
+          }
+        },
+        {
+          "id": "DX-003",
+          "label": "Синусовая брадикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-BRADY",
+              "CLM-NSR-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм реже 60 в мин, каждый зубец P проведён."
+          }
+        },
+        {
+          "id": "DX-005",
+          "label": "Миграция водителя ритма предсердий в пределах синусового узла",
+          "rationale": {
+            "claim_ids": [
+              "CLM-WAP-MIGRATION",
+              "CLM-WAP-VS-MAT"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: форма зубцов P меняется, потому что источник ритма смещается. Частота менее 100 в мин: этим миграция отличается от многофокусной предсердной тахикардии."
+          }
+        },
+        {
+          "id": "DX-002",
+          "label": "Синусовая аритмия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-ARRHYTHMIA"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: интервалы P–P различаются более чем на 120 мс и меняются плавно, циклически. Зубцы P синусовые, одной формы; интервал PR постоянный."
+          }
+        },
+        {
+          "id": "DX-004",
+          "label": "Синусовая тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SINUS-TACHY",
+              "CLM-RU-SVT-SINUS-TACHY-ECG"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 60,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ludb-184-diagnosis",
+      "type": "multi_select",
+      "weight": 60
+    },
+    {
+      "answer": {
+        "tolerance": 20.0,
+        "tolerance_type": "absolute",
+        "unit": "ms",
+        "value": 384.0
+      },
+      "claim_ids": [
+        "CLM-QT-MEASURE",
+        "CLM-QT-CAVEAT",
+        "CLM-AHA4-QT-LONGEST-LEAD",
+        "CLM-AHA4-QT-DEF",
+        "CLM-QT-NORMAL"
+      ],
+      "criteria_ids": [
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-QT-PROLONGED",
+        "CRIT-QTC-FORMULAS"
+      ],
+      "explanation": "Эталон QT = 384 мс (отведение II, комплекс на 4,4 с записи): ручная разметка кардиолога. Интервал QT измеряют от начала комплекса QRS до конца зубца T; крупный зубец U, слившийся с T, включают в измерение, отдельный мелкий — нет. Ориентир нормы: QT меньше половины предыдущего интервала RR. Допуск ±20 мс учитывает точность разметки и отметки на экране.",
+      "prompt": "Измерьте калиперами интервал QT (мс): от начала QRS до конца зубца T.",
+      "reference": {
+        "annotation_file": "medical/annotations/ludb-184.json",
+        "beat_index": 4,
+        "field": "qt_ms",
+        "lead": "ii",
+        "method": "deterministic derivation from manual reference annotation samples and published raw signal",
+        "samples": {
+          "p_offset": 2174,
+          "p_onset": 2121,
+          "p_peak": 2148,
+          "qrs_offset": 2238,
+          "qrs_onset": 2197,
+          "r_peak": 2216,
+          "t_offset": 2389,
+          "t_onset": 2287,
+          "t_peak": 2343
+        },
+        "times_ms": {
+          "p_offset": 4348.0,
+          "p_onset": 4242.0,
+          "p_peak": 4296.0,
+          "qrs_offset": 4476.0,
+          "qrs_onset": 4394.0,
+          "r_peak": 4432.0,
+          "t_offset": 4778.0,
+          "t_onset": 4574.0,
+          "t_peak": 4686.0
+        },
+        "tolerance_justification": "Interval tolerance 20 ms: source boundary resolution <= 4 ms (250 Hz) or 2 ms (500 Hz), manual annotation uncertainty, and integer-pixel click rounding on the standard 25 mm/s, 4 px/mm display (2 px * 10 ms/px). Amplitude tolerance 0.06 mV: 2 px at 10 mm/mV (0.025 mV/px each) plus ADC quantization. Tolerances are fixed a priori and not tuned per test."
+      },
+      "scoring": {
+        "max_score": 40,
+        "mode": "numeric_within_tolerance"
+      },
+      "task_id": "case-ludb-184-measurement-qt",
+      "type": "numeric",
+      "weight": 40
+    }
+  ],
+  "title": "ЭКГ № 015",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: normal"
+    }
+  ],
+  "verification_status": "source_verified"
+}

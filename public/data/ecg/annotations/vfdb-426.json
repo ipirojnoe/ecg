@@ -1,0 +1,284 @@
+{
+  "annotation_source": "VFDB .atr rhythm-change annotations (aux_note)",
+  "annotator": "VFDB reference rhythm annotations as distributed on PhysioNet",
+  "available": true,
+  "beats": [],
+  "dataset_id": "vfdb",
+  "ecg_id": "vfdb-426",
+  "events": [
+    {
+      "aux_note_raw": "(N",
+      "rhythm_label": "N",
+      "sample": 18,
+      "symbol": "+",
+      "time_ms": 72.0
+    },
+    {
+      "aux_note_raw": "(VF",
+      "rhythm_label": "VF",
+      "sample": 161432,
+      "symbol": "+",
+      "time_ms": 645728.0
+    },
+    {
+      "aux_note_raw": "(NOISE",
+      "rhythm_label": "NOISE",
+      "sample": 291519,
+      "symbol": "+",
+      "time_ms": 1166076.0
+    },
+    {
+      "aux_note_raw": "(VF",
+      "rhythm_label": "VF",
+      "sample": 343980,
+      "symbol": "+",
+      "time_ms": 1375920.0
+    },
+    {
+      "aux_note_raw": "(NOISE",
+      "rhythm_label": "NOISE",
+      "sample": 360230,
+      "symbol": "+",
+      "time_ms": 1440920.0
+    },
+    {
+      "aux_note_raw": "(N",
+      "rhythm_label": "N",
+      "sample": 395288,
+      "symbol": "+",
+      "time_ms": 1581152.0
+    },
+    {
+      "aux_note_raw": "(VT",
+      "rhythm_label": "VT",
+      "sample": 416961,
+      "symbol": "+",
+      "time_ms": 1667844.0
+    },
+    {
+      "aux_note_raw": "(NOISE",
+      "rhythm_label": "NOISE",
+      "sample": 418384,
+      "symbol": "+",
+      "time_ms": 1673536.0
+    },
+    {
+      "aux_note_raw": "(VT",
+      "rhythm_label": "VT",
+      "sample": 435211,
+      "symbol": "+",
+      "time_ms": 1740844.0
+    },
+    {
+      "aux_note_raw": "(SVTA",
+      "rhythm_label": "SVTA",
+      "sample": 442538,
+      "symbol": "+",
+      "time_ms": 1770152.0
+    },
+    {
+      "aux_note_raw": "(VT",
+      "rhythm_label": "VT",
+      "sample": 444269,
+      "symbol": "+",
+      "time_ms": 1777076.0
+    },
+    {
+      "aux_note_raw": "(SVTA",
+      "rhythm_label": "SVTA",
+      "sample": 448115,
+      "symbol": "+",
+      "time_ms": 1792460.0
+    },
+    {
+      "aux_note_raw": "(VT",
+      "rhythm_label": "VT",
+      "sample": 458522,
+      "symbol": "+",
+      "time_ms": 1834088.0
+    },
+    {
+      "aux_note_raw": "(SVTA",
+      "rhythm_label": "SVTA",
+      "sample": 459791,
+      "symbol": "+",
+      "time_ms": 1839164.0
+    },
+    {
+      "aux_note_raw": "(VF",
+      "rhythm_label": "VF",
+      "sample": 468003,
+      "symbol": "+",
+      "time_ms": 1872012.0
+    },
+    {
+      "aux_note_raw": "(NOISE",
+      "rhythm_label": "NOISE",
+      "sample": 483753,
+      "symbol": "+",
+      "time_ms": 1935012.0
+    },
+    {
+      "aux_note_raw": "(N",
+      "rhythm_label": "N",
+      "sample": 499753,
+      "symbol": "+",
+      "time_ms": 1999012.0
+    }
+  ],
+  "lead_scope": "record_level",
+  "limits": [
+    "NOISE and N labels are preserved as source rhythm states; only explicit VF/VT labels are mapped to diagnosis topics.",
+    "The prefix before the first rhythm annotation is unannotated and is not assigned a label."
+  ],
+  "n_samples": 525000,
+  "reference_time_axis": "WFDB samples at 250 Hz; time_ms = sample * 1000 / fs",
+  "rhythm_annotations": [
+    {
+      "end_ms": 645728.0,
+      "end_sample": 161432,
+      "rhythm_label": "N",
+      "start_ms": 72.0,
+      "start_sample": 18
+    },
+    {
+      "end_ms": 1166076.0,
+      "end_sample": 291519,
+      "rhythm_label": "VF",
+      "start_ms": 645728.0,
+      "start_sample": 161432
+    },
+    {
+      "end_ms": 1375920.0,
+      "end_sample": 343980,
+      "rhythm_label": "NOISE",
+      "start_ms": 1166076.0,
+      "start_sample": 291519
+    },
+    {
+      "end_ms": 1440920.0,
+      "end_sample": 360230,
+      "rhythm_label": "VF",
+      "start_ms": 1375920.0,
+      "start_sample": 343980
+    },
+    {
+      "end_ms": 1581152.0,
+      "end_sample": 395288,
+      "rhythm_label": "NOISE",
+      "start_ms": 1440920.0,
+      "start_sample": 360230
+    },
+    {
+      "end_ms": 1667844.0,
+      "end_sample": 416961,
+      "rhythm_label": "N",
+      "start_ms": 1581152.0,
+      "start_sample": 395288
+    },
+    {
+      "end_ms": 1673536.0,
+      "end_sample": 418384,
+      "rhythm_label": "VT",
+      "start_ms": 1667844.0,
+      "start_sample": 416961
+    },
+    {
+      "end_ms": 1740844.0,
+      "end_sample": 435211,
+      "rhythm_label": "NOISE",
+      "start_ms": 1673536.0,
+      "start_sample": 418384
+    },
+    {
+      "end_ms": 1770152.0,
+      "end_sample": 442538,
+      "rhythm_label": "VT",
+      "start_ms": 1740844.0,
+      "start_sample": 435211
+    },
+    {
+      "end_ms": 1777076.0,
+      "end_sample": 444269,
+      "rhythm_label": "SVTA",
+      "start_ms": 1770152.0,
+      "start_sample": 442538
+    },
+    {
+      "end_ms": 1792460.0,
+      "end_sample": 448115,
+      "rhythm_label": "VT",
+      "start_ms": 1777076.0,
+      "start_sample": 444269
+    },
+    {
+      "end_ms": 1834088.0,
+      "end_sample": 458522,
+      "rhythm_label": "SVTA",
+      "start_ms": 1792460.0,
+      "start_sample": 448115
+    },
+    {
+      "end_ms": 1839164.0,
+      "end_sample": 459791,
+      "rhythm_label": "VT",
+      "start_ms": 1834088.0,
+      "start_sample": 458522
+    },
+    {
+      "end_ms": 1872012.0,
+      "end_sample": 468003,
+      "rhythm_label": "SVTA",
+      "start_ms": 1839164.0,
+      "start_sample": 459791
+    },
+    {
+      "end_ms": 1935012.0,
+      "end_sample": 483753,
+      "rhythm_label": "VF",
+      "start_ms": 1872012.0,
+      "start_sample": 468003
+    },
+    {
+      "end_ms": 1999012.0,
+      "end_sample": 499753,
+      "rhythm_label": "NOISE",
+      "start_ms": 1935012.0,
+      "start_sample": 483753
+    },
+    {
+      "end_ms": 2100000.0,
+      "end_sample": 525000,
+      "rhythm_label": "N",
+      "start_ms": 1999012.0,
+      "start_sample": 499753
+    }
+  ],
+  "rhythm_labels_present": [
+    "N",
+    "NOISE",
+    "SVTA",
+    "VF",
+    "VT"
+  ],
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "source_files": [
+    "426.atr"
+  ],
+  "summary": {
+    "annotation_file_sha256s": {
+      "426.atr": "3fdb8a6cfef6d072bd607c62eaeb25b14eb9d3272e10f68a49dcd06f79604a50"
+    },
+    "event_count": 17,
+    "rhythm_labels": [
+      "N",
+      "NOISE",
+      "SVTA",
+      "VF",
+      "VT"
+    ],
+    "segment_count": 17
+  },
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,362 @@
+{
+  "case_id": "case-ptbxl-2145",
+  "claim_ids": [
+    "CLM-AHA3-ABERRANCY-PREEXC",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AHA3-WPW",
+    "CLM-ESC-AF-WPW",
+    "CLM-LBBB-MECHANISM",
+    "CLM-PREEXC-MECHANISM",
+    "CLM-RBBB-FEATURES",
+    "CLM-RU-AF-WPW-RR",
+    "CLM-RU-SVT-AP-FORMS",
+    "CLM-RU-SVT-AVRT-MECH",
+    "CLM-RU-SVT-ORTHODROMIC",
+    "CLM-RU-SVT-PREEXCITED-AF",
+    "CLM-RU-SVT-WPW-CRITERIA",
+    "CLM-RU-SVT-WPW-PHENOMENON",
+    "CLM-RU-SVT-WPW-SCD",
+    "CLM-SHORT-PR",
+    "CLM-UDMI4-TABLE3",
+    "CLM-WPW-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "55 лет",
+    "height_cm": 155,
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": [],
+    "weight_kg": 67
+  },
+  "criteria_ids": [
+    "CRIT-PR-SHORT"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 53,
+  "ecg_id": "ptbxl-2145",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "NSR",
+        "original": "Normal sinus rhythm",
+        "text_ru": "Синусовый ритм, частота в норме"
+      },
+      {
+        "code": "WPW",
+        "original": "Wolff-Parkinson-White",
+        "text_ru": "Синдром Вольфа–Паркинсона–Уайта"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-WPW",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular pre-excitation, WPW pattern",
+      "name_ru": "Предвозбуждение желудочков, феномен WPW",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "WPW",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-049"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "55.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "5974",
+    "sex": "1"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-2145-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-2145.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "a52502e488e0ec4e96007187e10c346d03ba7b060eec613469dd6aa444746455",
+    "original_id": "2145",
+    "prepared_signal_sha256": "f7fe36c1e8b8b00503db8f76bb0df2875ba9cf926c91414ec12cfa5d1c1bbb46",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/02000/02145_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": null,
+    "infarction_stadium1": null,
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "NSR",
+        "WPW",
+        "AB"
+      ],
+      "statements_ext": [
+        "('NSR', 100.0)",
+        "('WPW', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "trace only requested.",
+    "scp_codes": {
+      "WPW": 100.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии проведения в АВ-соединении"
+  ],
+  "sections": [
+    "II"
+  ],
+  "source_ids": [
+    "aha-2009-part3",
+    "esc-2024-af",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-pr-interval-ecg-library",
+    "litfl-pre-excitation-syndromes-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "rko-2025-af",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA3-ABERRANCY-PREEXC",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA3-WPW",
+        "CLM-ESC-AF-WPW",
+        "CLM-LBBB-MECHANISM",
+        "CLM-PREEXC-MECHANISM",
+        "CLM-RBBB-FEATURES",
+        "CLM-RU-AF-WPW-RR",
+        "CLM-RU-SVT-AP-FORMS",
+        "CLM-RU-SVT-AVRT-MECH",
+        "CLM-RU-SVT-ORTHODROMIC",
+        "CLM-RU-SVT-PREEXCITED-AF",
+        "CLM-RU-SVT-WPW-CRITERIA",
+        "CLM-RU-SVT-WPW-PHENOMENON",
+        "CLM-RU-SVT-WPW-SCD",
+        "CLM-SHORT-PR",
+        "CLM-UDMI4-TABLE3",
+        "CLM-WPW-FEATURES"
+      ],
+      "correct_ids": [
+        "DX-049"
+      ],
+      "criteria_ids": [
+        "CRIT-PR-SHORT"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Предвозбуждение желудочков, феномен WPW». PR короче 120 мс. Дельта-волна — пологое начало QRS. QRS расширен: более 110 мс по одним источникам, более 120 мс по другим; ST-T направлены противоположно QRS. Типичная ошибка: принять отрицательную дельта-волну за патологический Q, а высокий R в V1–V3 — за задний инфаркт.",
+      "options": [
+        {
+          "id": "DX-048",
+          "label": "Укорочение интервала PR при нормальной продолжительности QRS",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SHORT-PR"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: PR менее 120 мс при узком QRS без дельта-волны."
+          }
+        },
+        {
+          "id": "DX-049",
+          "label": "Предвозбуждение желудочков, феномен WPW",
+          "rationale": {
+            "claim_ids": [
+              "CLM-WPW-FEATURES",
+              "CLM-RU-SVT-WPW-CRITERIA"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: PR короче 120 мс. Дельта-волна — пологое начало QRS. QRS расширен: более 110 мс по одним источникам, более 120 мс по другим; ST-T направлены противоположно QRS."
+          }
+        },
+        {
+          "id": "DX-050",
+          "label": "Физиологическое замедление АВ-проведения при суправентрикулярных тахиаритмиях",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AFL-AVBLOCK-TERM"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: часть импульсов не проводится из-за высокой предсердной частоты, АВ-узел здоров."
+          }
+        },
+        {
+          "id": "DX-047",
+          "label": "Полная АВ-блокада III степени",
+          "rationale": {
+            "claim_ids": [
+              "CLM-3AVB-FEATURES"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: P и QRS полностью независимы, ритм желудочков редкий."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-2145-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 053",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

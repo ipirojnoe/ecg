@@ -1,0 +1,167 @@
+{
+  "$defs": {
+    "SourceEntry": {
+      "additionalProperties": false,
+      "properties": {
+        "access_date": {
+          "title": "Access Date",
+          "type": "string"
+        },
+        "authors": {
+          "default": null,
+          "title": "Authors"
+        },
+        "cache_format": {
+          "default": null,
+          "title": "Cache Format"
+        },
+        "container": {
+          "default": null,
+          "title": "Container"
+        },
+        "content_sha256": {
+          "title": "Content Sha256",
+          "type": "string"
+        },
+        "date_modified": {
+          "default": null,
+          "title": "Date Modified"
+        },
+        "date_published": {
+          "default": null,
+          "title": "Date Published"
+        },
+        "doi": {
+          "default": null,
+          "title": "Doi"
+        },
+        "expert_review_status": {
+          "title": "Expert Review Status",
+          "type": "string"
+        },
+        "fetched_at": {
+          "default": null,
+          "title": "Fetched At"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "license": {
+          "title": "License",
+          "type": "string"
+        },
+        "license_url": {
+          "default": null,
+          "title": "License Url"
+        },
+        "local_cache_path": {
+          "title": "Local Cache Path",
+          "type": "string"
+        },
+        "pages": {
+          "default": null,
+          "title": "Pages"
+        },
+        "pmid": {
+          "default": null,
+          "title": "Pmid"
+        },
+        "raw_sha256": {
+          "title": "Raw Sha256",
+          "type": "string"
+        },
+        "retrieval_kind": {
+          "default": null,
+          "title": "Retrieval Kind"
+        },
+        "retrieval_url": {
+          "title": "Retrieval Url",
+          "type": "string"
+        },
+        "slug": {
+          "default": null,
+          "title": "Slug"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "type": {
+          "title": "Type",
+          "type": "string"
+        },
+        "url": {
+          "title": "Url",
+          "type": "string"
+        },
+        "verification_status": {
+          "title": "Verification Status",
+          "type": "string"
+        },
+        "volume": {
+          "default": null,
+          "title": "Volume"
+        },
+        "year": {
+          "default": null,
+          "title": "Year"
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "title",
+        "url",
+        "retrieval_url",
+        "license",
+        "content_sha256",
+        "local_cache_path",
+        "access_date",
+        "verification_status",
+        "expert_review_status",
+        "raw_sha256"
+      ],
+      "title": "SourceEntry",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "access_date": {
+      "title": "Access Date",
+      "type": "string"
+    },
+    "registry_note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Registry Note"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/SourceEntry"
+      },
+      "title": "Sources",
+      "type": "array"
+    }
+  },
+  "required": [
+    "schema_version",
+    "access_date",
+    "sources"
+  ],
+  "title": "SourcesDoc",
+  "type": "object"
+}

@@ -1,0 +1,296 @@
+{
+  "annotation_files": [
+    "data/83.i",
+    "data/83.ii",
+    "data/83.iii",
+    "data/83.avr",
+    "data/83.avl",
+    "data/83.avf",
+    "data/83.v1",
+    "data/83.v2",
+    "data/83.v3",
+    "data/83.v4",
+    "data/83.v5",
+    "data/83.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -14.0,
+      -4.0,
+      9.0,
+      8.0,
+      -12.0,
+      3.0,
+      -3.0,
+      -2.0,
+      1.0,
+      -3.0,
+      -7.0,
+      -8.0
+    ],
+    "gain_per_mv": [
+      1200.0,
+      1839.0,
+      2659.0,
+      580.0,
+      1880.0,
+      2209.0,
+      2120.0,
+      3020.0,
+      3350.0,
+      3160.0,
+      2580.0,
+      1950.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-83",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "Left anterior hemiblock",
+      "Complete left bundle branch block"
+    ],
+    "extrasystoles": [
+      "Ventricular extrasystole, type: couplet",
+      "Ventricular extrasystole, type: single pvc",
+      "Ventricular extrasystole, morphology: polymorphic",
+      "Ventricular extrasystole, localisation: lvot, lvs"
+    ],
+    "hypertrophies": [],
+    "ischemia": [
+      "Scar formation: septal",
+      "Scar formation: posterior wall",
+      "Scar formation: anterior wall"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Atrial fibrillation"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "62",
+    "patient_id": "ludb-83",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial fibrillation",
+      "name_ru": "Фибрилляция предсердий",
+      "source_field": "rhythms",
+      "source_label": "Atrial fibrillation",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-020"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-020",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Polymorphic premature ventricular complexes",
+      "name_ru": "Полиморфные желудочковые экстрасистолы",
+      "source_field": "extrasystoles",
+      "source_label": "Ventricular extrasystole, morphology: polymorphic",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-021",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular couplets (paired PVCs)",
+      "name_ru": "Парные желудочковые экстрасистолы",
+      "source_field": "extrasystoles",
+      "source_label": "Ventricular extrasystole, type: couplet",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-028"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-016",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left anterior fascicular block",
+      "name_ru": "Блокада передней ветви левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Left anterior hemiblock",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-072"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-014",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete left bundle branch block",
+      "name_ru": "Полная блокада левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Complete left bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-074"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-034",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anteroseptal myocardial infarction, scar or indeterminate age",
+      "name_ru": "Переднеперегородочный инфаркт, рубцовые изменения или неопределённая давность",
+      "source_field": "ischemia",
+      "source_label": "Scar formation: septal",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-082"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-033",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Anterior myocardial infarction, scar or indeterminate age",
+      "name_ru": "Передний инфаркт, рубцовые изменения или неопределённая давность",
+      "source_field": "ischemia",
+      "source_label": "Scar formation: anterior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-084"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-037",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Posterior myocardial infarction, scar or indeterminate age",
+      "name_ru": "Задний инфаркт, рубцовые изменения или неопределённая давность",
+      "source_field": "ischemia",
+      "source_label": "Scar formation: posterior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-094"
+    }
+  ],
+  "original_files_fingerprint_sha256": "1082e0c654b1f0de7348b59eac558199d507107796de4a5aa737588ba37f7668",
+  "original_id": "83",
+  "prepared_files_fingerprint_sha256": "4d97c858e140a189a5ebcdcdd1c3335138a1651aa0776d4ba021147b6915cda8",
+  "prepared_signal_sha256": "8c4c714f33795ba9f40786d3aea46d981531c7864921f1fcf00690c1e65ef2c3",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-83.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/83.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: lvot, lvs"
+    },
+    {
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, type: single pvc"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,91 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16
+    ],
+    "adc_zero": [
+      0
+    ],
+    "baseline": [
+      0.0
+    ],
+    "gain_per_mv": [
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/kpfg-xs25",
+  "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+  "dataset_title": "ECG Fragment Database for Exploration of Dangerous Arrhythmia",
+  "dataset_url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 2.884,
+  "ecg_id": "ecgfrag-419c-vf-401s",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "annotation_source": "Source dataset folder/filename category label; no beat annotations",
+    "diagnosis_labels": [
+      "Ventricular fibrillation (VF fragments of category 1_Dangerous_VFL_VF)"
+    ],
+    "filename": "419_C_VF_401s_frag.hea",
+    "folder": "1_Dangerous_VFL_VF",
+    "source_label_codes": [
+      "VF"
+    ]
+  },
+  "leads": [
+    "col 1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/LICENSE.txt",
+  "metadata": {
+    "header_comments": [],
+    "patient_id": null
+  },
+  "n_leads": 1,
+  "n_samples": 721,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Source folder/filename category 1_Dangerous_VFL_VF, code VF, labels a short single-lead dangerous-arrhythmia fragment cut from a VFDB rhythm episode; not a full 12-lead recording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ecgfrag-vf",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular fibrillation",
+      "name_ru": "Фибрилляция желудочков",
+      "source_field": "labels.source_label_codes[]",
+      "source_label": "source fragment category VF",
+      "source_label_field": "labels.source_label_codes",
+      "taxonomy_id": "DX-032"
+    }
+  ],
+  "original_files_fingerprint_sha256": "3a0b4a6163900937385327381e4af13090a7e2b3fb29c8c481beed7e2516645e",
+  "original_id": "419_C_VF_401s_frag",
+  "prepared_files_fingerprint_sha256": "8b276ac1783526d7a4192c5ac4416f31fc10468d3792aa23e06606bae3c07793",
+  "prepared_signal_sha256": "cb2c589f9a07d5f9b2eeaa0062b6a5a1c31e22457551678a1d0eadbc269dfe97",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ecgfrag-419c-vf-401s.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 1,
+    "n_samples": 721,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/1_Dangerous_VFL_VF/frag/419_C_VF_401s_frag.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

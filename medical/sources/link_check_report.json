@@ -1,0 +1,507 @@
+{
+  "dois": {
+    "10.1002/joa3.12802": {
+      "detail": "crossref_200:10.1002/joa3.12802",
+      "ok": true
+    },
+    "10.1016/j.hrcr.2025.07.027": {
+      "detail": "crossref_200:10.1016/j.hrcr.2025.07.027",
+      "ok": true
+    },
+    "10.1016/j.joa.2017.04.010": {
+      "detail": "crossref_200:10.1016/j.joa.2017.04.010",
+      "ok": true
+    },
+    "10.1093/eurheartj/ehac262": {
+      "detail": "crossref_200:10.1093/eurheartj/ehac262",
+      "ok": true
+    },
+    "10.1111/anec.12038": {
+      "detail": "crossref_200:10.1111/anec.12038",
+      "ok": true
+    },
+    "10.1161/CIRCULATIONAHA.106.180200": {
+      "detail": "crossref_200:10.1161/circulationaha.106.180200",
+      "ok": true
+    },
+    "10.1161/CIRCULATIONAHA.106.180201": {
+      "detail": "crossref_200:10.1161/circulationaha.106.180201",
+      "ok": true
+    },
+    "10.1161/CIRCULATIONAHA.108.191095": {
+      "detail": "crossref_200:10.1161/circulationaha.108.191095",
+      "ok": true
+    },
+    "10.1161/CIRCULATIONAHA.108.191096": {
+      "detail": "crossref_200:10.1161/circulationaha.108.191096",
+      "ok": true
+    },
+    "10.1161/CIRCULATIONAHA.108.191097": {
+      "detail": "crossref_200:10.1161/circulationaha.108.191097",
+      "ok": true
+    },
+    "10.1161/CIRCULATIONAHA.108.191098": {
+      "detail": "crossref_200:10.1161/circulationaha.108.191098",
+      "ok": true
+    },
+    "10.13026/C22P44": {
+      "detail": "datacite_200:10.13026/c22p44",
+      "ok": true
+    },
+    "10.13026/C24K53": {
+      "detail": "datacite_200:10.13026/c24k53",
+      "ok": true
+    },
+    "10.13026/C2F305": {
+      "detail": "datacite_200:10.13026/c2f305",
+      "ok": true
+    },
+    "10.13026/eegm-h675": {
+      "detail": "datacite_200:10.13026/eegm-h675",
+      "ok": true
+    },
+    "10.13026/g6h6-7g88": {
+      "detail": "datacite_200:10.13026/g6h6-7g88",
+      "ok": true
+    },
+    "10.13026/kfzx-aw45": {
+      "detail": "datacite_200:10.13026/kfzx-aw45",
+      "ok": true
+    },
+    "10.13026/wgex-er52": {
+      "detail": "datacite_200:10.13026/wgex-er52",
+      "ok": true
+    },
+    "10.3389/fphys.2024.1505242": {
+      "detail": "crossref_200:10.3389/fphys.2024.1505242",
+      "ok": true
+    },
+    "10.7759/cureus.18335": {
+      "detail": "crossref_200:10.7759/cureus.18335",
+      "ok": true
+    }
+  },
+  "errors": [],
+  "urls": {
+    "https://cr.minzdrav.gov.ru/view-cr/160_2": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/accelerated-idioventricular-rhythm-aivr/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/accelerated-junctional-rhythm-ajr/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/anterior-myocardial-infarction-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/atrial-fibrillation-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/atrial-flutter-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/atrial-tachycardia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/av-block-2nd-degree-fixed-ratio-blocks/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/av-block-2nd-degree-high-grade-av-block/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/av-block-2nd-degree-mobitz-i-wenckebach-phenomenon/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/av-block-2nd-degree-mobitz-ii-hay-block/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/av-block-3rd-degree-complete-heart-block/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/benign-early-repolarisation-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/biatrial-enlargement-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/bifascicular-block-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/biventricular-hypertrophy-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/brugada-syndrome-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/delta-wave-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/digoxin-effect-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-axis-interpretation/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-changes-in-pulmonary-embolism/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/ecg-conduction-block-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-differential-diagnosis-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-exam-template/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-lead-positioning/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-limb-lead-reversal-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/ecg-motion-artefacts-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-rate-interpretation/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ecg-rhythm-evaluation/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/first-degree-heart-block-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/fusion-beat-dressler-beat-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/high-lateral-stemi-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/hyperkalaemia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/hypocalcaemia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/hypokalaemia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/inferior-stemi-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/j-point-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/junctional-escape-rhythm-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/lateral-stemi-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/lead-reversal-left-arm-right-arm-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/left-anterior-fascicular-block-lafb-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/left-atrial-enlargement-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/left-axis-deviation-lad-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/left-bundle-branch-block-lbbb-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/left-posterior-fascicular-block-lpfb-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/left-ventricular-aneursym-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/left-ventricular-hypertrophy-lvh-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/low-qrs-voltage-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/mi-localization-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/multifocal-atrial-tachycardia-mat-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/myocardial-ischaemia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/normal-sinus-rhythm-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/p-wave-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/pacemaker-malfunction-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/pacemaker-rhythms-normal-patterns/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/pericarditis-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/polymorphic-vt-and-torsades-de-pointes-tdp/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/poor-r-wave-progression-prwp-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/posterior-myocardial-infarction-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/pr-interval-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/pr-segment-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/pre-excitation-syndromes-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/premature-atrial-complex-pac/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/premature-junctional-complex-pjc/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/premature-ventricular-complex-pvc-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/q-wave-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/qrs-interval-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/qt-interval-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/r-wave-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/right-atrial-enlargement-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/right-axis-deviation-rad-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/right-bundle-branch-block-rbbb-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/right-ventricular-hypertrophy-rvh-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/sgarbossa-criteria-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/short-qt-syndrome-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/sinoatrial-exit-block-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/sinus-arrhythmia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/sinus-bradycardia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/sinus-node-dysfunction-sick-sinus-syndrome/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/sinus-tachycardia-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/st-segment-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/supraventricular-tachycardia-svt-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/t-wave-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/trifascicular-block-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/u-wave-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/ventricular-escape-rhythm-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ventricular-fibrillation-vf-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/ventricular-flutter-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/ventricular-tachycardia-monomorphic-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://litfl.com/vt-versus-svt-ecg-library/": {
+      "detail": "blocked_http_403_cache_checksum_verified",
+      "ok": true
+    },
+    "https://litfl.com/wellens-syndrome-ecg-library/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/ecg-arrhythmia/1.0.0/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/ludb/1.0.1/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/mitdb/1.0.0/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/ptb-xl-plus/1.0.1/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/ptb-xl/1.0.3/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/qtdb/1.0.0/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://physionet.org/content/vfdb/1.0.0/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11782248/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12666964/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5634674/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6932283/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8553291/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9885305/": {
+      "detail": "http_200",
+      "ok": true
+    },
+    "https://www.escardio.org/guidelines/clinical-practice-guidelines/ventricular-arrhythmias-and-the-prevention-of-sudden-cardiac-death": {
+      "detail": "http_200",
+      "ok": true
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "annotation_files": [
+    "data/175.i",
+    "data/175.ii",
+    "data/175.iii",
+    "data/175.avr",
+    "data/175.avl",
+    "data/175.avf",
+    "data/175.v1",
+    "data/175.v2",
+    "data/175.v3",
+    "data/175.v4",
+    "data/175.v5",
+    "data/175.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-175.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 108,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 972,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      1.0,
+      1.0,
+      0.0,
+      -2.0,
+      0.0,
+      0.0,
+      -3.0,
+      -1.0,
+      -2.0,
+      -2.0,
+      0.0,
+      -1.0
+    ],
+    "gain_per_mv": [
+      787.0,
+      1417.0,
+      1031.0,
+      1021.0,
+      554.0,
+      1197.0,
+      1412.0,
+      2507.0,
+      2618.0,
+      2117.0,
+      1814.0,
+      1579.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-175",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: normal"
+    ],
+    "conduction": [
+      "Sinoatrial blockade, undefined"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "24",
+    "patient_id": "ludb-175",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-018",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinoatrial exit block",
+      "name_ru": "Блокада выхода из синусового узла",
+      "source_field": "conduction",
+      "source_label": "Sinoatrial blockade, undefined",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-008"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/175.hea",
+      "sha256": "3e0fe128fda0546be4dee511fdaac175ec3c933911527d093d841033ac034cd5",
+      "size_bytes": 630,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.hea"
+    },
+    {
+      "path": "data/175.dat",
+      "sha256": "be11cd92909642a071f2e5b6b17efac906cad2cb407e14303778980c2205bceb",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.dat"
+    },
+    {
+      "path": "data/175.i",
+      "sha256": "42560e4bac936d2082cf4f097871b46a67d0b0d574a765a104226091646f3cd0",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.i"
+    },
+    {
+      "path": "data/175.ii",
+      "sha256": "3949b96f060667e641c3914203263f31c7ea640b966f0c8a99933ab4dce0e8c9",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.ii"
+    },
+    {
+      "path": "data/175.iii",
+      "sha256": "25a4bcc39fc07ebfb0aa4c8ed3ee8d6f5e90d0ca8fa3171c2b36cd42dbb29703",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.iii"
+    },
+    {
+      "path": "data/175.avr",
+      "sha256": "64fbd4d29f20538c3f14e269063101b5f760c638f4426a56bece56bfd8e49945",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.avr"
+    },
+    {
+      "path": "data/175.avl",
+      "sha256": "8d1d72b5126a72f7e0b1e16144aa950ab536671e763480ece142981471bb433c",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.avl"
+    },
+    {
+      "path": "data/175.avf",
+      "sha256": "b2d1e90fe1e4b388b64f2e2eb6a666439765884e8fa8e2405998c7933b811a40",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.avf"
+    },
+    {
+      "path": "data/175.v1",
+      "sha256": "1892c35dbee5e0977236dadac8331487e2d35f5f5334c6b6a33f1cecf240c223",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.v1"
+    },
+    {
+      "path": "data/175.v2",
+      "sha256": "6e9e7fb35d8eaa7eb5b7536bdfff019776b949cee9eee93e67e293ca67dab1a7",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.v2"
+    },
+    {
+      "path": "data/175.v3",
+      "sha256": "bc47234b6c9871df68fda9c1a9b442e9aeb9970f43a10309850378cdf5684185",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.v3"
+    },
+    {
+      "path": "data/175.v4",
+      "sha256": "9514cc774c2722faffce7adc12c435a700163c61392eca411027c84033ffa649",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.v4"
+    },
+    {
+      "path": "data/175.v5",
+      "sha256": "aef94a36121c020407b9b606aa159fb33ad092aa5c1a441cbc7a20bdf4c45c0c",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.v5"
+    },
+    {
+      "path": "data/175.v6",
+      "sha256": "636059fd8c99fffc7f888b2f64f1c249e708ae9f78dc7094bd5e1eb47cd5cea2",
+      "size_bytes": 164,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/175.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "b46e171df1a96e0c41b30445ec606901c3ad085520e12a5e3c0dedaa60b99fb6",
+  "original_id": "175",
+  "prepared_files_fingerprint_sha256": "ea67eebb6a1848307ada66f4d8b75857dfd8c6487d0db64acf69a100f56f10ec",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-175.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "be11cd92909642a071f2e5b6b17efac906cad2cb407e14303778980c2205bceb",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-175.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 24",
+    "<sex>: F",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "Electric axis of the heart: normal.",
+    "Sinoatrial blockade, undefined."
+  ],
+  "source_record_path": "data/175",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/175.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: normal"
+    }
+  ],
+  "verification_status": "source_verified"
+}

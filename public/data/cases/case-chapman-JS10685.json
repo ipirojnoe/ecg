@@ -1,0 +1,653 @@
+{
+  "case_id": "case-chapman-JS10685",
+  "claim_ids": [
+    "CLM-AFL-FEATURES",
+    "CLM-AFL-MECH-RATES",
+    "CLM-AFL-VARIABLE-AF",
+    "CLM-AHA1-LA-RA-SWITCH",
+    "CLM-AHA1-PRECORDIAL-SWITCH",
+    "CLM-AHA2-CONDUCTION-AXIS-LIST",
+    "CLM-AHA3-IVCD-DEF",
+    "CLM-AHA3-LBBB",
+    "CLM-AHA3-NIVCD",
+    "CLM-AHA3-QRS-NORMAL",
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AT-FOCAL",
+    "CLM-HYPERK-MECHANISM",
+    "CLM-HYPERK-PROGRESSION",
+    "CLM-LBBB-FEATURES",
+    "CLM-LBBB-MECHANISM",
+    "CLM-LEAD-REVERSAL",
+    "CLM-LVH-SOKOLOW",
+    "CLM-PRWP-CAUSES",
+    "CLM-PRWP-FEATURES",
+    "CLM-Q-WAVE-PATH",
+    "CLM-QRS-WIDTH",
+    "CLM-RBBB-FEATURES",
+    "CLM-RU-AF-AFL-DEF",
+    "CLM-RU-AF-AFL-ECG-CRITERIA",
+    "CLM-RU-AF-AFL-TYPES",
+    "CLM-RU-AF-CLASSIFICATION",
+    "CLM-RU-AF-ECG-CRITERIA",
+    "CLM-RU-AF-TRIGGER",
+    "CLM-RU-SVT-AFL-1TO1",
+    "CLM-RU-SVT-AFL-CLINICAL",
+    "CLM-RU-SVT-AFL-CONDUCTION",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AFL-HIDDEN-F",
+    "CLM-RU-SVT-MACROREENTRY",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-SINUS-TACHY",
+    "CLM-TREMOR-AF-MIMIC",
+    "CLM-UDMI4-TABLE3",
+    "CLM-WPW-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "80 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AFL",
+    "CRIT-IVCD",
+    "CRIT-PRWP"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 156,
+  "ecg_id": "chapman-JS10685",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164890007: Atrial Flutter",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164890007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164890007 Atrial Flutter",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 365413008: poor R wave Progression. poor R wave progression.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-365413008",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Poor R-wave progression",
+      "name_ru": "Недостаточное нарастание амплитуды зубца R",
+      "source_field": "labels.conditions[].code",
+      "source_label": "365413008 poor R wave Progression",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-066"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 698252002: Interior differences conduction / Intraventricular block. IDC/IVB nonspecific intraventricular conduction disorder, as PTB-XL IVCD.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-698252002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific intraventricular conduction delay",
+      "name_ru": "Неспецифическое замедление внутрижелудочкового проведения",
+      "source_field": "labels.conditions[].code",
+      "source_label": "698252002 Interior differences conduction / Intraventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-076"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "80",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS10685",
+    "sex": "Male"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-019"
+              ],
+              "evidence": "labels.conditions: 164890007 Atrial Flutter",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS10685-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS10685.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "8757deb6f9195e2eb23f8a4ea6ed1253a52d16f767c4b40f4d974c5b4ecb64ac",
+    "original_id": "JS10685",
+    "prepared_signal_sha256": "4ab472c1943541b9586b8c7bbf6f6748632f853fe65ef57e9b171c787a01756f",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/112/JS10685.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "IDC / IVB",
+        "code": "698252002",
+        "name": "Interior differences conduction / Intraventricular block"
+      },
+      {
+        "acronym": "AF",
+        "code": "164890007",
+        "name": "Atrial Flutter"
+      },
+      {
+        "acronym": "PRWP",
+        "code": "365413008",
+        "name": "poor R wave Progression"
+      }
+    ],
+    "snomed_codes": [
+      "698252002",
+      "164890007",
+      "365413008"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии электрической оси и амплитуды QRS",
+    "Нарушения внутрижелудочкового проведения",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "V",
+    "VI"
+  ],
+  "source_ids": [
+    "aha-2007-part1",
+    "aha-2007-part2",
+    "aha-2009-part3",
+    "litfl-atrial-flutter-ecg-library",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-ecg-limb-lead-reversal-ecg-library",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-hyperkalaemia-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-poor-r-wave-progression-prwp-ecg-library",
+    "litfl-pre-excitation-syndromes-ecg-library",
+    "litfl-q-wave-ecg-library",
+    "litfl-qrs-interval-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "rko-2025-af",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AFL-FEATURES",
+        "CLM-AFL-MECH-RATES",
+        "CLM-AFL-VARIABLE-AF",
+        "CLM-AHA1-LA-RA-SWITCH",
+        "CLM-AHA1-PRECORDIAL-SWITCH",
+        "CLM-AHA2-CONDUCTION-AXIS-LIST",
+        "CLM-AHA3-IVCD-DEF",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-NIVCD",
+        "CLM-AHA3-QRS-NORMAL",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AT-FOCAL",
+        "CLM-HYPERK-MECHANISM",
+        "CLM-HYPERK-PROGRESSION",
+        "CLM-LBBB-FEATURES",
+        "CLM-LBBB-MECHANISM",
+        "CLM-LEAD-REVERSAL",
+        "CLM-LVH-SOKOLOW",
+        "CLM-PRWP-CAUSES",
+        "CLM-PRWP-FEATURES",
+        "CLM-Q-WAVE-PATH",
+        "CLM-QRS-WIDTH",
+        "CLM-RBBB-FEATURES",
+        "CLM-RU-AF-AFL-DEF",
+        "CLM-RU-AF-AFL-ECG-CRITERIA",
+        "CLM-RU-AF-AFL-TYPES",
+        "CLM-RU-AF-CLASSIFICATION",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-AF-TRIGGER",
+        "CLM-RU-SVT-AFL-1TO1",
+        "CLM-RU-SVT-AFL-CLINICAL",
+        "CLM-RU-SVT-AFL-CONDUCTION",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-MACROREENTRY",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-SINUS-TACHY",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-UDMI4-TABLE3",
+        "CLM-WPW-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-AFL",
+        "CRIT-IVCD",
+        "CRIT-PRWP"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Трепетание предсердий» — регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF; «Недостаточное нарастание амплитуды зубца R» — R в V3 не выше 3 мм, патологических Q нет; «Неспецифическое замедление внутрижелудочкового проведения» — QRS шире 110 мс без типичной картины блокады ножки.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-019",
+            "DX-076"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-020",
+              "label": "Фибрилляция предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-AF-ECG-CRITERIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы RR абсолютно нерегулярны, зубцов P нет."
+              }
+            },
+            {
+              "id": "DX-019",
+              "label": "Трепетание предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-AF-AFL-ECG-CRITERIA",
+                  "CLM-RU-AF-AFL-DEF",
+                  "CLM-AFL-FEATURES",
+                  "CLM-RU-SVT-AFL-CONDUCTION"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: волны F с частотой 250–350 в мин, изолинии между ними нет; при типичном трепетании они пилообразные и отрицательные в II, III, aVF. Желудочковый ответ зависит от АВ-проведения: обычно от 2:1 до 4:1 или с меняющейся кратностью."
+              }
+            },
+            {
+              "id": "DX-076",
+              "label": "Неспецифическое замедление внутрижелудочкового проведения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA3-NIVCD"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: QRS более 110 мс у взрослых. Критерии блокады правой или левой ножки не выполнены."
+              }
+            },
+            {
+              "id": "DX-075",
+              "label": "Неполная блокада левой ножки пучка Гиса",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-ILBBB-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: форма как при блокаде левой ножки, но QRS уже 120 мс."
+              }
+            },
+            {
+              "id": "DX-018",
+              "label": "Недифференцированная суправентрикулярная тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SVT-PAROXYSMAL",
+                  "CLM-RU-SVT-AVNRT-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: регулярная тахикардия с узкими QRS и внезапным началом, зубцы P скрыты или видны сразу после QRS."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-SVT-AFL-ECG",
+                  "CLM-AHA3-NIVCD"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Трепетание предсердий» (регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF); «Неспецифическое замедление внутрижелудочкового проведения» (QRS шире 110 мс без типичной картины блокады ножки)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-066"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-064",
+              "label": "Отклонение электрической оси влево",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAD-FEATURES",
+                  "CLM-LAD-CAUSES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось левее −30°: QRS положительный в I, отрицательный в II."
+              }
+            },
+            {
+              "id": "DX-065",
+              "label": "Отклонение электрической оси вправо",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAD-FEATURES",
+                  "CLM-RAD-CAUSES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось правее +90°: QRS отрицательный в I, положительный в aVF."
+              }
+            },
+            {
+              "id": "DX-066",
+              "label": "Недостаточное нарастание амплитуды зубца R",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PRWP-FEATURES",
+                  "CLM-PRWP-CAUSES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: R в V3 не выше 3 мм. Нормального роста R в правых грудных отведениях нет."
+              }
+            },
+            {
+              "id": "DX-067",
+              "label": "Низкая амплитуда в отведениях от конечностей",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в отведениях от конечностей меньше 5 мм."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PRWP-FEATURES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Недостаточное нарастание амплитуды зубца R» (R в V3 не выше 3 мм, патологических Q нет)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-091",
+              "label": "Нижний инфаркт, острая или подострая стадия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-INFERIOR-MI"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: подъём ST в II, III, aVF с депрессией в aVL."
+              }
+            },
+            {
+              "id": "DX-110",
+              "label": "Увеличение зубца U",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-U-PROMINENT",
+                  "CLM-U-WAVE-NORMAL"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: отдельный высокий зубец после T, лучше виден в V2–V3."
+              }
+            },
+            {
+              "id": "DX-083",
+              "label": "Передний инфаркт, острая или подострая стадия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-ANTERIOR-PATTERNS"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: подъём ST, наиболее выраженный в V2–V5."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-INFERIOR-MI",
+                  "CLM-U-PROMINENT",
+                  "CLM-U-WAVE-NORMAL",
+                  "CLM-ANTERIOR-PATTERNS"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Нижний инфаркт, острая или подострая стадия» (подъём ST в II, III, aVF с депрессией в aVL); «Увеличение зубца U» (отдельный высокий зубец после T, лучше виден в V2–V3); «Передний инфаркт, острая или подострая стадия» (подъём ST, наиболее выраженный в V2–V5)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-18",
+              "label": "Нормальная ЭКГ",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°."
+              }
+            },
+            {
+              "id": "DX-112",
+              "label": "Неправильная установка электродов",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: в I перевёрнуты и P, и QRS, а V6 выглядит обычно."
+              }
+            },
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES",
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH",
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Нормальная ЭКГ» (синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°); «Неправильная установка электродов» (в I перевёрнуты и P, и QRS, а V6 выглядит обычно); «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-chapman-JS10685-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 156",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,819 @@
+{
+  "case_id": "case-ptbxl-3505",
+  "claim_ids": [
+    "CLM-3AVB-FEATURES",
+    "CLM-AFL-AVBLOCK-TERM",
+    "CLM-AFL-FEATURES",
+    "CLM-AFL-MECH-RATES",
+    "CLM-AFL-VARIABLE-AF",
+    "CLM-AHA4-ISOLATED-T",
+    "CLM-AHA4-MINOR-T",
+    "CLM-AHA4-PRIMARY-REPOL",
+    "CLM-AHA4-SECONDARY-DIRECTION",
+    "CLM-AHA4-SECONDARY-REPOL",
+    "CLM-AHA4-ST-DEP-CAUSES",
+    "CLM-AHA4-ST-NORMAL-WAVEFORM",
+    "CLM-AHA4-T-LATERAL-NEG",
+    "CLM-AHA5-LVH-STT",
+    "CLM-AHA6-DEEP-T-LAD",
+    "CLM-AHA6-DIFFUSE-STDEP",
+    "CLM-AHA6-MULTIVESSEL",
+    "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+    "CLM-AT-AV-BLOCK",
+    "CLM-AT-FOCAL",
+    "CLM-ESC-ACS-NSTE-ECG-ABNORMALITIES",
+    "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+    "CLM-FIXED-AVB",
+    "CLM-FIXED-AVB-CLUES",
+    "CLM-FIXED-AVB-OBSERVE",
+    "CLM-HIGH-AVB-RELATION",
+    "CLM-HIGH-GRADE-AVB",
+    "CLM-ISCHEMIA-ST",
+    "CLM-ISCHEMIA-T",
+    "CLM-LVH-SOKOLOW",
+    "CLM-MOBITZ1",
+    "CLM-NSR-FEATURES",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-RU-AF-AFL-DEF",
+    "CLM-RU-AF-AFL-ECG-CRITERIA",
+    "CLM-RU-AF-AFL-TYPES",
+    "CLM-RU-AF-CLASSIFICATION",
+    "CLM-RU-AF-ECG-CRITERIA",
+    "CLM-RU-AF-TRIGGER",
+    "CLM-RU-BRADY-ADVANCED-AVB-DEF",
+    "CLM-RU-BRADY-AVB-2-DEF",
+    "CLM-RU-BRADY-AVB-DEF",
+    "CLM-RU-BRADY-CAUSES",
+    "CLM-RU-BRADY-CLINICAL",
+    "CLM-RU-NSTE-ISCHEMIA-SIGNS",
+    "CLM-RU-NSTE-NONSPECIFIC",
+    "CLM-RU-NSTE-SERIAL-ECG",
+    "CLM-RU-NSTE-UDMI-ST-T",
+    "CLM-RU-NSTE-WELLENS",
+    "CLM-RU-SVT-AFL-1TO1",
+    "CLM-RU-SVT-AFL-CLINICAL",
+    "CLM-RU-SVT-AFL-CONDUCTION",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AFL-HIDDEN-F",
+    "CLM-RU-SVT-AT-AV-BLOCK",
+    "CLM-RU-SVT-AT-WARMUP",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-AVNRT-MECH",
+    "CLM-RU-SVT-AVRT-MECH",
+    "CLM-RU-SVT-DEF",
+    "CLM-RU-SVT-FOCAL-AT-DEF",
+    "CLM-RU-SVT-MACROREENTRY",
+    "CLM-RU-SVT-NARROW-QRS",
+    "CLM-RU-SVT-ORTHODROMIC",
+    "CLM-RU-SVT-PAC-PR-JUMP",
+    "CLM-RU-SVT-SHARES",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-VA-VT-DEF",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY",
+    "CLM-SVT-DEF",
+    "CLM-SVT-PAROXYSMAL",
+    "CLM-TREMOR-AF-MIMIC",
+    "CLM-VT-FEATURES"
+  ],
+  "clinical_context": {
+    "age_display": "56 лет",
+    "height_cm": 162,
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": [],
+    "weight_kg": 78
+  },
+  "criteria_ids": [
+    "CRIT-AFL",
+    "CRIT-AV-SLOW-PHYSIO",
+    "CRIT-AVB-FIXED",
+    "CRIT-ISCHEMIA-ST-DEP",
+    "CRIT-SVT-UNDIFF"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 3,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 137,
+  "ecg_id": "ptbxl-3505",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "FLUT W2T1",
+        "original": "Atrial flutter with 2:1 AV conduction",
+        "text_ru": "Трепетание предсердий, с АВ-проведением 2:1"
+      },
+      {
+        "code": "MSTDAL",
+        "original": "Marked ST abnormality, possible anterolateral subendocardial injury",
+        "text_ru": "Выраженные изменения ST, возможно субэндокардиальное повреждение переднебоковой стенки"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Supraventricular tachycardia without a stated mechanism maps to the undifferentiated SVT topic.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-SVTAC",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Undifferentiated supraventricular tachycardia",
+      "name_ru": "Недифференцированная суправентрикулярная тахикардия",
+      "scp_acceptance": "likelihood_unknown_confirmed_by_report",
+      "scp_likelihood": 0.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "SVTAC",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-018"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Physician rhythm statement atrial flutter; accepted at likelihood 100 or when the report states atrial flutter.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-AFLT",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "scp_acceptance": "likelihood_unknown_confirmed_by_report",
+      "scp_likelihood": 0.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "AFLT",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Second-degree AV block without type; the subtype is taken from the physician report (Wenckebach / Mobitz II / 2:1 / 3:1 or higher), otherwise unresolved for the expert.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-2AVB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block with 2:1 conduction",
+      "name_ru": "АВ-блокада II степени с проведением 2:1",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "2AVB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-045"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "PTB-XL report explicitly describes atrial flutter with 2:1 AV block; AV slowing in SVT is generally physiological but clinical distinction requires review.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-report-flutter-2to1",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Physiological slowing of AV conduction in supraventricular tachyarrhythmias",
+      "name_ru": "Физиологическое замедление АВ-проведения при суправентрикулярных тахиаритмиях",
+      "source_field": "labels.report",
+      "source_label": "report phrase: atrial flutter with 2:1 av block",
+      "source_label_field": "labels.report",
+      "taxonomy_id": "DX-050"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-ISC",
+      "mapping_status": "source_label_mapped",
+      "name_en": "ST-T changes suspicious for ischemia without acute infarction",
+      "name_ru": "Изменения ST-T, подозрительные в отношении ишемии без острого инфаркта",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "ISC_",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-102"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "56.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "4241",
+    "sex": "1"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-3505-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-3505.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "ceef89059dfb2ea7d61735f4fdb55447610e3e3756e3af88433f0c04a30bff5a",
+    "original_id": "3505",
+    "prepared_signal_sha256": "b5c97db4de159ce9f7da8bdd729597a9d48b37e92a33b4bae637d336c6ccdf3f",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/03000/03505_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": null,
+    "infarction_stadium1": null,
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "FLUT",
+        "W2T1",
+        "MSTDAL",
+        "AB"
+      ],
+      "statements_ext": [
+        "('FLUT', 100.0)",
+        "('W2T1', 100.0)",
+        "('MSTDAL', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "rapid regular supraventricular tachycardia. this is probably atrial flutter with 2:1 av block. non-specific st-t wave changes.",
+    "scp_codes": {
+      "2AVB": 100.0,
+      "AFLT": 0.0,
+      "ISC_": 100.0,
+      "NST_": 0.0,
+      "SVTAC": 0.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии проведения в АВ-соединении",
+    "Изменения сегмента ST, зубцов T и U",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "II",
+    "IX"
+  ],
+  "source_ids": [
+    "aha-2009-part4",
+    "aha-2009-part5",
+    "aha-2009-part6",
+    "esc-2023-acs",
+    "litfl-atrial-flutter-ecg-library",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+    "litfl-av-block-2nd-degree-high-grade-av-block",
+    "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon",
+    "litfl-av-block-3rd-degree-complete-heart-block",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-left-ventricular-hypertrophy-lvh-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "litfl-supraventricular-tachycardia-svt-ecg-library",
+    "litfl-ventricular-tachycardia-monomorphic-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "rko-2024-nste-acs",
+    "rko-2025-af",
+    "rko-2025-svt",
+    "rko-2025-va"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-3AVB-FEATURES",
+        "CLM-AFL-AVBLOCK-TERM",
+        "CLM-AFL-FEATURES",
+        "CLM-AFL-MECH-RATES",
+        "CLM-AFL-VARIABLE-AF",
+        "CLM-AHA4-ISOLATED-T",
+        "CLM-AHA4-MINOR-T",
+        "CLM-AHA4-PRIMARY-REPOL",
+        "CLM-AHA4-SECONDARY-DIRECTION",
+        "CLM-AHA4-SECONDARY-REPOL",
+        "CLM-AHA4-ST-DEP-CAUSES",
+        "CLM-AHA4-ST-NORMAL-WAVEFORM",
+        "CLM-AHA4-T-LATERAL-NEG",
+        "CLM-AHA5-LVH-STT",
+        "CLM-AHA6-DEEP-T-LAD",
+        "CLM-AHA6-DIFFUSE-STDEP",
+        "CLM-AHA6-MULTIVESSEL",
+        "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+        "CLM-AT-AV-BLOCK",
+        "CLM-AT-FOCAL",
+        "CLM-ESC-ACS-NSTE-ECG-ABNORMALITIES",
+        "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+        "CLM-FIXED-AVB",
+        "CLM-FIXED-AVB-CLUES",
+        "CLM-FIXED-AVB-OBSERVE",
+        "CLM-HIGH-AVB-RELATION",
+        "CLM-HIGH-GRADE-AVB",
+        "CLM-ISCHEMIA-ST",
+        "CLM-ISCHEMIA-T",
+        "CLM-LVH-SOKOLOW",
+        "CLM-MOBITZ1",
+        "CLM-NSR-FEATURES",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-RU-AF-AFL-DEF",
+        "CLM-RU-AF-AFL-ECG-CRITERIA",
+        "CLM-RU-AF-AFL-TYPES",
+        "CLM-RU-AF-CLASSIFICATION",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-AF-TRIGGER",
+        "CLM-RU-BRADY-ADVANCED-AVB-DEF",
+        "CLM-RU-BRADY-AVB-2-DEF",
+        "CLM-RU-BRADY-AVB-DEF",
+        "CLM-RU-BRADY-CAUSES",
+        "CLM-RU-BRADY-CLINICAL",
+        "CLM-RU-NSTE-ISCHEMIA-SIGNS",
+        "CLM-RU-NSTE-NONSPECIFIC",
+        "CLM-RU-NSTE-SERIAL-ECG",
+        "CLM-RU-NSTE-UDMI-ST-T",
+        "CLM-RU-NSTE-WELLENS",
+        "CLM-RU-SVT-AFL-1TO1",
+        "CLM-RU-SVT-AFL-CLINICAL",
+        "CLM-RU-SVT-AFL-CONDUCTION",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-AT-AV-BLOCK",
+        "CLM-RU-SVT-AT-WARMUP",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-AVNRT-MECH",
+        "CLM-RU-SVT-AVRT-MECH",
+        "CLM-RU-SVT-DEF",
+        "CLM-RU-SVT-FOCAL-AT-DEF",
+        "CLM-RU-SVT-MACROREENTRY",
+        "CLM-RU-SVT-NARROW-QRS",
+        "CLM-RU-SVT-ORTHODROMIC",
+        "CLM-RU-SVT-PAC-PR-JUMP",
+        "CLM-RU-SVT-SHARES",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-SVT-DEF",
+        "CLM-SVT-PAROXYSMAL",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-VT-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-AFL",
+        "CRIT-AV-SLOW-PHYSIO",
+        "CRIT-AVB-FIXED",
+        "CRIT-ISCHEMIA-ST-DEP",
+        "CRIT-SVT-UNDIFF"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Недифференцированная суправентрикулярная тахикардия» — регулярная тахикардия с узкими QRS и внезапным началом, зубцы P скрыты или видны сразу после QRS; «Трепетание предсердий» — регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF; «АВ-блокада II степени с проведением 2:1» — на каждый QRS приходится ровно два зубца P; «Физиологическое замедление АВ-проведения при суправентрикулярных тахиаритмиях» — часть импульсов не проводится из-за высокой предсердной частоты, АВ-узел здоров; «Изменения ST-T, подозрительные в отношении ишемии без острого инфаркта» — горизонтальная или нисходящая депрессия ST от 0,5 мм в двух смежных отведениях.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-018",
+            "DX-019",
+            "DX-045",
+            "DX-050"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-044",
+              "label": "АВ-блокада II степени типа Мобитц II",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-MOBITZ2"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: QRS выпадает, а PR остаётся постоянным."
+              }
+            },
+            {
+              "id": "DX-050",
+              "label": "Физиологическое замедление АВ-проведения при суправентрикулярных тахиаритмиях",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AT-AV-BLOCK",
+                  "CLM-RU-SVT-AFL-CONDUCTION"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: частый предсердный ритм: трепетание или предсердная тахикардия. К желудочкам проходит часть импульсов, при трепетании обычно от 2:1 до 4:1."
+              }
+            },
+            {
+              "id": "DX-017",
+              "label": "Предсердная тахикардия с блокадой АВ-проведения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AT-FOCAL",
+                  "CLM-RU-SVT-AT-AV-BLOCK"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: одинаковые несинусовые P чаще 100 в мин, их больше, чем QRS, изолиния сохранена."
+              }
+            },
+            {
+              "id": "DX-045",
+              "label": "АВ-блокада II степени с проведением 2:1",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-FIXED-AVB",
+                  "CLM-RU-BRADY-ADVANCED-AVB-DEF"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: проводится каждый второй зубец P: на один QRS приходится два P. Соотношение P и QRS постоянное, 2:1."
+              }
+            },
+            {
+              "id": "DX-020",
+              "label": "Фибрилляция предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-AF-ECG-CRITERIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы RR абсолютно нерегулярны, зубцов P нет."
+              }
+            },
+            {
+              "id": "DX-019",
+              "label": "Трепетание предсердий",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-AF-AFL-ECG-CRITERIA",
+                  "CLM-RU-AF-AFL-DEF",
+                  "CLM-AFL-FEATURES",
+                  "CLM-RU-SVT-AFL-CONDUCTION"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: волны F с частотой 250–350 в мин, изолинии между ними нет; при типичном трепетании они пилообразные и отрицательные в II, III, aVF. Желудочковый ответ зависит от АВ-проведения: обычно от 2:1 до 4:1 или с меняющейся кратностью."
+              }
+            },
+            {
+              "id": "DX-018",
+              "label": "Недифференцированная суправентрикулярная тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-SVT-DEF",
+                  "CLM-SVT-DEF",
+                  "CLM-RU-SVT-NARROW-QRS",
+                  "CLM-SVT-PAROXYSMAL"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: частота более 100 в мин, источник выше желудочков. QRS обычно 120 мс или уже; шире он бывает при блокаде ножки, аберрантном проведении или дополнительном пути."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SVT-PAROXYSMAL",
+                  "CLM-RU-SVT-AVNRT-ECG",
+                  "CLM-RU-SVT-AFL-ECG",
+                  "CLM-FIXED-AVB",
+                  "CLM-AFL-AVBLOCK-TERM"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Недифференцированная суправентрикулярная тахикардия» (регулярная тахикардия с узкими QRS и внезапным началом, зубцы P скрыты или видны сразу после QRS); «Трепетание предсердий» (регулярные пилообразные волны F без изолинии, лучше видны в II, III, aVF); «АВ-блокада II степени с проведением 2:1» (на каждый QRS приходится ровно два зубца P); «Физиологическое замедление АВ-проведения при суправентрикулярных тахиаритмиях» (часть импульсов не проводится из-за высокой предсердной частоты, АВ-узел здоров)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-079",
+              "label": "Гипертрофия правого желудочка",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RVH-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось +110° или больше и преобладающий R в V1 при узком QRS."
+              }
+            },
+            {
+              "id": "DX-059",
+              "label": "Изменения правого предсердия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P высокий и острый, более 2,5 мм в нижних отведениях."
+              }
+            },
+            {
+              "id": "DX-080",
+              "label": "Гипертрофия обоих желудочков",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA5-BVH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: критерии гипертрофии левого желудочка вместе с осью вправо или глубоким S в V5–V6."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RVH-FEATURES",
+                  "CLM-RAE-FEATURES",
+                  "CLM-AHA5-BVH"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Гипертрофия правого желудочка» (ось +110° или больше и преобладающий R в V1 при узком QRS); «Изменения правого предсердия» (P высокий и острый, более 2,5 мм в нижних отведениях); «Гипертрофия обоих желудочков» (критерии гипертрофии левого желудочка вместе с осью вправо или глубоким S в V5–V6)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-102"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-100",
+              "label": "Изменения ST-T, подозрительные в отношении острого или подострого инфаркта",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-UDMI4-SERIAL-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: новые изменения ST-T, которые меняются на повторных записях."
+              }
+            },
+            {
+              "id": "DX-103",
+              "label": "Изменения ST-T, связанные с гипертрофией желудочков",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA5-LVH-STT",
+                  "CLM-LVH-SOKOLOW"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: нисходящая депрессия ST и несимметричный отрицательный T в отведениях с высоким R."
+              }
+            },
+            {
+              "id": "DX-102",
+              "label": "Изменения ST-T, подозрительные в отношении ишемии без острого инфаркта",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-ISCHEMIA-ST",
+                  "CLM-ISCHEMIA-T"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: горизонтальная или нисходящая депрессия ST от 0,5 мм в двух или более смежных отведениях. Либо отрицательные T глубиной от 1 мм в двух смежных отведениях с преобладающим R, изменчивые во времени."
+              }
+            },
+            {
+              "id": "DX-101",
+              "label": "Реципрокные или ишемические изменения ST-T при остром инфаркте",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA6-RECIPROCAL-PRINCIPLE"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: депрессия ST напротив отведений с подъёмом ST."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-ISCHEMIA-ST"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Изменения ST-T, подозрительные в отношении ишемии без острого инфаркта» (горизонтальная или нисходящая депрессия ST от 0,5 мм в двух смежных отведениях)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "EXT-18",
+              "label": "Нормальная ЭКГ",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°."
+              }
+            },
+            {
+              "id": "EXT-10",
+              "label": "Электролитные нарушения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1",
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES",
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3); «Нормальная ЭКГ» (синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°); «Электролитные нарушения» (высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-ptbxl-3505-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 137",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.scp_codes",
+      "label": "NST_:0.0 (likelihood_below_100)"
+    }
+  ],
+  "verification_status": "source_verified"
+}

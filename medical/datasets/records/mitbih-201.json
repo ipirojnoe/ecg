@@ -1,0 +1,679 @@
+{
+  "annotation_files": [
+    "201.atr"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/mitbih-201.json",
+    "annotation_source": "MIT-BIH .atr reference beat annotations",
+    "available": true,
+    "beat_count": 1963,
+    "beat_symbol_counts": {
+      "A": 30,
+      "F": 2,
+      "J": 1,
+      "N": 1625,
+      "V": 198,
+      "a": 97,
+      "j": 10
+    },
+    "beat_symbols_present": [
+      "Aberrant atrial premature beat",
+      "Atrial premature beat",
+      "Fusion of ventricular and normal beat",
+      "Nodal (junctional) escape beat",
+      "Nodal (junctional) premature beat",
+      "Normal beat",
+      "Premature ventricular contraction"
+    ],
+    "event_count": 2039,
+    "rhythm_labels_present": [
+      "AFIB",
+      "N",
+      "NOD",
+      "SVTA",
+      "T"
+    ]
+  },
+  "calibration": {
+    "adc_resolution": [
+      11,
+      11
+    ],
+    "adc_zero": [
+      1024,
+      1024
+    ],
+    "baseline": [
+      1024.0,
+      1024.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C2F305",
+  "dataset_id": "mit-bih-arrhythmia",
+  "dataset_title": "MIT-BIH Arrhythmia Database",
+  "dataset_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 1805.5555555555557,
+  "ecg_id": "mitbih-201",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "MIT-BIH rhythm annotation N",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "source": "MIT-BIH beat annotation A",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "source": "MIT-BIH beat annotation A",
+      "taxonomy_id": "DX-011"
+    },
+    {
+      "source": "MIT-BIH beat annotation a",
+      "taxonomy_id": "DX-011"
+    },
+    {
+      "source": "MIT-BIH beat annotation A",
+      "taxonomy_id": "DX-012"
+    },
+    {
+      "source": "MIT-BIH rhythm annotation SVTA",
+      "taxonomy_id": "DX-018"
+    },
+    {
+      "source": "MIT-BIH rhythm annotation AFIB",
+      "taxonomy_id": "DX-020"
+    },
+    {
+      "source": "MIT-BIH beat annotation V",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "source": "MIT-BIH rhythm annotation T",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "source": "MIT-BIH beat annotation V",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "source": "MIT-BIH rhythm annotation T",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "source": "MIT-BIH beat annotation V",
+      "taxonomy_id": "DX-028"
+    }
+  ],
+  "labels": {
+    "annotation_source": "MIT-BIH .atr beat and rhythm annotations (reference annotations)",
+    "beat_symbol_counts": {
+      "A": 30,
+      "F": 2,
+      "J": 1,
+      "N": 1625,
+      "V": 198,
+      "a": 97,
+      "j": 10
+    },
+    "beat_symbols": [
+      "Aberrant atrial premature beat",
+      "Atrial premature beat",
+      "Fusion of ventricular and normal beat",
+      "Nodal (junctional) escape beat",
+      "Nodal (junctional) premature beat",
+      "Normal beat",
+      "Premature ventricular contraction"
+    ],
+    "rhythm_labels": [
+      "AFIB",
+      "N",
+      "NOD",
+      "SVTA",
+      "T"
+    ],
+    "rhythm_segments": [
+      {
+        "aux_note_raw": "(AFIB",
+        "beat_count": 553,
+        "end_ms": 378405.555556,
+        "end_sample": 136226,
+        "median_rate_bpm": 89.256,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "AFIB",
+        "start_ms": 166.666667,
+        "start_sample": 60
+      },
+      {
+        "aux_note_raw": "(NOD",
+        "beat_count": 2,
+        "end_ms": 384866.666667,
+        "end_sample": 138552,
+        "median_rate_bpm": null,
+        "rate_method": null,
+        "rhythm_label": "NOD",
+        "start_ms": 378405.555556,
+        "start_sample": 136226
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 76,
+        "end_ms": 477263.888889,
+        "end_sample": 171815,
+        "median_rate_bpm": 48.649,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 384866.666667,
+        "start_sample": 138552
+      },
+      {
+        "aux_note_raw": "(AFIB",
+        "beat_count": 62,
+        "end_ms": 514077.777778,
+        "end_sample": 185068,
+        "median_rate_bpm": 110.769,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "AFIB",
+        "start_ms": 477263.888889,
+        "start_sample": 171815
+      },
+      {
+        "aux_note_raw": "(NOD",
+        "beat_count": 7,
+        "end_ms": 523297.222222,
+        "end_sample": 188387,
+        "median_rate_bpm": 32.678,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "NOD",
+        "start_ms": 514077.777778,
+        "start_sample": 185068
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 21,
+        "end_ms": 554472.222222,
+        "end_sample": 199610,
+        "median_rate_bpm": 33.231,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 523297.222222,
+        "start_sample": 188387
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 19,
+        "end_ms": 576841.666667,
+        "end_sample": 207663,
+        "median_rate_bpm": 50.585,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 554472.222222,
+        "start_sample": 199610
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 28,
+        "end_ms": 608088.888889,
+        "end_sample": 218912,
+        "median_rate_bpm": 51.064,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 576841.666667,
+        "start_sample": 207663
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 619969.444444,
+        "end_sample": 223189,
+        "median_rate_bpm": 51.675,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 608088.888889,
+        "start_sample": 218912
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 18,
+        "end_ms": 641325.0,
+        "end_sample": 230877,
+        "median_rate_bpm": 48.214,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 619969.444444,
+        "start_sample": 223189
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 13,
+        "end_ms": 656313.888889,
+        "end_sample": 236273,
+        "median_rate_bpm": 48.869,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 641325.0,
+        "start_sample": 230877
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 4,
+        "end_ms": 661022.222222,
+        "end_sample": 237968,
+        "median_rate_bpm": 48.539,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 656313.888889,
+        "start_sample": 236273
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 67,
+        "end_ms": 738994.444444,
+        "end_sample": 266038,
+        "median_rate_bpm": 50.233,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 661022.222222,
+        "start_sample": 237968
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 66,
+        "end_ms": 812625.0,
+        "end_sample": 292545,
+        "median_rate_bpm": 50.233,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 738994.444444,
+        "start_sample": 266038
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 88,
+        "end_ms": 913886.111111,
+        "end_sample": 328999,
+        "median_rate_bpm": 50.824,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 812625.0,
+        "start_sample": 292545
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 60,
+        "end_ms": 982619.444444,
+        "end_sample": 353743,
+        "median_rate_bpm": 50.467,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 913886.111111,
+        "start_sample": 328999
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 994058.333333,
+        "end_sample": 357861,
+        "median_rate_bpm": 52.427,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 982619.444444,
+        "start_sample": 353743
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 19,
+        "end_ms": 1014388.888889,
+        "end_sample": 365180,
+        "median_rate_bpm": 53.598,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 994058.333333,
+        "start_sample": 357861
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 22,
+        "end_ms": 1039075.0,
+        "end_sample": 374067,
+        "median_rate_bpm": 52.427,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1014388.888889,
+        "start_sample": 365180
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 4,
+        "end_ms": 1043641.666667,
+        "end_sample": 375711,
+        "median_rate_bpm": 48.107,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1039075.0,
+        "start_sample": 374067
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 28,
+        "end_ms": 1075311.111111,
+        "end_sample": 387112,
+        "median_rate_bpm": 51.306,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1043641.666667,
+        "start_sample": 375711
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 4,
+        "end_ms": 1079933.333333,
+        "end_sample": 388776,
+        "median_rate_bpm": 48.0,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1075311.111111,
+        "start_sample": 387112
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 1087880.555556,
+        "end_sample": 391637,
+        "median_rate_bpm": 48.322,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1079933.333333,
+        "start_sample": 388776
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 5,
+        "end_ms": 1092022.222222,
+        "end_sample": 393128,
+        "median_rate_bpm": 58.065,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1087880.555556,
+        "start_sample": 391637
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 1100102.777778,
+        "end_sample": 396037,
+        "median_rate_bpm": 48.107,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1092022.222222,
+        "start_sample": 393128
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 64,
+        "end_ms": 1168036.111111,
+        "end_sample": 420493,
+        "median_rate_bpm": 53.071,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1100102.777778,
+        "start_sample": 396037
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 1179263.888889,
+        "end_sample": 424535,
+        "median_rate_bpm": 52.812,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1168036.111111,
+        "start_sample": 420493
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 108,
+        "end_ms": 1294755.555556,
+        "end_sample": 466112,
+        "median_rate_bpm": 52.3,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1179263.888889,
+        "start_sample": 424535
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 64,
+        "end_ms": 1368633.333333,
+        "end_sample": 492708,
+        "median_rate_bpm": 51.185,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1294755.555556,
+        "start_sample": 466112
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 198,
+        "end_ms": 1584961.111111,
+        "end_sample": 570586,
+        "median_rate_bpm": 51.923,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1368633.333333,
+        "start_sample": 492708
+      },
+      {
+        "aux_note_raw": "(SVTA",
+        "beat_count": 3,
+        "end_ms": 1586627.777778,
+        "end_sample": 571186,
+        "median_rate_bpm": 107.463,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "SVTA",
+        "start_ms": 1584961.111111,
+        "start_sample": 570586
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 8,
+        "end_ms": 1596505.555556,
+        "end_sample": 574742,
+        "median_rate_bpm": 50.824,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1586627.777778,
+        "start_sample": 571186
+      },
+      {
+        "aux_note_raw": "(AFIB",
+        "beat_count": 296,
+        "end_ms": 1787252.777778,
+        "end_sample": 643411,
+        "median_rate_bpm": 92.308,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "AFIB",
+        "start_ms": 1596505.555556,
+        "start_sample": 574742
+      },
+      {
+        "aux_note_raw": "(NOD",
+        "beat_count": 4,
+        "end_ms": 1795158.333333,
+        "end_sample": 646257,
+        "median_rate_bpm": 37.05,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "NOD",
+        "start_ms": 1787252.777778,
+        "start_sample": 643411
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 8,
+        "end_ms": 1805555.555556,
+        "end_sample": 650000,
+        "median_rate_bpm": 42.353,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1795158.333333,
+        "start_sample": 646257
+      }
+    ]
+  },
+  "leads": [
+    "MLII",
+    "V1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "header_comments": [
+      "68 M 1960 2851 x1",
+      "Digoxin, Hydrochlorthiazide, Inderal, KCl",
+      "The PVCs are uniform and late-cycle.  Junctional escape beats occur following",
+      "episodes of ventricular trigeminy."
+    ],
+    "patient_id": "mitbih-201"
+  },
+  "n_leads": 2,
+  "n_samples": 650000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference rhythm annotation NOD (nodal/AV junctional rhythm); rhythm annotation segment, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-rhythm-NOD",
+      "mapping_status": "source_label_mapped",
+      "median_rate_bpm": null,
+      "name_en": "AV junctional rhythm",
+      "name_ru": "АВ-узловой ритм",
+      "rhythm_end_ms": 384866.666667,
+      "rhythm_start_ms": 378405.555556,
+      "source_field": "labels.rhythm_segments",
+      "source_label": "MIT-BIH rhythm segment NOD",
+      "source_label_field": "labels.rhythm_segments",
+      "taxonomy_id": "DX-021"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation j (nodal/junctional escape beat); expert beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-j",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional escape complexes",
+      "name_ru": "АВ-узловые выскальзывающие комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation j (count=10)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-024"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation J (nodal/junctional premature beat); expert beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-J",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature junctional complexes",
+      "name_ru": "Экстрасистолы из АВ-соединения",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation J (count=1)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-025"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation F (fusion of ventricular and normal beat); beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-F",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Fusion complexes",
+      "name_ru": "Сливные комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation F (count=2)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-056"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Maps presence of reference beat annotations to the project data-literacy topic; no mono/polymorphic PVC inference.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-EXT-19",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Annotated beat and rhythm types in digital datasets",
+      "name_ru": "Аннотированные типы ударов и ритмов в цифровых датасетах",
+      "source_field": "annotations[].kind=beat",
+      "source_label": "MIT-BIH reference beat annotations present",
+      "source_label_field": "annotations.beats",
+      "taxonomy_id": "EXT-19"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "201.hea",
+      "sha256": "dba34d6252879af28c1d10cde200989a4f6507d98df4395f5cba5f81af5b7e5a",
+      "size_bytes": 284,
+      "url": "https://physionet.org/files/mitdb/1.0.0/201.hea"
+    },
+    {
+      "path": "201.dat",
+      "sha256": "16610ae46eff900794597503d15af4572a8b1518f18dbed2843b7e68c81f3898",
+      "size_bytes": 1950000,
+      "url": "https://physionet.org/files/mitdb/1.0.0/201.dat"
+    },
+    {
+      "path": "201.atr",
+      "sha256": "df1276b6c6952b177ec6eea2be3edc7a96888454107a3ee56be880b0afaf6f35",
+      "size_bytes": 4322,
+      "url": "https://physionet.org/files/mitdb/1.0.0/201.atr"
+    }
+  ],
+  "original_files_fingerprint_sha256": "1400ab84e10127b6260d37c37bde9ece64faa737ee055a8e81599855569cc144",
+  "original_id": "201",
+  "prepared_files_fingerprint_sha256": "1586421fe60d593ef9fa3b03f143a0a3fd62cc36c3a5484978195224104e3f1e",
+  "prepared_signal": {
+    "file": "data/ecg/signals/mitbih-201.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "02736533d771e1101086e321ba7ed816e62b74edcce530e042a9db4f802c6426",
+    "size_bytes": 2600000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 360.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/mitbih-201.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 650000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_header_comments": [
+    "68 M 1960 2851 x1",
+    "Digoxin, Hydrochlorthiazide, Inderal, KCl",
+    "The PVCs are uniform and late-cycle.  Junctional escape beats occur following",
+    "episodes of ventricular trigeminy."
+  ],
+  "source_record_path": "201",
+  "source_url": "https://physionet.org/files/mitdb/1.0.0/201.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

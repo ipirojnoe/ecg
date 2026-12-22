@@ -1,0 +1,259 @@
+{
+  "annotation_files": [
+    "data/13.i",
+    "data/13.ii",
+    "data/13.iii",
+    "data/13.avr",
+    "data/13.avl",
+    "data/13.avf",
+    "data/13.v1",
+    "data/13.v2",
+    "data/13.v3",
+    "data/13.v4",
+    "data/13.v5",
+    "data/13.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -1.0,
+      -2.0,
+      -2.0,
+      0.0,
+      0.0,
+      -2.0,
+      4.0,
+      10.0,
+      1.0,
+      -4.0,
+      -1.0,
+      -6.0
+    ],
+    "gain_per_mv": [
+      1949.0,
+      1017.0,
+      1594.0,
+      1347.0,
+      1735.0,
+      899.0,
+      3137.0,
+      3822.0,
+      2659.0,
+      1644.0,
+      1844.0,
+      1785.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-13",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "I degree av block",
+      "Incomplete left bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy"
+    ],
+    "ischemia": [
+      "Scar formation: apical",
+      "Scar formation: inferior wall",
+      "Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "Undefined ischemia/scar/supp.nstemi: anterior wall"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "62",
+    "patient_id": "ludb-13",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-010",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "conduction",
+      "source_label": "I degree av block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-015",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Incomplete left bundle branch block",
+      "name_ru": "Неполная блокада левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Incomplete left bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-075"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-ischemia-036",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Inferior myocardial infarction, scar or indeterminate age",
+      "name_ru": "Нижний инфаркт, рубцовые изменения или неопределённая давность",
+      "source_field": "ischemia",
+      "source_label": "Scar formation: inferior wall",
+      "source_label_field": "labels.ischemia",
+      "taxonomy_id": "DX-092"
+    }
+  ],
+  "original_files_fingerprint_sha256": "68972a2559373c2776e16e42e345afe746da3daee6a01b4d9cce41a49c7529c5",
+  "original_id": "13",
+  "prepared_files_fingerprint_sha256": "ee01dcc317976f32296290243a8b31f386d64feeae35deecaf5d4845e2cdaaff",
+  "prepared_signal_sha256": "8052dc940203204d5928cdcf359b28a988cd969ac204c3f4fab95f579a82a15e",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-13.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/13.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.ischemia",
+      "label": "Scar formation: apical"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: anterior wall"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: lateral wall"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,5960 @@
+{
+  "algorithm_version": "stratified-rarity-boundary-v1",
+  "constraints": {
+    "all_annotation_types_represented": true,
+    "all_medical_sections_represented": true,
+    "boundary_duration_both_ends": true,
+    "boundary_fs_both_ends": true,
+    "boundary_leads_both_ends": true,
+    "min_20_percent": true,
+    "one_per_dataset": true,
+    "one_per_lead_layout": true,
+    "one_per_represented_diagnosis": true,
+    "one_per_source_format": true,
+    "rare_diagnoses_all_records_included": true
+  },
+  "constraints_required": [
+    "min_20_percent",
+    "one_per_represented_diagnosis",
+    "one_per_dataset",
+    "one_per_source_format",
+    "one_per_lead_layout",
+    "all_medical_sections_represented",
+    "all_annotation_types_represented",
+    "rare_diagnoses_all_records_included",
+    "boundary_duration_both_ends",
+    "boundary_leads_both_ends",
+    "boundary_fs_both_ends"
+  ],
+  "coverage_percent": 60.0,
+  "diagnosis_strata": {
+    "DX-001": {
+      "rare_all_included": null,
+      "selected_records": 42,
+      "total_records": 80
+    },
+    "DX-002": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 8
+    },
+    "DX-003": {
+      "rare_all_included": null,
+      "selected_records": 9,
+      "total_records": 12
+    },
+    "DX-004": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 9
+    },
+    "DX-005": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-007": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-008": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-009": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-010": {
+      "rare_all_included": null,
+      "selected_records": 8,
+      "total_records": 12
+    },
+    "DX-011": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-012": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-013": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-014": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-016": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-017": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-018": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 4
+    },
+    "DX-019": {
+      "rare_all_included": null,
+      "selected_records": 7,
+      "total_records": 9
+    },
+    "DX-020": {
+      "rare_all_included": null,
+      "selected_records": 9,
+      "total_records": 10
+    },
+    "DX-021": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-022": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-023": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-024": {
+      "rare_all_included": null,
+      "selected_records": 7,
+      "total_records": 7
+    },
+    "DX-025": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-026": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-027": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-028": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-030": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 5
+    },
+    "DX-031": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-032": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 5
+    },
+    "DX-033": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-034": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-035": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-036": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 4
+    },
+    "DX-037": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-038": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-042": {
+      "rare_all_included": null,
+      "selected_records": 7,
+      "total_records": 15
+    },
+    "DX-043": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 5
+    },
+    "DX-044": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 5
+    },
+    "DX-045": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-046": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-047": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 6
+    },
+    "DX-048": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-049": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 5
+    },
+    "DX-050": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-051": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-053": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-056": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 7
+    },
+    "DX-058": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-059": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-060": {
+      "rare_all_included": null,
+      "selected_records": 17,
+      "total_records": 24
+    },
+    "DX-061": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-062": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-064": {
+      "rare_all_included": null,
+      "selected_records": 18,
+      "total_records": 26
+    },
+    "DX-065": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 6
+    },
+    "DX-066": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-067": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-070": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 8
+    },
+    "DX-071": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 9
+    },
+    "DX-072": {
+      "rare_all_included": null,
+      "selected_records": 12,
+      "total_records": 15
+    },
+    "DX-073": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-074": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 6
+    },
+    "DX-075": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-076": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 7
+    },
+    "DX-077": {
+      "rare_all_included": true,
+      "selected_records": 2,
+      "total_records": 2
+    },
+    "DX-078": {
+      "rare_all_included": null,
+      "selected_records": 19,
+      "total_records": 23
+    },
+    "DX-079": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-080": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-081": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 8
+    },
+    "DX-082": {
+      "rare_all_included": null,
+      "selected_records": 10,
+      "total_records": 12
+    },
+    "DX-083": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-084": {
+      "rare_all_included": null,
+      "selected_records": 4,
+      "total_records": 4
+    },
+    "DX-085": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-086": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-087": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-088": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-089": {
+      "rare_all_included": null,
+      "selected_records": 5,
+      "total_records": 7
+    },
+    "DX-090": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 3
+    },
+    "DX-091": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 9
+    },
+    "DX-092": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-093": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-094": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 5
+    },
+    "DX-095": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 3
+    },
+    "DX-096": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 4
+    },
+    "DX-100": {
+      "rare_all_included": null,
+      "selected_records": 1,
+      "total_records": 3
+    },
+    "DX-101": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-102": {
+      "rare_all_included": null,
+      "selected_records": 6,
+      "total_records": 7
+    },
+    "DX-103": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-106": {
+      "rare_all_included": null,
+      "selected_records": 9,
+      "total_records": 26
+    },
+    "DX-109": {
+      "rare_all_included": null,
+      "selected_records": 3,
+      "total_records": 6
+    },
+    "DX-110": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-112": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "DX-113": {
+      "rare_all_included": true,
+      "selected_records": 1,
+      "total_records": 1
+    },
+    "EXT-18": {
+      "rare_all_included": null,
+      "selected_records": 2,
+      "total_records": 5
+    },
+    "EXT-19": {
+      "rare_all_included": null,
+      "selected_records": 8,
+      "total_records": 9
+    }
+  },
+  "manifest_version": "1.0.0",
+  "missing_diagnoses": [],
+  "rare_topics": [
+    {
+      "count": 1,
+      "taxonomy_id": "DX-011"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-013"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-014"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-016"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-017"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-022"
+    },
+    {
+      "count": 2,
+      "taxonomy_id": "DX-028"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-034"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-035"
+    },
+    {
+      "count": 2,
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-038"
+    },
+    {
+      "count": 2,
+      "taxonomy_id": "DX-046"
+    },
+    {
+      "count": 2,
+      "taxonomy_id": "DX-050"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-051"
+    },
+    {
+      "count": 2,
+      "taxonomy_id": "DX-058"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-061"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-062"
+    },
+    {
+      "count": 2,
+      "taxonomy_id": "DX-077"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-080"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-101"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-103"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-110"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-112"
+    },
+    {
+      "count": 1,
+      "taxonomy_id": "DX-113"
+    }
+  ],
+  "required_min_count": 35,
+  "sample_count": 105,
+  "sampling_policy": "Stratified seeded selection: all rare-diagnosis records, >=1 per diagnosis/dataset/format/lead layout/section/annotation type, critical topics, min/max boundaries, then deterministic fill to at least 20%.",
+  "schema_version": "1.0.0",
+  "seed": "ecg-e2e-manifest-v1",
+  "selected": [
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-064"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS00072",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-064"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00072",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-064"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V"
+      ],
+      "selection_reasons": [
+        "format_coverage:16+24",
+        "annotation_type_coverage:labels_only"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-004",
+        "DX-065"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS00217",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-004",
+        "DX-065"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00217",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-004",
+        "DX-065"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-065"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-019"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS00288",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-019"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00288",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-019"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "difficulty_coverage:1"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-003",
+        "DX-042",
+        "DX-043"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS09577",
+      "critical_topics": [
+        "DX-043"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-003",
+        "DX-042",
+        "DX-043"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS09577",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-003",
+        "DX-042",
+        "DX-043"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "critical_topic:DX-043"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-019",
+        "DX-066",
+        "DX-076"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS10685",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-019",
+        "DX-066",
+        "DX-076"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10685",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-019",
+        "DX-066",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-066"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-024",
+        "DX-042",
+        "DX-044",
+        "DX-096"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS11534",
+      "critical_topics": [
+        "DX-044"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-024",
+        "DX-042",
+        "DX-044",
+        "DX-096"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11534",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-024",
+        "DX-042",
+        "DX-044",
+        "DX-096"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-096"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-008",
+        "DX-042",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS11537",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-008",
+        "DX-042",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11537",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-008",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-008"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-010",
+        "DX-012",
+        "DX-024",
+        "DX-042",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS11551",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-010",
+        "DX-012",
+        "DX-024",
+        "DX-042",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11551",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-010",
+        "DX-012",
+        "DX-024",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-012",
+        "dataset_coverage:chapman"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-009",
+        "DX-010",
+        "DX-042",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS11556",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-009",
+        "DX-010",
+        "DX-042",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11556",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-009",
+        "DX-010",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "selection_reasons": [
+        "section_coverage:II"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-007",
+        "DX-024",
+        "DX-042",
+        "DX-070",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS11657",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-007",
+        "DX-024",
+        "DX-042",
+        "DX-070",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11657",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-007",
+        "DX-024",
+        "DX-042",
+        "DX-070",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-042",
+        "diagnosis_coverage:DX-070"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-024",
+        "DX-044",
+        "DX-047",
+        "DX-070"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS12436",
+      "critical_topics": [
+        "DX-044",
+        "DX-047"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-024",
+        "DX-044",
+        "DX-047",
+        "DX-070"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12436",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-024",
+        "DX-044",
+        "DX-047",
+        "DX-070"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "VI"
+      ],
+      "selection_reasons": [
+        "critical_topic:DX-047"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-009",
+        "DX-044"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS12437",
+      "critical_topics": [
+        "DX-044"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-009",
+        "DX-044"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12437",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-009",
+        "DX-044"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-009"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-044",
+        "DX-074",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS12438",
+      "critical_topics": [
+        "DX-044"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-044",
+        "DX-074",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12438",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-044",
+        "DX-074",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-044",
+        "critical_topic:DX-044"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-003",
+        "DX-008",
+        "DX-012",
+        "DX-021",
+        "DX-053",
+        "DX-072",
+        "DX-106",
+        "DX-109"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS12460",
+      "critical_topics": [
+        "DX-109"
+      ],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-003",
+        "DX-008",
+        "DX-012",
+        "DX-021",
+        "DX-053",
+        "DX-072",
+        "DX-106",
+        "DX-109"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12460",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-003",
+        "DX-008",
+        "DX-012",
+        "DX-021",
+        "DX-053",
+        "DX-072",
+        "DX-106",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "III",
+        "IX",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-003",
+        "diagnosis_coverage:DX-053",
+        "section_coverage:III"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-004",
+        "DX-010",
+        "DX-023",
+        "DX-076"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-chapman-JS19977",
+      "critical_topics": [],
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-004",
+        "DX-010",
+        "DX-023",
+        "DX-076"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS19977",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-004",
+        "DX-010",
+        "DX-023",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-023",
+        "diagnosis_coverage:DX-076"
+      ],
+      "source_format": "16+24",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-030"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-418c-vthr-2707s",
+      "critical_topics": [
+        "DX-030"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-030"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-418c-vthr-2707s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-030"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-032"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-419c-vf-401s",
+      "critical_topics": [
+        "DX-032"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-032"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-419c-vf-401s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "format_coverage:16",
+        "critical_topic:DX-032"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-030"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-419c-vthr-29s",
+      "critical_topics": [
+        "DX-030"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-030"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-419c-vthr-29s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "critical_topic:DX-030"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-033"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-419c-vttdp-3998s",
+      "critical_topics": [
+        "DX-033"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-033"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-419c-vttdp-3998s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "boundary_sampling_frequency_hz_min:250.0",
+        "boundary_n_samples_min:721.0"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-030"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-420c-vthr-1047s",
+      "critical_topics": [
+        "DX-030"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-030"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-420c-vthr-1047s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "lead_layout_coverage:1-lead"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-032"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-421c-vf-9639s",
+      "critical_topics": [
+        "DX-032"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-032"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-421c-vf-9639s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "boundary_duration_seconds_min:2.884"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-033"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-421c-vttpd-9536s",
+      "critical_topics": [
+        "DX-033"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-033"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-421c-vttpd-9536s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "critical_topic:DX-033"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-032"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-422c-vf-951s",
+      "critical_topics": [
+        "DX-032"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-032"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-422c-vf-951s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "boundary_n_leads_min:1.0"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-033"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ecgfrag-425c-vttdp-6457s",
+      "critical_topics": [
+        "DX-033"
+      ],
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-033"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-425c-vttdp-6457s",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "1-lead",
+      "n_leads": 1,
+      "n_samples": 721,
+      "non_annotation_diagnosis_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-033",
+        "dataset_coverage:ecg-fragment-dangerous-arrhythmia"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-092"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-10",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-092"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-10",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5290.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-092"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-092"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-019",
+        "DX-076",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-103",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-019",
+        "DX-076",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-103",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3008.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-019",
+        "DX-076",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "difficulty_coverage:3",
+        "critical_topic:DX-019"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-037",
+        "DX-047"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-104",
+      "critical_topics": [
+        "DX-037",
+        "DX-047"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-037",
+        "DX-047"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-104",
+      "focus": {
+        "lead": "i",
+        "reason": "reference annotation beat",
+        "time_ms": 5198.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-037",
+        "DX-047"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-037",
+        "diagnosis_coverage:DX-047"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-058",
+        "DX-060",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-105",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-058",
+        "DX-060",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-105",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4676.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-058",
+        "DX-060",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "III",
+        "IV",
+        "VII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-026",
+        "all_rare_diagnosis_records:DX-058"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-002",
+        "DX-010",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-072",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-108",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-002",
+        "DX-010",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-072",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-108",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3340.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-002",
+        "DX-010",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-072",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-002",
+        "diagnosis_coverage:DX-010"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-077",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-109",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-077",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-109",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3518.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-077",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-077",
+        "boundary_sampling_frequency_hz_max:500.0"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-096"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-118",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-096"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-118",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5424.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-096"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "selection_reasons": [
+        "section_coverage:V",
+        "section_coverage:VII"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-003",
+        "DX-027",
+        "DX-028",
+        "DX-060",
+        "DX-064",
+        "DX-071",
+        "DX-072",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-125",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-003",
+        "DX-027",
+        "DX-028",
+        "DX-060",
+        "DX-064",
+        "DX-071",
+        "DX-072",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-125",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 6426.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-003",
+        "DX-027",
+        "DX-028",
+        "DX-060",
+        "DX-064",
+        "DX-071",
+        "DX-072",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-028",
+        "diagnosis_coverage:DX-078"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-003",
+        "DX-005",
+        "DX-060",
+        "DX-078",
+        "DX-094"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-127",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-003",
+        "DX-005",
+        "DX-060",
+        "DX-078",
+        "DX-094"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-127",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5786.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-003",
+        "DX-005",
+        "DX-060",
+        "DX-078",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "VII",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-005",
+        "diagnosis_coverage:DX-060"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-15",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-15",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5478.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IV",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-102",
+        "task_type_coverage:numeric"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-078",
+        "DX-079",
+        "DX-080"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-17",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-078",
+        "DX-079",
+        "DX-080"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-17",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4968.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-078",
+        "DX-079",
+        "DX-080"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "VII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-080"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-065",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-180",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-065",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-180",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4544.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-065",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VII"
+      ],
+      "selection_reasons": [
+        "annotation_type_coverage:delineation"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078",
+        "DX-106"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-19",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078",
+        "DX-106"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-19",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5782.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-075",
+        "diagnosis_coverage:DX-106"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-074",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-24",
+      "critical_topics": [
+        "DX-081",
+        "DX-083"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-074",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-24",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 6046.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-074",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-074"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-072",
+        "DX-082",
+        "DX-084",
+        "DX-090"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-26",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-072",
+        "DX-082",
+        "DX-084",
+        "DX-090"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-26",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5566.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-072",
+        "DX-082",
+        "DX-084",
+        "DX-090"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "section_coverage:VIII"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-026",
+        "DX-058",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-38",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-026",
+        "DX-058",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-38",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3060.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-026",
+        "DX-058",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "III",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-058"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-074",
+        "DX-082",
+        "DX-084"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-44",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-074",
+        "DX-082",
+        "DX-084"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-44",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5008.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-074",
+        "DX-082",
+        "DX-084"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-064",
+        "diagnosis_coverage:DX-084"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-034",
+        "DX-036"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-45",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-034",
+        "DX-036"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-45",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5088.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-034",
+        "DX-036"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-034"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-079"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-51",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-079"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-51",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5914.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-079"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-079",
+        "critical_topic:DX-020"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-019",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-52",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-019",
+        "DX-078"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-52",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4668.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-019",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-019"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-54",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-54",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5574.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "section_coverage:IV"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-059",
+        "DX-064",
+        "DX-072",
+        "DX-078",
+        "DX-081",
+        "DX-082",
+        "DX-083",
+        "DX-084",
+        "DX-089",
+        "DX-102"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-55",
+      "critical_topics": [
+        "DX-081",
+        "DX-083"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-059",
+        "DX-064",
+        "DX-072",
+        "DX-078",
+        "DX-081",
+        "DX-082",
+        "DX-083",
+        "DX-084",
+        "DX-089",
+        "DX-102"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-55",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5620.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-059",
+        "DX-064",
+        "DX-072",
+        "DX-078",
+        "DX-081",
+        "DX-082",
+        "DX-083",
+        "DX-084",
+        "DX-089",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VI",
+        "VII",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "critical_topic:DX-083"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-002"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-63",
+      "critical_topics": [],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-002"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-63",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4646.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-002"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "dataset_coverage:ludb"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-059",
+        "DX-060",
+        "DX-078",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-7",
+      "critical_topics": [
+        "DX-081",
+        "DX-083"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-059",
+        "DX-060",
+        "DX-078",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-7",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5712.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-059",
+        "DX-060",
+        "DX-078",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "VII",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-059",
+        "diagnosis_coverage:DX-083"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-037",
+        "DX-060",
+        "DX-071",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-72",
+      "critical_topics": [
+        "DX-037"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-037",
+        "DX-060",
+        "DX-071",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-72",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5666.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-037",
+        "DX-060",
+        "DX-071",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-037",
+        "critical_topic:DX-037"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-027",
+        "DX-028",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-082",
+        "DX-084",
+        "DX-094"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-83",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-027",
+        "DX-028",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-082",
+        "DX-084",
+        "DX-094"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-83",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4338.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-027",
+        "DX-028",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-082",
+        "DX-084",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-027",
+        "all_rare_diagnosis_records:DX-028",
+        "section_coverage:I"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-047"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-ludb-90",
+      "critical_topics": [
+        "DX-047"
+      ],
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-047"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-90",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5456.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-047"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-036"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-024",
+        "DX-056",
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "beat"
+      ],
+      "case_id": "case-mitbih-108",
+      "critical_topics": [],
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-024",
+        "DX-056",
+        "EXT-19"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-108",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 943050.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 650000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 360.0,
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-024",
+        "section_coverage:EXT",
+        "annotation_type_coverage:beat"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-025",
+        "DX-056",
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "beat"
+      ],
+      "case_id": "case-mitbih-114",
+      "critical_topics": [],
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-025",
+        "DX-056",
+        "EXT-19"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-114",
+      "focus": {
+        "lead": "V5",
+        "reason": "reference RR annotation",
+        "time_ms": 1019763.889
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 650000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 360.0,
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-025"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-021",
+        "DX-024",
+        "DX-025",
+        "DX-031",
+        "DX-056",
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "beat"
+      ],
+      "case_id": "case-mitbih-124",
+      "critical_topics": [],
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-021",
+        "DX-024",
+        "DX-025",
+        "DX-031",
+        "DX-056",
+        "EXT-19"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-124",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 922426.389
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 650000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 360.0,
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-031",
+        "lead_layout_coverage:2-lead"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-056",
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "beat"
+      ],
+      "case_id": "case-mitbih-200",
+      "critical_topics": [],
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-056",
+        "EXT-19"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-200",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 740527.778
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 650000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 360.0,
+      "sections": [
+        "EXT",
+        "III"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-056",
+        "format_coverage:212"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-021",
+        "DX-024",
+        "DX-025",
+        "DX-056",
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "beat"
+      ],
+      "case_id": "case-mitbih-201",
+      "critical_topics": [],
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-021",
+        "DX-024",
+        "DX-025",
+        "DX-056",
+        "EXT-19"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-201",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 574623.611
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 650000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 360.0,
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-021",
+        "dataset_coverage:mit-bih-arrhythmia",
+        "boundary_n_samples_max:650000.0"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-056",
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "beat"
+      ],
+      "case_id": "case-mitbih-208",
+      "critical_topics": [],
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-056",
+        "EXT-19"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-208",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 1176850.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 650000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 360.0,
+      "sections": [
+        "EXT",
+        "III"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:EXT-19",
+        "difficulty_coverage:2"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-022",
+        "DX-071",
+        "DX-100"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-1075",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-022",
+        "DX-071",
+        "DX-100"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1075",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-022",
+        "DX-071",
+        "DX-100"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX",
+        "VI"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-022",
+        "diagnosis_coverage:DX-100"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-112"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-11641",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-112"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11641",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-112"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "X"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-112"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-092",
+        "DX-094"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-11896",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-092",
+        "DX-094"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11896",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-092",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-094"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-081"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-11944",
+      "critical_topics": [
+        "DX-081"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-081"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11944",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-081"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-081"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-091",
+        "DX-101"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-12899",
+      "critical_topics": [
+        "DX-091"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-091",
+        "DX-101"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-12899",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-091",
+        "DX-101"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-101"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-043"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-14009",
+      "critical_topics": [
+        "DX-043"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-043"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-14009",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-043"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "II"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-043"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-071"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-1470",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-071"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1470",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "selection_reasons": [
+        "section_coverage:VI"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-004",
+        "DX-064",
+        "DX-072",
+        "DX-113"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-1528",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-004",
+        "DX-064",
+        "DX-072",
+        "DX-113"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1528",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-004",
+        "DX-064",
+        "DX-072",
+        "DX-113"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "X"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-113",
+        "section_coverage:X"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-011"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-15762",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-011"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-15762",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-011"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-011",
+        "task_type_coverage:multi_select"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-019",
+        "DX-046"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-16401",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-019",
+        "DX-046"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-16401",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-019",
+        "DX-046"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-046"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-038"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-16995",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-038"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-16995",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-038"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-038"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-070",
+        "DX-072"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-172",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-070",
+        "DX-072"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-172",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-070",
+        "DX-072"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-072"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-110"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-18093",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-110"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-18093",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-110"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-110"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-181",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-181",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-086"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-018"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-1919",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-018"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1919",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-018"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-018"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-047",
+        "DX-091"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-2047",
+      "critical_topics": [
+        "DX-047",
+        "DX-091"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-047",
+        "DX-091"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2047",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-047",
+        "DX-091"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "dataset_coverage:ptb-xl"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-049"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-2145",
+      "critical_topics": [
+        "DX-049"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-049"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2145",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "II"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-049"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-004",
+        "DX-014",
+        "DX-070",
+        "DX-072"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-2262",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-004",
+        "DX-014",
+        "DX-070",
+        "DX-072"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2262",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-004",
+        "DX-014",
+        "DX-070",
+        "DX-072"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-014"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-072",
+        "DX-081",
+        "DX-085",
+        "DX-087",
+        "DX-091"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-281",
+      "critical_topics": [
+        "DX-081",
+        "DX-091"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-072",
+        "DX-081",
+        "DX-085",
+        "DX-087",
+        "DX-091"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-281",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-072",
+        "DX-081",
+        "DX-085",
+        "DX-087",
+        "DX-091"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-087",
+        "critical_topic:DX-081",
+        "critical_topic:DX-091"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-076",
+        "DX-078",
+        "DX-082",
+        "DX-095",
+        "DX-102"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-2833",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-076",
+        "DX-078",
+        "DX-082",
+        "DX-095",
+        "DX-102"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2833",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-076",
+        "DX-078",
+        "DX-082",
+        "DX-095",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX",
+        "VI",
+        "VII",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "section_coverage:IX",
+        "boundary_n_leads_max:12.0"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-2993",
+      "critical_topics": [
+        "DX-091"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2993",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-091"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-2994",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2994",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-088"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-081",
+        "DX-085",
+        "DX-087"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-3076",
+      "critical_topics": [
+        "DX-081"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-081",
+        "DX-085",
+        "DX-087"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3076",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-081",
+        "DX-085",
+        "DX-087"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-085"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-109"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-320",
+      "critical_topics": [
+        "DX-109"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-109"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-320",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-001",
+        "diagnosis_coverage:DX-109"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-016"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-3301",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-016"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3301",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-016"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-016"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-019",
+        "DX-050"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-3306",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-019",
+        "DX-050"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3306",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-019",
+        "DX-050"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-050"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-035"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-3319",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-035"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3319",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-035"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-035"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-078",
+        "DX-102",
+        "DX-103"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-3321",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-078",
+        "DX-102",
+        "DX-103"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3321",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-078",
+        "DX-102",
+        "DX-103"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX",
+        "VII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-103"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-067",
+        "DX-072"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-348",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-067",
+        "DX-072"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-348",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-067",
+        "DX-072"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-067"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-018",
+        "DX-019",
+        "DX-045",
+        "DX-050",
+        "DX-102"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-3505",
+      "critical_topics": [
+        "DX-019"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-018",
+        "DX-019",
+        "DX-045",
+        "DX-050",
+        "DX-102"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3505",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-018",
+        "DX-019",
+        "DX-045",
+        "DX-050",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-045",
+        "all_rare_diagnosis_records:DX-050"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-106",
+        "DX-109"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-39",
+      "critical_topics": [
+        "DX-109"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-106",
+        "DX-109"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-39",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-106",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "selection_reasons": [
+        "lead_layout_coverage:12-lead",
+        "task_type_coverage:grouped_select",
+        "critical_topic:DX-109"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-090"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-4712",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-090"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4712",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-090"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-090"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-091",
+        "DX-093"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-4824",
+      "critical_topics": [
+        "DX-091"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-091",
+        "DX-093"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4824",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-093"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-062",
+        "DX-076"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-50",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-062",
+        "DX-076"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-50",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-062",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "VI"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-062"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-5303",
+      "critical_topics": [
+        "DX-049"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-5303",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "critical_topic:DX-049"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-020",
+        "DX-077",
+        "DX-078"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-6451",
+      "critical_topics": [
+        "DX-020"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-020",
+        "DX-077",
+        "DX-078"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-6451",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-020",
+        "DX-077",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI",
+        "VII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-020",
+        "all_rare_diagnosis_records:DX-077"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-6962",
+      "critical_topics": [
+        "DX-091"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-6962",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "V",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-089"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-046",
+        "DX-061",
+        "DX-073",
+        "DX-076",
+        "DX-082",
+        "DX-090"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-8048",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-046",
+        "DX-061",
+        "DX-073",
+        "DX-076",
+        "DX-082",
+        "DX-090"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8048",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-046",
+        "DX-061",
+        "DX-073",
+        "DX-076",
+        "DX-082",
+        "DX-090"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "II",
+        "IV",
+        "VI",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-046",
+        "all_rare_diagnosis_records:DX-061",
+        "diagnosis_coverage:DX-082"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-007",
+        "DX-071"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-8505",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-007",
+        "DX-071"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8505",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-007",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-007",
+        "diagnosis_coverage:DX-071"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-082",
+        "DX-095"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-8636",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-082",
+        "DX-095"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8636",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-082",
+        "DX-095"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-095"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-048",
+        "EXT-18"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-8754",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-048",
+        "EXT-18"
+      ],
+      "difficulty": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8754",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-048",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "EXT",
+        "I",
+        "II"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-048",
+        "diagnosis_coverage:EXT-18"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-013",
+        "EXT-18"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-882",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-013",
+        "EXT-18"
+      ],
+      "difficulty": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-882",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-013",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "EXT",
+        "I"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-013"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-047",
+        "DX-053",
+        "DX-060",
+        "DX-065",
+        "DX-067",
+        "DX-073"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-8911",
+      "critical_topics": [
+        "DX-047"
+      ],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-047",
+        "DX-053",
+        "DX-060",
+        "DX-065",
+        "DX-067",
+        "DX-073"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8911",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-047",
+        "DX-053",
+        "DX-060",
+        "DX-065",
+        "DX-067",
+        "DX-073"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-073"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-017",
+        "DX-045",
+        "DX-051",
+        "DX-071"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-9136",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-017",
+        "DX-045",
+        "DX-051",
+        "DX-071"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-9136",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-017",
+        "DX-045",
+        "DX-051",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "II",
+        "VI"
+      ],
+      "selection_reasons": [
+        "all_rare_diagnosis_records:DX-017",
+        "all_rare_diagnosis_records:DX-051"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "multi_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-004",
+        "DX-059",
+        "DX-060",
+        "DX-066",
+        "DX-067",
+        "DX-082"
+      ],
+      "annotation_types": [
+        "labels_only"
+      ],
+      "case_id": "case-ptbxl-943",
+      "critical_topics": [],
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "diagnosis_ids": [
+        "DX-004",
+        "DX-059",
+        "DX-060",
+        "DX-066",
+        "DX-067",
+        "DX-082"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-943",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "lead_layout": "12-lead",
+      "n_leads": 12,
+      "n_samples": 5000,
+      "non_annotation_diagnosis_ids": [
+        "DX-004",
+        "DX-059",
+        "DX-060",
+        "DX-066",
+        "DX-067",
+        "DX-082"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VIII"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-004"
+      ],
+      "source_format": "16",
+      "task_types": [
+        "grouped_select"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-qtdb-sel100",
+      "critical_topics": [],
+      "dataset_id": "qtdb",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [],
+      "difficulty": 3,
+      "duration_seconds": 900.0,
+      "ecg_id": "qtdb-sel100",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference annotation beat",
+        "time_ms": 604516.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 225000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "measurement"
+      ],
+      "selection_reasons": [
+        "section_coverage:measurement"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "EXT-19"
+      ],
+      "annotation_types": [
+        "delineation"
+      ],
+      "case_id": "case-qtdb-sel233",
+      "critical_topics": [],
+      "dataset_id": "qtdb",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [],
+      "difficulty": 3,
+      "duration_seconds": 900.0,
+      "ecg_id": "qtdb-sel233",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference annotation beat",
+        "time_ms": 612464.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 225000,
+      "non_annotation_diagnosis_ids": [],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "measurement"
+      ],
+      "selection_reasons": [
+        "dataset_coverage:qtdb"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "numeric"
+      ]
+    },
+    {
+      "all_taxonomy_ids": [
+        "DX-001",
+        "DX-018",
+        "DX-030",
+        "DX-032"
+      ],
+      "annotation_types": [
+        "rhythm"
+      ],
+      "case_id": "case-vfdb-426",
+      "critical_topics": [
+        "DX-030",
+        "DX-032"
+      ],
+      "dataset_id": "vfdb",
+      "dataset_version": "1.0.0",
+      "diagnosis_ids": [
+        "DX-001",
+        "DX-018",
+        "DX-030",
+        "DX-032"
+      ],
+      "difficulty": 3,
+      "duration_seconds": 2100.0,
+      "ecg_id": "vfdb-426",
+      "focus": {
+        "lead": "ECG",
+        "reason": "annotated VF segment",
+        "time_ms": 905902.0
+      },
+      "has_annotations": true,
+      "has_measurements": false,
+      "lead_layout": "2-lead",
+      "n_leads": 2,
+      "n_samples": 525000,
+      "non_annotation_diagnosis_ids": [
+        "DX-001",
+        "DX-018",
+        "DX-030",
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "sections": [
+        "I"
+      ],
+      "selection_reasons": [
+        "diagnosis_coverage:DX-032",
+        "dataset_coverage:vfdb",
+        "annotation_type_coverage:rhythm",
+        "boundary_duration_seconds_max:2100.0"
+      ],
+      "source_format": "212",
+      "task_types": [
+        "multi_select"
+      ]
+    }
+  ],
+  "total_unique_ecgs": 175,
+  "wide_checks": {
+    "annotation_types_total": [
+      "beat",
+      "delineation",
+      "labels_only",
+      "rhythm"
+    ],
+    "datasets_total": [
+      "chapman",
+      "ecg-fragment-dangerous-arrhythmia",
+      "ludb",
+      "mit-bih-arrhythmia",
+      "ptb-xl",
+      "qtdb",
+      "vfdb"
+    ],
+    "formats_total": [
+      "16",
+      "16+24",
+      "212"
+    ],
+    "lead_layouts_total": [
+      "1-lead",
+      "12-lead",
+      "2-lead"
+    ],
+    "sections_total": [
+      "EXT",
+      "I",
+      "II",
+      "III",
+      "IV",
+      "IX",
+      "V",
+      "VI",
+      "VII",
+      "VIII",
+      "X",
+      "measurement"
+    ]
+  }
+}

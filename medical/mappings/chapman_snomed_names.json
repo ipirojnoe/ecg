@@ -1,0 +1,664 @@
+{
+  "codes": [
+    {
+      "acronym": "SARR",
+      "code": "5609005",
+      "name": "sinus arrest",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 33
+    },
+    {
+      "acronym": "BBB",
+      "code": "6374002",
+      "name": "bundle branch block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 385
+    },
+    {
+      "acronym": "PR",
+      "code": "10370003",
+      "name": "pacing rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 1182
+    },
+    {
+      "acronym": "VB",
+      "code": "11157007",
+      "name": "ventricular bigeminy",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 3
+    },
+    {
+      "acronym": "VFW",
+      "code": "13640000",
+      "name": "ventricular fusion wave",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 116
+    },
+    {
+      "acronym": "VPB",
+      "code": "17338001",
+      "name": "ventricular premature beat",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 294
+    },
+    {
+      "acronym": "SAAWR",
+      "code": "17366009",
+      "name": "sinus atrium to atrial wandering rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 7
+    },
+    {
+      "acronym": "3AVB",
+      "code": "27885002",
+      "name": "3 degree atrioventricular block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 76
+    },
+    {
+      "acronym": "AVJR",
+      "code": "29320008",
+      "name": "atrioventricular junctional rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 139
+    },
+    {
+      "acronym": "ALS",
+      "code": "39732003",
+      "name": "Axis left shift",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1545
+    },
+    {
+      "acronym": "ARS",
+      "code": "47665007",
+      "name": "Axis right shift",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 853
+    },
+    {
+      "acronym": "SPRI",
+      "code": "49578007",
+      "name": "shortened pr interval",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 23
+    },
+    {
+      "acronym": "AVD",
+      "code": "50799005",
+      "name": "atrioventricular dissociation",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 59
+    },
+    {
+      "acronym": "2AVB1",
+      "code": "54016002",
+      "name": "2 degree atrioventricular block(Type one)",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 31
+    },
+    {
+      "acronym": "AnMI",
+      "code": "54329005",
+      "name": "anterior myocardial infarction",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 57
+    },
+    {
+      "acronym": "LVHV",
+      "code": "55827005",
+      "name": "left ventricular high voltage",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 5401
+    },
+    {
+      "acronym": "STC",
+      "code": "55930002",
+      "name": "s t changes",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 4232
+    },
+    {
+      "acronym": "AMI",
+      "code": "57054005",
+      "name": "acute myocardial infarction",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 49
+    },
+    {
+      "acronym": "RBBB",
+      "code": "59118001",
+      "name": "right bundle branch block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 649
+    },
+    {
+      "acronym": "TWO",
+      "code": "59931005",
+      "name": "T wave opposite",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 2877
+    },
+    {
+      "acronym": "AIVR",
+      "code": "61277005",
+      "name": "accelerated idioventricular rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 14
+    },
+    {
+      "acronym": "CVCL/CCVCL",
+      "code": "61721007",
+      "name": "clockwise or counterclockwise vectorcardiographic loop",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 653
+    },
+    {
+      "acronym": "SVPB",
+      "code": "63593006",
+      "name": "supraventricular premature beats",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 9
+    },
+    {
+      "acronym": "SAB",
+      "code": "65778007",
+      "name": "sinoatrial block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 5
+    },
+    {
+      "acronym": "WPW",
+      "code": "74390002",
+      "name": "WPW",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 72
+    },
+    {
+      "acronym": "VEB",
+      "code": "75532003",
+      "name": "ventricular escape beat",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 56
+    },
+    {
+      "acronym": "SQT",
+      "code": "77867006",
+      "name": "decreased qt interval",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 2
+    },
+    {
+      "acronym": "VEsR",
+      "code": "81898007",
+      "name": "ventricular escape rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 96
+    },
+    {
+      "acronym": "RVH",
+      "code": "89792004",
+      "name": "right ventricle hypertrophy",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 110
+    },
+    {
+      "acronym": "ARH",
+      "code": "106068003",
+      "name": "atrial rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 215
+    },
+    {
+      "acronym": "VFL",
+      "code": "111288001",
+      "name": "ventricular flutter",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 7
+    },
+    {
+      "acronym": "QTIE",
+      "code": "111975006",
+      "name": "QT interval extension",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 394
+    },
+    {
+      "acronym": "MI / MIBW / MIFW / MILW / MISW",
+      "code": "164865005",
+      "name": "myocardial infarction / myocardial infraction in back wall / Myocardial infgraction in the front wall / Myocardial infraction in the lower wall / Myocardial infraction in the side wall",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 123
+    },
+    {
+      "acronym": "LVH",
+      "code": "164873001",
+      "name": "left ventricle hypertrophy",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 647
+    },
+    {
+      "acronym": "AFIB",
+      "code": "164889003",
+      "name": "Atrial Fibrillation",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1780
+    },
+    {
+      "acronym": "AF",
+      "code": "164890007",
+      "name": "Atrial Flutter",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 8060
+    },
+    {
+      "acronym": "VF",
+      "code": "164896001",
+      "name": "ventricular fibrillation",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 59
+    },
+    {
+      "acronym": "LBBB / LBBBB / LFBBB",
+      "code": "164909002",
+      "name": "left bundle branch block / left back bundle branch block / left front bundle branch block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 240
+    },
+    {
+      "acronym": "PWC",
+      "code": "164912004",
+      "name": "P wave Change",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 142
+    },
+    {
+      "acronym": "AQW",
+      "code": "164917005",
+      "name": "abnormal Q wave",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1063
+    },
+    {
+      "acronym": "STE",
+      "code": "164930006",
+      "name": "ST extension",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 801
+    },
+    {
+      "acronym": "STTU",
+      "code": "164931005",
+      "name": "ST tilt up",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 176
+    },
+    {
+      "acronym": "TWC",
+      "code": "164934002",
+      "name": "T wave Change",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 7043
+    },
+    {
+      "acronym": "UW",
+      "code": "164937009",
+      "name": "U wave",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 136
+    },
+    {
+      "acronym": "FQRS",
+      "code": "164942001",
+      "name": "fQRS Wave",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 3
+    },
+    {
+      "acronym": "PRIE",
+      "code": "164947007",
+      "name": "PR interval extension",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 52
+    },
+    {
+      "acronym": "2AVB",
+      "code": "195042002",
+      "name": "2 degree atrioventricular block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 66
+    },
+    {
+      "acronym": "VPE",
+      "code": "195060002",
+      "name": "ventricular preexcitation",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 12
+    },
+    {
+      "acronym": "WAVN / SAAWR",
+      "code": "195101003",
+      "name": "Wandering in the atrioventricalualr node / Sinus Atrium to Atrial Wandering Rhythm",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 2
+    },
+    {
+      "acronym": "AAR",
+      "code": "233892002",
+      "name": "accelerated atrial escape rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 16
+    },
+    {
+      "acronym": "AVRT",
+      "code": "233897008",
+      "name": "Atrioventricular Reentrant Tachycardia",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 26
+    },
+    {
+      "acronym": "AVB",
+      "code": "233917008",
+      "name": "atrioventricular block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 244
+    },
+    {
+      "acronym": "ILBBB",
+      "code": "251120003",
+      "name": "incomplete left bundle branch block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 6
+    },
+    {
+      "acronym": "LVQRSAL",
+      "code": "251146004",
+      "name": "lower voltage QRS in all lead",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1043
+    },
+    {
+      "acronym": "JPT",
+      "code": "251164006",
+      "name": "junctional premature beat",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 11
+    },
+    {
+      "acronym": "AVNRT",
+      "code": "251166008",
+      "name": "atrioventricular  node reentrant tachycardia",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 16
+    },
+    {
+      "acronym": "BPAC",
+      "code": "251170000",
+      "name": "blocked premature atrial contraction",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 62
+    },
+    {
+      "acronym": "ABI",
+      "code": "251173003",
+      "name": "atrial bigeminy",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 3
+    },
+    {
+      "acronym": "VET",
+      "code": "251180001",
+      "name": "ventricular escape trigeminy",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 8
+    },
+    {
+      "acronym": "AED",
+      "code": "251187003",
+      "name": "atrial escape beat",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 17
+    },
+    {
+      "acronym": "CR",
+      "code": "251198002",
+      "name": "colockwise rotation",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 76
+    },
+    {
+      "acronym": "CCR",
+      "code": "251199005",
+      "name": "countercolockwise rotation",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 162
+    },
+    {
+      "acronym": "PPW",
+      "code": "251205003",
+      "name": "prolonged P wave",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 106
+    },
+    {
+      "acronym": "TPW",
+      "code": "251223006",
+      "name": "tall p wave",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 215
+    },
+    {
+      "acronym": "1AVB",
+      "code": "270492004",
+      "name": "1 degree atrioventricular block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1140
+    },
+    {
+      "acronym": "APB",
+      "code": "284470004",
+      "name": "atrial premature beats",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1312
+    },
+    {
+      "acronym": "PRWP",
+      "code": "365413008",
+      "name": "poor R wave Progression",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 638
+    },
+    {
+      "acronym": "BRU",
+      "code": "418818005",
+      "name": "brugada",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 5
+    },
+    {
+      "acronym": "PVT",
+      "code": "425856008",
+      "name": "paroxysmal ventricular tachycardia",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 109
+    },
+    {
+      "acronym": "SB",
+      "code": "426177001",
+      "name": "Sinus Bradycardia",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 16559
+    },
+    {
+      "acronym": "IIAVBII",
+      "code": "426183003",
+      "name": "mobitz type II atrioventricular block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 7
+    },
+    {
+      "acronym": "Brady",
+      "code": "426627000",
+      "name": "bradycardia",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 7
+    },
+    {
+      "acronym": "JTach",
+      "code": "426648003",
+      "name": "junctional tachycardia",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 24
+    },
+    {
+      "acronym": "AJR",
+      "code": "426664006",
+      "name": "accelerated junctional rhythm",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 12
+    },
+    {
+      "acronym": "SVT",
+      "code": "426761007",
+      "name": "Supraventricular Tachycardia",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 724
+    },
+    {
+      "acronym": "SR",
+      "code": "426783006",
+      "name": "Sinus Rhythm",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 8125
+    },
+    {
+      "acronym": "JEB",
+      "code": "426995002",
+      "name": "junctional escape beat",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 75
+    },
+    {
+      "acronym": "ST",
+      "code": "427084000",
+      "name": "Sinus Tachycardia",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 7255
+    },
+    {
+      "acronym": "PVC",
+      "code": "427172004",
+      "name": "premature ventricular contractions",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 1091
+    },
+    {
+      "acronym": "SA",
+      "code": "427393009",
+      "name": "Sinus Irregularity",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 2550
+    },
+    {
+      "acronym": "ERV",
+      "code": "428417006",
+      "name": "Early repolarization of the ventricles",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 366
+    },
+    {
+      "acronym": "STTC",
+      "code": "428750005",
+      "name": "ST-T Change",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1158
+    },
+    {
+      "acronym": "STDD",
+      "code": "429622005",
+      "name": "ST drop down",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 1668
+    },
+    {
+      "acronym": "LAnFB",
+      "code": "445118002",
+      "name": "left anterior fascicular block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 380
+    },
+    {
+      "acronym": "LPFB",
+      "code": "445211001",
+      "name": "left posterior fascicular block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 5
+    },
+    {
+      "acronym": "RAH",
+      "code": "446358003",
+      "name": "right atrial hypertrophy",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 36
+    },
+    {
+      "acronym": "LAH",
+      "code": "446813000",
+      "name": "left atrial hypertrophy",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 8
+    },
+    {
+      "acronym": "IDC / IVB",
+      "code": "698252002",
+      "name": "Interior differences conduction / Intraventricular block",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 771
+    },
+    {
+      "acronym": "AT",
+      "code": "713422000",
+      "name": "Atrial Tachycardia",
+      "name_source": "ecg-arrhythmia 1.0.0 ConditionNames_SNOMED-CT.csv",
+      "records_in_dataset": 297
+    },
+    {
+      "acronym": "IRBBB",
+      "code": "713426002",
+      "name": "incomplete right bundle branch block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 246
+    },
+    {
+      "acronym": "CRBBB",
+      "code": "713427006",
+      "name": "complete right bundle branch block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 1096
+    },
+    {
+      "acronym": "CLBBB",
+      "code": "733534002",
+      "name": "complete left bundle branch block",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_scored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 213
+    },
+    {
+      "acronym": "LAE",
+      "code": "67741000119109",
+      "name": "left atrial enlargement",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 1
+    },
+    {
+      "acronym": "RAHV",
+      "code": "67751000119106",
+      "name": "right atrial  high voltage",
+      "name_source": "PhysioNet/CinC Challenge 2021 evaluation repository, dx_mapping_unscored.csv (SNOMED CT term used for the Chapman-Shaoxing-Ningbo records)",
+      "records_in_dataset": 36
+    }
+  ],
+  "description": "Names of every SNOMED CT code found in the #Dx header lines of all 45,152 ecg-arrhythmia 1.0.0 records (scan 2026-12-19). The dataset file ConditionNames_SNOMED-CT.csv lists 63 acronyms and gives some codes several acronyms (they are joined with \" / \"); codes it does not list are named after the PhysioNet/CinC Challenge 2021 SNOMED mapping tables (https://github.com/physionetchallenges/evaluation-2021). Names only: mapping to topics is in diagnosis_mapping_rules.json.",
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,6274 @@
+{
+  "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+  "annotator": "certified cardiologists, independent manual inspection per lead (per LUDB documentation)",
+  "available": true,
+  "beats": [
+    {
+      "beat_index": 0,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1600.0,
+        "offset_sample": 800,
+        "onset_ms": 1454.0,
+        "onset_sample": 727,
+        "peak_ms": 1546.0,
+        "peak_sample": 773,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 773,
+      "r_peak_time_ms": 1546.0,
+      "t": {
+        "offset_ms": 1980.0,
+        "offset_sample": 990,
+        "onset_ms": 1804.0,
+        "onset_sample": 902,
+        "peak_ms": 1892.0,
+        "peak_sample": 946,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2598.0,
+        "offset_sample": 1299,
+        "onset_ms": 2452.0,
+        "onset_sample": 1226,
+        "peak_ms": 2514.0,
+        "peak_sample": 1257,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1257,
+      "r_peak_time_ms": 2514.0,
+      "t": {
+        "offset_ms": 3000.0,
+        "offset_sample": 1500,
+        "onset_ms": 2788.0,
+        "onset_sample": 1394,
+        "peak_ms": 2888.0,
+        "peak_sample": 1444,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3606.0,
+        "offset_sample": 1803,
+        "onset_ms": 3460.0,
+        "onset_sample": 1730,
+        "peak_ms": 3548.0,
+        "peak_sample": 1774,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1774,
+      "r_peak_time_ms": 3548.0,
+      "t": {
+        "offset_ms": 3950.0,
+        "offset_sample": 1975,
+        "onset_ms": 3818.0,
+        "onset_sample": 1909,
+        "peak_ms": 3884.0,
+        "peak_sample": 1942,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4602.0,
+        "offset_sample": 2301,
+        "onset_ms": 4450.0,
+        "onset_sample": 2225,
+        "peak_ms": 4518.0,
+        "peak_sample": 2259,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2259,
+      "r_peak_time_ms": 4518.0,
+      "t": {
+        "offset_ms": 4988.0,
+        "offset_sample": 2494,
+        "onset_ms": 4780.0,
+        "onset_sample": 2390,
+        "peak_ms": 4870.0,
+        "peak_sample": 2435,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5604.0,
+        "offset_sample": 2802,
+        "onset_ms": 5450.0,
+        "onset_sample": 2725,
+        "peak_ms": 5550.0,
+        "peak_sample": 2775,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2775,
+      "r_peak_time_ms": 5550.0,
+      "t": {
+        "offset_ms": 6044.0,
+        "offset_sample": 3022,
+        "onset_ms": 5802.0,
+        "onset_sample": 2901,
+        "peak_ms": 5976.0,
+        "peak_sample": 2988,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6594.0,
+        "offset_sample": 3297,
+        "onset_ms": 6464.0,
+        "onset_sample": 3232,
+        "peak_ms": 6522.0,
+        "peak_sample": 3261,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3261,
+      "r_peak_time_ms": 6522.0,
+      "t": {
+        "offset_ms": 6952.0,
+        "offset_sample": 3476,
+        "onset_ms": 6764.0,
+        "onset_sample": 3382,
+        "peak_ms": 6832.0,
+        "peak_sample": 3416,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7598.0,
+        "offset_sample": 3799,
+        "onset_ms": 7448.0,
+        "onset_sample": 3724,
+        "peak_ms": 7516.0,
+        "peak_sample": 3758,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3758,
+      "r_peak_time_ms": 7516.0,
+      "t": {
+        "offset_ms": 7972.0,
+        "offset_sample": 3986,
+        "onset_ms": 7762.0,
+        "onset_sample": 3881,
+        "peak_ms": 7894.0,
+        "peak_sample": 3947,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "i",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8606.0,
+        "offset_sample": 4303,
+        "onset_ms": 8450.0,
+        "onset_sample": 4225,
+        "peak_ms": 8514.0,
+        "peak_sample": 4257,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4257,
+      "r_peak_time_ms": 8514.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1580.0,
+        "offset_sample": 790,
+        "onset_ms": 1464.0,
+        "onset_sample": 732,
+        "peak_ms": 1510.0,
+        "peak_sample": 755,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 755,
+      "r_peak_time_ms": 1510.0,
+      "t": {
+        "offset_ms": 1932.0,
+        "offset_sample": 966,
+        "onset_ms": 1712.0,
+        "onset_sample": 856,
+        "peak_ms": 1840.0,
+        "peak_sample": 920,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2580.0,
+        "offset_sample": 1290,
+        "onset_ms": 2456.0,
+        "onset_sample": 1228,
+        "peak_ms": 2512.0,
+        "peak_sample": 1256,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1256,
+      "r_peak_time_ms": 2512.0,
+      "t": {
+        "offset_ms": 2926.0,
+        "offset_sample": 1463,
+        "onset_ms": 2766.0,
+        "onset_sample": 1383,
+        "peak_ms": 2836.0,
+        "peak_sample": 1418,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3578.0,
+        "offset_sample": 1789,
+        "onset_ms": 3456.0,
+        "onset_sample": 1728,
+        "peak_ms": 3512.0,
+        "peak_sample": 1756,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1756,
+      "r_peak_time_ms": 3512.0,
+      "t": {
+        "offset_ms": 3904.0,
+        "offset_sample": 1952,
+        "onset_ms": 3722.0,
+        "onset_sample": 1861,
+        "peak_ms": 3828.0,
+        "peak_sample": 1914,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4590.0,
+        "offset_sample": 2295,
+        "onset_ms": 4456.0,
+        "onset_sample": 2228,
+        "peak_ms": 4516.0,
+        "peak_sample": 2258,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2258,
+      "r_peak_time_ms": 4516.0,
+      "t": {
+        "offset_ms": 4922.0,
+        "offset_sample": 2461,
+        "onset_ms": 4694.0,
+        "onset_sample": 2347,
+        "peak_ms": 4832.0,
+        "peak_sample": 2416,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5582.0,
+        "offset_sample": 2791,
+        "onset_ms": 5464.0,
+        "onset_sample": 2732,
+        "peak_ms": 5516.0,
+        "peak_sample": 2758,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2758,
+      "r_peak_time_ms": 5516.0,
+      "t": {
+        "offset_ms": 5906.0,
+        "offset_sample": 2953,
+        "onset_ms": 5710.0,
+        "onset_sample": 2855,
+        "peak_ms": 5834.0,
+        "peak_sample": 2917,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6584.0,
+        "offset_sample": 3292,
+        "onset_ms": 6466.0,
+        "onset_sample": 3233,
+        "peak_ms": 6516.0,
+        "peak_sample": 3258,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3258,
+      "r_peak_time_ms": 6516.0,
+      "t": {
+        "offset_ms": 6910.0,
+        "offset_sample": 3455,
+        "onset_ms": 6736.0,
+        "onset_sample": 3368,
+        "peak_ms": 6814.0,
+        "peak_sample": 3407,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7588.0,
+        "offset_sample": 3794,
+        "onset_ms": 7460.0,
+        "onset_sample": 3730,
+        "peak_ms": 7514.0,
+        "peak_sample": 3757,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3757,
+      "r_peak_time_ms": 7514.0,
+      "t": {
+        "offset_ms": 7906.0,
+        "offset_sample": 3953,
+        "onset_ms": 7726.0,
+        "onset_sample": 3863,
+        "peak_ms": 7830.0,
+        "peak_sample": 3915,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "ii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8586.0,
+        "offset_sample": 4293,
+        "onset_ms": 8460.0,
+        "onset_sample": 4230,
+        "peak_ms": 8516.0,
+        "peak_sample": 4258,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4258,
+      "r_peak_time_ms": 8516.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1592.0,
+        "offset_sample": 796,
+        "onset_ms": 1456.0,
+        "onset_sample": 728,
+        "peak_ms": 1480.0,
+        "peak_sample": 740,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 740,
+      "r_peak_time_ms": 1480.0,
+      "t": {
+        "offset_ms": 1888.0,
+        "offset_sample": 944,
+        "onset_ms": 1692.0,
+        "onset_sample": 846,
+        "peak_ms": 1820.0,
+        "peak_sample": 910,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2594.0,
+        "offset_sample": 1297,
+        "onset_ms": 2452.0,
+        "onset_sample": 1226,
+        "peak_ms": 2462.0,
+        "peak_sample": 1231,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1231,
+      "r_peak_time_ms": 2462.0,
+      "t": {
+        "offset_ms": 2896.0,
+        "offset_sample": 1448,
+        "onset_ms": 2730.0,
+        "onset_sample": 1365,
+        "peak_ms": 2796.0,
+        "peak_sample": 1398,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3590.0,
+        "offset_sample": 1795,
+        "onset_ms": 3462.0,
+        "onset_sample": 1731,
+        "peak_ms": 3480.0,
+        "peak_sample": 1740,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1740,
+      "r_peak_time_ms": 3480.0,
+      "t": {
+        "offset_ms": 3916.0,
+        "offset_sample": 1958,
+        "onset_ms": 3674.0,
+        "onset_sample": 1837,
+        "peak_ms": 3816.0,
+        "peak_sample": 1908,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4598.0,
+        "offset_sample": 2299,
+        "onset_ms": 4456.0,
+        "onset_sample": 2228,
+        "peak_ms": 4460.0,
+        "peak_sample": 2230,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2230,
+      "r_peak_time_ms": 4460.0,
+      "t": {
+        "offset_ms": 4920.0,
+        "offset_sample": 2460,
+        "onset_ms": 4652.0,
+        "onset_sample": 2326,
+        "peak_ms": 4816.0,
+        "peak_sample": 2408,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5598.0,
+        "offset_sample": 2799,
+        "onset_ms": 5446.0,
+        "onset_sample": 2723,
+        "peak_ms": 5458.0,
+        "peak_sample": 2729,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2729,
+      "r_peak_time_ms": 5458.0,
+      "t": {
+        "offset_ms": 5902.0,
+        "offset_sample": 2951,
+        "onset_ms": 5708.0,
+        "onset_sample": 2854,
+        "peak_ms": 5808.0,
+        "peak_sample": 2904,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6590.0,
+        "offset_sample": 3295,
+        "onset_ms": 6452.0,
+        "onset_sample": 3226,
+        "peak_ms": 6456.0,
+        "peak_sample": 3228,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3228,
+      "r_peak_time_ms": 6456.0,
+      "t": {
+        "offset_ms": 6902.0,
+        "offset_sample": 3451,
+        "onset_ms": 6680.0,
+        "onset_sample": 3340,
+        "peak_ms": 6782.0,
+        "peak_sample": 3391,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7594.0,
+        "offset_sample": 3797,
+        "onset_ms": 7450.0,
+        "onset_sample": 3725,
+        "peak_ms": 7482.0,
+        "peak_sample": 3741,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3741,
+      "r_peak_time_ms": 7482.0,
+      "t": {
+        "offset_ms": 7896.0,
+        "offset_sample": 3948,
+        "onset_ms": 7692.0,
+        "onset_sample": 3846,
+        "peak_ms": 7820.0,
+        "peak_sample": 3910,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "iii",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8594.0,
+        "offset_sample": 4297,
+        "onset_ms": 8456.0,
+        "onset_sample": 4228,
+        "peak_ms": 8478.0,
+        "peak_sample": 4239,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4239,
+      "r_peak_time_ms": 8478.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1590.0,
+        "offset_sample": 795,
+        "onset_ms": 1456.0,
+        "onset_sample": 728,
+        "peak_ms": 1494.0,
+        "peak_sample": 747,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 747,
+      "r_peak_time_ms": 1494.0,
+      "t": {
+        "offset_ms": 1932.0,
+        "offset_sample": 966,
+        "onset_ms": 1760.0,
+        "onset_sample": 880,
+        "peak_ms": 1852.0,
+        "peak_sample": 926,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2554.0,
+        "offset_sample": 1277,
+        "onset_ms": 2450.0,
+        "onset_sample": 1225,
+        "peak_ms": 2456.0,
+        "peak_sample": 1228,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1228,
+      "r_peak_time_ms": 2456.0,
+      "t": {
+        "offset_ms": 2948.0,
+        "offset_sample": 1474,
+        "onset_ms": 2772.0,
+        "onset_sample": 1386,
+        "peak_ms": 2840.0,
+        "peak_sample": 1420,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3584.0,
+        "offset_sample": 1792,
+        "onset_ms": 3460.0,
+        "onset_sample": 1730,
+        "peak_ms": 3496.0,
+        "peak_sample": 1748,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1748,
+      "r_peak_time_ms": 3496.0,
+      "t": {
+        "offset_ms": 3944.0,
+        "offset_sample": 1972,
+        "onset_ms": 3768.0,
+        "onset_sample": 1884,
+        "peak_ms": 3842.0,
+        "peak_sample": 1921,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4594.0,
+        "offset_sample": 2297,
+        "onset_ms": 4448.0,
+        "onset_sample": 2224,
+        "peak_ms": 4460.0,
+        "peak_sample": 2230,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2230,
+      "r_peak_time_ms": 4460.0,
+      "t": {
+        "offset_ms": 4934.0,
+        "offset_sample": 2467,
+        "onset_ms": 4770.0,
+        "onset_sample": 2385,
+        "peak_ms": 4862.0,
+        "peak_sample": 2431,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5596.0,
+        "offset_sample": 2798,
+        "onset_ms": 5444.0,
+        "onset_sample": 2722,
+        "peak_ms": 5454.0,
+        "peak_sample": 2727,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2727,
+      "r_peak_time_ms": 5454.0,
+      "t": {
+        "offset_ms": 6036.0,
+        "offset_sample": 3018,
+        "onset_ms": 5758.0,
+        "onset_sample": 2879,
+        "peak_ms": 5836.0,
+        "peak_sample": 2918,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6596.0,
+        "offset_sample": 3298,
+        "onset_ms": 6448.0,
+        "onset_sample": 3224,
+        "peak_ms": 6456.0,
+        "peak_sample": 3228,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3228,
+      "r_peak_time_ms": 6456.0,
+      "t": {
+        "offset_ms": 6902.0,
+        "offset_sample": 3451,
+        "onset_ms": 6738.0,
+        "onset_sample": 3369,
+        "peak_ms": 6836.0,
+        "peak_sample": 3418,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7586.0,
+        "offset_sample": 3793,
+        "onset_ms": 7456.0,
+        "onset_sample": 3728,
+        "peak_ms": 7488.0,
+        "peak_sample": 3744,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3744,
+      "r_peak_time_ms": 7488.0,
+      "t": {
+        "offset_ms": 7912.0,
+        "offset_sample": 3956,
+        "onset_ms": 7716.0,
+        "onset_sample": 3858,
+        "peak_ms": 7860.0,
+        "peak_sample": 3930,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "avr",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8592.0,
+        "offset_sample": 4296,
+        "onset_ms": 8454.0,
+        "onset_sample": 4227,
+        "peak_ms": 8496.0,
+        "peak_sample": 4248,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4248,
+      "r_peak_time_ms": 8496.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1598.0,
+        "offset_sample": 799,
+        "onset_ms": 1456.0,
+        "onset_sample": 728,
+        "peak_ms": 1546.0,
+        "peak_sample": 773,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 773,
+      "r_peak_time_ms": 1546.0,
+      "t": {
+        "offset_ms": 1888.0,
+        "offset_sample": 944,
+        "onset_ms": 1714.0,
+        "onset_sample": 857,
+        "peak_ms": 1818.0,
+        "peak_sample": 909,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2596.0,
+        "offset_sample": 1298,
+        "onset_ms": 2454.0,
+        "onset_sample": 1227,
+        "peak_ms": 2542.0,
+        "peak_sample": 1271,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1271,
+      "r_peak_time_ms": 2542.0,
+      "t": {
+        "offset_ms": 2886.0,
+        "offset_sample": 1443,
+        "onset_ms": 2730.0,
+        "onset_sample": 1365,
+        "peak_ms": 2794.0,
+        "peak_sample": 1397,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3600.0,
+        "offset_sample": 1800,
+        "onset_ms": 3456.0,
+        "onset_sample": 1728,
+        "peak_ms": 3546.0,
+        "peak_sample": 1773,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1773,
+      "r_peak_time_ms": 3546.0,
+      "t": {
+        "offset_ms": 3884.0,
+        "offset_sample": 1942,
+        "onset_ms": 3734.0,
+        "onset_sample": 1867,
+        "peak_ms": 3814.0,
+        "peak_sample": 1907,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4594.0,
+        "offset_sample": 2297,
+        "onset_ms": 4456.0,
+        "onset_sample": 2228,
+        "peak_ms": 4546.0,
+        "peak_sample": 2273,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2273,
+      "r_peak_time_ms": 4546.0,
+      "t": {
+        "offset_ms": 4910.0,
+        "offset_sample": 2455,
+        "onset_ms": 4712.0,
+        "onset_sample": 2356,
+        "peak_ms": 4816.0,
+        "peak_sample": 2408,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5604.0,
+        "offset_sample": 2802,
+        "onset_ms": 5450.0,
+        "onset_sample": 2725,
+        "peak_ms": 5550.0,
+        "peak_sample": 2775,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2775,
+      "r_peak_time_ms": 5550.0,
+      "t": {
+        "offset_ms": 5888.0,
+        "offset_sample": 2944,
+        "onset_ms": 5722.0,
+        "onset_sample": 2861,
+        "peak_ms": 5804.0,
+        "peak_sample": 2902,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6600.0,
+        "offset_sample": 3300,
+        "onset_ms": 6448.0,
+        "onset_sample": 3224,
+        "peak_ms": 6546.0,
+        "peak_sample": 3273,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3273,
+      "r_peak_time_ms": 6546.0,
+      "t": {
+        "offset_ms": 6896.0,
+        "offset_sample": 3448,
+        "onset_ms": 6710.0,
+        "onset_sample": 3355,
+        "peak_ms": 6778.0,
+        "peak_sample": 3389,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7604.0,
+        "offset_sample": 3802,
+        "onset_ms": 7456.0,
+        "onset_sample": 3728,
+        "peak_ms": 7542.0,
+        "peak_sample": 3771,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3771,
+      "r_peak_time_ms": 7542.0,
+      "t": {
+        "offset_ms": 7910.0,
+        "offset_sample": 3955,
+        "onset_ms": 7684.0,
+        "onset_sample": 3842,
+        "peak_ms": 7800.0,
+        "peak_sample": 3900,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "avl",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8600.0,
+        "offset_sample": 4300,
+        "onset_ms": 8452.0,
+        "onset_sample": 4226,
+        "peak_ms": 8546.0,
+        "peak_sample": 4273,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4273,
+      "r_peak_time_ms": 8546.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1596.0,
+        "offset_sample": 798,
+        "onset_ms": 1456.0,
+        "onset_sample": 728,
+        "peak_ms": 1478.0,
+        "peak_sample": 739,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 739,
+      "r_peak_time_ms": 1478.0,
+      "t": {
+        "offset_ms": 1926.0,
+        "offset_sample": 963,
+        "onset_ms": 1678.0,
+        "onset_sample": 839,
+        "peak_ms": 1830.0,
+        "peak_sample": 915,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2592.0,
+        "offset_sample": 1296,
+        "onset_ms": 2480.0,
+        "onset_sample": 1240,
+        "peak_ms": 2510.0,
+        "peak_sample": 1255,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1255,
+      "r_peak_time_ms": 2510.0,
+      "t": {
+        "offset_ms": 2916.0,
+        "offset_sample": 1458,
+        "onset_ms": 2728.0,
+        "onset_sample": 1364,
+        "peak_ms": 2830.0,
+        "peak_sample": 1415,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3584.0,
+        "offset_sample": 1792,
+        "onset_ms": 3460.0,
+        "onset_sample": 1730,
+        "peak_ms": 3476.0,
+        "peak_sample": 1738,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1738,
+      "r_peak_time_ms": 3476.0,
+      "t": {
+        "offset_ms": 3902.0,
+        "offset_sample": 1951,
+        "onset_ms": 3710.0,
+        "onset_sample": 1855,
+        "peak_ms": 3816.0,
+        "peak_sample": 1908,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4592.0,
+        "offset_sample": 2296,
+        "onset_ms": 4462.0,
+        "onset_sample": 2231,
+        "peak_ms": 4514.0,
+        "peak_sample": 2257,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2257,
+      "r_peak_time_ms": 4514.0,
+      "t": {
+        "offset_ms": 4922.0,
+        "offset_sample": 2461,
+        "onset_ms": 4692.0,
+        "onset_sample": 2346,
+        "peak_ms": 4820.0,
+        "peak_sample": 2410,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5596.0,
+        "offset_sample": 2798,
+        "onset_ms": 5458.0,
+        "onset_sample": 2729,
+        "peak_ms": 5514.0,
+        "peak_sample": 2757,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2757,
+      "r_peak_time_ms": 5514.0,
+      "t": {
+        "offset_ms": 5900.0,
+        "offset_sample": 2950,
+        "onset_ms": 5716.0,
+        "onset_sample": 2858,
+        "peak_ms": 5820.0,
+        "peak_sample": 2910,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6596.0,
+        "offset_sample": 3298,
+        "onset_ms": 6456.0,
+        "onset_sample": 3228,
+        "peak_ms": 6512.0,
+        "peak_sample": 3256,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3256,
+      "r_peak_time_ms": 6512.0,
+      "t": {
+        "offset_ms": 6902.0,
+        "offset_sample": 3451,
+        "onset_ms": 6742.0,
+        "onset_sample": 3371,
+        "peak_ms": 6788.0,
+        "peak_sample": 3394,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7594.0,
+        "offset_sample": 3797,
+        "onset_ms": 7480.0,
+        "onset_sample": 3740,
+        "peak_ms": 7510.0,
+        "peak_sample": 3755,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3755,
+      "r_peak_time_ms": 7510.0,
+      "t": {
+        "offset_ms": 7904.0,
+        "offset_sample": 3952,
+        "onset_ms": 7730.0,
+        "onset_sample": 3865,
+        "peak_ms": 7820.0,
+        "peak_sample": 3910,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "avf",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8596.0,
+        "offset_sample": 4298,
+        "onset_ms": 8480.0,
+        "onset_sample": 4240,
+        "peak_ms": 8514.0,
+        "peak_sample": 4257,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4257,
+      "r_peak_time_ms": 8514.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "v1",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1588.0,
+        "offset_sample": 794,
+        "onset_ms": 1446.0,
+        "onset_sample": 723,
+        "peak_ms": 1448.0,
+        "peak_sample": 724,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 724,
+      "r_peak_time_ms": 1448.0,
+      "t": {
+        "offset_ms": 1882.0,
+        "offset_sample": 941,
+        "onset_ms": 1682.0,
+        "onset_sample": 841,
+        "peak_ms": 1810.0,
+        "peak_sample": 905,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "v1",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4592.0,
+        "offset_sample": 2296,
+        "onset_ms": 4448.0,
+        "onset_sample": 2224,
+        "peak_ms": 4450.0,
+        "peak_sample": 2225,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2225,
+      "r_peak_time_ms": 4450.0,
+      "t": {
+        "offset_ms": 4894.0,
+        "offset_sample": 2447,
+        "onset_ms": 4652.0,
+        "onset_sample": 2326,
+        "peak_ms": 4800.0,
+        "peak_sample": 2400,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "v1",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8596.0,
+        "offset_sample": 4298,
+        "onset_ms": 8446.0,
+        "onset_sample": 4223,
+        "peak_ms": 8448.0,
+        "peak_sample": 4224,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4224,
+      "r_peak_time_ms": 8448.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "v2",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4592.0,
+        "offset_sample": 2296,
+        "onset_ms": 4446.0,
+        "onset_sample": 2223,
+        "peak_ms": 4448.0,
+        "peak_sample": 2224,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2224,
+      "r_peak_time_ms": 4448.0,
+      "t": {
+        "offset_ms": 4906.0,
+        "offset_sample": 2453,
+        "onset_ms": 4630.0,
+        "onset_sample": 2315,
+        "peak_ms": 4800.0,
+        "peak_sample": 2400,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "v2",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5596.0,
+        "offset_sample": 2798,
+        "onset_ms": 5444.0,
+        "onset_sample": 2722,
+        "peak_ms": 5446.0,
+        "peak_sample": 2723,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2723,
+      "r_peak_time_ms": 5446.0,
+      "t": {
+        "offset_ms": 5910.0,
+        "offset_sample": 2955,
+        "onset_ms": 5636.0,
+        "onset_sample": 2818,
+        "peak_ms": 5802.0,
+        "peak_sample": 2901,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 0,
+      "lead": "v3",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3592.0,
+        "offset_sample": 1796,
+        "onset_ms": 3444.0,
+        "onset_sample": 1722,
+        "peak_ms": 3446.0,
+        "peak_sample": 1723,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1723,
+      "r_peak_time_ms": 3446.0,
+      "t": {
+        "offset_ms": 3912.0,
+        "offset_sample": 1956,
+        "onset_ms": 3644.0,
+        "onset_sample": 1822,
+        "peak_ms": 3806.0,
+        "peak_sample": 1903,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "v3",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5592.0,
+        "offset_sample": 2796,
+        "onset_ms": 5444.0,
+        "onset_sample": 2722,
+        "peak_ms": 5446.0,
+        "peak_sample": 2723,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2723,
+      "r_peak_time_ms": 5446.0,
+      "t": {
+        "offset_ms": 5908.0,
+        "offset_sample": 2954,
+        "onset_ms": 5686.0,
+        "onset_sample": 2843,
+        "peak_ms": 5806.0,
+        "peak_sample": 2903,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "v3",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7596.0,
+        "offset_sample": 3798,
+        "onset_ms": 7448.0,
+        "onset_sample": 3724,
+        "peak_ms": 7450.0,
+        "peak_sample": 3725,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3725,
+      "r_peak_time_ms": 7450.0,
+      "t": {
+        "offset_ms": 7910.0,
+        "offset_sample": 3955,
+        "onset_ms": 7652.0,
+        "onset_sample": 3826,
+        "peak_ms": 7804.0,
+        "peak_sample": 3902,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "v3",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8596.0,
+        "offset_sample": 4298,
+        "onset_ms": 8446.0,
+        "onset_sample": 4223,
+        "peak_ms": 8448.0,
+        "peak_sample": 4224,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4224,
+      "r_peak_time_ms": 8448.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1592.0,
+        "offset_sample": 796,
+        "onset_ms": 1478.0,
+        "onset_sample": 739,
+        "peak_ms": 1520.0,
+        "peak_sample": 760,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 760,
+      "r_peak_time_ms": 1520.0,
+      "t": {
+        "offset_ms": 1958.0,
+        "offset_sample": 979,
+        "onset_ms": 1716.0,
+        "onset_sample": 858,
+        "peak_ms": 1846.0,
+        "peak_sample": 923,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2590.0,
+        "offset_sample": 1295,
+        "onset_ms": 2476.0,
+        "onset_sample": 1238,
+        "peak_ms": 2518.0,
+        "peak_sample": 1259,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1259,
+      "r_peak_time_ms": 2518.0,
+      "t": {
+        "offset_ms": 2884.0,
+        "offset_sample": 1442,
+        "onset_ms": 2758.0,
+        "onset_sample": 1379,
+        "peak_ms": 2834.0,
+        "peak_sample": 1417,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3584.0,
+        "offset_sample": 1792,
+        "onset_ms": 3474.0,
+        "onset_sample": 1737,
+        "peak_ms": 3516.0,
+        "peak_sample": 1758,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1758,
+      "r_peak_time_ms": 3516.0,
+      "t": {
+        "offset_ms": 3904.0,
+        "offset_sample": 1952,
+        "onset_ms": 3682.0,
+        "onset_sample": 1841,
+        "peak_ms": 3822.0,
+        "peak_sample": 1911,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4590.0,
+        "offset_sample": 2295,
+        "onset_ms": 4474.0,
+        "onset_sample": 2237,
+        "peak_ms": 4522.0,
+        "peak_sample": 2261,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2261,
+      "r_peak_time_ms": 4522.0,
+      "t": {
+        "offset_ms": 4912.0,
+        "offset_sample": 2456,
+        "onset_ms": 4736.0,
+        "onset_sample": 2368,
+        "peak_ms": 4830.0,
+        "peak_sample": 2415,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5592.0,
+        "offset_sample": 2796,
+        "onset_ms": 5478.0,
+        "onset_sample": 2739,
+        "peak_ms": 5520.0,
+        "peak_sample": 2760,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2760,
+      "r_peak_time_ms": 5520.0,
+      "t": {
+        "offset_ms": 5906.0,
+        "offset_sample": 2953,
+        "onset_ms": 5716.0,
+        "onset_sample": 2858,
+        "peak_ms": 5824.0,
+        "peak_sample": 2912,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6594.0,
+        "offset_sample": 3297,
+        "onset_ms": 6476.0,
+        "onset_sample": 3238,
+        "peak_ms": 6524.0,
+        "peak_sample": 3262,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3262,
+      "r_peak_time_ms": 6524.0,
+      "t": {
+        "offset_ms": 6912.0,
+        "offset_sample": 3456,
+        "onset_ms": 6712.0,
+        "onset_sample": 3356,
+        "peak_ms": 6828.0,
+        "peak_sample": 3414,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7598.0,
+        "offset_sample": 3799,
+        "onset_ms": 7478.0,
+        "onset_sample": 3739,
+        "peak_ms": 7518.0,
+        "peak_sample": 3759,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3759,
+      "r_peak_time_ms": 7518.0,
+      "t": {
+        "offset_ms": 7908.0,
+        "offset_sample": 3954,
+        "onset_ms": 7728.0,
+        "onset_sample": 3864,
+        "peak_ms": 7822.0,
+        "peak_sample": 3911,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "v4",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8590.0,
+        "offset_sample": 4295,
+        "onset_ms": 8470.0,
+        "onset_sample": 4235,
+        "peak_ms": 8520.0,
+        "peak_sample": 4260,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4260,
+      "r_peak_time_ms": 8520.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1574.0,
+        "offset_sample": 787,
+        "onset_ms": 1450.0,
+        "onset_sample": 725,
+        "peak_ms": 1518.0,
+        "peak_sample": 759,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 759,
+      "r_peak_time_ms": 1518.0,
+      "t": {
+        "offset_ms": 1874.0,
+        "offset_sample": 937,
+        "onset_ms": 1690.0,
+        "onset_sample": 845,
+        "peak_ms": 1788.0,
+        "peak_sample": 894,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2572.0,
+        "offset_sample": 1286,
+        "onset_ms": 2456.0,
+        "onset_sample": 1228,
+        "peak_ms": 2516.0,
+        "peak_sample": 1258,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1258,
+      "r_peak_time_ms": 2516.0,
+      "t": {
+        "offset_ms": 2858.0,
+        "offset_sample": 1429,
+        "onset_ms": 2698.0,
+        "onset_sample": 1349,
+        "peak_ms": 2776.0,
+        "peak_sample": 1388,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3594.0,
+        "offset_sample": 1797,
+        "onset_ms": 3448.0,
+        "onset_sample": 1724,
+        "peak_ms": 3518.0,
+        "peak_sample": 1759,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1759,
+      "r_peak_time_ms": 3518.0,
+      "t": {
+        "offset_ms": 3874.0,
+        "offset_sample": 1937,
+        "onset_ms": 3734.0,
+        "onset_sample": 1867,
+        "peak_ms": 3784.0,
+        "peak_sample": 1892,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4576.0,
+        "offset_sample": 2288,
+        "onset_ms": 4454.0,
+        "onset_sample": 2227,
+        "peak_ms": 4518.0,
+        "peak_sample": 2259,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2259,
+      "r_peak_time_ms": 4518.0,
+      "t": {
+        "offset_ms": 4876.0,
+        "offset_sample": 2438,
+        "onset_ms": 4702.0,
+        "onset_sample": 2351,
+        "peak_ms": 4782.0,
+        "peak_sample": 2391,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5620.0,
+        "offset_sample": 2810,
+        "onset_ms": 5462.0,
+        "onset_sample": 2731,
+        "peak_ms": 5522.0,
+        "peak_sample": 2761,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2761,
+      "r_peak_time_ms": 5522.0,
+      "t": {
+        "offset_ms": 5878.0,
+        "offset_sample": 2939,
+        "onset_ms": 5700.0,
+        "onset_sample": 2850,
+        "peak_ms": 5782.0,
+        "peak_sample": 2891,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6618.0,
+        "offset_sample": 3309,
+        "onset_ms": 6446.0,
+        "onset_sample": 3223,
+        "peak_ms": 6520.0,
+        "peak_sample": 3260,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3260,
+      "r_peak_time_ms": 6520.0,
+      "t": {
+        "offset_ms": 6840.0,
+        "offset_sample": 3420,
+        "onset_ms": 6666.0,
+        "onset_sample": 3333,
+        "peak_ms": 6758.0,
+        "peak_sample": 3379,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7576.0,
+        "offset_sample": 3788,
+        "onset_ms": 7456.0,
+        "onset_sample": 3728,
+        "peak_ms": 7516.0,
+        "peak_sample": 3758,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3758,
+      "r_peak_time_ms": 7516.0,
+      "t": {
+        "offset_ms": 7858.0,
+        "offset_sample": 3929,
+        "onset_ms": 7680.0,
+        "onset_sample": 3840,
+        "peak_ms": 7766.0,
+        "peak_sample": 3883,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "v5",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8594.0,
+        "offset_sample": 4297,
+        "onset_ms": 8454.0,
+        "onset_sample": 4227,
+        "peak_ms": 8520.0,
+        "peak_sample": 4260,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4260,
+      "r_peak_time_ms": 8520.0,
+      "t": null
+    },
+    {
+      "beat_index": 0,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 1590.0,
+        "offset_sample": 795,
+        "onset_ms": 1448.0,
+        "onset_sample": 724,
+        "peak_ms": 1518.0,
+        "peak_sample": 759,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 759,
+      "r_peak_time_ms": 1518.0,
+      "t": {
+        "offset_ms": 1848.0,
+        "offset_sample": 924,
+        "onset_ms": 1698.0,
+        "onset_sample": 849,
+        "peak_ms": 1772.0,
+        "peak_sample": 886,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 1,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 2612.0,
+        "offset_sample": 1306,
+        "onset_ms": 2442.0,
+        "onset_sample": 1221,
+        "peak_ms": 2516.0,
+        "peak_sample": 1258,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1258,
+      "r_peak_time_ms": 2516.0,
+      "t": {
+        "offset_ms": 2850.0,
+        "offset_sample": 1425,
+        "onset_ms": 2710.0,
+        "onset_sample": 1355,
+        "peak_ms": 2778.0,
+        "peak_sample": 1389,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 2,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 3594.0,
+        "offset_sample": 1797,
+        "onset_ms": 3452.0,
+        "onset_sample": 1726,
+        "peak_ms": 3518.0,
+        "peak_sample": 1759,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 1759,
+      "r_peak_time_ms": 3518.0,
+      "t": {
+        "offset_ms": 3870.0,
+        "offset_sample": 1935,
+        "onset_ms": 3726.0,
+        "onset_sample": 1863,
+        "peak_ms": 3810.0,
+        "peak_sample": 1905,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 3,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 4580.0,
+        "offset_sample": 2290,
+        "onset_ms": 4448.0,
+        "onset_sample": 2224,
+        "peak_ms": 4518.0,
+        "peak_sample": 2259,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2259,
+      "r_peak_time_ms": 4518.0,
+      "t": {
+        "offset_ms": 4876.0,
+        "offset_sample": 2438,
+        "onset_ms": 4692.0,
+        "onset_sample": 2346,
+        "peak_ms": 4780.0,
+        "peak_sample": 2390,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 4,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 5620.0,
+        "offset_sample": 2810,
+        "onset_ms": 5460.0,
+        "onset_sample": 2730,
+        "peak_ms": 5522.0,
+        "peak_sample": 2761,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 2761,
+      "r_peak_time_ms": 5522.0,
+      "t": {
+        "offset_ms": 5864.0,
+        "offset_sample": 2932,
+        "onset_ms": 5702.0,
+        "onset_sample": 2851,
+        "peak_ms": 5790.0,
+        "peak_sample": 2895,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 5,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 6596.0,
+        "offset_sample": 3298,
+        "onset_ms": 6456.0,
+        "onset_sample": 3228,
+        "peak_ms": 6520.0,
+        "peak_sample": 3260,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3260,
+      "r_peak_time_ms": 6520.0,
+      "t": {
+        "offset_ms": 6836.0,
+        "offset_sample": 3418,
+        "onset_ms": 6640.0,
+        "onset_sample": 3320,
+        "peak_ms": 6756.0,
+        "peak_sample": 3378,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 6,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 7592.0,
+        "offset_sample": 3796,
+        "onset_ms": 7446.0,
+        "onset_sample": 3723,
+        "peak_ms": 7514.0,
+        "peak_sample": 3757,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 3757,
+      "r_peak_time_ms": 7514.0,
+      "t": {
+        "offset_ms": 7860.0,
+        "offset_sample": 3930,
+        "onset_ms": 7700.0,
+        "onset_sample": 3850,
+        "peak_ms": 7774.0,
+        "peak_sample": 3887,
+        "wave": "T"
+      }
+    },
+    {
+      "beat_index": 7,
+      "lead": "v6",
+      "p": null,
+      "qrs": {
+        "offset_ms": 8578.0,
+        "offset_sample": 4289,
+        "onset_ms": 8452.0,
+        "onset_sample": 4226,
+        "peak_ms": 8520.0,
+        "peak_sample": 4260,
+        "wave": "QRS"
+      },
+      "r_peak_sample": 4260,
+      "r_peak_time_ms": 8520.0,
+      "t": null
+    }
+  ],
+  "dataset_id": "ludb",
+  "ecg_id": "ludb-34",
+  "events": [
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 728,
+      "time_ms": 1456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 739,
+      "time_ms": 1478.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 798,
+      "time_ms": 1596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 839,
+      "time_ms": 1678.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 915,
+      "time_ms": 1830.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 963,
+      "time_ms": 1926.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 1240,
+      "time_ms": 2480.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 1255,
+      "time_ms": 2510.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 1296,
+      "time_ms": 2592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 1364,
+      "time_ms": 2728.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 1415,
+      "time_ms": 2830.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 1458,
+      "time_ms": 2916.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 1730,
+      "time_ms": 3460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 1738,
+      "time_ms": 3476.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 1792,
+      "time_ms": 3584.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 1855,
+      "time_ms": 3710.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 1908,
+      "time_ms": 3816.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 1951,
+      "time_ms": 3902.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 2231,
+      "time_ms": 4462.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 2257,
+      "time_ms": 4514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 2296,
+      "time_ms": 4592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 2346,
+      "time_ms": 4692.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 2410,
+      "time_ms": 4820.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 2461,
+      "time_ms": 4922.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 2729,
+      "time_ms": 5458.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 2757,
+      "time_ms": 5514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 2798,
+      "time_ms": 5596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 2858,
+      "time_ms": 5716.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 2910,
+      "time_ms": 5820.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 2950,
+      "time_ms": 5900.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 3228,
+      "time_ms": 6456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 3256,
+      "time_ms": 6512.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 3298,
+      "time_ms": 6596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 3371,
+      "time_ms": 6742.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 3394,
+      "time_ms": 6788.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 3451,
+      "time_ms": 6902.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 3740,
+      "time_ms": 7480.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 3755,
+      "time_ms": 7510.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 3797,
+      "time_ms": 7594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 3865,
+      "time_ms": 7730.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 3910,
+      "time_ms": 7820.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "t",
+      "sample": 3952,
+      "time_ms": 7904.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 4240,
+      "time_ms": 8480.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 4257,
+      "time_ms": 8514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "avf",
+      "marker": "N",
+      "sample": 4298,
+      "time_ms": 8596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 728,
+      "time_ms": 1456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 773,
+      "time_ms": 1546.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 799,
+      "time_ms": 1598.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 857,
+      "time_ms": 1714.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 909,
+      "time_ms": 1818.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 944,
+      "time_ms": 1888.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 1227,
+      "time_ms": 2454.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 1271,
+      "time_ms": 2542.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 1298,
+      "time_ms": 2596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 1365,
+      "time_ms": 2730.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 1397,
+      "time_ms": 2794.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 1443,
+      "time_ms": 2886.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 1728,
+      "time_ms": 3456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 1773,
+      "time_ms": 3546.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 1800,
+      "time_ms": 3600.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 1867,
+      "time_ms": 3734.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 1907,
+      "time_ms": 3814.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 1942,
+      "time_ms": 3884.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 2228,
+      "time_ms": 4456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 2273,
+      "time_ms": 4546.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 2297,
+      "time_ms": 4594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 2356,
+      "time_ms": 4712.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 2408,
+      "time_ms": 4816.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 2455,
+      "time_ms": 4910.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 2725,
+      "time_ms": 5450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 2775,
+      "time_ms": 5550.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 2802,
+      "time_ms": 5604.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 2861,
+      "time_ms": 5722.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 2902,
+      "time_ms": 5804.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 2944,
+      "time_ms": 5888.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 3224,
+      "time_ms": 6448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 3273,
+      "time_ms": 6546.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 3300,
+      "time_ms": 6600.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 3355,
+      "time_ms": 6710.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 3389,
+      "time_ms": 6778.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 3448,
+      "time_ms": 6896.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 3728,
+      "time_ms": 7456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 3771,
+      "time_ms": 7542.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 3802,
+      "time_ms": 7604.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 3842,
+      "time_ms": 7684.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 3900,
+      "time_ms": 7800.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "t",
+      "sample": 3955,
+      "time_ms": 7910.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 4226,
+      "time_ms": 8452.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 4273,
+      "time_ms": 8546.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "avl",
+      "marker": "N",
+      "sample": 4300,
+      "time_ms": 8600.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 728,
+      "time_ms": 1456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 747,
+      "time_ms": 1494.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 795,
+      "time_ms": 1590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 880,
+      "time_ms": 1760.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 926,
+      "time_ms": 1852.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 966,
+      "time_ms": 1932.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 1225,
+      "time_ms": 2450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 1228,
+      "time_ms": 2456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 1277,
+      "time_ms": 2554.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 1386,
+      "time_ms": 2772.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 1420,
+      "time_ms": 2840.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 1474,
+      "time_ms": 2948.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 1730,
+      "time_ms": 3460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 1748,
+      "time_ms": 3496.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 1792,
+      "time_ms": 3584.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 1884,
+      "time_ms": 3768.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 1921,
+      "time_ms": 3842.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 1972,
+      "time_ms": 3944.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 2224,
+      "time_ms": 4448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 2230,
+      "time_ms": 4460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 2297,
+      "time_ms": 4594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 2385,
+      "time_ms": 4770.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 2431,
+      "time_ms": 4862.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 2467,
+      "time_ms": 4934.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 2722,
+      "time_ms": 5444.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 2727,
+      "time_ms": 5454.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 2798,
+      "time_ms": 5596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 2879,
+      "time_ms": 5758.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 2918,
+      "time_ms": 5836.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3018,
+      "time_ms": 6036.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 3224,
+      "time_ms": 6448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 3228,
+      "time_ms": 6456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 3298,
+      "time_ms": 6596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3369,
+      "time_ms": 6738.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3418,
+      "time_ms": 6836.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3451,
+      "time_ms": 6902.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 3728,
+      "time_ms": 7456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 3744,
+      "time_ms": 7488.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 3793,
+      "time_ms": 7586.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3858,
+      "time_ms": 7716.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3930,
+      "time_ms": 7860.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "t",
+      "sample": 3956,
+      "time_ms": 7912.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 4227,
+      "time_ms": 8454.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 4248,
+      "time_ms": 8496.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "avr",
+      "marker": "N",
+      "sample": 4296,
+      "time_ms": 8592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 727,
+      "time_ms": 1454.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 773,
+      "time_ms": 1546.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 800,
+      "time_ms": 1600.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 902,
+      "time_ms": 1804.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 946,
+      "time_ms": 1892.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 990,
+      "time_ms": 1980.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 1226,
+      "time_ms": 2452.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 1257,
+      "time_ms": 2514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 1299,
+      "time_ms": 2598.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 1394,
+      "time_ms": 2788.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 1444,
+      "time_ms": 2888.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 1500,
+      "time_ms": 3000.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 1730,
+      "time_ms": 3460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 1774,
+      "time_ms": 3548.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 1803,
+      "time_ms": 3606.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 1909,
+      "time_ms": 3818.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 1942,
+      "time_ms": 3884.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 1975,
+      "time_ms": 3950.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 2225,
+      "time_ms": 4450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 2259,
+      "time_ms": 4518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 2301,
+      "time_ms": 4602.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 2390,
+      "time_ms": 4780.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 2435,
+      "time_ms": 4870.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 2494,
+      "time_ms": 4988.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 2725,
+      "time_ms": 5450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 2775,
+      "time_ms": 5550.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 2802,
+      "time_ms": 5604.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 2901,
+      "time_ms": 5802.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 2988,
+      "time_ms": 5976.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3022,
+      "time_ms": 6044.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 3232,
+      "time_ms": 6464.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 3261,
+      "time_ms": 6522.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 3297,
+      "time_ms": 6594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3382,
+      "time_ms": 6764.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3416,
+      "time_ms": 6832.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3476,
+      "time_ms": 6952.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 3724,
+      "time_ms": 7448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 3758,
+      "time_ms": 7516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 3799,
+      "time_ms": 7598.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3881,
+      "time_ms": 7762.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3947,
+      "time_ms": 7894.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "t",
+      "sample": 3986,
+      "time_ms": 7972.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 4225,
+      "time_ms": 8450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "i",
+      "marker": "N",
+      "sample": 4257,
+      "time_ms": 8514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "i",
+      "marker": "N",
+      "sample": 4303,
+      "time_ms": 8606.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 732,
+      "time_ms": 1464.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 755,
+      "time_ms": 1510.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 790,
+      "time_ms": 1580.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 856,
+      "time_ms": 1712.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 920,
+      "time_ms": 1840.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 966,
+      "time_ms": 1932.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 1228,
+      "time_ms": 2456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 1256,
+      "time_ms": 2512.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 1290,
+      "time_ms": 2580.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 1383,
+      "time_ms": 2766.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 1418,
+      "time_ms": 2836.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 1463,
+      "time_ms": 2926.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 1728,
+      "time_ms": 3456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 1756,
+      "time_ms": 3512.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 1789,
+      "time_ms": 3578.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 1861,
+      "time_ms": 3722.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 1914,
+      "time_ms": 3828.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 1952,
+      "time_ms": 3904.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 2228,
+      "time_ms": 4456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 2258,
+      "time_ms": 4516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 2295,
+      "time_ms": 4590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 2347,
+      "time_ms": 4694.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 2416,
+      "time_ms": 4832.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 2461,
+      "time_ms": 4922.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 2732,
+      "time_ms": 5464.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 2758,
+      "time_ms": 5516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 2791,
+      "time_ms": 5582.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 2855,
+      "time_ms": 5710.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 2917,
+      "time_ms": 5834.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 2953,
+      "time_ms": 5906.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 3233,
+      "time_ms": 6466.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 3258,
+      "time_ms": 6516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 3292,
+      "time_ms": 6584.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 3368,
+      "time_ms": 6736.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 3407,
+      "time_ms": 6814.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 3455,
+      "time_ms": 6910.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 3730,
+      "time_ms": 7460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 3757,
+      "time_ms": 7514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 3794,
+      "time_ms": 7588.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 3863,
+      "time_ms": 7726.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 3915,
+      "time_ms": 7830.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "t",
+      "sample": 3953,
+      "time_ms": 7906.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 4230,
+      "time_ms": 8460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 4258,
+      "time_ms": 8516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "ii",
+      "marker": "N",
+      "sample": 4293,
+      "time_ms": 8586.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 728,
+      "time_ms": 1456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 740,
+      "time_ms": 1480.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 796,
+      "time_ms": 1592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 846,
+      "time_ms": 1692.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 910,
+      "time_ms": 1820.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 944,
+      "time_ms": 1888.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 1226,
+      "time_ms": 2452.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 1231,
+      "time_ms": 2462.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 1297,
+      "time_ms": 2594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 1365,
+      "time_ms": 2730.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 1398,
+      "time_ms": 2796.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 1448,
+      "time_ms": 2896.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 1731,
+      "time_ms": 3462.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 1740,
+      "time_ms": 3480.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 1795,
+      "time_ms": 3590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 1837,
+      "time_ms": 3674.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 1908,
+      "time_ms": 3816.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 1958,
+      "time_ms": 3916.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 2228,
+      "time_ms": 4456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 2230,
+      "time_ms": 4460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 2299,
+      "time_ms": 4598.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 2326,
+      "time_ms": 4652.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 2408,
+      "time_ms": 4816.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 2460,
+      "time_ms": 4920.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 2723,
+      "time_ms": 5446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 2729,
+      "time_ms": 5458.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 2799,
+      "time_ms": 5598.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 2854,
+      "time_ms": 5708.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 2904,
+      "time_ms": 5808.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 2951,
+      "time_ms": 5902.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 3226,
+      "time_ms": 6452.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 3228,
+      "time_ms": 6456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 3295,
+      "time_ms": 6590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 3340,
+      "time_ms": 6680.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 3391,
+      "time_ms": 6782.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 3451,
+      "time_ms": 6902.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 3725,
+      "time_ms": 7450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 3741,
+      "time_ms": 7482.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 3797,
+      "time_ms": 7594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 3846,
+      "time_ms": 7692.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 3910,
+      "time_ms": 7820.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "t",
+      "sample": 3948,
+      "time_ms": 7896.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 4228,
+      "time_ms": 8456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 4239,
+      "time_ms": 8478.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "iii",
+      "marker": "N",
+      "sample": 4297,
+      "time_ms": 8594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 723,
+      "time_ms": 1446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 724,
+      "time_ms": 1448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 794,
+      "time_ms": 1588.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v1",
+      "marker": "t",
+      "sample": 841,
+      "time_ms": 1682.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v1",
+      "marker": "t",
+      "sample": 905,
+      "time_ms": 1810.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v1",
+      "marker": "t",
+      "sample": 941,
+      "time_ms": 1882.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 2224,
+      "time_ms": 4448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 2225,
+      "time_ms": 4450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 2296,
+      "time_ms": 4592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v1",
+      "marker": "t",
+      "sample": 2326,
+      "time_ms": 4652.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v1",
+      "marker": "t",
+      "sample": 2400,
+      "time_ms": 4800.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v1",
+      "marker": "t",
+      "sample": 2447,
+      "time_ms": 4894.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 4223,
+      "time_ms": 8446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 4224,
+      "time_ms": 8448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v1",
+      "marker": "N",
+      "sample": 4298,
+      "time_ms": 8596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v2",
+      "marker": "N",
+      "sample": 2223,
+      "time_ms": 4446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v2",
+      "marker": "N",
+      "sample": 2224,
+      "time_ms": 4448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v2",
+      "marker": "N",
+      "sample": 2296,
+      "time_ms": 4592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v2",
+      "marker": "t",
+      "sample": 2315,
+      "time_ms": 4630.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v2",
+      "marker": "t",
+      "sample": 2400,
+      "time_ms": 4800.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v2",
+      "marker": "t",
+      "sample": 2453,
+      "time_ms": 4906.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v2",
+      "marker": "N",
+      "sample": 2722,
+      "time_ms": 5444.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v2",
+      "marker": "N",
+      "sample": 2723,
+      "time_ms": 5446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v2",
+      "marker": "N",
+      "sample": 2798,
+      "time_ms": 5596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v2",
+      "marker": "t",
+      "sample": 2818,
+      "time_ms": 5636.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v2",
+      "marker": "t",
+      "sample": 2901,
+      "time_ms": 5802.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v2",
+      "marker": "t",
+      "sample": 2955,
+      "time_ms": 5910.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 1722,
+      "time_ms": 3444.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 1723,
+      "time_ms": 3446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 1796,
+      "time_ms": 3592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 1822,
+      "time_ms": 3644.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 1903,
+      "time_ms": 3806.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 1956,
+      "time_ms": 3912.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 2722,
+      "time_ms": 5444.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 2723,
+      "time_ms": 5446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 2796,
+      "time_ms": 5592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 2843,
+      "time_ms": 5686.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 2903,
+      "time_ms": 5806.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 2954,
+      "time_ms": 5908.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 3724,
+      "time_ms": 7448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 3725,
+      "time_ms": 7450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 3798,
+      "time_ms": 7596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 3826,
+      "time_ms": 7652.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 3902,
+      "time_ms": 7804.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "t",
+      "sample": 3955,
+      "time_ms": 7910.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 4223,
+      "time_ms": 8446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 4224,
+      "time_ms": 8448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v3",
+      "marker": "N",
+      "sample": 4298,
+      "time_ms": 8596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 739,
+      "time_ms": 1478.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 760,
+      "time_ms": 1520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 796,
+      "time_ms": 1592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 858,
+      "time_ms": 1716.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 923,
+      "time_ms": 1846.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 979,
+      "time_ms": 1958.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 1238,
+      "time_ms": 2476.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 1259,
+      "time_ms": 2518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 1295,
+      "time_ms": 2590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 1379,
+      "time_ms": 2758.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 1417,
+      "time_ms": 2834.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 1442,
+      "time_ms": 2884.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 1737,
+      "time_ms": 3474.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 1758,
+      "time_ms": 3516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 1792,
+      "time_ms": 3584.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 1841,
+      "time_ms": 3682.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 1911,
+      "time_ms": 3822.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 1952,
+      "time_ms": 3904.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 2237,
+      "time_ms": 4474.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 2261,
+      "time_ms": 4522.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 2295,
+      "time_ms": 4590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 2368,
+      "time_ms": 4736.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 2415,
+      "time_ms": 4830.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 2456,
+      "time_ms": 4912.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 2739,
+      "time_ms": 5478.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 2760,
+      "time_ms": 5520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 2796,
+      "time_ms": 5592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 2858,
+      "time_ms": 5716.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 2912,
+      "time_ms": 5824.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 2953,
+      "time_ms": 5906.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 3238,
+      "time_ms": 6476.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 3262,
+      "time_ms": 6524.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 3297,
+      "time_ms": 6594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 3356,
+      "time_ms": 6712.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 3414,
+      "time_ms": 6828.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 3456,
+      "time_ms": 6912.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 3739,
+      "time_ms": 7478.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 3759,
+      "time_ms": 7518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 3799,
+      "time_ms": 7598.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 3864,
+      "time_ms": 7728.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 3911,
+      "time_ms": 7822.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "t",
+      "sample": 3954,
+      "time_ms": 7908.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 4235,
+      "time_ms": 8470.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 4260,
+      "time_ms": 8520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "v4",
+      "marker": "N",
+      "sample": 4295,
+      "time_ms": 8590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 725,
+      "time_ms": 1450.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 759,
+      "time_ms": 1518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 787,
+      "time_ms": 1574.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 845,
+      "time_ms": 1690.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 894,
+      "time_ms": 1788.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 937,
+      "time_ms": 1874.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 1228,
+      "time_ms": 2456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 1258,
+      "time_ms": 2516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 1286,
+      "time_ms": 2572.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 1349,
+      "time_ms": 2698.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 1388,
+      "time_ms": 2776.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 1429,
+      "time_ms": 2858.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 1724,
+      "time_ms": 3448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 1759,
+      "time_ms": 3518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 1797,
+      "time_ms": 3594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 1867,
+      "time_ms": 3734.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 1892,
+      "time_ms": 3784.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 1937,
+      "time_ms": 3874.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 2227,
+      "time_ms": 4454.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 2259,
+      "time_ms": 4518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 2288,
+      "time_ms": 4576.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 2351,
+      "time_ms": 4702.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 2391,
+      "time_ms": 4782.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 2438,
+      "time_ms": 4876.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 2731,
+      "time_ms": 5462.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 2761,
+      "time_ms": 5522.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 2810,
+      "time_ms": 5620.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 2850,
+      "time_ms": 5700.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 2891,
+      "time_ms": 5782.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 2939,
+      "time_ms": 5878.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 3223,
+      "time_ms": 6446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 3260,
+      "time_ms": 6520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 3309,
+      "time_ms": 6618.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 3333,
+      "time_ms": 6666.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 3379,
+      "time_ms": 6758.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 3420,
+      "time_ms": 6840.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 3728,
+      "time_ms": 7456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 3758,
+      "time_ms": 7516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 3788,
+      "time_ms": 7576.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 3840,
+      "time_ms": 7680.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 3883,
+      "time_ms": 7766.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "t",
+      "sample": 3929,
+      "time_ms": 7858.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 4227,
+      "time_ms": 8454.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 4260,
+      "time_ms": 8520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "v5",
+      "marker": "N",
+      "sample": 4297,
+      "time_ms": 8594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 724,
+      "time_ms": 1448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 759,
+      "time_ms": 1518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 795,
+      "time_ms": 1590.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 0,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 849,
+      "time_ms": 1698.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 886,
+      "time_ms": 1772.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 0,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 924,
+      "time_ms": 1848.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 1221,
+      "time_ms": 2442.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 1258,
+      "time_ms": 2516.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 1306,
+      "time_ms": 2612.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 1,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 1355,
+      "time_ms": 2710.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 1389,
+      "time_ms": 2778.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 1,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 1425,
+      "time_ms": 2850.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 1726,
+      "time_ms": 3452.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 1759,
+      "time_ms": 3518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 1797,
+      "time_ms": 3594.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 2,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 1863,
+      "time_ms": 3726.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 1905,
+      "time_ms": 3810.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 2,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 1935,
+      "time_ms": 3870.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 2224,
+      "time_ms": 4448.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 2259,
+      "time_ms": 4518.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 2290,
+      "time_ms": 4580.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 3,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 2346,
+      "time_ms": 4692.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 2390,
+      "time_ms": 4780.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 3,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 2438,
+      "time_ms": 4876.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 2730,
+      "time_ms": 5460.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 2761,
+      "time_ms": 5522.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 2810,
+      "time_ms": 5620.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 4,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 2851,
+      "time_ms": 5702.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 2895,
+      "time_ms": 5790.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 4,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 2932,
+      "time_ms": 5864.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 3228,
+      "time_ms": 6456.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 3260,
+      "time_ms": 6520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 3298,
+      "time_ms": 6596.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 5,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 3320,
+      "time_ms": 6640.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 3378,
+      "time_ms": 6756.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 5,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 3418,
+      "time_ms": 6836.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 3723,
+      "time_ms": 7446.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 3757,
+      "time_ms": 7514.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 3796,
+      "time_ms": 7592.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 6,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 3850,
+      "time_ms": 7700.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 3887,
+      "time_ms": 7774.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 6,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "t",
+      "sample": 3930,
+      "time_ms": 7860.0,
+      "wave": "T"
+    },
+    {
+      "beat_index": 7,
+      "kind": "onset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 4226,
+      "time_ms": 8452.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "peak",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 4260,
+      "time_ms": 8520.0,
+      "wave": "QRS"
+    },
+    {
+      "beat_index": 7,
+      "kind": "offset",
+      "lead": "v6",
+      "marker": "N",
+      "sample": 4289,
+      "time_ms": 8578.0,
+      "wave": "QRS"
+    }
+  ],
+  "lead_scope": "per_lead",
+  "limits": [
+    "Manual boundaries are independent per lead and can differ between leads.",
+    "Only supplied annotated waves are represented; no automatic detection or U-wave annotation is added.",
+    "A small number of malformed source groups (if reported in quality_notes) are excluded rather than repaired."
+  ],
+  "n_samples": 5000,
+  "quality_notes": {
+    "malformed_groups_skipped_by_lead": {
+      "v1": [
+        {
+          "index": 6,
+          "reason": "marker outside balanced wave group",
+          "sample": 1221,
+          "symbols": "N"
+        },
+        {
+          "index": 7,
+          "reason": "marker outside balanced wave group",
+          "sample": 1293,
+          "symbols": ")"
+        },
+        {
+          "index": 11,
+          "reason": "marker outside balanced wave group",
+          "sample": 1721,
+          "symbols": "N"
+        },
+        {
+          "index": 12,
+          "reason": "marker outside balanced wave group",
+          "sample": 1796,
+          "symbols": ")"
+        },
+        {
+          "index": 22,
+          "reason": "marker outside balanced wave group",
+          "sample": 2722,
+          "symbols": "N"
+        },
+        {
+          "index": 23,
+          "reason": "marker outside balanced wave group",
+          "sample": 2796,
+          "symbols": ")"
+        },
+        {
+          "index": 27,
+          "reason": "marker outside balanced wave group",
+          "sample": 3222,
+          "symbols": "N"
+        },
+        {
+          "index": 28,
+          "reason": "marker outside balanced wave group",
+          "sample": 3294,
+          "symbols": ")"
+        },
+        {
+          "index": 32,
+          "reason": "marker outside balanced wave group",
+          "sample": 3722,
+          "symbols": "N"
+        },
+        {
+          "index": 33,
+          "reason": "marker outside balanced wave group",
+          "sample": 3801,
+          "symbols": ")"
+        }
+      ],
+      "v2": [
+        {
+          "index": 0,
+          "reason": "marker outside balanced wave group",
+          "sample": 721,
+          "symbols": "N"
+        },
+        {
+          "index": 1,
+          "reason": "marker outside balanced wave group",
+          "sample": 796,
+          "symbols": ")"
+        },
+        {
+          "index": 5,
+          "reason": "marker outside balanced wave group",
+          "sample": 1221,
+          "symbols": "N"
+        },
+        {
+          "index": 6,
+          "reason": "marker outside balanced wave group",
+          "sample": 1295,
+          "symbols": ")"
+        },
+        {
+          "index": 10,
+          "reason": "marker outside balanced wave group",
+          "sample": 1721,
+          "symbols": "N"
+        },
+        {
+          "index": 11,
+          "reason": "marker outside balanced wave group",
+          "sample": 1797,
+          "symbols": ")"
+        },
+        {
+          "index": 27,
+          "reason": "marker outside balanced wave group",
+          "sample": 3224,
+          "symbols": "N"
+        },
+        {
+          "index": 28,
+          "reason": "marker outside balanced wave group",
+          "sample": 3297,
+          "symbols": ")"
+        },
+        {
+          "index": 32,
+          "reason": "marker outside balanced wave group",
+          "sample": 3723,
+          "symbols": "N"
+        },
+        {
+          "index": 33,
+          "reason": "marker outside balanced wave group",
+          "sample": 3798,
+          "symbols": ")"
+        },
+        {
+          "index": 37,
+          "reason": "marker outside balanced wave group",
+          "sample": 4223,
+          "symbols": "N"
+        },
+        {
+          "index": 38,
+          "reason": "nested or empty/multi-peak wave group",
+          "sample": 4224,
+          "symbols": "()"
+        }
+      ],
+      "v3": [
+        {
+          "index": 0,
+          "reason": "marker outside balanced wave group",
+          "sample": 724,
+          "symbols": "N"
+        },
+        {
+          "index": 1,
+          "reason": "marker outside balanced wave group",
+          "sample": 795,
+          "symbols": ")"
+        },
+        {
+          "index": 5,
+          "reason": "marker outside balanced wave group",
+          "sample": 1219,
+          "symbols": "N"
+        },
+        {
+          "index": 6,
+          "reason": "nested or empty/multi-peak wave group",
+          "sample": 1221,
+          "symbols": "()"
+        },
+        {
+          "index": 17,
+          "reason": "marker outside balanced wave group",
+          "sample": 2223,
+          "symbols": "N"
+        },
+        {
+          "index": 18,
+          "reason": "marker outside balanced wave group",
+          "sample": 2296,
+          "symbols": ")"
+        },
+        {
+          "index": 28,
+          "reason": "marker outside balanced wave group",
+          "sample": 3224,
+          "symbols": "N"
+        },
+        {
+          "index": 29,
+          "reason": "marker outside balanced wave group",
+          "sample": 3296,
+          "symbols": ")"
+        }
+      ]
+    },
+    "policy": "Malformed source parenthesis groups are reported and skipped; boundaries are never guessed or repaired.",
+    "skipped_group_count": 30
+  },
+  "reference_time_axis": "samples at source sampling frequency; time_ms = sample * 1000 / fs",
+  "rhythm_annotations": [],
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "source_files": [
+    "data/34.i",
+    "data/34.ii",
+    "data/34.iii",
+    "data/34.avr",
+    "data/34.avl",
+    "data/34.avf",
+    "data/34.v1",
+    "data/34.v2",
+    "data/34.v3",
+    "data/34.v4",
+    "data/34.v5",
+    "data/34.v6"
+  ],
+  "summary": {
+    "annotation_file_sha256s": {
+      "data/34.avf": "da77509aac208053ff2850778a4508a585761b334de4b52e474fac2e90462a3a",
+      "data/34.avl": "ffed48b8bbfbd6c9d2f8ce883b9ca09e00928d3027fa4d985cd3f2e2903ab3f9",
+      "data/34.avr": "f73ed1982b6c0b66b1e47899d2bb1ae74f12aafff127f0f37e7b6d6677e54ce4",
+      "data/34.i": "2e06f244805b7402b35ee24c2cf2dac35cc9200cdae8235c66c6844f53c0a616",
+      "data/34.ii": "3067b5d61f74e3618898d07228edb93338383984b2083cd6ee19f0b4ac209f85",
+      "data/34.iii": "e5ce580db761a666d2c82ac63382d2370ed1c50081640cbd63c316b5e0f5b531",
+      "data/34.v1": "e51c44feff091b2570f43a04eead81a6b395eda7b641f4bad5b549921c2d9903",
+      "data/34.v2": "baed1877bdf8858739b7360f92a9672a320697e8565a00baa74e8cf11649b464",
+      "data/34.v3": "2d6e5ac2294aeeb6ccd25eed184a3339678bae6e14645c8735dec9a3672316bf",
+      "data/34.v4": "1b7cb556dc9136348277733ca76e5893dcea9704375a14bd608430a495a50f5e",
+      "data/34.v5": "b80a406f345bfbad03b3ce25468ecb1dc10f60e5b964c29d37a192d765a210f3",
+      "data/34.v6": "16117fb436c4bf93e83e61307afae4d70932a4d4e2acb2b4524e60c7c9d9af7a"
+    },
+    "beat_count_by_lead": {
+      "avf": 8,
+      "avl": 8,
+      "avr": 8,
+      "i": 8,
+      "ii": 8,
+      "iii": 8,
+      "v1": 3,
+      "v2": 2,
+      "v3": 4,
+      "v4": 8,
+      "v5": 8,
+      "v6": 8
+    },
+    "event_count": 453
+  },
+  "verification_status": "source_verified"
+}

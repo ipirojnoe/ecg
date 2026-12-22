@@ -1,0 +1,91 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Tests and Pages artifact
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - name: Install dependencies
+        run: |
+          python -m venv .venv
+          .venv/bin/pip install --upgrade pip
+          .venv/bin/pip install -r requirements-dev.txt
+          npm ci
+          google-chrome --version || true
+
+      - name: Cache verified source and dataset caches
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: ecg-cache-${{ hashFiles('medical/datasets/download_manifest.json', 'medical/sources/sources.json', 'medical/datasets/selection.json') }}
+
+      - name: Rebuild medical artifacts from locked sources/datasets
+        run: |
+          .venv/bin/python scripts/medical/build_all.py
+          .venv/bin/python scripts/medical/validate_all.py
+
+      - name: Rebuilt artifacts equal the committed ones
+        run: git diff --exit-code -- medical public/data tests/reference tests/fixtures
+
+      - name: Lint, types and tests before any deployment
+        run: |
+          npm run format:check
+          npm run lint
+          npm run typecheck
+          npm test
+          npm run test:python
+          npm run test:e2e
+
+      - name: Production build
+        run: npm run build
+        env:
+          VITE_BASE_PATH: /medical_ecg/
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload production build as Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploy Pages artifact
+        id: deployment
+        uses: actions/deploy-pages@v4

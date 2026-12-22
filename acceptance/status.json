@@ -1,0 +1,505 @@
+{
+  "schema_version": "1",
+  "purpose": "Реестр приёмочных проверок. state: required — обязана проходить (run_acceptance.py --strict падает); pending — ещё не реализовано, переводится в required задачей-владельцем (или автоматически: run_acceptance.py --promote); deferred — экспертная проверка, не блокирует релиз; optional — рекомендуемая. Понижать required → pending запрещено.",
+  "states": ["required", "pending", "deferred", "optional"],
+  "kinds": ["python", "vitest", "playwright", "manual", "expert"],
+  "checks": [
+    {
+      "id": "CHK-INV-01",
+      "title": "Неубывание медицинского инвентаря относительно базовой линии 2026-12-19",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["*"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-INV-01"
+    },
+    {
+      "id": "CHK-INV-02",
+      "title": "Инварианты: 113 обязательных тем, дисклеймеры, provenance, честный expert_reviewed",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["*"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-INV-02"
+    },
+    {
+      "id": "CHK-CASE-01",
+      "title": "Ключи ответов согласованы с врачебными метками (R1–R5)",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.2"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CASE-01"
+    },
+    {
+      "id": "CHK-CASE-02",
+      "title": "Нет утечки ответа через структуру кейса",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.4"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CASE-02"
+    },
+    {
+      "id": "CHK-CASE-03",
+      "title": "Методические темы EXT не являются вариантами ответа",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.4"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CASE-03"
+    },
+    {
+      "id": "CHK-CASE-04",
+      "title": "Разборы учат: без шаблонов, с признаками ЭКГ, rationale у каждого варианта",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.5"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CASE-04"
+    },
+    {
+      "id": "CHK-CASE-05",
+      "title": "Клинический контекст: читаемые возраст/пол и реальные метаданные",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.3"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CASE-05"
+    },
+    {
+      "id": "CHK-CASE-06",
+      "title": "Статус экспертной проверки и пометка «требует проверки»",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.2", "T1.7"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CASE-06"
+    },
+    {
+      "id": "CHK-PROT-01",
+      "title": "Пошаговый протокол: порядок шагов, оценка только проверяемых полей",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.1", "T2.6"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-PROT-01"
+    },
+    {
+      "id": "CHK-TEXT-01",
+      "title": "Нет внутренних идентификаторов и жаргона в текстах для студента",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.2"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-TEXT-01"
+    },
+    {
+      "id": "CHK-TEXT-02",
+      "title": "Терминология по словарю (РФ)",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.1"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-TEXT-02"
+    },
+    {
+      "id": "CHK-TEXT-03",
+      "title": "Нет англоязычных фрагментов в текстах для студента",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.2"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-TEXT-03"
+    },
+    {
+      "id": "CHK-CONT-01",
+      "title": "Карточки 113 обязательных тем заполнены по всем разделам",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.4"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CONT-01"
+    },
+    {
+      "id": "CHK-CONT-02",
+      "title": "Источники: доля веб-источников ≤ 40 %, обязательные КР Минздрава/ESC/UDMI",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.3"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CONT-02"
+    },
+    {
+      "id": "CHK-CONT-03",
+      "title": "Уроки: ≥ 10 модулей, ≥ 8 вопросов, каждый абзац со ссылкой",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T2.7"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-CONT-03"
+    },
+    {
+      "id": "CHK-DATA-01",
+      "title": "PTB-XL только 500 Гц",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.5"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-DATA-01"
+    },
+    {
+      "id": "CHK-DATA-02",
+      "title": "≥ 3 ЭКГ на тему (или задокументированное исключение)",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.6"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-DATA-02"
+    },
+    {
+      "id": "CHK-DATA-03",
+      "title": "Ключевые темы: ≥ 5 ЭКГ",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.6"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-DATA-03"
+    },
+    {
+      "id": "CHK-DATA-04",
+      "title": "Бюджет данных ≤ 80 MiB, сигнал ≤ 8 MiB",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T1.5", "T1.6"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-DATA-04"
+    },
+    {
+      "id": "CHK-UI-01",
+      "title": "Цвета только в токенах",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T3.1", "T3.3"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-01"
+    },
+    {
+      "id": "CHK-UI-02",
+      "title": "Inline-стили только в разрешённых геометрических компонентах",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T3.3"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-02"
+    },
+    {
+      "id": "CHK-UI-03",
+      "title": "Лимиты размера файлов и запрещённые вызовы",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T3.3", "T4.1", "T5.1", "T6.4", "T6.5", "T6.7", "T7.3"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-03"
+    },
+    {
+      "id": "CHK-UI-04",
+      "title": "Шрифты self-hosted, нет внешних URL",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T3.2"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-04"
+    },
+    {
+      "id": "CHK-UI-05",
+      "title": "Нет кириллических литералов в .tsx (словарь копирайта)",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T3.4"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-05"
+    },
+    {
+      "id": "CHK-UI-06",
+      "title": "Реестр test-id содержит все id контракта",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T3.6"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-06"
+    },
+    {
+      "id": "CHK-UI-07",
+      "title": "Production-сборка без тестовых хуков",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T4.6"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-UI-07"
+    },
+    {
+      "id": "CHK-PERF-01",
+      "title": "Бюджет размера production-сборки, разделение по маршрутам",
+      "kind": "python",
+      "state": "required",
+      "tasks": ["T8.3"],
+      "command": "python3 -I acceptance/run_acceptance.py --only CHK-PERF-01"
+    },
+    {
+      "id": "CHK-TS-01",
+      "title": "Русское форматирование чисел и единиц (src/copy/format.ts)",
+      "kind": "vitest",
+      "state": "required",
+      "tasks": ["T3.4"],
+      "command": "npx vitest run -c acceptance/ts/vitest.acceptance.config.ts -t '\\[CHK-TS-01\\]'"
+    },
+    {
+      "id": "CHK-TS-02",
+      "title": "Контракт маршрутов и редиректов (src/app/routes.ts)",
+      "kind": "vitest",
+      "state": "required",
+      "tasks": ["T3.5"],
+      "command": "npx vitest run -c acceptance/ts/vitest.acceptance.config.ts -t '\\[CHK-TS-02\\]'"
+    },
+    {
+      "id": "CHK-TS-03",
+      "title": "Реестр test-id (src/testing/testIds.ts)",
+      "kind": "vitest",
+      "state": "required",
+      "tasks": ["T3.6"],
+      "command": "npx vitest run -c acceptance/ts/vitest.acceptance.config.ts -t '\\[CHK-TS-03\\]'"
+    },
+    {
+      "id": "CHK-TS-04",
+      "title": "Миграция прогресса v1 → v2 без потерь",
+      "kind": "vitest",
+      "state": "required",
+      "tasks": ["T7.1"],
+      "command": "npx vitest run -c acceptance/ts/vitest.acceptance.config.ts -t '\\[CHK-TS-04\\]'"
+    },
+    {
+      "id": "CHK-TS-05",
+      "title": "Границы оценивания (допуски, парсинг, частичный балл)",
+      "kind": "vitest",
+      "state": "required",
+      "tasks": ["T2.6", "T5.2", "T8.5"],
+      "command": "npx vitest run -c acceptance/ts/vitest.acceptance.config.ts -t '\\[CHK-TS-05\\]'",
+      "notes": "Проверено против текущего grading.ts 2026-12-19: зелёный."
+    },
+    {
+      "id": "CHK-TS-06",
+      "title": "Контраст токенов светлой и тёмной тем, сетка ЭКГ",
+      "kind": "vitest",
+      "state": "required",
+      "tasks": ["T3.1", "T4.5"],
+      "command": "npx vitest run -c acceptance/ts/vitest.acceptance.config.ts -t '\\[CHK-TS-06\\]'"
+    },
+    {
+      "id": "CHK-E2E-01",
+      "title": "Матрица маршрутов × вьюпорты × темы: рендер без ошибок и переполнения",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T3.7", "T6.1", "T6.2", "T6.3", "T6.4", "T6.5", "T6.6", "T6.7", "T7.2"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-01\\]'"
+    },
+    {
+      "id": "CHK-E2E-02",
+      "title": "axe WCAG 2.2 AA: 0 нарушений на всех маршрутах, обе темы",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T8.1"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-02\\]'"
+    },
+    {
+      "id": "CHK-E2E-03",
+      "title": "Нет внутренних идентификаторов в видимом тексте любого маршрута",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T5.3", "T5.5", "T6.5", "T6.7"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-03\\]'"
+    },
+    {
+      "id": "CHK-E2E-04",
+      "title": "Нет спойлеров диагноза до отправки ответа (все кейсы)",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T5.4", "T6.3", "T6.6"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-04\\]'"
+    },
+    {
+      "id": "CHK-E2E-05",
+      "title": "Клинический контекст в UI совпадает с данными (все кейсы)",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T5.3"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-05\\]'"
+    },
+    {
+      "id": "CHK-E2E-06",
+      "title": "Разбор показывает подписи, верные ответы и обоснования",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T5.5"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-06\\]'"
+    },
+    {
+      "id": "CHK-E2E-07",
+      "title": "Калиперы с клавиатуры, 12 отведений по умолчанию, fit-to-width без искажения мм",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T4.2", "T4.3", "T4.6"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-07\\]'"
+    },
+    {
+      "id": "CHK-E2E-08",
+      "title": "Телефон: нижняя навигация, 12 отведений в ширину экрана, bottom sheet, цели ≥ 44 px",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T3.7", "T4.2", "T4.4", "T5.1"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-08\\]'"
+    },
+    {
+      "id": "CHK-E2E-09",
+      "title": "Сбой localStorage: предупреждение, приложение работает",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T3.7", "T7.1"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-09\\]'"
+    },
+    {
+      "id": "CHK-E2E-10",
+      "title": "Производительность: LCP < 2,5 с, CLS < 0,1, отклик зума/сдвига < 200 мс",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T8.3"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-10\\]'"
+    },
+    {
+      "id": "CHK-E2E-11",
+      "title": "Визуальная регрессия: эталоны утверждены и закреплены SHA-256",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T8.4"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-11\\]'"
+    },
+    {
+      "id": "CHK-E2E-12",
+      "title": "Редиректы старых адресов и состояния «не найдено»",
+      "kind": "playwright",
+      "state": "required",
+      "tasks": ["T3.5"],
+      "command": "npx playwright test -c acceptance/ts/playwright.acceptance.config.ts -g '\\[CHK-E2E-12\\]'"
+    },
+    {
+      "id": "CHK-MAN-01",
+      "title": "Дизайн-ревью всех экранов по чек-листу 13.1 плана",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T3.7", "T5.1", "T6.1", "T6.2", "T6.3", "T6.4", "T6.5", "T6.6", "T6.7", "T7.2", "T8.4"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-02",
+      "title": "Утверждение визуальных эталонов перед закреплением",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T8.4"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-03",
+      "title": "Прохождение кейса со скринридером (NVDA + Chrome, VoiceOver + Safari)",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T4.3", "T8.1"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-04",
+      "title": "Реальные телефоны (iOS Safari, Android Chrome): кейс, калиперы, лупа",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T4.4", "T5.1", "T8.6"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-05",
+      "title": "Калибровка на физическом экране: 10 мм линейки = 10 мм ± 0,5 мм",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T6.7"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-06",
+      "title": "Ревью текстов: тон, отсутствие «сгенерированности», единообразие",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T2.2", "T3.4"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-07",
+      "title": "Юзабилити-тест с 3–5 студентами (рекомендуется, не блокирует)",
+      "kind": "manual",
+      "state": "optional",
+      "tasks": ["T9.1"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-MAN-08",
+      "title": "Смоук-тест опубликованной версии на GitHub Pages",
+      "kind": "manual",
+      "state": "pending",
+      "tasks": ["T9.2"],
+      "command": "Подпись в acceptance/signoffs.json (verdict=approved, reviewer, date, evidence)."
+    },
+    {
+      "id": "CHK-EXP-01",
+      "title": "Таблица подсказок SCP/фраз → темы (spec/answer_key_hints.json)",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T1.2"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-02",
+      "title": "Очередь спорных кейсов (answer_key_exceptions с reviewer=pending*)",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T1.2", "T1.7"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-03",
+      "title": "Термины для экспертного решения (spec/terminology.json → expert_review_terms)",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T2.1"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-04",
+      "title": "Карточки тем: механизм, критерии, дифдиагноз, типичные ошибки",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T2.4"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-05",
+      "title": "Эталоны и допуски протокола",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T2.6"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-06",
+      "title": "Перевод препаратов и комментариев аннотаторов",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T1.3"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-07",
+      "title": "Отбор новых записей при расширении базы",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T1.6"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-08",
+      "title": "Уроки и тестовые вопросы",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T2.7"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    },
+    {
+      "id": "CHK-EXP-09",
+      "title": "Разборы кейсов и обоснования вариантов",
+      "kind": "expert",
+      "state": "deferred",
+      "tasks": ["T2.5"],
+      "command": "Эксперт появится позже (D-02): не блокирует релиз; до подписи данные помечены «требует проверки»."
+    }
+  ]
+}

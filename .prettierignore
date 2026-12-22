@@ -1,0 +1,16 @@
+node_modules
+dist
+coverage
+playwright-report
+test-results
+.cache
+.venv
+public/data
+medical
+tests/e2e/**/*-snapshots
+tests/fixtures
+package-lock.json
+
+reports
+
+tests/reference

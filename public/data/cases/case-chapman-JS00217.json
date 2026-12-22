@@ -1,0 +1,598 @@
+{
+  "case_id": "case-chapman-JS00217",
+  "claim_ids": [
+    "CLM-AFL-MECH-RATES",
+    "CLM-AHA1-LA-RA-SWITCH",
+    "CLM-AHA3-AXIS-RAD",
+    "CLM-AHA3-LPFB",
+    "CLM-AHA5-COPD-PATTERN",
+    "CLM-AHA5-RVH-PATTERNS",
+    "CLM-AHA5-RVH-RAD-REQUIRED",
+    "CLM-AT-FOCAL",
+    "CLM-AXIS-RANGES",
+    "CLM-LEAD-REVERSAL",
+    "CLM-LEAD-REVERSAL-CLUES",
+    "CLM-LPFB-FEATURES",
+    "CLM-LPFB-MECH-EXCLUDE",
+    "CLM-RAD-CAUSES",
+    "CLM-RAD-FEATURES",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AFL-HIDDEN-F",
+    "CLM-RU-SVT-AVNRT-ECG",
+    "CLM-RU-SVT-INAPPROPRIATE-ST",
+    "CLM-RU-SVT-SINUS-TACHY-DEF",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-RU-SVT-ST-COMPENSATORY",
+    "CLM-RU-SVT-ST-TRIGGERS",
+    "CLM-RVH-FEATURES",
+    "CLM-SINUS-TACHY",
+    "CLM-SINUS-TACHY-SECONDARY",
+    "CLM-SVT-PAROXYSMAL",
+    "CLM-UDMI4-TABLE3"
+  ],
+  "clinical_context": {
+    "age_display": "37 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AXIS-NORMAL",
+    "CRIT-RAD",
+    "CRIT-SINUS-TACHY"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 3,
+  "ecg_id": "chapman-JS00217",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 120,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 427084000: Sinus Tachycardia",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-427084000",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus tachycardia",
+      "name_ru": "Синусовая тахикардия",
+      "source_field": "labels.conditions[].code",
+      "source_label": "427084000 Sinus Tachycardia",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-004"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 47665007: Axis right shift",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-47665007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Right axis deviation",
+      "name_ru": "Отклонение электрической оси вправо",
+      "source_field": "labels.conditions[].code",
+      "source_label": "47665007 Axis right shift",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-065"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "37",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS00217",
+    "sex": "Male"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-004"
+              ],
+              "evidence": "labels.conditions: 427084000 Sinus Tachycardia",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_axis",
+            "reference": {
+              "correct_ids": [
+                "AXIS_RIGHT"
+              ],
+              "evidence": "labels.conditions: 47665007 Axis right shift",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS00217-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS00217.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "6595b170b80bf81443f21a4058d14b046607c3187e52e97d2c54c520f23ff443",
+    "original_id": "JS00217",
+    "prepared_signal_sha256": "186a15c6aa48ffcfc63ae7d342524628bbf8e3ae03892fb465c744de044feb00",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/01/012/JS00217.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "ST",
+        "code": "427084000",
+        "name": "Sinus Tachycardia"
+      },
+      {
+        "acronym": "ARS",
+        "code": "47665007",
+        "name": "Axis right shift"
+      }
+    ],
+    "snomed_codes": [
+      "427084000",
+      "47665007"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии электрической оси и амплитуды QRS",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "V"
+  ],
+  "source_ids": [
+    "aha-2007-part1",
+    "aha-2009-part3",
+    "aha-2009-part5",
+    "litfl-atrial-flutter-ecg-library",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-ecg-axis-interpretation",
+    "litfl-ecg-limb-lead-reversal-ecg-library",
+    "litfl-left-posterior-fascicular-block-lpfb-ecg-library",
+    "litfl-right-axis-deviation-rad-ecg-library",
+    "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "litfl-supraventricular-tachycardia-svt-ecg-library",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AFL-MECH-RATES",
+        "CLM-AHA1-LA-RA-SWITCH",
+        "CLM-AHA3-AXIS-RAD",
+        "CLM-AHA3-LPFB",
+        "CLM-AHA5-COPD-PATTERN",
+        "CLM-AHA5-RVH-PATTERNS",
+        "CLM-AHA5-RVH-RAD-REQUIRED",
+        "CLM-AT-FOCAL",
+        "CLM-AXIS-RANGES",
+        "CLM-LEAD-REVERSAL",
+        "CLM-LEAD-REVERSAL-CLUES",
+        "CLM-LPFB-FEATURES",
+        "CLM-LPFB-MECH-EXCLUDE",
+        "CLM-RAD-CAUSES",
+        "CLM-RAD-FEATURES",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-AVNRT-ECG",
+        "CLM-RU-SVT-INAPPROPRIATE-ST",
+        "CLM-RU-SVT-SINUS-TACHY-DEF",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-RU-SVT-ST-COMPENSATORY",
+        "CLM-RU-SVT-ST-TRIGGERS",
+        "CLM-RVH-FEATURES",
+        "CLM-SINUS-TACHY",
+        "CLM-SINUS-TACHY-SECONDARY",
+        "CLM-SVT-PAROXYSMAL",
+        "CLM-UDMI4-TABLE3"
+      ],
+      "criteria_ids": [
+        "CRIT-AXIS-NORMAL",
+        "CRIT-RAD",
+        "CRIT-SINUS-TACHY"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовая тахикардия». Частота более 100 в мин у взрослых в покое, у детей — выше возрастной нормы. Зубец P синусовый: положительный в I, II и aVF, двухфазный или отрицательный в V1. «Отклонение электрической оси вправо». Ось QRS более +90°. QRS отрицательный в I и положительный в II, III, aVF. Типичная ошибка: ограничиться словами «синусовая тахикардия» и не искать причину: лихорадку, анемию, гипоксию, тромбоэмболию и другие.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-004"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-004",
+              "label": "Синусовая тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-TACHY",
+                  "CLM-RU-SVT-SINUS-TACHY-ECG"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: частота более 100 в мин у взрослых в покое, у детей — выше возрастной нормы. Зубец P синусовый: положительный в I, II и aVF, двухфазный или отрицательный в V1."
+              }
+            },
+            {
+              "id": "DX-003",
+              "label": "Синусовая брадикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-BRADY",
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм реже 60 в мин, каждый зубец P проведён."
+              }
+            },
+            {
+              "id": "DX-005",
+              "label": "Миграция водителя ритма предсердий в пределах синусового узла",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-WAP-MIGRATION",
+                  "CLM-WAP-VS-MAT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: форма зубцов P меняется при частоте менее 100 в мин."
+              }
+            },
+            {
+              "id": "DX-002",
+              "label": "Синусовая аритмия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-ARRHYTHMIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-TACHY",
+                  "CLM-RU-SVT-SINUS-TACHY-ECG"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Синусовая тахикардия» (синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-065"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-066",
+              "label": "Недостаточное нарастание амплитуды зубца R",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PRWP-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: R в V3 не выше 3 мм, патологических Q нет."
+              }
+            },
+            {
+              "id": "DX-064",
+              "label": "Отклонение электрической оси влево",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LAD-FEATURES",
+                  "CLM-LAD-CAUSES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось левее −30°: QRS положительный в I, отрицательный в II."
+              }
+            },
+            {
+              "id": "DX-065",
+              "label": "Отклонение электрической оси вправо",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAD-FEATURES",
+                  "CLM-RAD-CAUSES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: ось QRS более +90°. QRS отрицательный в I и положительный в II, III, aVF."
+              }
+            },
+            {
+              "id": "DX-067",
+              "label": "Низкая амплитуда в отведениях от конечностей",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в отведениях от конечностей меньше 5 мм."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAD-FEATURES",
+                  "CLM-RAD-CAUSES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Отклонение электрической оси вправо» (ось правее +90°: QRS отрицательный в I, положительный в aVF)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-108",
+              "label": "Высокие остроконечные зубцы T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-T-PEAKED-HYPERACUTE"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: узкие симметричные острые T."
+              }
+            },
+            {
+              "id": "DX-106",
+              "label": "Неспецифические изменения ST-T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: изменения ST и T ниже порогов ишемии, причина не видна."
+              }
+            },
+            {
+              "id": "DX-110",
+              "label": "Увеличение зубца U",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-U-PROMINENT",
+                  "CLM-U-WAVE-NORMAL"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: отдельный высокий зубец после T, лучше виден в V2–V3."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-T-PEAKED-HYPERACUTE",
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T",
+                  "CLM-U-PROMINENT",
+                  "CLM-U-WAVE-NORMAL"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Высокие остроконечные зубцы T» (узкие симметричные острые T); «Неспецифические изменения ST-T» (изменения ST и T ниже порогов ишемии, причина не видна); «Увеличение зубца U» (отдельный высокий зубец после T, лучше виден в V2–V3)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "EXT-13",
+              "label": "ЭКГ-признаки ТЭЛА и ограничения диагностической значимости",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо."
+              }
+            },
+            {
+              "id": "EXT-18",
+              "label": "Нормальная ЭКГ",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1",
+                  "CLM-PE-FEATURES",
+                  "CLM-NSR-FEATURES",
+                  "CLM-PR-INTERVAL",
+                  "CLM-QRS-WIDTH",
+                  "CLM-AXIS-RANGES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3); «ЭКГ-признаки ТЭЛА и ограничения диагностической значимости» (синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо); «Нормальная ЭКГ» (синусовый ритм 60–100 в мин, PR 120–200 мс, QRS не шире 100 мс, ось от −30° до +90°)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-chapman-JS00217-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 003",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

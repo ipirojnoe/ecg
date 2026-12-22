@@ -1,0 +1,29 @@
+{
+  "numTotalTests": 3,
+  "testResults": [
+    {
+      "name": "/repo/acceptance/ts/unit/grading.boundaries.test.ts",
+      "status": "passed",
+      "message": "",
+      "assertionResults": [
+        { "ancestorTitles": ["[CHK-TS-05] grading"], "title": "tolerance boundary", "status": "passed" },
+        { "ancestorTitles": ["[CHK-TS-05] grading"], "title": "partial credit", "status": "passed" }
+      ]
+    },
+    {
+      "name": "/repo/acceptance/ts/unit/format.ru.test.ts",
+      "status": "passed",
+      "message": "",
+      "assertionResults": [
+        { "ancestorTitles": [], "title": "[CHK-TS-01] plural forms", "status": "passed" },
+        { "ancestorTitles": [], "title": "[CHK-TS-01] thin space", "status": "failed" }
+      ]
+    },
+    {
+      "name": "/repo/acceptance/ts/unit/routes.contract.test.ts",
+      "status": "failed",
+      "message": "Cannot find module '../../../src/app/routes'",
+      "assertionResults": []
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS12436",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "IIAVBII",
+        "code": "426183003",
+        "name": "mobitz type II atrioventricular block"
+      },
+      {
+        "acronym": "SR",
+        "code": "426783006",
+        "name": "Sinus Rhythm"
+      },
+      {
+        "acronym": "3AVB",
+        "code": "27885002",
+        "name": "3 degree atrioventricular block"
+      },
+      {
+        "acronym": "JEB",
+        "code": "426995002",
+        "name": "junctional escape beat"
+      },
+      {
+        "acronym": "CRBBB",
+        "code": "713427006",
+        "name": "complete right bundle branch block"
+      }
+    ],
+    "snomed_codes": [
+      "426183003",
+      "426783006",
+      "27885002",
+      "426995002",
+      "713427006"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "metadata": {
+    "age": "83",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS12436",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426783006: Sinus Rhythm",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426783006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426783006 Sinus Rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426995002: junctional escape beat. JEB junctional escape beat.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426995002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional escape complexes",
+      "name_ru": "АВ-узловые выскальзывающие комплексы",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426995002 junctional escape beat",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-024"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 426183003: mobitz type II atrioventricular block. Mobitz type II atrioventricular block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-426183003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block, Mobitz type II",
+      "name_ru": "АВ-блокада II степени типа Мобитц II",
+      "source_field": "labels.conditions[].code",
+      "source_label": "426183003 mobitz type II atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-044"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 27885002: 3 degree atrioventricular block. 3AVB complete heart block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-27885002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete third-degree AV block",
+      "name_ru": "Полная АВ-блокада III степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "27885002 3 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-047"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 713427006: complete right bundle branch block. complete right bundle branch block.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-713427006",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete right bundle branch block",
+      "name_ru": "Полная блокада правой ножки пучка Гиса",
+      "source_field": "labels.conditions[].code",
+      "source_label": "713427006 complete right bundle branch block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-070"
+    }
+  ],
+  "original_files_fingerprint_sha256": "af3f73afca8841f5b69a99245aa561deb15be097e9ce00e4c406f2841890fdde",
+  "original_id": "JS12436",
+  "prepared_files_fingerprint_sha256": "1bd7310ffca0adefd03283b590cbb068c1fd3cdd57e3cf3dec8a2a15afc8fc34",
+  "prepared_signal_sha256": "6c60d36440fab85f8786c1d3bbf358ce4c8a9fd7eb5d140b84ba0243043fe88b",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS12436.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/13/130/JS12436.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

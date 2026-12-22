@@ -1,0 +1,140 @@
+{
+  "$defs": {
+    "CurriculumModule": {
+      "additionalProperties": false,
+      "properties": {
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "criteria_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Criteria Ids",
+          "type": "array"
+        },
+        "error_review": {
+          "additionalProperties": true,
+          "title": "Error Review",
+          "type": "object"
+        },
+        "estimated_minutes": {
+          "title": "Estimated Minutes",
+          "type": "integer"
+        },
+        "examples": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Examples",
+          "type": "array"
+        },
+        "level": {
+          "title": "Level",
+          "type": "integer"
+        },
+        "module_id": {
+          "title": "Module Id",
+          "type": "string"
+        },
+        "order": {
+          "title": "Order",
+          "type": "integer"
+        },
+        "practice_case_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Practice Case Ids",
+          "type": "array"
+        },
+        "quiz": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Quiz",
+          "type": "array"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        },
+        "theory": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Theory",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "module_id",
+        "level",
+        "order",
+        "title",
+        "summary",
+        "estimated_minutes",
+        "theory",
+        "examples",
+        "practice_case_ids",
+        "quiz",
+        "error_review",
+        "criteria_ids",
+        "claim_ids"
+      ],
+      "title": "CurriculumModule",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "levels": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Levels",
+      "type": "array"
+    },
+    "module_count": {
+      "title": "Module Count",
+      "type": "integer"
+    },
+    "modules": {
+      "items": {
+        "$ref": "#/$defs/CurriculumModule"
+      },
+      "title": "Modules",
+      "type": "array"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "title",
+    "levels",
+    "module_count",
+    "modules"
+  ],
+  "title": "CurriculumDoc",
+  "type": "object"
+}

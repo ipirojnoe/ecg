@@ -1,0 +1,614 @@
+{
+  "case_id": "case-ptbxl-1222",
+  "claim_ids": [
+    "CLM-1AVB",
+    "CLM-AHA4-ISOLATED-T",
+    "CLM-AHA4-MINOR-T",
+    "CLM-AHA4-PRIMARY-REPOL",
+    "CLM-AHA4-ST-DEP",
+    "CLM-AHA4-T-LATERAL-NEG",
+    "CLM-AHA4-T-LOW",
+    "CLM-AHA4-TWAVE-REPORT",
+    "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+    "CLM-FIXED-AVB",
+    "CLM-ISCHEMIA-ST",
+    "CLM-J-DEPRESSION",
+    "CLM-MOBITZ1",
+    "CLM-MOBITZ1-MECH-PROGNOSIS",
+    "CLM-MOBITZ2",
+    "CLM-PAC-HIDDEN-ABERRANT",
+    "CLM-PERSISTENT-JUVENILE-T",
+    "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+    "CLM-RU-BRADY-AVB-1-DEF",
+    "CLM-RU-BRADY-AVB-2-DEF",
+    "CLM-RU-BRADY-AVB-DEF",
+    "CLM-RU-BRADY-AVB-LEVEL",
+    "CLM-RU-BRADY-CAUSES",
+    "CLM-RU-BRADY-DX-CRITERIA",
+    "CLM-RU-BRADY-MOBITZ1-DEF",
+    "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+    "CLM-RU-BRADY-NOCTURNAL-MOBITZ1",
+    "CLM-RU-NSTE-NONSPECIFIC",
+    "CLM-RU-NSTE-SERIAL-ECG"
+  ],
+  "clinical_context": {
+    "age_display": "71 год",
+    "height_cm": 178,
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [
+      {
+        "original": "baseline_drift=, v1,2",
+        "text": "Дрейф изолинии: V1, 2",
+        "translation_status": "dictionary"
+      }
+    ],
+    "sex_display": "мужской",
+    "source_comments": [],
+    "weight_kg": 83
+  },
+  "criteria_ids": [
+    "CRIT-AVB-MOBITZ1",
+    "CRIT-NONSPECIFIC-STT"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 38,
+  "ecg_id": "ptbxl-1222",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "SRTH MBZI",
+        "original": "Sinus rhythm with 2nd degree AV block (Mobitz I)",
+        "text_ru": "Синусовый ритм, с АВ-блокадой II степени типа Мобитц I"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Second-degree AV block without type; the subtype is taken from the physician report (Wenckebach / Mobitz II / 2:1 / 3:1 or higher), otherwise unresolved for the expert.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-2AVB",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Second-degree AV block, Mobitz type I",
+      "name_ru": "АВ-блокада II степени типа Мобитц I",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "2AVB",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-043"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Non-diagnostic T-wave abnormalities map to non-specific ST-T changes.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-scp-NDT",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "scp_acceptance": "likelihood_100",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]",
+      "source_label": "NDT",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "71.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "5402",
+    "sex": "0"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_st_t",
+            "reference": {
+              "correct_ids": [
+                "ST_T_NONSPECIFIC"
+              ],
+              "evidence": "labels.scp_codes: NDT=100",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-1222-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-1222.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "6c6d3995db44768e3a304e2a44b84fa55e7065292b2f8a28ff4c06096564e440",
+    "original_id": "1222",
+    "prepared_signal_sha256": "4e83b4f3b96e1ebf999af36f9c14c3605b718157ff18238c1050412ffef12b04",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/01000/01222_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": null,
+    "infarction_stadium1": null,
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "SRTH",
+        "MBZI",
+        "AB"
+      ],
+      "statements_ext": [
+        "('SRTH', 100.0)",
+        "('MBZI', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "there is second degree av block of wenckebach type. otherwise no definite pathology.",
+    "scp_codes": {
+      "2AVB": 100.0,
+      "NDT": 100.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Аномалии проведения в АВ-соединении",
+    "Изменения сегмента ST, зубцов T и U"
+  ],
+  "sections": [
+    "II",
+    "IX"
+  ],
+  "source_ids": [
+    "aha-2009-part4",
+    "esc-2023-acs",
+    "litfl-av-block-2nd-degree-fixed-ratio-blocks",
+    "litfl-av-block-2nd-degree-mobitz-i-wenckebach-phenomenon",
+    "litfl-av-block-2nd-degree-mobitz-ii-hay-block",
+    "litfl-first-degree-heart-block-ecg-library",
+    "litfl-j-point-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-t-wave-ecg-library",
+    "minzdrav-2025-bradyarrhythmias",
+    "rko-2024-nste-acs"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-1AVB",
+        "CLM-AHA4-ISOLATED-T",
+        "CLM-AHA4-MINOR-T",
+        "CLM-AHA4-PRIMARY-REPOL",
+        "CLM-AHA4-ST-DEP",
+        "CLM-AHA4-T-LATERAL-NEG",
+        "CLM-AHA4-T-LOW",
+        "CLM-AHA4-TWAVE-REPORT",
+        "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+        "CLM-FIXED-AVB",
+        "CLM-ISCHEMIA-ST",
+        "CLM-J-DEPRESSION",
+        "CLM-MOBITZ1",
+        "CLM-MOBITZ1-MECH-PROGNOSIS",
+        "CLM-MOBITZ2",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PERSISTENT-JUVENILE-T",
+        "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+        "CLM-RU-BRADY-AVB-1-DEF",
+        "CLM-RU-BRADY-AVB-2-DEF",
+        "CLM-RU-BRADY-AVB-DEF",
+        "CLM-RU-BRADY-AVB-LEVEL",
+        "CLM-RU-BRADY-CAUSES",
+        "CLM-RU-BRADY-DX-CRITERIA",
+        "CLM-RU-BRADY-MOBITZ1-DEF",
+        "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+        "CLM-RU-BRADY-NOCTURNAL-MOBITZ1",
+        "CLM-RU-NSTE-NONSPECIFIC",
+        "CLM-RU-NSTE-SERIAL-ECG"
+      ],
+      "criteria_ids": [
+        "CRIT-AVB-MOBITZ1",
+        "CRIT-NONSPECIFIC-STT"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «АВ-блокада II степени типа Мобитц I». PR удлиняется от комплекса к комплексу, затем QRS выпадает. PR самый длинный перед выпадением и самый короткий сразу после него. «Неспецифические изменения ST-T». Смещение ST меньше 0,05 мВ или инверсия T меньше 0,1 мВ. Причину по форме изменений назвать нельзя. Типичная ошибка: сравнить только соседние PR и не увидеть нарастания. Надёжнее сравнить последний PR перед паузой с первым после неё.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-043"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-042",
+              "label": "АВ-блокада I степени",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-1AVB",
+                  "CLM-RU-BRADY-AVB-1-DEF"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: PR более 200 мс, каждый P проведён."
+              }
+            },
+            {
+              "id": "DX-043",
+              "label": "АВ-блокада II степени типа Мобитц I",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-MOBITZ1"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: PR удлиняется от комплекса к комплексу, затем QRS выпадает. PR самый длинный перед выпадением и самый короткий сразу после него."
+              }
+            },
+            {
+              "id": "DX-045",
+              "label": "АВ-блокада II степени с проведением 2:1",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-FIXED-AVB"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: на каждый QRS приходится ровно два зубца P."
+              }
+            },
+            {
+              "id": "DX-044",
+              "label": "АВ-блокада II степени типа Мобитц II",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-MOBITZ2"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: QRS выпадает, а PR остаётся постоянным."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-MOBITZ1"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «АВ-блокада II степени типа Мобитц I» (PR нарастает перед выпадением QRS и укорочен сразу после него)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-066",
+              "label": "Недостаточное нарастание амплитуды зубца R",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PRWP-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: R в V3 не выше 3 мм, патологических Q нет."
+              }
+            },
+            {
+              "id": "DX-059",
+              "label": "Изменения правого предсердия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RAE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: P высокий и острый, более 2,5 мм в нижних отведениях."
+              }
+            },
+            {
+              "id": "DX-067",
+              "label": "Низкая амплитуда в отведениях от конечностей",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в отведениях от конечностей меньше 5 мм."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PRWP-FEATURES",
+                  "CLM-RAE-FEATURES",
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Недостаточное нарастание амплитуды зубца R» (R в V3 не выше 3 мм, патологических Q нет); «Изменения правого предсердия» (P высокий и острый, более 2,5 мм в нижних отведениях); «Низкая амплитуда в отведениях от конечностей» (все QRS в отведениях от конечностей меньше 5 мм)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-106"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-105",
+              "label": "Изменения ST-T при подозрении на острый перикардит",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PERICARDITIS-FEATURES",
+                  "CLM-PR-SEGMENT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: распространённый вогнутый подъём ST с депрессией PR, реципрокная депрессия только в aVR и V1."
+              }
+            },
+            {
+              "id": "DX-104",
+              "label": "Изменения ST-T, связанные с нарушениями внутрижелудочкового проведения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-AHA4-SECONDARY-DIRECTION",
+                  "CLM-AHA4-SECONDARY-REPOL"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: QRS расширен, ST и T направлены противоположно ему."
+              }
+            },
+            {
+              "id": "DX-107",
+              "label": "Постэкстрасистолические изменения зубца T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-POSTEXTRASYSTOLIC-T"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: T изменён только в первом комплексе после экстрасистолы."
+              }
+            },
+            {
+              "id": "DX-106",
+              "label": "Неспецифические изменения ST-T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: смещение ST меньше 0,05 мВ или инверсия T меньше 0,1 мВ. Причину по форме изменений назвать нельзя."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RU-NSTE-NONSPECIFIC",
+                  "CLM-AHA4-MINOR-T"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Неспецифические изменения ST-T» (изменения ST и T ниже порогов ишемии, причина не видна)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-13",
+              "label": "ЭКГ-признаки ТЭЛА и ограничения диагностической значимости",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо."
+              }
+            },
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "DX-113",
+              "label": "Артефакты, обусловленные тремором",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-TREMOR-AF-MIMIC"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: изолиния дрожит, но ритм регулярный и в части отведений видны P."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PE-FEATURES",
+                  "CLM-BRUGADA-TYPE1",
+                  "CLM-TREMOR-AF-MIMIC"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «ЭКГ-признаки ТЭЛА и ограничения диагностической значимости» (синусовая тахикардия и признаки перегрузки правого желудочка: отрицательные T в V1–V4, отклонение оси вправо); «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3); «Артефакты, обусловленные тремором» (изолиния дрожит, но ритм регулярный и в части отведений видны P)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 100,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-ptbxl-1222-diagnosis",
+      "type": "grouped_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 038",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

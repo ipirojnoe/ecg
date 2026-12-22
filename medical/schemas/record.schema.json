@@ -1,0 +1,282 @@
+{
+  "$defs": {
+    "PreparedSignal": {
+      "additionalProperties": true,
+      "description": "Only the checksum is contracted here; the other keys describe the published binary.",
+      "properties": {
+        "sha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "title": "Sha256",
+          "type": "string"
+        }
+      },
+      "required": [
+        "sha256"
+      ],
+      "title": "PreparedSignal",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "annotation_files": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Annotation Files",
+      "type": "array"
+    },
+    "annotation_summary": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Annotation Summary"
+    },
+    "calibration": {
+      "additionalProperties": {
+        "items": {},
+        "type": "array"
+      },
+      "title": "Calibration",
+      "type": "object"
+    },
+    "dataset_doi": {
+      "title": "Dataset Doi",
+      "type": "string"
+    },
+    "dataset_id": {
+      "title": "Dataset Id",
+      "type": "string"
+    },
+    "dataset_title": {
+      "title": "Dataset Title",
+      "type": "string"
+    },
+    "dataset_url": {
+      "title": "Dataset Url",
+      "type": "string"
+    },
+    "dataset_version": {
+      "title": "Dataset Version",
+      "type": "string"
+    },
+    "duration_seconds": {
+      "title": "Duration Seconds",
+      "type": "number"
+    },
+    "ecg_id": {
+      "title": "Ecg Id",
+      "type": "string"
+    },
+    "expert_review_status": {
+      "title": "Expert Review Status",
+      "type": "string"
+    },
+    "label_suggested_taxonomy_ids": {
+      "default": [],
+      "items": {
+        "additionalProperties": {
+          "type": "string"
+        },
+        "type": "object"
+      },
+      "title": "Label Suggested Taxonomy Ids",
+      "type": "array"
+    },
+    "labels": {
+      "additionalProperties": true,
+      "title": "Labels",
+      "type": "object"
+    },
+    "leads": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Leads",
+      "type": "array"
+    },
+    "license": {
+      "title": "License",
+      "type": "string"
+    },
+    "license_url": {
+      "title": "License Url",
+      "type": "string"
+    },
+    "mapping_status": {
+      "default": null,
+      "title": "Mapping Status"
+    },
+    "metadata": {
+      "additionalProperties": true,
+      "title": "Metadata",
+      "type": "object"
+    },
+    "n_leads": {
+      "title": "N Leads",
+      "type": "integer"
+    },
+    "n_samples": {
+      "title": "N Samples",
+      "type": "integer"
+    },
+    "normalized_diagnoses": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Normalized Diagnoses",
+      "type": "array"
+    },
+    "original_files": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Original Files",
+      "type": "array"
+    },
+    "original_files_fingerprint_sha256": {
+      "title": "Original Files Fingerprint Sha256",
+      "type": "string"
+    },
+    "original_id": {
+      "title": "Original Id",
+      "type": "string"
+    },
+    "prepared_files_fingerprint_sha256": {
+      "title": "Prepared Files Fingerprint Sha256",
+      "type": "string"
+    },
+    "prepared_signal": {
+      "$ref": "#/$defs/PreparedSignal"
+    },
+    "prepared_signal_sha256": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Prepared Signal Sha256"
+    },
+    "publish_permission": {
+      "title": "Publish Permission",
+      "type": "string"
+    },
+    "sampling_frequency_hz": {
+      "title": "Sampling Frequency Hz",
+      "type": "number"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "segments": {
+      "default": null,
+      "title": "Segments"
+    },
+    "signal": {
+      "additionalProperties": true,
+      "title": "Signal",
+      "type": "object"
+    },
+    "source_format": {
+      "title": "Source Format",
+      "type": "string"
+    },
+    "source_header_comments": {
+      "default": [],
+      "items": {},
+      "title": "Source Header Comments",
+      "type": "array"
+    },
+    "source_record_path": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source Record Path"
+    },
+    "source_url": {
+      "title": "Source Url",
+      "type": "string"
+    },
+    "transforms": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Transforms",
+      "type": "array"
+    },
+    "units": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Units",
+      "type": "array"
+    },
+    "unmapped_raw_labels": {
+      "default": [],
+      "items": {},
+      "title": "Unmapped Raw Labels",
+      "type": "array"
+    },
+    "verification_status": {
+      "title": "Verification Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "ecg_id",
+    "dataset_id",
+    "dataset_version",
+    "original_id",
+    "source_url",
+    "original_files",
+    "original_files_fingerprint_sha256",
+    "prepared_signal",
+    "prepared_files_fingerprint_sha256",
+    "sampling_frequency_hz",
+    "duration_seconds",
+    "n_samples",
+    "n_leads",
+    "leads",
+    "units",
+    "calibration",
+    "source_format",
+    "signal",
+    "labels",
+    "metadata",
+    "normalized_diagnoses",
+    "license",
+    "verification_status",
+    "dataset_title",
+    "dataset_url",
+    "dataset_doi",
+    "license_url",
+    "expert_review_status",
+    "publish_permission",
+    "transforms",
+    "annotation_files"
+  ],
+  "title": "RecordDoc",
+  "type": "object"
+}

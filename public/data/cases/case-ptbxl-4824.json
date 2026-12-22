@@ -1,0 +1,418 @@
+{
+  "case_id": "case-ptbxl-4824",
+  "claim_ids": [
+    "CLM-AHA3-RBBB-QRS",
+    "CLM-AHA6-INFERIOR-RCA-LCX",
+    "CLM-AHA6-POSTERIOR-TERM",
+    "CLM-AHA6-RECIPROCAL-LEAD-PAIRS",
+    "CLM-AHA6-RV-V4R",
+    "CLM-AHA6-V1V2-STD-POST-LAT",
+    "CLM-BER-FEATURES",
+    "CLM-ESC-ACS-EXTRA-LEADS",
+    "CLM-ESC-ACS-POSTERIOR-RV",
+    "CLM-HIGH-LATERAL-MI",
+    "CLM-INFERIOR-COMPLICATIONS",
+    "CLM-INFERIOR-MI",
+    "CLM-ISCHEMIA-ST",
+    "CLM-PERICARDITIS-FEATURES",
+    "CLM-POSTERIOR-MI",
+    "CLM-POSTERIOR-MIRROR",
+    "CLM-POSTERIOR-MISSED",
+    "CLM-PR-SEGMENT",
+    "CLM-RBBB-FEATURES",
+    "CLM-RU-STEMI-EXTRA-LEADS",
+    "CLM-RU-STEMI-LOCALIZATION",
+    "CLM-RU-STEMI-NECROSIS",
+    "CLM-RU-STEMI-NONDIAG-ECG",
+    "CLM-RU-STEMI-REPERFUSION",
+    "CLM-RU-STEMI-RV-V3R-V4R",
+    "CLM-RVH-FEATURES",
+    "CLM-UDMI4-LAD-AVR",
+    "CLM-UDMI4-POSTERIOR-LEADS",
+    "CLM-UDMI4-POSTERIOR-V1V3",
+    "CLM-UDMI4-TABLE3"
+  ],
+  "clinical_context": {
+    "age_display": "80 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-Q-WAVE-PATH",
+    "CRIT-STE-THRESHOLD"
+  ],
+  "dataset_id": "ptb-xl",
+  "dataset_version": "1.0.3",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 140,
+  "ecg_id": "ptbxl-4824",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "AVR",
+      "AVL",
+      "AVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "machine_statements": {
+    "source": "12sl",
+    "statements": [
+      {
+        "code": "JUNCT-R",
+        "original": "Junctional rhythm",
+        "text_ru": "Ритм из АВ-соединения"
+      },
+      {
+        "code": "IPMI AU",
+        "original": "Inferior-posterior infarct , age undetermined",
+        "text_ru": "Нижнезадний инфаркт, давность не определена"
+      },
+      {
+        "code": "AB",
+        "original": "Abnormal ECG",
+        "text_ru": "ЭКГ отклоняется от нормы"
+      }
+    ]
+  },
+  "max_score": 100,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "infarction_stadium1": "Stadium II",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-mi-IPMI-acute",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Inferior myocardial infarction, acute or subacute",
+      "name_ru": "Нижний инфаркт, острая или подострая стадия",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_label": "IPMI (Stadium II)",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-091"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "infarction_stadium1": "Stadium II",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ptb-mi-IPMI-acute",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Posterior myocardial infarction, acute or subacute",
+      "name_ru": "Задний инфаркт, острая или подострая стадия",
+      "scp_likelihood": 100.0,
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_label": "IPMI (Stadium II)",
+      "source_label_field": "labels.scp_codes",
+      "taxonomy_id": "DX-093"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "80.0",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "15971",
+    "sex": "0"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ptbxl-4824-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ptbxl-4824.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/kfzx-aw45",
+    "dataset_url": "https://physionet.org/content/ptb-xl/1.0.3/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ptb-xl/1.0.3/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "a78ea4c2f9c394099e806c78ba55bdf8b3c104d19fbf647da21ce788fa197b66",
+    "original_id": "4824",
+    "prepared_signal_sha256": "ab5c05163faab26f24cb60691bc47b5ee8643320e6cd5f569ccb329016d6aa3c",
+    "source_url": "https://physionet.org/files/ptb-xl/1.0.3/records500/04000/04824_hr.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "extra_beats": null,
+    "heart_axis": "LAD",
+    "infarction_stadium1": "Stadium II",
+    "infarction_stadium2": null,
+    "initial_autogenerated_report": "False",
+    "pacemaker": null,
+    "ptbxlplus_12sl": {
+      "source": "PTB-XL+ v1.0.1 labels/12sl_statements.csv (Marquette 12SL automatic statements, not physician labels)",
+      "statements": [
+        "JUNCT-R",
+        "IPMI",
+        "AU",
+        "AB"
+      ],
+      "statements_ext": [
+        "('JUNCT-R', 100.0)",
+        "('IPMI;AU', 100.0)",
+        "('AB', 100.0)"
+      ]
+    },
+    "report": "kammerrhythmus linkslagetyp av-block iii. grades subakuter infarkt sicher (inferior,posterior) path. ekg",
+    "scp_codes": {
+      "IPMI": 100.0
+    },
+    "second_opinion": "False",
+    "validated_by_human": "True"
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Инфаркт миокарда с зубцом Q"
+  ],
+  "sections": [
+    "VIII"
+  ],
+  "source_ids": [
+    "aha-2009-part3",
+    "aha-2009-part6",
+    "esc-2023-acs",
+    "litfl-benign-early-repolarisation-ecg-library",
+    "litfl-high-lateral-stemi-ecg-library",
+    "litfl-inferior-stemi-ecg-library",
+    "litfl-myocardial-ischaemia-ecg-library",
+    "litfl-pericarditis-ecg-library",
+    "litfl-posterior-myocardial-infarction-ecg-library",
+    "litfl-pr-segment-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-right-ventricular-hypertrophy-rvh-ecg-library",
+    "minzdrav-2024-stemi",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA6-INFERIOR-RCA-LCX",
+        "CLM-AHA6-POSTERIOR-TERM",
+        "CLM-AHA6-RECIPROCAL-LEAD-PAIRS",
+        "CLM-AHA6-RV-V4R",
+        "CLM-AHA6-V1V2-STD-POST-LAT",
+        "CLM-BER-FEATURES",
+        "CLM-ESC-ACS-EXTRA-LEADS",
+        "CLM-ESC-ACS-POSTERIOR-RV",
+        "CLM-HIGH-LATERAL-MI",
+        "CLM-INFERIOR-COMPLICATIONS",
+        "CLM-INFERIOR-MI",
+        "CLM-ISCHEMIA-ST",
+        "CLM-PERICARDITIS-FEATURES",
+        "CLM-POSTERIOR-MI",
+        "CLM-POSTERIOR-MIRROR",
+        "CLM-POSTERIOR-MISSED",
+        "CLM-PR-SEGMENT",
+        "CLM-RBBB-FEATURES",
+        "CLM-RU-STEMI-EXTRA-LEADS",
+        "CLM-RU-STEMI-LOCALIZATION",
+        "CLM-RU-STEMI-NECROSIS",
+        "CLM-RU-STEMI-NONDIAG-ECG",
+        "CLM-RU-STEMI-REPERFUSION",
+        "CLM-RU-STEMI-RV-V3R-V4R",
+        "CLM-RVH-FEATURES",
+        "CLM-UDMI4-LAD-AVR",
+        "CLM-UDMI4-POSTERIOR-LEADS",
+        "CLM-UDMI4-POSTERIOR-V1V3",
+        "CLM-UDMI4-TABLE3"
+      ],
+      "correct_ids": [
+        "DX-091",
+        "DX-093"
+      ],
+      "criteria_ids": [
+        "CRIT-Q-WAVE-PATH",
+        "CRIT-STE-THRESHOLD"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Нижний инфаркт, острая или подострая стадия». Подъём ST в II, III и aVF. Реципрокная депрессия ST в aVL. «Задний инфаркт, острая или подострая стадия». В V1–V3 горизонтальная депрессия ST и положительные T. В V2 преобладает широкий R. Подъём ST в V7–V9 подтверждает диагноз. Типичная ошибка: не снять правые грудные отведения и пропустить инфаркт правого желудочка.",
+      "options": [
+        {
+          "id": "DX-092",
+          "label": "Нижний инфаркт, рубцовые изменения или неопределённая давность",
+          "rationale": {
+            "claim_ids": [
+              "CLM-UDMI4-TABLE3"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: патологический Q не менее чем в двух из отведений II, III, aVF."
+          }
+        },
+        {
+          "id": "DX-090",
+          "label": "Боковой инфаркт, рубцовые изменения или неопределённая давность",
+          "rationale": {
+            "claim_ids": [
+              "CLM-UDMI4-TABLE3"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: патологический Q в I, aVL, V5–V6 без острого подъёма ST."
+          }
+        },
+        {
+          "id": "DX-094",
+          "label": "Задний инфаркт, рубцовые изменения или неопределённая давность",
+          "rationale": {
+            "claim_ids": [
+              "CLM-UDMI4-TABLE3"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: широкий высокий R и положительный T в V1–V2 без острых изменений ST."
+          }
+        },
+        {
+          "id": "DX-093",
+          "label": "Задний инфаркт, острая или подострая стадия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-POSTERIOR-MI",
+              "CLM-POSTERIOR-MIRROR",
+              "CLM-ESC-ACS-POSTERIOR-RV"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: В V1–V3 горизонтальная депрессия ST и положительные T. В V2 преобладает широкий R. Подъём ST в V7–V9 подтверждает диагноз."
+          }
+        },
+        {
+          "id": "DX-091",
+          "label": "Нижний инфаркт, острая или подострая стадия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-INFERIOR-MI"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: подъём ST в II, III и aVF. Реципрокная депрессия ST в aVL."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-ptbxl-4824-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 140",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

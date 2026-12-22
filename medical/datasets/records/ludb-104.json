@@ -1,0 +1,348 @@
+{
+  "annotation_files": [
+    "data/104.i",
+    "data/104.ii",
+    "data/104.iii",
+    "data/104.avr",
+    "data/104.avl",
+    "data/104.avf",
+    "data/104.v1",
+    "data/104.v2",
+    "data/104.v3",
+    "data/104.v4",
+    "data/104.v5",
+    "data/104.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-104.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 72,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 408,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      13.0,
+      -23.0,
+      -36.0,
+      4.0,
+      24.0,
+      -29.0,
+      -12.0,
+      -12.0,
+      -21.0,
+      -27.0,
+      -18.0,
+      -17.0
+    ],
+    "gain_per_mv": [
+      3700.0,
+      1745.0,
+      5200.0,
+      1110.0,
+      4440.0,
+      3370.0,
+      2880.0,
+      2840.0,
+      3475.0,
+      1555.0,
+      1739.0,
+      1639.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-104",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.pacing=Pacemaker presence, undefined",
+      "taxonomy_id": "DX-034"
+    },
+    {
+      "source": "excluded label labels.pacing=Pacemaker presence, undefined",
+      "taxonomy_id": "DX-035"
+    },
+    {
+      "source": "excluded label labels.pacing=Pacemaker presence, undefined",
+      "taxonomy_id": "DX-038"
+    }
+  ],
+  "labels": {
+    "axis": [],
+    "conduction": [
+      "Iii degree av-block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [
+      "Pacemaker presence, undefined",
+      "P-synchrony",
+      "Unipolar ventricular pacing"
+    ],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "75",
+    "patient_id": "ludb-104",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label records unipolar ventricular pacing; effective capture is not separately annotated per beat and requires expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Single-chamber pacemaker: ventricular pacing with effective capture",
+      "name_ru": "Однокамерный стимулятор: стимуляция с эффективным захватом желудочков",
+      "source_field": "pacing",
+      "source_label": "Unipolar ventricular pacing",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-036"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label P-synchrony is interpreted as atrial-sensing/ventricular-pacing (P-synchronous ventricular pacing); dataset does not specify full NBG mode.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-029",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Dual-chamber pacemaker: atrial sensing and ventricular pacing",
+      "name_ru": "Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков",
+      "source_field": "pacing",
+      "source_label": "P-synchrony",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-011",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Complete third-degree AV block",
+      "name_ru": "Полная АВ-блокада III степени",
+      "source_field": "conduction",
+      "source_label": "Iii degree av-block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-047"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/104.hea",
+      "sha256": "30853c8d77117fc64df2358b9b0be5a2a67c87ad66f55c22d530708bfcfb5986",
+      "size_bytes": 662,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.hea"
+    },
+    {
+      "path": "data/104.dat",
+      "sha256": "e5f4bec2fbd0e2c0ce695f5d85a3ccb8db4fbe48bdb4ee1ae5528f2333054e32",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.dat"
+    },
+    {
+      "path": "data/104.i",
+      "sha256": "bbf08ee0e9d01032202f73c563984a66df6f66c3e68cc988eb41db6f10beec4b",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.i"
+    },
+    {
+      "path": "data/104.ii",
+      "sha256": "4007d57d03c4f738482e361e3977fc6291269157a9d29ef4744694beb68b633a",
+      "size_bytes": 86,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.ii"
+    },
+    {
+      "path": "data/104.iii",
+      "sha256": "b5ba6e6574d85fd2196301fe716d052fb26eb59ba3c68bc8420f79628562e479",
+      "size_bytes": 86,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.iii"
+    },
+    {
+      "path": "data/104.avr",
+      "sha256": "2169849b0b8fe8d90330a768364faeb7e86630c084f15c42c10e9f5c6edebf83",
+      "size_bytes": 86,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.avr"
+    },
+    {
+      "path": "data/104.avl",
+      "sha256": "c96716c71bc4e926813d1434e3a937baaf2d3a8018a99504d5c6bc7f4131e593",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.avl"
+    },
+    {
+      "path": "data/104.avf",
+      "sha256": "93bc1c990f842e0a04f46589c61b19e925606ab17431fcdcef348569d49c5f35",
+      "size_bytes": 86,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.avf"
+    },
+    {
+      "path": "data/104.v1",
+      "sha256": "0fc623ce4f47c6f5adaf9896731d6233c68daf9fcc6f672f0d86cef11a8c0f30",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.v1"
+    },
+    {
+      "path": "data/104.v2",
+      "sha256": "84810262ae0011cc9a25cc9b743a5613776ff9935989826390eb1407d6a1590a",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.v2"
+    },
+    {
+      "path": "data/104.v3",
+      "sha256": "fe1fdff3b8018de692d9b246561004107e815197805512ef881c0a1916af04db",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.v3"
+    },
+    {
+      "path": "data/104.v4",
+      "sha256": "a369019bf73154dfe4b621868e8475bf471d1c71016aa826fe2c4973c3b2f366",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.v4"
+    },
+    {
+      "path": "data/104.v5",
+      "sha256": "c0af76d8314ecd54311b3d74e93a0dccf5f6742cc4db4d9a219e54521766a2d8",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.v5"
+    },
+    {
+      "path": "data/104.v6",
+      "sha256": "3f76013dd00afa8142ca07276c0ea474d04ffdef770c66186058e85ce0d29f8d",
+      "size_bytes": 104,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/104.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "edfb5227d94c19910efecfeda34103938ae2cde7f305b2b9f7e3ed65f2961fe7",
+  "original_id": "104",
+  "prepared_files_fingerprint_sha256": "863433af953da82c881818f34d536c7c44dd1d841d929c1289d1671db4c3ac51",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-104.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "e5f4bec2fbd0e2c0ce695f5d85a3ccb8db4fbe48bdb4ee1ae5528f2333054e32",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-104.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 75",
+    "<sex>: F",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "III degree AV-block.",
+    "UNIpolar ventricular pacing.",
+    "P-synchrony."
+  ],
+  "source_record_path": "data/104",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/104.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.pacing",
+      "label": "Pacemaker presence, undefined"
+    }
+  ],
+  "verification_status": "source_verified"
+}

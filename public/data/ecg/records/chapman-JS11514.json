@@ -1,0 +1,162 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11514",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "AIVR",
+        "code": "61277005",
+        "name": "accelerated idioventricular rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "61277005"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "metadata": {
+    "age": "85",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11514",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 61277005: accelerated idioventricular rhythm. accelerated idioventricular rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-61277005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Accelerated idioventricular rhythm",
+      "name_ru": "Ускоренный идиовентрикулярный ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "61277005 accelerated idioventricular rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-031"
+    }
+  ],
+  "original_files_fingerprint_sha256": "c660079ebec64d7295aae2da890438b934bad4747dc873b3b3b0844ec22437ec",
+  "original_id": "JS11514",
+  "prepared_files_fingerprint_sha256": "514600137d624edb02ed15b3ef75781be5c845b914f3ceac518d4d126699f96e",
+  "prepared_signal_sha256": "dd69ac4626692490dfb068a2f91600e1fc2979818449a941caf3ca05cd3ef23b",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11514.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11514.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

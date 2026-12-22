@@ -1,0 +1,249 @@
+{
+  "schema_version": "1",
+  "purpose": "Deterministic rules for student-visible Russian text. Used by CHK-TEXT-01..03. Patterns are Python regular expressions, matched case-insensitively unless 'case_sensitive' is true. Terms marked 'expert_review' are NOT auto-failed; they are listed for the physician reviewer (medical/review/EXPERT_QUEUE.md).",
+  "internal_identifier_patterns": [
+    {
+      "id": "taxonomy-id",
+      "pattern": "\\b(DX|EXT)-\\d{2,3}\\b",
+      "case_sensitive": true,
+      "why": "Внутренний ID темы классификатора"
+    },
+    {
+      "id": "claim-id",
+      "pattern": "\\bCLM-[A-Z0-9-]+",
+      "case_sensitive": true,
+      "why": "Внутренний ID утверждения"
+    },
+    {
+      "id": "criterion-id",
+      "pattern": "\\bCRIT-[A-Z0-9-]+",
+      "case_sensitive": true,
+      "why": "Внутренний ID критерия"
+    },
+    {
+      "id": "case-id",
+      "pattern": "\\bcase-[a-z]+-[a-z0-9-]+",
+      "case_sensitive": true,
+      "why": "Внутренний ID кейса"
+    },
+    {
+      "id": "quiz-id",
+      "pattern": "\\bL\\d-M\\d(-Q\\d+)?\\b",
+      "case_sensitive": true,
+      "why": "Внутренний ID модуля/вопроса"
+    },
+    {
+      "id": "file-path",
+      "pattern": "(\\.json\\b|\\bmedical/|public/data|\\.atr\\b|\\.hea\\b|\\.dat\\b)",
+      "case_sensitive": false,
+      "why": "Путь к файлу/формат файла"
+    },
+    {
+      "id": "task-type",
+      "pattern": "\\b(multi_select|grouped_select|numeric_within_tolerance|partial_multi_select)\\b",
+      "case_sensitive": false,
+      "why": "Технический тип задания"
+    },
+    {
+      "id": "scoring-jargon",
+      "pattern": "(TP\\s*[−-]\\s*FP|\\bpartial scoring\\b)",
+      "case_sensitive": false,
+      "why": "Технический жаргон оценивания"
+    },
+    {
+      "id": "dataset-jargon",
+      "pattern": "\\b(likelihood|stadium|labels-only|source_label|scp_codes|statements_ext|not_expert_reviewed|source_label_explicit)\\b",
+      "case_sensitive": false,
+      "why": "Служебные поля датасетов"
+    },
+    {
+      "id": "snake-case",
+      "pattern": "\\b[a-z]+_[a-z_]+\\b",
+      "case_sensitive": true,
+      "why": "snake_case-идентификатор в тексте"
+    },
+    {
+      "id": "glued-words",
+      "pattern": "[а-яё][A-Z]{2,}",
+      "case_sensitive": true,
+      "why": "Склейка кириллицы и латиницы без пробела"
+    }
+  ],
+  "forbidden_terms": [
+    {
+      "id": "p-volna",
+      "pattern": "\\b[PQRSTU]-волн",
+      "preferred": "зубец P/Q/R/S/T/U",
+      "why": "Калька; в русской ЭКГ-терминологии — «зубец»"
+    },
+    {
+      "id": "volna-letter",
+      "pattern": "\\bволн(а|ы|у|е|ой|ам|ами|ах)?\\s+[PQRSTU]\\b",
+      "case_sensitive": false,
+      "preferred": "зубец P/Q/R/S/T/U",
+      "why": "«Волна» допустима только для f/F-волн, дельта-волны, волны Осборна, эпсилон-волны"
+    },
+    {
+      "id": "st-podem",
+      "pattern": "\\bST-под(ъ|ь)[её]м",
+      "preferred": "подъём (элевация) сегмента ST",
+      "why": "Калька"
+    },
+    {
+      "id": "st-depressia-calque",
+      "pattern": "\\bST-депресс",
+      "preferred": "депрессия сегмента ST",
+      "why": "Калька"
+    },
+    { "id": "podsubr", "pattern": "подсубр", "preferred": "подострая", "why": "Опечатка" },
+    {
+      "id": "irregularly-irregular",
+      "pattern": "нерегулярно\\s+нерегулярн",
+      "preferred": "абсолютно нерегулярный ритм (нерегулярные интервалы RR)",
+      "why": "Калька с irregularly irregular"
+    },
+    {
+      "id": "isoelectric-base",
+      "pattern": "изоэлектрическ\\w*\\s+баз",
+      "preferred": "изолиния",
+      "why": "Калька"
+    },
+    {
+      "id": "r-peak-time",
+      "pattern": "\\bR peak time\\b",
+      "preferred": "время внутреннего отклонения (время пика R)",
+      "why": "Английский термин"
+    },
+    {
+      "id": "bare-english-ecg-jargon",
+      "pattern": "\\b(varying|notch|slur|coved|strain|saddleback|downsloping|upsloping|beat|beats|rhythm strip|wandering)\\b",
+      "strip_parenthesized": true,
+      "preferred": "русский термин; латинский допускается только в скобках после русского",
+      "why": "Английский профессионализм без русского эквивалента"
+    }
+  ],
+  "expert_review_terms": [
+    {
+      "pattern": "детекци",
+      "note": "В отечественной литературе по ЭКС встречаются «детекция» и «чувствительность/восприятие». Выбор — за экспертом; до решения не блокируется."
+    },
+    {
+      "pattern": "острая или подострая стадия",
+      "note": "Стадийная модель ИМ (острая/подострая/рубцовая) vs терминология ОКСпST/ИМпST/ИМбпST клинических рекомендаций РФ — согласовать с экспертом."
+    },
+    {
+      "pattern": "Инфаркт миокарда с зубцом Q",
+      "note": "Название раздела VIII включает острые STEMI — проверить корректность названия."
+    }
+  ],
+  "english_run": {
+    "description": "A run of >= min_run consecutive Latin-alphabet words (after removing parenthesized text and whitelisted tokens breaking the run) is reported as untranslated English.",
+    "min_run": 3,
+    "whitelist": [
+      "P",
+      "Q",
+      "R",
+      "S",
+      "T",
+      "U",
+      "J",
+      "QRS",
+      "ST",
+      "PR",
+      "PQ",
+      "QT",
+      "QTc",
+      "RR",
+      "TP",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V3R",
+      "V4R",
+      "I",
+      "II",
+      "III",
+      "WPW",
+      "LGL",
+      "Bazett",
+      "Fridericia",
+      "Framingham",
+      "Hodges",
+      "Sgarbossa",
+      "Smith",
+      "Mobitz",
+      "Wenckebach",
+      "Torsades",
+      "de",
+      "pointes",
+      "Brugada",
+      "Sokolow",
+      "Lyon",
+      "Cornell",
+      "Romhilt",
+      "Estes",
+      "Osborn",
+      "Wellens",
+      "Winter",
+      "PhysioNet",
+      "PTB-XL",
+      "PTB-XL+",
+      "LUDB",
+      "MIT-BIH",
+      "QTDB",
+      "VFDB",
+      "Chapman",
+      "Shaoxing",
+      "Ningbo",
+      "ECG",
+      "Fragment",
+      "Database",
+      "AHA",
+      "ACC",
+      "ACCF",
+      "HRS",
+      "ESC",
+      "LITFL",
+      "UDMI",
+      "DOI",
+      "PMID",
+      "URL",
+      "CC",
+      "BY",
+      "ODC-By",
+      "ODC",
+      "By",
+      "12SL",
+      "Marquette",
+      "GE",
+      "DDD",
+      "VVI",
+      "AAI",
+      "VDD",
+      "DDI",
+      "VOO",
+      "AOO",
+      "rSr",
+      "rSR",
+      "RSR",
+      "Rs",
+      "rS",
+      "qR",
+      "QS",
+      "Qr",
+      "qRs",
+      "RS",
+      "et",
+      "al"
+    ]
+  }
+}

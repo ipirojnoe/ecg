@@ -1,0 +1,5 @@
+{
+  "policy": "Filled ONLY by a physician expert (decision D-02). Entry: exactly one of case_id (case), topic_id (knowledge card topic) or object_id (claim); reviewer, date (YYYY-MM-DD), verdict (approved | changes_requested | rejected), notes (non-empty). Contract: scripts/medical/models.py ExpertReview, medical/schemas/expert_reviews.schema.json. Nothing may be marked expert_reviewed without an approved entry here (INV-04); a rejected or changes_requested entry never permits it. No builder sets expert_reviewed yet; validators accept it only for a case with an approved case_id entry, while claims and cards must stay not_expert_reviewed until the pipeline applies their reviews.",
+  "reviews": [],
+  "schema_version": "1.0.0"
+}

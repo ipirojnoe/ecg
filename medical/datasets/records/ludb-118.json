@@ -1,0 +1,344 @@
+{
+  "annotation_files": [
+    "data/118.i",
+    "data/118.ii",
+    "data/118.iii",
+    "data/118.avr",
+    "data/118.avl",
+    "data/118.avf",
+    "data/118.v1",
+    "data/118.v2",
+    "data/118.v3",
+    "data/118.v4",
+    "data/118.v5",
+    "data/118.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-118.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 96,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 864,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -22.0,
+      -15.0,
+      6.0,
+      17.0,
+      -14.0,
+      -4.0,
+      -4.0,
+      -15.0,
+      -24.0,
+      -24.0,
+      -16.0,
+      -21.0
+    ],
+    "gain_per_mv": [
+      1455.0,
+      1415.0,
+      819.0,
+      1358.0,
+      1046.0,
+      832.0,
+      1975.0,
+      2208.0,
+      2040.0,
+      2919.0,
+      2635.0,
+      1649.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-118",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [
+      "Early repolarization syndrome"
+    ],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "57",
+    "patient_id": "ludb-118",
+    "sex": "M"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-other-050",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Isolated J-point elevation, early repolarization pattern",
+      "name_ru": "Изолированная элевация точки J, феномен ранней реполяризации",
+      "source_field": "other",
+      "source_label": "Early repolarization syndrome",
+      "source_label_field": "labels.other",
+      "taxonomy_id": "DX-096"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/118.hea",
+      "sha256": "0b14e19cd1e73f5c744cb7ea2a62b1e82433618752208788445514fb816972a7",
+      "size_bytes": 740,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.hea"
+    },
+    {
+      "path": "data/118.dat",
+      "sha256": "af0e6e8f17a0f5f20a6fff917a570cce9b6de5e7b92b60e87293283182e41357",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.dat"
+    },
+    {
+      "path": "data/118.i",
+      "sha256": "0fc7c3829104f767214dce0d264876d4658c35d5348d40a03ed9badbb9d5adc8",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.i"
+    },
+    {
+      "path": "data/118.ii",
+      "sha256": "276e77f621dfde162c6e12293784a71679611ac6bc9d42bdc46a58378159d106",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.ii"
+    },
+    {
+      "path": "data/118.iii",
+      "sha256": "0847a9780f49cb4644fac340a25378cea420035567f3c6e7c0f64fc22d9c7824",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.iii"
+    },
+    {
+      "path": "data/118.avr",
+      "sha256": "a7f29a689c0f7936b7cf044b05b89fae13b51ab37c6300526c88a75168fd573d",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.avr"
+    },
+    {
+      "path": "data/118.avl",
+      "sha256": "01b7bcd6ab3a0981d8ef83510ccce82ae1323ae41f38df489c3329bd74738841",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.avl"
+    },
+    {
+      "path": "data/118.avf",
+      "sha256": "e51148e52d266064b0fe85319585d805b47dad2b570fc25e35893fd53c5e7830",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.avf"
+    },
+    {
+      "path": "data/118.v1",
+      "sha256": "52e05f8f4ae7bd7f5575fc35689abf82cf4b91e0871b16170503e6f51b79f13d",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.v1"
+    },
+    {
+      "path": "data/118.v2",
+      "sha256": "ea81d3220043bc642f6129324d9ba56ecd1181d0f3742a76f1157ac3a9757ab6",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.v2"
+    },
+    {
+      "path": "data/118.v3",
+      "sha256": "a0c3a2964a5932d3c729fa16998b4670a4bcc23c1c9f97174689fb981cb67ab5",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.v3"
+    },
+    {
+      "path": "data/118.v4",
+      "sha256": "7d256a55cc4033a2bc92783e08f53f82534b100ae220c0c35c16253745f0c3ff",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.v4"
+    },
+    {
+      "path": "data/118.v5",
+      "sha256": "b23151226ffd5d02b8ad5e8a6c0c326a3d37f880d827eda5c814d0107d46a105",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.v5"
+    },
+    {
+      "path": "data/118.v6",
+      "sha256": "1aecf6ad955b6da759bb40efcf56d83a40a61cf6fb56dc635f3613f190a65944",
+      "size_bytes": 146,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/118.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "cd884d29c52d3f5819680b6b17ae91be5ca34f1620a63980547c7b1cac69bfe0",
+  "original_id": "118",
+  "prepared_files_fingerprint_sha256": "cef50b9cd9cd303df530c47224069c9b0c9d61fe7daaf3c435a706e287a4acb6",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-118.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "af0e6e8f17a0f5f20a6fff917a570cce9b6de5e7b92b60e87293283182e41357",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-118.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 57",
+    "<sex>: M",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "Electric axis of the heart: left axis deviation.",
+    "Left atrial hypertrophy.",
+    "Left ventricular hypertrophy.",
+    "Early repolarization syndrome."
+  ],
+  "source_record_path": "data/118",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/118.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

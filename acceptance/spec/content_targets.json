@@ -1,0 +1,133 @@
+{
+  "schema_version": "1",
+  "purpose": "Measurable content targets for CHK-CONT-01..03 and CHK-DATA-01..04. Numbers are decisions of the project owner; change them only on purpose, never to make a check pass.",
+  "key_topics": {
+    "description": "Clinically essential topics for a mixed student/resident audience. Each must have >= min_ecgs real ECGs (unless documented in medical/coverage/coverage_exceptions.json), at least one difficulty-1 case where it is the main finding, a complete card and at least one guideline-grade claim.",
+    "min_ecgs": 5,
+    "ids": [
+      "DX-001",
+      "DX-003",
+      "DX-004",
+      "DX-010",
+      "DX-019",
+      "DX-020",
+      "DX-026",
+      "DX-030",
+      "DX-032",
+      "DX-033",
+      "DX-042",
+      "DX-043",
+      "DX-044",
+      "DX-047",
+      "DX-049",
+      "DX-064",
+      "DX-065",
+      "DX-070",
+      "DX-072",
+      "DX-074",
+      "DX-078",
+      "DX-081",
+      "DX-083",
+      "DX-089",
+      "DX-091",
+      "DX-093",
+      "DX-109",
+      "DX-035",
+      "EXT-18"
+    ]
+  },
+  "coverage": {
+    "min_ecgs_per_mandatory_topic": 3,
+    "exceptions_file": "medical/coverage/coverage_exceptions.json",
+    "exception_required_fields": ["taxonomy_id", "reason", "searched_datasets", "max_available"],
+    "main_finding_max_other_findings": 1,
+    "main_finding_ignored_topics": ["DX-001", "DX-002"]
+  },
+  "sampling": {
+    "description": "12-lead PTB-XL records must be published from records500 (D-09).",
+    "ptb-xl_min_hz": 500
+  },
+  "data_budget": {
+    "public_data_max_mib": 80,
+    "max_single_signal_mib": 8
+  },
+  "cards": {
+    "description": "Completeness of knowledge cards for mandatory topics. A topic may be listed in medical/review/card_gaps.json (reason + searched_sources) when no verifiable source exists; gaps are capped.",
+    "gaps_file": "medical/review/card_gaps.json",
+    "max_gap_share": 0.1,
+    "key_topics_gaps_allowed": false,
+    "definition_min_chars": 80,
+    "mandatory_features_min": 2,
+    "differential_diagnosis_min": 2,
+    "common_mistakes_min": 1,
+    "recognition_algorithm_min": 2,
+    "clinical_significance_required": true,
+    "every_block_needs_claim": true
+  },
+  "sources": {
+    "max_educational_web_claim_share": 0.4,
+    "guideline_types": ["clinical_guideline", "scientific_statement", "consensus_document"],
+    "required_documents": [
+      {
+        "id": "minzdrav-stemi",
+        "title_pattern": "подъ[её]м\\w* сегмента ST",
+        "type": "clinical_guideline",
+        "min_claims": 3
+      },
+      {
+        "id": "minzdrav-nste-acs",
+        "title_pattern": "без подъ[её]ма сегмента ST",
+        "type": "clinical_guideline",
+        "min_claims": 2
+      },
+      {
+        "id": "minzdrav-af",
+        "title_pattern": "[Фф]ибрилляци\\w* и трепетани\\w* предсерди",
+        "type": "clinical_guideline",
+        "min_claims": 3
+      },
+      {
+        "id": "minzdrav-svt",
+        "title_pattern": "[Нн]аджелудочков\\w* тахикарди",
+        "type": "clinical_guideline",
+        "min_claims": 2
+      },
+      {
+        "id": "minzdrav-va",
+        "title_pattern": "[Жж]елудочков\\w* нарушени\\w* ритма",
+        "type": "clinical_guideline",
+        "min_claims": 2
+      },
+      {
+        "id": "minzdrav-brady",
+        "title_pattern": "[Бб]радиаритми",
+        "type": "clinical_guideline",
+        "min_claims": 3
+      },
+      {
+        "id": "udmi-4",
+        "title_pattern": "Fourth Universal Definition of Myocardial Infarction",
+        "type": "consensus_document",
+        "min_claims": 3
+      },
+      {
+        "id": "esc-acs",
+        "title_pattern": "[Aa]cute [Cc]oronary [Ss]yndromes",
+        "type": "clinical_guideline",
+        "min_claims": 2
+      },
+      {
+        "id": "esc-af",
+        "title_pattern": "[Aa]trial [Ff]ibrillation",
+        "type": "clinical_guideline",
+        "min_claims": 2
+      }
+    ],
+    "note": "title_pattern is matched against sources.json 'title'. Exact editions (year) are chosen by the content task T2.3 from the official publisher pages at the time of work and recorded with checksum; the check does not pin a year to avoid inventing one."
+  },
+  "lessons": {
+    "min_modules": 10,
+    "min_quiz_questions_per_module": 8,
+    "every_paragraph_needs_claim": true
+  }
+}

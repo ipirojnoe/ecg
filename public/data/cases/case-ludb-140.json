@@ -1,0 +1,736 @@
+{
+  "case_id": "case-ludb-140",
+  "claim_ids": [
+    "CLM-AHA2-SINUS-LIST",
+    "CLM-AHA4-ST-NORMAL-WAVEFORM",
+    "CLM-AHA4-STE-CAUSES",
+    "CLM-AHA4-STE-NORMAL-V1V3",
+    "CLM-ANEURYSM-VS-STEMI",
+    "CLM-ANTERIOR-PATTERNS",
+    "CLM-BER-AGE",
+    "CLM-BER-FEATURES",
+    "CLM-ECT-ATRIAL-RHYTHM",
+    "CLM-J-POINT",
+    "CLM-LBBB-FEATURES",
+    "CLM-LV-ANEURYSM",
+    "CLM-MAT-FEATURES",
+    "CLM-NSR-FEATURES",
+    "CLM-NSR-MECHANISM",
+    "CLM-PAC-NORMAL",
+    "CLM-PERICARDITIS-FEATURES",
+    "CLM-PR-SEGMENT",
+    "CLM-QRS-WIDTH",
+    "CLM-RBBB-FEATURES",
+    "CLM-RU-SVT-FOCAL-AT-MECH",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-SINUS-ARRHYTHMIA",
+    "CLM-SINUS-BRADY",
+    "CLM-SINUS-TACHY",
+    "CLM-UDMI4-ST-CONFOUNDERS",
+    "CLM-WAP-BENIGN",
+    "CLM-WAP-MIGRATION",
+    "CLM-WAP-PATIENTS",
+    "CLM-WAP-VS-MAT"
+  ],
+  "clinical_context": {
+    "age_display": "19 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "мужской",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-BER",
+    "CRIT-LBBB",
+    "CRIT-MEASURE-INTERVALS",
+    "CRIT-NSR-RATE",
+    "CRIT-QRS-NORMAL",
+    "CRIT-RBBB",
+    "CRIT-WAP"
+  ],
+  "dataset_id": "ludb",
+  "dataset_version": "1.0.1",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 107,
+  "ecg_id": "ludb-140",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "i",
+      "ii",
+      "iii",
+      "avr",
+      "avl",
+      "avf",
+      "v1",
+      "v2",
+      "v3",
+      "v4",
+      "v5",
+      "v6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": {
+    "lead": "ii",
+    "reason": "reference annotation beat",
+    "time_ms": 4286.0
+  },
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Если в примечаниях о качестве указаны группы разметки с ошибками, эти группы исключены, а не исправлены.",
+    "Разметка: Показаны только зубцы, размеченные в источнике. Автоматической разметки и разметки зубца U нет.",
+    "Разметка: Ручные границы размечены в каждом отведении независимо и могут различаться между отведениями."
+  ],
+  "max_score": 160,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label does not specify whether migration is within the SA node or toward the AV junction; conservatively mapped to the within-SA-node topic only.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-wap",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Wandering atrial pacemaker within the SA node",
+      "name_ru": "Миграция водителя ритма предсердий в пределах синусового узла",
+      "source_field": "rhythms",
+      "source_label": "Wandering atrial pacemaker",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-005"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-other-050",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Isolated J-point elevation, early repolarization pattern",
+      "name_ru": "Изолированная элевация точки J, феномен ранней реполяризации",
+      "source_field": "other",
+      "source_label": "Early repolarization syndrome",
+      "source_label_field": "labels.other",
+      "taxonomy_id": "DX-096"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "19",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "ludb-140",
+    "sex": "M"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_rhythms"
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-140.json",
+              "method": "60 000 / средний RR по всем размеченным циклам, циклов: 10, отведение II",
+              "source": "manual_annotation",
+              "tolerance": 5.0,
+              "unit": "bpm",
+              "value": 77.6
+            }
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_axis",
+            "reference": {
+              "correct_ids": [
+                "AXIS_NORMAL"
+              ],
+              "evidence": "labels.axis: Electric axis of the heart: normal",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-140.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,3 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 132.0
+            }
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-140.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,3 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 92.0
+            },
+            "task_ref": "case-ludb-140-measurement-qrs"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-140.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,3 с",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 346.0
+            }
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-140.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,3 с; формула Базетта: QT / √RR, RR в секундах",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 403.308
+            }
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": true,
+            "input": "number",
+            "reference": {
+              "annotation_file": "medical/annotations/ludb-140.json",
+              "method": "ручная разметка, отведение II, комплекс на 4,3 с; формула Фридеричиа: QT / ∛RR, RR в секундах",
+              "source": "manual_annotation",
+              "tolerance": 20.0,
+              "unit": "ms",
+              "value": 383.222
+            }
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-ludb-140-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/ludb-140.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "dataset_doi": "10.13026/eegm-h675",
+    "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "ODC-By-1.0",
+    "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+    "measurement_source": "medical/annotations/ludb-140.json",
+    "original_files_fingerprint_sha256": "3f5686f68b7615b25b6f7788d4e50e4e441b58023b084ec3cb059fec4c0ae04b",
+    "original_id": "140",
+    "prepared_signal_sha256": "6e06ae1d785a4a7a890190c3697259d8a1fe264a18d4091cf217858322fef172",
+    "source_url": "https://physionet.org/files/ludb/1.0.1/data/140.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "axis": [
+      "Electric axis of the heart: normal"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [
+      "Early repolarization syndrome"
+    ],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm",
+      "Wandering atrial pacemaker"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Изменения сегмента ST, зубцов T и U",
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I",
+    "IX"
+  ],
+  "source_ids": [
+    "aha-2007-part2",
+    "aha-2009-part4",
+    "litfl-anterior-myocardial-infarction-ecg-library",
+    "litfl-benign-early-repolarisation-ecg-library",
+    "litfl-j-point-ecg-library",
+    "litfl-left-bundle-branch-block-lbbb-ecg-library",
+    "litfl-left-ventricular-aneursym-ecg-library",
+    "litfl-multifocal-atrial-tachycardia-mat-ecg-library",
+    "litfl-normal-sinus-rhythm-ecg-library",
+    "litfl-p-wave-ecg-library",
+    "litfl-pericarditis-ecg-library",
+    "litfl-pr-segment-ecg-library",
+    "litfl-premature-atrial-complex-pac",
+    "litfl-qrs-interval-ecg-library",
+    "litfl-right-bundle-branch-block-rbbb-ecg-library",
+    "litfl-sinus-arrhythmia-ecg-library",
+    "litfl-sinus-bradycardia-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "pmc-wandering-atrial-pacemaker",
+    "rko-2025-svt",
+    "udmi-4-2018"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AHA2-SINUS-LIST",
+        "CLM-AHA4-ST-NORMAL-WAVEFORM",
+        "CLM-AHA4-STE-CAUSES",
+        "CLM-AHA4-STE-NORMAL-V1V3",
+        "CLM-ANEURYSM-VS-STEMI",
+        "CLM-ANTERIOR-PATTERNS",
+        "CLM-BER-AGE",
+        "CLM-BER-FEATURES",
+        "CLM-ECT-ATRIAL-RHYTHM",
+        "CLM-J-POINT",
+        "CLM-LV-ANEURYSM",
+        "CLM-MAT-FEATURES",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-PAC-NORMAL",
+        "CLM-PERICARDITIS-FEATURES",
+        "CLM-PR-SEGMENT",
+        "CLM-RU-SVT-FOCAL-AT-MECH",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-UDMI4-ST-CONFOUNDERS",
+        "CLM-WAP-BENIGN",
+        "CLM-WAP-MIGRATION",
+        "CLM-WAP-PATIENTS",
+        "CLM-WAP-VS-MAT"
+      ],
+      "criteria_ids": [
+        "CRIT-BER",
+        "CRIT-NSR-RATE",
+        "CRIT-WAP"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Синусовый ритм» — нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин; «Миграция водителя ритма предсердий в пределах синусового узла» — форма зубцов P меняется при частоте менее 100 в мин; «Изолированная элевация точки J, феномен ранней реполяризации» — вогнутый подъём ST с зазубриной в точке J без реципрокной депрессии. По ручной разметке отведения II: средняя ЧСС 78 в мин, PR 132 мс, QRS 92 мс, QT 346 мс.",
+      "groups": [
+        {
+          "correct_ids": [
+            "DX-001",
+            "DX-005"
+          ],
+          "id": "rhythm_conduction",
+          "label": "Ритм и проводимость",
+          "options": [
+            {
+              "id": "DX-005",
+              "label": "Миграция водителя ритма предсердий в пределах синусового узла",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-WAP-MIGRATION",
+                  "CLM-WAP-VS-MAT"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: форма зубцов P меняется, потому что источник ритма смещается. Частота менее 100 в мин: этим миграция отличается от многофокусной предсердной тахикардии."
+              }
+            },
+            {
+              "id": "DX-004",
+              "label": "Синусовая тахикардия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-TACHY",
+                  "CLM-RU-SVT-SINUS-TACHY-ECG"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: синусовые зубцы P, частота более 100 в мин, постепенное начало и окончание."
+              }
+            },
+            {
+              "id": "DX-006",
+              "label": "Миграция водителя ритма предсердий к АВ-соединению",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-WAP-MIGRATION",
+                  "CLM-ECT-ATRIAL-RHYTHM"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: форма P меняется, часть комплексов имеет PR короче 120 мс и отрицательный P в нижних отведениях."
+              }
+            },
+            {
+              "id": "DX-002",
+              "label": "Синусовая аритмия",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-SINUS-ARRHYTHMIA"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы P–P меняются плавно, форма P и интервал PR постоянны."
+              }
+            },
+            {
+              "id": "DX-001",
+              "label": "Синусовый ритм",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: регулярный ритм 60–100 в мин у взрослых (для детей — возрастная норма). Каждому QRS предшествует нормальный зубец P; P положительна в I и II, отрицательна в aVR. Постоянный интервал PR; QRS <100 мс без внутрижелудочковой задержки."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-NSR-FEATURES",
+                  "CLM-WAP-MIGRATION",
+                  "CLM-WAP-VS-MAT"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Синусовый ритм» (нормальный зубец P перед каждым QRS, постоянный PR, частота 60–100 в мин); «Миграция водителя ритма предсердий в пределах синусового узла» (форма зубцов P меняется при частоте менее 100 в мин)."
+              }
+            }
+          ],
+          "prompt": "Отметьте нарушения ритма и проводимости, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "morphology",
+          "label": "Предсердия, ось, вольтаж и гипертрофия",
+          "options": [
+            {
+              "id": "DX-068",
+              "label": "Низкая амплитуда в грудных отведениях",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: все QRS в V1–V6 меньше 10 мм."
+              }
+            },
+            {
+              "id": "DX-063",
+              "label": "Депрессия сегмента PR",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PR-SEGMENT"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: сегмент PR ниже линии TP."
+              }
+            },
+            {
+              "id": "DX-079",
+              "label": "Гипертрофия правого желудочка",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-RVH-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ось +110° или больше и преобладающий R в V1 при узком QRS."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LOW-VOLTAGE-FEATURES",
+                  "CLM-PR-SEGMENT",
+                  "CLM-RVH-FEATURES"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Низкая амплитуда в грудных отведениях» (все QRS в V1–V6 меньше 10 мм); «Депрессия сегмента PR» (сегмент PR ниже линии TP); «Гипертрофия правого желудочка» (ось +110° или больше и преобладающий R в V1 при узком QRS)."
+              }
+            }
+          ],
+          "prompt": "Отметьте изменения предсердий, оси, вольтажа и признаки гипертрофии, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "DX-096"
+          ],
+          "id": "ischemia_repolarization",
+          "label": "Ишемия, инфаркт и реполяризация",
+          "options": [
+            {
+              "id": "DX-099",
+              "label": "Ювенильная форма зубца T",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-PERSISTENT-JUVENILE-T"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: неглубокие несимметричные отрицательные T только в V1–V3."
+              }
+            },
+            {
+              "id": "DX-098",
+              "label": "Вариант нормы с конфигурацией rSr' в V1",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-IRBBB-FEATURES",
+                  "CLM-AHA3-IRBBB-HEALTHY"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: второй зубец r в V1 при узком QRS и без других изменений."
+              }
+            },
+            {
+              "id": "DX-097",
+              "label": "Изолированная депрессия точки J",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-J-DEPRESSION",
+                  "CLM-ISCHEMIA-ST"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: ниже изолинии только точка J, ST сразу поднимается."
+              }
+            },
+            {
+              "id": "DX-096",
+              "label": "Изолированная элевация точки J, феномен ранней реполяризации",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BER-FEATURES"
+                ],
+                "text": "По метке врача из набора данных эта находка есть. Признаки: распространённый вогнутый подъём ST, сильнее всего в V2–V5. Зазубрина или сглаженность в точке J. Реципрокной депрессии ST нет."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BER-FEATURES"
+                ],
+                "text": "По метке врача из набора данных в этой группе есть находки: «Изолированная элевация точки J, феномен ранней реполяризации» (вогнутый подъём ST с зазубриной в точке J без реципрокной депрессии)."
+              }
+            }
+          ],
+          "prompt": "Отметьте признаки ишемии, инфаркта и изменения реполяризации, которые есть на этой ЭКГ, или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        },
+        {
+          "correct_ids": [
+            "NONE"
+          ],
+          "id": "other",
+          "label": "Прочее",
+          "options": [
+            {
+              "id": "EXT-10",
+              "label": "Электролитные нарушения",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке."
+              }
+            },
+            {
+              "id": "DX-112",
+              "label": "Неправильная установка электродов",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: в I перевёрнуты и P, и QRS, а V6 выглядит обычно."
+              }
+            },
+            {
+              "id": "EXT-11",
+              "label": "Синдром Бругада",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи такой находки нет. Отличительный признак: куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3."
+              }
+            },
+            {
+              "id": "NONE",
+              "label": "Нет признаков в этой группе",
+              "rationale": {
+                "claim_ids": [
+                  "CLM-HYPERK-EARLY",
+                  "CLM-HYPOK-FEATURES",
+                  "CLM-LEAD-REVERSAL",
+                  "CLM-AHA1-LA-RA-SWITCH",
+                  "CLM-BRUGADA-TYPE1"
+                ],
+                "text": "В метках этой записи нет ни одной находки этой группы. Здесь не отмечены: «Электролитные нарушения» (высокие T при избытке калия; депрессия ST, плоские или отрицательные T и заметные зубцы U при его недостатке); «Неправильная установка электродов» (в I перевёрнуты и P, и QRS, а V6 выглядит обычно); «Синдром Бругада» (куполообразный подъём ST более 2 мм с отрицательным T более чем в одном из отведений V1–V3)."
+              }
+            }
+          ],
+          "prompt": "Отметьте прочие находки (норма, технические проблемы записи, особые состояния) или «Нет признаков в этой группе».",
+          "scoring": {
+            "mode": "partial_multi_select",
+            "wrong_selection_penalty": true
+          }
+        }
+      ],
+      "prompt": "Составьте заключение по этой ЭКГ. В каждой группе отметьте находки или выберите «Нет признаков в этой группе».",
+      "scoring": {
+        "max_score": 60,
+        "mode": "weighted_grouped_partial"
+      },
+      "task_id": "case-ludb-140-diagnosis",
+      "type": "grouped_select",
+      "weight": 60
+    },
+    {
+      "answer": {
+        "tolerance": 20.0,
+        "tolerance_type": "absolute",
+        "unit": "ms",
+        "value": 92.0
+      },
+      "claim_ids": [
+        "CLM-QRS-WIDTH",
+        "CLM-RBBB-FEATURES",
+        "CLM-LBBB-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-QRS-NORMAL",
+        "CRIT-RBBB",
+        "CRIT-LBBB"
+      ],
+      "explanation": "Эталон QRS = 92 мс (отведение II, комплекс на 4,3 с записи): ручная разметка кардиолога. Ширину QRS измеряют от начала первого зубца комплекса до конца последнего. В норме она равна 70–100 мс; узкий комплекс имеет наджелудочковое происхождение. Допуск ±20 мс учитывает точность разметки и отметки на экране.",
+      "prompt": "Измерьте калиперами ширину комплекса QRS (мс).",
+      "reference": {
+        "annotation_file": "medical/annotations/ludb-140.json",
+        "beat_index": 4,
+        "field": "qrs_ms",
+        "lead": "ii",
+        "method": "deterministic derivation from manual reference annotation samples and published raw signal",
+        "samples": {
+          "p_offset": 2097,
+          "p_onset": 2056,
+          "p_peak": 2077,
+          "qrs_offset": 2168,
+          "qrs_onset": 2122,
+          "r_peak": 2143,
+          "t_offset": 2295,
+          "t_onset": 2202,
+          "t_peak": 2260
+        },
+        "times_ms": {
+          "p_offset": 4194.0,
+          "p_onset": 4112.0,
+          "p_peak": 4154.0,
+          "qrs_offset": 4336.0,
+          "qrs_onset": 4244.0,
+          "r_peak": 4286.0,
+          "t_offset": 4590.0,
+          "t_onset": 4404.0,
+          "t_peak": 4520.0
+        },
+        "tolerance_justification": "Interval tolerance 20 ms: source boundary resolution <= 4 ms (250 Hz) or 2 ms (500 Hz), manual annotation uncertainty, and integer-pixel click rounding on the standard 25 mm/s, 4 px/mm display (2 px * 10 ms/px). Amplitude tolerance 0.06 mV: 2 px at 10 mm/mV (0.025 mV/px each) plus ADC quantization. Tolerances are fixed a priori and not tuned per test."
+      },
+      "scoring": {
+        "max_score": 40,
+        "mode": "numeric_within_tolerance"
+      },
+      "task_id": "case-ludb-140-measurement-qrs",
+      "type": "numeric",
+      "weight": 40
+    }
+  ],
+  "title": "ЭКГ № 107",
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: normal"
+    }
+  ],
+  "verification_status": "source_verified"
+}

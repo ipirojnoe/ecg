@@ -1,0 +1,15 @@
+{
+  "datasets": [
+    "chapman",
+    "ecg-fragment-dangerous-arrhythmia",
+    "ludb",
+    "mit-bih-arrhythmia",
+    "ptb-xl",
+    "qtdb",
+    "vfdb"
+  ],
+  "index_sha256": "bc27403dbcc67b76c34435ee53e597a89fe5b75c1684d668f6246b381acaedf0",
+  "record_count": 175,
+  "schema_version": "1.0.0",
+  "total_signal_bytes": 40358746
+}

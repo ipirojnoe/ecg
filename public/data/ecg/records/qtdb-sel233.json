@@ -1,0 +1,101 @@
+{
+  "annotation_files": [
+    "sel233.atr",
+    "sel233.q1c"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      12,
+      12
+    ],
+    "adc_zero": [
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C24K53",
+  "dataset_id": "qtdb",
+  "dataset_title": "QT Database",
+  "dataset_url": "https://physionet.org/content/qtdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 900.0,
+  "ecg_id": "qtdb-sel233",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "annotation_source": "q1c manual P/QRS/T delineation + atr beat annotations",
+    "diagnosis_labels": null
+  },
+  "leads": [
+    "MLII",
+    "V1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/qtdb/1.0.0/",
+  "metadata": {
+    "header_comments": [
+      "57 M 1682 654 x2",
+      "Dilantin",
+      "The PVCs are multiform.",
+      "Produced by xform from record 233, beginning at 0"
+    ],
+    "patient_id": "qtdb-sel233"
+  },
+  "n_leads": 2,
+  "n_samples": 225000,
+  "normalized_diagnoses": [],
+  "original_files_fingerprint_sha256": "bd30e03641da1d0427dd70f4cbbd2da6039a87b9434482d4de321f32b75aacb8",
+  "original_id": "sel233",
+  "prepared_files_fingerprint_sha256": "c1c8a75f2e1bd0bb0e39d0921c84227f6709c1d432f3004ed85fe340f8bd7ecc",
+  "prepared_signal_sha256": "f571371f5679d2b4caad9b15c151b856a9a46edd1e7c73359f8f404de9cc7adf",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "segments": [
+    {
+      "text": "57 M 1682 654 x2",
+      "type": "source_header_comment"
+    },
+    {
+      "text": "Dilantin",
+      "type": "source_header_comment"
+    },
+    {
+      "text": "The PVCs are multiform.",
+      "type": "source_header_comment"
+    },
+    {
+      "text": "Produced by xform from record 233, beginning at 0",
+      "type": "source_header_comment"
+    }
+  ],
+  "signal": {
+    "file": "signals/qtdb-sel233.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 225000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_url": "https://physionet.org/files/qtdb/1.0.0/sel233.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

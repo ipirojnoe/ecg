@@ -1,0 +1,179 @@
+{
+  "annotation_files": [
+    "data/63.i",
+    "data/63.ii",
+    "data/63.iii",
+    "data/63.avr",
+    "data/63.avl",
+    "data/63.avf",
+    "data/63.v1",
+    "data/63.v2",
+    "data/63.v3",
+    "data/63.v4",
+    "data/63.v5",
+    "data/63.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -1.0,
+      -1.0,
+      -1.0,
+      0.0,
+      0.0,
+      -1.0,
+      1.0,
+      -1.0,
+      1.0,
+      -2.0,
+      -1.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      417.0,
+      1912.0,
+      1662.0,
+      1114.0,
+      730.0,
+      1769.0,
+      1352.0,
+      1669.0,
+      1844.0,
+      1742.0,
+      1704.0,
+      1644.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-63",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: vertical"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus arrhythmia"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "27",
+    "patient_id": "ludb-63",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus arrhythmia",
+      "name_ru": "Синусовая аритмия",
+      "source_field": "rhythms",
+      "source_label": "Sinus arrhythmia",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-002"
+    }
+  ],
+  "original_files_fingerprint_sha256": "509a8b3a3e07bbb5fd541bfd29196f6768d939d8f603c412becbfebe13da0199",
+  "original_id": "63",
+  "prepared_files_fingerprint_sha256": "7f92e76f971266d29f747a99e06ae674d4b7f52ab649fb130a7ea5dc431f5e84",
+  "prepared_signal_sha256": "70aa4ac60a2c11e521f65a7e7281e45748dfdf71d8f168372ad8d09f5271eced",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-63.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/63.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: vertical"
+    }
+  ],
+  "verification_status": "source_verified"
+}

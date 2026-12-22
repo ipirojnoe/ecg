@@ -1,0 +1,144 @@
+{
+  "schema_version": "1",
+  "purpose": "Target information architecture (task T3.5). Consumed by acceptance/ts/unit/routes.contract.test.ts and the Playwright route matrix (acceptance/ts/e2e/routes.matrix.spec.ts). Hash routing under base /medical_ecg/ is kept (D-15).",
+  "primary_nav": ["home", "learn", "practice", "reference", "progress"],
+  "secondary_nav": ["sources", "settings", "about"],
+  "routes": [
+    { "id": "home", "pattern": "/", "example": "#/", "nav": "home", "root_testid": "page-home" },
+    { "id": "learn", "pattern": "/learn", "example": "#/learn", "nav": "learn", "root_testid": "page-learn" },
+    {
+      "id": "lesson",
+      "pattern": "/learn/:moduleId",
+      "example": "#/learn/L1-M1",
+      "nav": "learn",
+      "root_testid": "page-lesson"
+    },
+    {
+      "id": "practice",
+      "pattern": "/practice",
+      "example": "#/practice",
+      "nav": "practice",
+      "root_testid": "page-practice"
+    },
+    {
+      "id": "library",
+      "pattern": "/practice/library",
+      "example": "#/practice/library",
+      "nav": "practice",
+      "root_testid": "page-library"
+    },
+    {
+      "id": "session",
+      "pattern": "/practice/:mode",
+      "example": "#/practice/exam",
+      "nav": "practice",
+      "root_testid": "page-session",
+      "params": { "mode": ["campaign", "shift", "detective", "review", "exam", "daily"] }
+    },
+    {
+      "id": "case",
+      "pattern": "/case/:caseId",
+      "example": "#/case/case-ludb-7?mode=free",
+      "nav": "practice",
+      "root_testid": "page-case"
+    },
+    {
+      "id": "compare",
+      "pattern": "/compare",
+      "example": "#/compare?a=case-ptbxl-3&b=case-ludb-7",
+      "nav": "practice",
+      "root_testid": "page-compare"
+    },
+    {
+      "id": "reference",
+      "pattern": "/reference",
+      "example": "#/reference",
+      "nav": "reference",
+      "root_testid": "page-reference"
+    },
+    {
+      "id": "topic",
+      "pattern": "/reference/:topicId",
+      "example": "#/reference/DX-020",
+      "nav": "reference",
+      "root_testid": "page-topic"
+    },
+    {
+      "id": "progress",
+      "pattern": "/progress",
+      "example": "#/progress",
+      "nav": "progress",
+      "root_testid": "page-progress"
+    },
+    {
+      "id": "history",
+      "pattern": "/progress/history",
+      "example": "#/progress/history",
+      "nav": "progress",
+      "root_testid": "page-history"
+    },
+    {
+      "id": "achievements",
+      "pattern": "/progress/achievements",
+      "example": "#/progress/achievements",
+      "nav": "progress",
+      "root_testid": "page-achievements"
+    },
+    {
+      "id": "sources",
+      "pattern": "/sources",
+      "example": "#/sources",
+      "nav": "sources",
+      "root_testid": "page-sources"
+    },
+    {
+      "id": "settings",
+      "pattern": "/settings",
+      "example": "#/settings",
+      "nav": "settings",
+      "root_testid": "page-settings"
+    },
+    {
+      "id": "calibration",
+      "pattern": "/settings/calibration",
+      "example": "#/settings/calibration",
+      "nav": "settings",
+      "root_testid": "page-calibration"
+    },
+    { "id": "about", "pattern": "/about", "example": "#/about", "nav": "about", "root_testid": "page-about" },
+    {
+      "id": "not-found",
+      "pattern": "*",
+      "example": "#/no-such-page",
+      "nav": null,
+      "root_testid": "page-not-found"
+    }
+  ],
+  "redirects": [
+    { "from": "#/modes", "to": "#/practice" },
+    { "from": "#/mode/free", "to": "#/practice/library" },
+    { "from": "#/mode/exam", "to": "#/practice/exam" },
+    { "from": "#/mode/daily", "to": "#/practice/daily" },
+    { "from": "#/mode/shift", "to": "#/practice/shift" },
+    { "from": "#/mode/review", "to": "#/practice/review" },
+    { "from": "#/mode/detective", "to": "#/practice/detective" },
+    { "from": "#/mode/campaign", "to": "#/practice/campaign" },
+    { "from": "#/analytics", "to": "#/progress" },
+    { "from": "#/results", "to": "#/progress/history" },
+    { "from": "#/achievements", "to": "#/progress/achievements" }
+  ],
+  "unknown_examples": [
+    "#/no-such-page",
+    "#/practice/unknown-mode",
+    "#/case/case-does-not-exist",
+    "#/reference/DX-999",
+    "#/learn/L9-M9"
+  ],
+  "unknown_expectations": {
+    "#/no-such-page": "page-not-found",
+    "#/practice/unknown-mode": "page-not-found",
+    "#/case/case-does-not-exist": "state-not-found",
+    "#/reference/DX-999": "state-not-found",
+    "#/learn/L9-M9": "state-not-found"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "$defs": {
+    "Criterion": {
+      "additionalProperties": false,
+      "properties": {
+        "age_sex_specific": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Age Sex Specific"
+        },
+        "automatable": {
+          "enum": [
+            "mathematical",
+            "measurement_only",
+            "not_automatable"
+          ],
+          "title": "Automatable",
+          "type": "string"
+        },
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "conditions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Conditions",
+          "type": "array"
+        },
+        "criterion_id": {
+          "title": "Criterion Id",
+          "type": "string"
+        },
+        "exceptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exceptions",
+          "type": "array"
+        },
+        "leads": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Leads",
+          "type": "array"
+        },
+        "name_ru": {
+          "title": "Name Ru",
+          "type": "string"
+        },
+        "notes": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Notes"
+        },
+        "operator": {
+          "title": "Operator",
+          "type": "string"
+        },
+        "parameter": {
+          "title": "Parameter",
+          "type": "string"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "taxonomy_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Taxonomy Ids",
+          "type": "array"
+        },
+        "threshold": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Threshold"
+        },
+        "threshold_high": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Threshold High"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "variants": {
+          "default": [],
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Variants",
+          "type": "array"
+        }
+      },
+      "required": [
+        "criterion_id",
+        "taxonomy_ids",
+        "name_ru",
+        "parameter",
+        "operator",
+        "threshold",
+        "threshold_high",
+        "unit",
+        "leads",
+        "conditions",
+        "exceptions",
+        "claim_ids",
+        "source_ids",
+        "automatable"
+      ],
+      "title": "Criterion",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "criteria": {
+      "items": {
+        "$ref": "#/$defs/Criterion"
+      },
+      "title": "Criteria",
+      "type": "array"
+    },
+    "policy": {
+      "title": "Policy",
+      "type": "string"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "policy",
+    "criteria"
+  ],
+  "title": "CriteriaDoc",
+  "type": "object"
+}

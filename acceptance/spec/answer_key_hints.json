@@ -1,0 +1,112 @@
+{
+  "schema_version": "1",
+  "purpose": "Independent hint tables used ONLY to detect answer-key contradictions (CHK-CASE-01). They are not a diagnosis-mapping source and must not be imported by the pipeline. A hint says: 'if the dataset's confident physician label / report phrase says X, the case must not penalise taxonomy topic(s) Y as a wrong answer, and should normally contain Y among correct answers'.",
+  "scp_confident_threshold": 100,
+  "scp_to_taxonomy": {
+    "SR": ["DX-001"],
+    "SARRH": ["DX-002"],
+    "SBRAD": ["DX-003"],
+    "STACH": ["DX-004"],
+    "AFIB": ["DX-020"],
+    "AFLT": ["DX-019"],
+    "SVTAC": ["DX-018"],
+    "PSVT": ["DX-018"],
+    "PAC": ["DX-010"],
+    "SVARR": ["DX-010"],
+    "PVC": ["DX-026", "DX-027"],
+    "BIGU": ["DX-026"],
+    "TRIGU": ["DX-026"],
+    "1AVB": ["DX-042"],
+    "2AVB": ["DX-043", "DX-044", "DX-045", "DX-046"],
+    "3AVB": ["DX-047"],
+    "WPW": ["DX-049"],
+    "LPR": ["DX-042"],
+    "LAFB": ["DX-072"],
+    "LPFB": ["DX-073"],
+    "CRBBB": ["DX-070"],
+    "IRBBB": ["DX-071"],
+    "CLBBB": ["DX-074"],
+    "ILBBB": ["DX-075"],
+    "IVCD": ["DX-076"],
+    "LVH": ["DX-078"],
+    "RVH": ["DX-079"],
+    "SEHYP": ["DX-080"],
+    "LAO/LAE": ["DX-060"],
+    "RAO/RAE": ["DX-059"],
+    "PACE": ["DX-034", "DX-035", "DX-036", "DX-037", "DX-038"],
+    "ASMI": ["DX-081", "DX-082"],
+    "AMI": ["DX-083", "DX-084"],
+    "ALMI": ["DX-085", "DX-086"],
+    "LMI": ["DX-089", "DX-090"],
+    "IMI": ["DX-091", "DX-092"],
+    "ILMI": ["DX-091", "DX-092", "DX-089", "DX-090"],
+    "IPLMI": ["DX-089", "DX-090", "DX-091", "DX-092", "DX-093", "DX-094"],
+    "IPMI": ["DX-091", "DX-092", "DX-093", "DX-094"],
+    "PMI": ["DX-093", "DX-094"],
+    "LNGQT": ["DX-109"],
+    "LOWT": ["DX-106"],
+    "NST_": ["DX-106"],
+    "NORM": ["EXT-18"],
+    "INJAS": ["DX-100", "DX-101"],
+    "INJAL": ["DX-100", "DX-101"],
+    "INJIN": ["DX-100", "DX-101"],
+    "INJLA": ["DX-100", "DX-101"],
+    "INJIL": ["DX-100", "DX-101"],
+    "ISCAL": ["DX-102"],
+    "ISCAS": ["DX-102"],
+    "ISCIN": ["DX-102"],
+    "ISCIL": ["DX-102"],
+    "ISCLA": ["DX-102"],
+    "ISCAN": ["DX-102"],
+    "ISC_": ["DX-102"],
+    "LVOLT": ["DX-067", "DX-068"],
+    "HVOLT": ["DX-078"],
+    "TAB_": ["DX-106"],
+    "STD_": ["DX-106"],
+    "STE_": ["DX-106"],
+    "QWAVE": ["DX-082", "DX-084", "DX-086", "DX-090", "DX-092", "DX-094"]
+  },
+  "report_phrase_to_taxonomy": [
+    { "pattern": "atrial flutter|vorhofflattern|förmaksfladder", "taxonomy_ids": ["DX-019"] },
+    { "pattern": "atrial fibrillation|vorhofflimmern|förmaksflimmer", "taxonomy_ids": ["DX-020"] },
+    {
+      "pattern": "complete (av|heart) block|third degree av block|av block iii|av-block iii|totaler av-block|complete av dissociation",
+      "taxonomy_ids": ["DX-047", "DX-053"]
+    },
+    {
+      "pattern": "first degree av block|av block i\\b|av-block i\\b|1st degree av block",
+      "taxonomy_ids": ["DX-042"]
+    },
+    {
+      "pattern": "right axis deviation|rechtstyp|überdrehter rechtstyp|högerställd el-axel",
+      "taxonomy_ids": ["DX-065"]
+    },
+    {
+      "pattern": "left axis deviation|überdrehter linkstyp|vänsterställd el-axel",
+      "taxonomy_ids": ["DX-064"]
+    },
+    {
+      "pattern": "(?<!in)complete right bundle branch block|kompletter rechtsschenkelblock",
+      "taxonomy_ids": ["DX-070"]
+    },
+    {
+      "pattern": "(?<!in)complete left bundle branch block|kompletter linksschenkelblock",
+      "taxonomy_ids": ["DX-074"]
+    },
+    {
+      "pattern": "pacemaker|paced rhythm|schrittmacher|pacemakerrytm",
+      "taxonomy_ids": ["DX-034", "DX-035", "DX-036", "DX-037", "DX-038"]
+    },
+    { "pattern": "wolff|wpw|pre-?excitation|präexzitation", "taxonomy_ids": ["DX-049"] }
+  ],
+  "normal_report_phrases": [
+    "probably normal",
+    "no definite pathology",
+    "within normal limits",
+    "normal ecg",
+    "normales ekg",
+    "normal ekg"
+  ],
+  "machine_only_source_fields": ["labels.ptbxlplus_12sl.statements[]"],
+  "report_source_fields": ["labels.report"]
+}

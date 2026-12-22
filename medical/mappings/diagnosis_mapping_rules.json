@@ -1,0 +1,3220 @@
+{
+  "schema_version": "1.0.0",
+  "policy": "Rules are traceable to original dataset label vocabulary; normalization never invents a diagnosis beyond the source label. Answers come only from physician labels and reference annotations (D-10); automatic 12SL statements, hedged report wording, heart_axis metadata and unresolved ambiguous codes only keep their topics out of the wrong-answer options (role=suggest). Ambiguous labels stay raw and go to the expert queue.",
+  "policy_parameters": {
+    "ptbxl_confident_likelihood": 100,
+    "ptbxl_unknown_likelihood": 0,
+    "normal_report_patterns": [
+      "(?<!otherwise )(?<!sonst )(probably normal ecg|no definite pathology|within normal limits|normal ecg|normales ekg|normal ekg|normalt ekg)"
+    ],
+    "rhythm_basic_topics": [
+      "DX-001",
+      "DX-002",
+      "DX-003",
+      "DX-004",
+      "EXT-18"
+    ],
+    "machine_source_fields": [
+      "labels.ptbxlplus_12sl.statements[]"
+    ],
+    "report_source_fields": [
+      "labels.report"
+    ]
+  },
+  "rules": [
+    {
+      "id": "ludb-rhythm-001",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Sinus rhythm",
+      "taxonomy_ids": [
+        "DX-001"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-002",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Sinus bradycardia",
+      "taxonomy_ids": [
+        "DX-003"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-003",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Sinus tachycardia",
+      "taxonomy_ids": [
+        "DX-004"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-004",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Sinus arrhythmia",
+      "taxonomy_ids": [
+        "DX-002"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-005",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Irregular sinus rhythm",
+      "taxonomy_ids": [
+        "DX-002"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-007",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Atrial fibrillation",
+      "taxonomy_ids": [
+        "DX-020"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-008",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Atrial fibrillation\nAberrant conduction",
+      "taxonomy_ids": [
+        "DX-020",
+        "DX-077"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-009",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Atrial flutter, typical",
+      "taxonomy_ids": [
+        "DX-019"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-010",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "I degree av block",
+      "taxonomy_ids": [
+        "DX-042"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-011",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Iii degree av-block",
+      "taxonomy_ids": [
+        "DX-047"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-012",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Complete right bundle branch block",
+      "taxonomy_ids": [
+        "DX-070"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-013",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Incomplete right bundle branch block",
+      "taxonomy_ids": [
+        "DX-071"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-014",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Complete left bundle branch block",
+      "taxonomy_ids": [
+        "DX-074"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-015",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Incomplete left bundle branch block",
+      "taxonomy_ids": [
+        "DX-075"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-016",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Left anterior hemiblock",
+      "taxonomy_ids": [
+        "DX-072"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-017",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Non-specific intravintricular conduction delay",
+      "taxonomy_ids": [
+        "DX-076"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-018",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Sinoatrial blockade, undefined",
+      "taxonomy_ids": [
+        "DX-008"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-conduction-019",
+      "dataset_id": "ludb",
+      "source_field": "conduction",
+      "source_value": "Left posterior hemiblock",
+      "taxonomy_ids": [
+        "DX-073"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-extra-020",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Ventricular extrasystole, morphology: polymorphic",
+      "taxonomy_ids": [
+        "DX-027"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred."
+    },
+    {
+      "id": "ludb-extra-021",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Ventricular extrasystole, type: couplet",
+      "taxonomy_ids": [
+        "DX-028"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred."
+    },
+    {
+      "id": "ludb-extra-022",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Ventricular extrasystole, type: intercalary pvc",
+      "taxonomy_ids": [
+        "DX-058"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Only explicit morphology/pattern labels are normalized; unspecified single PVC/PAC labels remain raw because subtype cannot be inferred."
+    },
+    {
+      "id": "ludb-hypertrophy-023",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies",
+      "source_value": "Left ventricular hypertrophy",
+      "taxonomy_ids": [
+        "DX-078"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype."
+    },
+    {
+      "id": "ludb-hypertrophy-024",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies",
+      "source_value": "Right ventricular hypertrophy",
+      "taxonomy_ids": [
+        "DX-079"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype."
+    },
+    {
+      "id": "ludb-hypertrophy-025",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies",
+      "source_value": "Left atrial hypertrophy",
+      "taxonomy_ids": [
+        "DX-060"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype."
+    },
+    {
+      "id": "ludb-hypertrophy-026",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies",
+      "source_value": "Left atrial overload",
+      "taxonomy_ids": [
+        "DX-060"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype."
+    },
+    {
+      "id": "ludb-hypertrophy-027",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies",
+      "source_value": "Right atrial overload",
+      "taxonomy_ids": [
+        "DX-059"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype."
+    },
+    {
+      "id": "ludb-hypertrophy-028",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies",
+      "source_value": "Right atrial hypertrophy",
+      "taxonomy_ids": [
+        "DX-059"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype."
+    },
+    {
+      "id": "ludb-pacing-029",
+      "dataset_id": "ludb",
+      "source_field": "pacing",
+      "source_value": "P-synchrony",
+      "taxonomy_ids": [
+        "DX-037"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "LUDB label P-synchrony is interpreted as atrial-sensing/ventricular-pacing (P-synchronous ventricular pacing); dataset does not specify full NBG mode."
+    },
+    {
+      "id": "ludb-ischemia-030",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Stemi: anterior wall",
+      "taxonomy_ids": [
+        "DX-083"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-031",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Stemi: septal",
+      "taxonomy_ids": [
+        "DX-081"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-032",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Stemi: lateral wall",
+      "taxonomy_ids": [
+        "DX-089"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-033",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Scar formation: anterior wall",
+      "taxonomy_ids": [
+        "DX-084"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-034",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Scar formation: septal",
+      "taxonomy_ids": [
+        "DX-082"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-035",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Scar formation: lateral wall",
+      "taxonomy_ids": [
+        "DX-090"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-036",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Scar formation: inferior wall",
+      "taxonomy_ids": [
+        "DX-092"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-037",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Scar formation: posterior wall",
+      "taxonomy_ids": [
+        "DX-094"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-038",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Ischemia: anterior wall",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-039",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Ischemia: inferior wall",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-040",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Ischemia: lateral wall",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-041",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Ischemia: posterior wall",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-042",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Ischemia: septal",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-ischemia-043",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Ischemia: apical",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Apical and ambiguous undefined ischemia/scar labels are left raw if no exact taxonomy counterpart exists; STEMI labels are treated as acute/subacute by the dataset wording."
+    },
+    {
+      "id": "ludb-repol-044",
+      "dataset_id": "ludb",
+      "source_field": "repolarization",
+      "source_value": "Non-specific repolarization abnormalities: anterior wall",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-repol-045",
+      "dataset_id": "ludb",
+      "source_field": "repolarization",
+      "source_value": "Non-specific repolarization abnormalities: lateral wall",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-repol-046",
+      "dataset_id": "ludb",
+      "source_field": "repolarization",
+      "source_value": "Non-specific repolarization abnormalities: posterior wall",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-repol-047",
+      "dataset_id": "ludb",
+      "source_field": "repolarization",
+      "source_value": "Non-specific repolarization abnormalities: inferior wall",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-repol-048",
+      "dataset_id": "ludb",
+      "source_field": "repolarization",
+      "source_value": "Non-specific repolarization abnormalities: apical",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-repol-049",
+      "dataset_id": "ludb",
+      "source_field": "repolarization",
+      "source_value": "Non-specific repolarization abnormalities: septal",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-other-050",
+      "dataset_id": "ludb",
+      "source_field": "other",
+      "source_value": "Early repolarization syndrome",
+      "taxonomy_ids": [
+        "DX-096"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-NORM",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "NORM",
+      "taxonomy_ids": [
+        "EXT-18"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-WPW",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "WPW",
+      "taxonomy_ids": [
+        "DX-049"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-LNGQT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LNGQT",
+      "taxonomy_ids": [
+        "DX-109"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-RVH",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "RVH",
+      "taxonomy_ids": [
+        "DX-079"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-LPFB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LPFB",
+      "taxonomy_ids": [
+        "DX-073"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-IVCD",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "IVCD",
+      "taxonomy_ids": [
+        "DX-076"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-NST",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "NST_",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-ISC",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISC_",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-ANEUR",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ANEUR",
+      "taxonomy_ids": [
+        "DX-095"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-1AVB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "1AVB",
+      "taxonomy_ids": [
+        "DX-042"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-LAFB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LAFB",
+      "taxonomy_ids": [
+        "DX-072"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-CLBBB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "CLBBB",
+      "taxonomy_ids": [
+        "DX-074"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-CRBBB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "CRBBB",
+      "taxonomy_ids": [
+        "DX-070"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-ILBBB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ILBBB",
+      "taxonomy_ids": [
+        "DX-075"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-IRBBB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "IRBBB",
+      "taxonomy_ids": [
+        "DX-071"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-LAOLAE",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LAO/LAE",
+      "taxonomy_ids": [
+        "DX-060"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-RAORAE",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "RAO/RAE",
+      "taxonomy_ids": [
+        "DX-059"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-LVH",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LVH",
+      "taxonomy_ids": [
+        "DX-078"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-scp-EL",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "EL",
+      "taxonomy_ids": [
+        "EXT-10"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ptb-mi-ASMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "ASMI",
+      "taxonomy_ids": [
+        "DX-081"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-ASMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "ASMI",
+      "taxonomy_ids": [
+        "DX-082"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-IMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "IMI",
+      "taxonomy_ids": [
+        "DX-091"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-IMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "IMI",
+      "taxonomy_ids": [
+        "DX-092"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-ALMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "ALMI",
+      "taxonomy_ids": [
+        "DX-085"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-ALMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "ALMI",
+      "taxonomy_ids": [
+        "DX-086"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-LMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "LMI",
+      "taxonomy_ids": [
+        "DX-089"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-LMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "LMI",
+      "taxonomy_ids": [
+        "DX-090"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-PMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "PMI",
+      "taxonomy_ids": [
+        "DX-093"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-PMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "PMI",
+      "taxonomy_ids": [
+        "DX-094"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "chapman-426783006",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "426783006",
+      "taxonomy_ids": [
+        "DX-001"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 426783006: Sinus Rhythm"
+    },
+    {
+      "id": "chapman-164889003",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164889003",
+      "taxonomy_ids": [
+        "DX-020"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164889003: Atrial Fibrillation"
+    },
+    {
+      "id": "chapman-164890007",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164890007",
+      "taxonomy_ids": [
+        "DX-019"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164890007: Atrial Flutter"
+    },
+    {
+      "id": "chapman-427084000",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "427084000",
+      "taxonomy_ids": [
+        "DX-004"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 427084000: Sinus Tachycardia"
+    },
+    {
+      "id": "chapman-426177001",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "426177001",
+      "taxonomy_ids": [
+        "DX-003"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 426177001: Sinus Bradycardia"
+    },
+    {
+      "id": "chapman-270492004",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "270492004",
+      "taxonomy_ids": [
+        "DX-042"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block"
+    },
+    {
+      "id": "chapman-47665007",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "47665007",
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 47665007: Axis right shift"
+    },
+    {
+      "id": "chapman-39732003",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "39732003",
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 39732003: Axis left shift"
+    },
+    {
+      "id": "chapman-164934002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164934002",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164934002: T wave Change"
+    },
+    {
+      "id": "chapman-428750005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "428750005",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 428750005: ST-T Change"
+    },
+    {
+      "id": "chapman-427393009",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "427393009",
+      "taxonomy_ids": [
+        "DX-002"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 427393009: Sinus Irregularity. SA sinus irregularity (sinus arrhythmia)."
+    },
+    {
+      "id": "chapman-5609005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "5609005",
+      "taxonomy_ids": [
+        "DX-007"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 5609005: sinus arrest. sinus arrest."
+    },
+    {
+      "id": "chapman-65778007",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "65778007",
+      "taxonomy_ids": [
+        "DX-008"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 65778007: sinoatrial block. sinoatrial block."
+    },
+    {
+      "id": "chapman-106068003",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "106068003",
+      "taxonomy_ids": [
+        "DX-009"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 106068003: atrial rhythm. 'atrial rhythm': a non-sinus atrial rhythm in the dataset's diagnostic vocabulary; mapped to ectopic atrial rhythm and queued for expert confirmation."
+    },
+    {
+      "id": "chapman-284470004",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "284470004",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled)."
+    },
+    {
+      "id": "chapman-251170000",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "251170000",
+      "taxonomy_ids": [
+        "DX-012"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 251170000: blocked premature atrial contraction. blocked premature atrial contraction."
+    },
+    {
+      "id": "chapman-426761007",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "426761007",
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 426761007: Supraventricular Tachycardia. SVT supraventricular tachycardia without mechanism, as PTB-XL SVTAC/PSVT."
+    },
+    {
+      "id": "chapman-29320008",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "29320008",
+      "taxonomy_ids": [
+        "DX-021"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 29320008: atrioventricular junctional rhythm. atrioventricular junctional rhythm."
+    },
+    {
+      "id": "chapman-426664006",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "426664006",
+      "taxonomy_ids": [
+        "DX-023"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 426664006: accelerated junctional rhythm. accelerated junctional rhythm."
+    },
+    {
+      "id": "chapman-426995002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "426995002",
+      "taxonomy_ids": [
+        "DX-024"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 426995002: junctional escape beat. JEB junctional escape beat."
+    },
+    {
+      "id": "chapman-251164006",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "251164006",
+      "taxonomy_ids": [
+        "DX-025"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 251164006: junctional premature beat. JPT junctional premature complex."
+    },
+    {
+      "id": "chapman-425856008",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "425856008",
+      "taxonomy_ids": [
+        "DX-030"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 425856008: paroxysmal ventricular tachycardia. paroxysmal ventricular tachycardia."
+    },
+    {
+      "id": "chapman-61277005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "61277005",
+      "taxonomy_ids": [
+        "DX-031"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 61277005: accelerated idioventricular rhythm. accelerated idioventricular rhythm."
+    },
+    {
+      "id": "chapman-164896001",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164896001",
+      "taxonomy_ids": [
+        "DX-032"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164896001: ventricular fibrillation. ventricular fibrillation."
+    },
+    {
+      "id": "chapman-164947007",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164947007",
+      "taxonomy_ids": [
+        "DX-042"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164947007: PR interval extension. PRIE PR interval extension, as PTB-XL LPR."
+    },
+    {
+      "id": "chapman-54016002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "54016002",
+      "taxonomy_ids": [
+        "DX-043"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 54016002: 2 degree atrioventricular block(Type one). 2AVB1 Mobitz type I (Wenckebach)."
+    },
+    {
+      "id": "chapman-426183003",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "426183003",
+      "taxonomy_ids": [
+        "DX-044"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 426183003: mobitz type II atrioventricular block. Mobitz type II atrioventricular block."
+    },
+    {
+      "id": "chapman-27885002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "27885002",
+      "taxonomy_ids": [
+        "DX-047"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 27885002: 3 degree atrioventricular block. 3AVB complete heart block."
+    },
+    {
+      "id": "chapman-49578007",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "49578007",
+      "taxonomy_ids": [
+        "DX-048"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 49578007: shortened pr interval. shortened PR interval."
+    },
+    {
+      "id": "chapman-74390002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "74390002",
+      "taxonomy_ids": [
+        "DX-049"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 74390002: WPW. WPW pattern."
+    },
+    {
+      "id": "chapman-195060002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "195060002",
+      "taxonomy_ids": [
+        "DX-049"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 195060002: ventricular preexcitation. VPE ventricular pre-excitation."
+    },
+    {
+      "id": "chapman-50799005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "50799005",
+      "taxonomy_ids": [
+        "DX-053"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 50799005: atrioventricular dissociation. atrioventricular dissociation."
+    },
+    {
+      "id": "chapman-13640000",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "13640000",
+      "taxonomy_ids": [
+        "DX-056"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 13640000: ventricular fusion wave. VFW fusion beats."
+    },
+    {
+      "id": "chapman-446358003",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "446358003",
+      "taxonomy_ids": [
+        "DX-059"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 446358003: right atrial hypertrophy. RAH right atrial hypertrophy, as PTB-XL RAO/RAE."
+    },
+    {
+      "id": "chapman-446813000",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "446813000",
+      "taxonomy_ids": [
+        "DX-060"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 446813000: left atrial hypertrophy. left atrial hypertrophy, as PTB-XL LAO/LAE."
+    },
+    {
+      "id": "chapman-67741000119109",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "67741000119109",
+      "taxonomy_ids": [
+        "DX-060"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 67741000119109: left atrial enlargement. left atrial enlargement, as PTB-XL LAO/LAE."
+    },
+    {
+      "id": "chapman-365413008",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "365413008",
+      "taxonomy_ids": [
+        "DX-066"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 365413008: poor R wave Progression. poor R wave progression."
+    },
+    {
+      "id": "chapman-713427006",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "713427006",
+      "taxonomy_ids": [
+        "DX-070"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 713427006: complete right bundle branch block. complete right bundle branch block."
+    },
+    {
+      "id": "chapman-713426002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "713426002",
+      "taxonomy_ids": [
+        "DX-071"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 713426002: incomplete right bundle branch block. incomplete right bundle branch block."
+    },
+    {
+      "id": "chapman-445118002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "445118002",
+      "taxonomy_ids": [
+        "DX-072"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 445118002: left anterior fascicular block. left anterior fascicular block."
+    },
+    {
+      "id": "chapman-445211001",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "445211001",
+      "taxonomy_ids": [
+        "DX-073"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 445211001: left posterior fascicular block. left posterior fascicular block."
+    },
+    {
+      "id": "chapman-733534002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "733534002",
+      "taxonomy_ids": [
+        "DX-074"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 733534002: complete left bundle branch block. complete left bundle branch block."
+    },
+    {
+      "id": "chapman-251120003",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "251120003",
+      "taxonomy_ids": [
+        "DX-075"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 251120003: incomplete left bundle branch block. incomplete left bundle branch block."
+    },
+    {
+      "id": "chapman-698252002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "698252002",
+      "taxonomy_ids": [
+        "DX-076"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 698252002: Interior differences conduction / Intraventricular block. IDC/IVB nonspecific intraventricular conduction disorder, as PTB-XL IVCD."
+    },
+    {
+      "id": "chapman-164873001",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164873001",
+      "taxonomy_ids": [
+        "DX-078"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164873001: left ventricle hypertrophy. LVH left ventricular hypertrophy."
+    },
+    {
+      "id": "chapman-89792004",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "89792004",
+      "taxonomy_ids": [
+        "DX-079"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 89792004: right ventricle hypertrophy. RVH right ventricular hypertrophy."
+    },
+    {
+      "id": "chapman-428417006",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "428417006",
+      "taxonomy_ids": [
+        "DX-096"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 428417006: Early repolarization of the ventricles. ERV early repolarization."
+    },
+    {
+      "id": "chapman-55930002",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "55930002",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 55930002: s t changes. 's t changes', as PTB-XL NST_."
+    },
+    {
+      "id": "chapman-59931005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "59931005",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 59931005: T wave opposite. TWO T wave inversion, as PTB-XL INVT."
+    },
+    {
+      "id": "chapman-429622005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "429622005",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 429622005: ST drop down. STDD ST depression, as PTB-XL STD_."
+    },
+    {
+      "id": "chapman-164931005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "164931005",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 164931005: ST tilt up. STTU ST elevation, as PTB-XL STE_."
+    },
+    {
+      "id": "chapman-111975006",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "111975006",
+      "taxonomy_ids": [
+        "DX-109"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 111975006: QT interval extension. QTIE prolonged QT interval, as PTB-XL LNGQT."
+    },
+    {
+      "id": "chapman-418818005",
+      "dataset_id": "chapman",
+      "source_field": "labels.conditions[].code",
+      "source_value": "418818005",
+      "taxonomy_ids": [
+        "EXT-11"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "SNOMED CT 418818005: brugada. Brugada pattern."
+    },
+    {
+      "id": "vfdb-rhythm-VF",
+      "dataset_id": "vfdb",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_value": "VF",
+      "taxonomy_ids": [
+        "DX-032"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Explicit VF rhythm annotation in VFDB .atr aux_note."
+    },
+    {
+      "id": "vfdb-rhythm-VT",
+      "dataset_id": "vfdb",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_value": "VT",
+      "taxonomy_ids": [
+        "DX-030"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Explicit VT rhythm annotation in VFDB .atr aux_note."
+    },
+    {
+      "id": "mitbih-EXT-19",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "annotations[].kind=beat",
+      "source_value": "any beat annotation",
+      "taxonomy_ids": [
+        "EXT-19"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Maps presence of reference beat annotations to the project data-literacy topic; no mono/polymorphic PVC inference."
+    },
+    {
+      "id": "ludb-rhythm-wap",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Wandering atrial pacemaker",
+      "taxonomy_ids": [
+        "DX-005"
+      ],
+      "limitation_note": "LUDB label does not specify whether migration is within the SA node or toward the AV junction; conservatively mapped to the within-SA-node topic only."
+    },
+    {
+      "id": "ludb-extra-pac-01",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole, type: single pac",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-02",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole: sa-nodal extrasystole",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-03",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole: undefined",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-04",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole: left atrial",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-05",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole: low atrial",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-06",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole, type: allorhythmic pattern",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-07",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole, type: bigemini",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-extra-pac-08",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Atrial extrasystole, type: quadrigemini",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "limitation_note": "LUDB atrial extrasystole labels do not state aberrant or blocked conduction; mapped to normal-conduction PAC only where source label is generic/single PAC."
+    },
+    {
+      "id": "ludb-pacing-atrial",
+      "dataset_id": "ludb",
+      "source_field": "pacing",
+      "source_value": "Unipolar atrial pacing",
+      "taxonomy_ids": [
+        "DX-034"
+      ],
+      "limitation_note": "LUDB label explicitly records unipolar atrial pacing; capture/underlying rhythm details require ECG review."
+    },
+    {
+      "id": "ludb-pacing-ventricular-unipolar",
+      "dataset_id": "ludb",
+      "source_field": "pacing",
+      "source_value": "Unipolar ventricular pacing",
+      "taxonomy_ids": [
+        "DX-036"
+      ],
+      "limitation_note": "LUDB label records unipolar ventricular pacing; effective capture is not separately annotated per beat and requires expert confirmation."
+    },
+    {
+      "id": "ludb-pacing-ventricular-bipolar",
+      "dataset_id": "ludb",
+      "source_field": "pacing",
+      "source_value": "Bipolar ventricular pacing",
+      "taxonomy_ids": [
+        "DX-036"
+      ],
+      "limitation_note": "LUDB label records bipolar ventricular pacing; effective capture is not separately annotated per beat and requires expert confirmation."
+    },
+    {
+      "id": "ludb-hypertrophy-biventricular",
+      "dataset_id": "ludb",
+      "source_field": "hypertrophies+combined",
+      "source_value": "Left ventricular hypertrophy + Right ventricular hypertrophy",
+      "taxonomy_ids": [
+        "DX-080"
+      ],
+      "limitation_note": "Derived only when LUDB lists both left and right ventricular hypertrophy for the same record; biventricular hypertrophy label itself is not present in source."
+    },
+    {
+      "id": "mitbih-beat-F",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "F",
+      "taxonomy_ids": [
+        "DX-056"
+      ],
+      "limitation_note": "MIT-BIH reference beat annotation F (fusion of ventricular and normal beat); beat annotation only, not an overall clinical diagnosis."
+    },
+    {
+      "id": "mitbih-beat-J",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "J",
+      "taxonomy_ids": [
+        "DX-025"
+      ],
+      "limitation_note": "MIT-BIH reference beat annotation J (nodal/junctional premature beat); expert beat annotation only, not an overall clinical diagnosis."
+    },
+    {
+      "id": "mitbih-beat-j",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "j",
+      "taxonomy_ids": [
+        "DX-024"
+      ],
+      "limitation_note": "MIT-BIH reference beat annotation j (nodal/junctional escape beat); expert beat annotation only, not an overall clinical diagnosis."
+    },
+    {
+      "id": "mitbih-rhythm-NOD",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "NOD",
+      "taxonomy_ids": [
+        "DX-021"
+      ],
+      "limitation_note": "MIT-BIH reference rhythm annotation NOD (nodal/AV junctional rhythm); rhythm annotation segment, not an overall clinical diagnosis."
+    },
+    {
+      "id": "mitbih-rhythm-IVR",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "IVR",
+      "taxonomy_ids": [
+        "DX-031"
+      ],
+      "limitation_note": "MIT-BIH reference rhythm annotation IVR (idioventricular rhythm); mapped to AIVR only when annotated beat spacing within the segment is 50-120 bpm; accelerated rate is derived and requires expert confirmation."
+    },
+    {
+      "id": "ecgfrag-vttpd",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "source_field": "labels.source_label_codes[]",
+      "source_value": "VTTdP",
+      "taxonomy_ids": [
+        "DX-033"
+      ],
+      "limitation_note": "Source folder/filename category 2_Special_Form_VTTdP labels a short single-lead dangerous-arrhythmia fragment; not a full 12-lead diagnosis or QT-prolongation strip."
+    },
+    {
+      "id": "ecgfrag-vf",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "source_field": "labels.source_label_codes[]",
+      "source_value": "VF",
+      "taxonomy_ids": [
+        "DX-032"
+      ],
+      "limitation_note": "Source folder/filename category 1_Dangerous_VFL_VF, code VF, labels a short single-lead dangerous-arrhythmia fragment cut from a VFDB rhythm episode; not a full 12-lead recording."
+    },
+    {
+      "id": "ecgfrag-vthr",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "source_field": "labels.source_label_codes[]",
+      "source_value": "VTHR",
+      "taxonomy_ids": [
+        "DX-030"
+      ],
+      "limitation_note": "Source folder/filename category 3_Threatening_VT, code VTHR (ventricular tachycardia, high rate), labels a short single-lead fragment cut from a VFDB rhythm episode; morphology subtype and 12-lead features are not available."
+    },
+    {
+      "id": "ptb-report-sinus-pause",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "failure of the sa node to generate an impulse",
+      "taxonomy_ids": [
+        "DX-007"
+      ],
+      "limitation_note": "PTB-XL cardiologist report describes failure of SA node impulse generation before a pause (English report); report wording, not independently re-adjudicated."
+    },
+    {
+      "id": "ptb-report-pac-aberrant",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "premature atrial contractions? with aberrant conduction",
+      "taxonomy_ids": [
+        "DX-011"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes premature atrial contractions with aberrant conduction; report wording may be translated/edited."
+    },
+    {
+      "id": "ptb-report-blocked-pac",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "blocked atrial premature beats?",
+      "taxonomy_ids": [
+        "DX-012"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes blocked atrial premature beats."
+    },
+    {
+      "id": "ptb-report-chaotic-atrial-rhythm",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "^(?!.*sinus tachycardia).*possible chaotic atrial rhythm",
+      "taxonomy_ids": [
+        "DX-013"
+      ],
+      "limitation_note": "PTB-XL report raises possible chaotic atrial rhythm in a non-tachycardic report; not a confirmed multifocal rhythm and may overlap multifocal atrial tachycardia terminology."
+    },
+    {
+      "id": "ptb-report-chaotic-atrial-tachy",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "sinus tachycardia.*possible chaotic atrial rhythm",
+      "taxonomy_ids": [
+        "DX-014"
+      ],
+      "limitation_note": "PTB-XL report raises possible chaotic atrial rhythm in a report of sinus tachycardia; not a confirmed multifocal atrial tachycardia and 12SL algorithm may disagree; expert review required."
+    },
+    {
+      "id": "ptb-report-brief-paroxysmal-svt",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "brief run of paroxysmal supraventricular tachycardia",
+      "taxonomy_ids": [
+        "DX-016"
+      ],
+      "limitation_note": "PTB-XL report describes a brief run of paroxysmal supraventricular tachycardia after 3 PACs; exact mechanism (focal AT vs AVNRT/AVRT) is not established."
+    },
+    {
+      "id": "ptb-report-at-with-av-block",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "atrial tachycardia with 2:1 av block",
+      "taxonomy_ids": [
+        "DX-017"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes atrial tachycardia with 2:1 AV block; rate/mechanism not independently re-adjudicated."
+    },
+    {
+      "id": "ptb-report-svt-no-p",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "rapid regular supraventricular tachycardia without evident p waves",
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "limitation_note": "PTB-XL report describes rapid regular SVT without evident P waves; specific mechanism not differentiated."
+    },
+    {
+      "id": "ptb-report-av-nodal-rhythm",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "^av-knotenrhythmus$",
+      "taxonomy_ids": [
+        "DX-021"
+      ],
+      "limitation_note": "PTB-XL German report shorthand \"AV-Knotenrhythmus\" (AV nodal rhythm); translated and mapped with limitation."
+    },
+    {
+      "id": "ptb-report-junctional-escape",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "junctional escape rhythm",
+      "taxonomy_ids": [
+        "DX-022"
+      ],
+      "limitation_note": "PTB-XL report suggests a junctional escape rhythm in the context of slow regular ventricular response; not independently re-adjudicated."
+    },
+    {
+      "id": "ptb-report-accelerated-av",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "beschleunigter av-rhythmus",
+      "taxonomy_ids": [
+        "DX-023"
+      ],
+      "limitation_note": "PTB-XL German report \"beschleunigter AV-Rhythmus\" (accelerated AV rhythm); translated and mapped with limitation."
+    },
+    {
+      "id": "ptb-report-monomorphic-pvc",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "monomorphe ventrikul",
+      "taxonomy_ids": [
+        "DX-026"
+      ],
+      "limitation_note": "PTB-XL German report explicitly describes monomorphic ventricular extrasystoles; translated and mapped with limitation."
+    },
+    {
+      "id": "ptb-report-demand-ventricular-pacing",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "normal demand ventricular pacing",
+      "taxonomy_ids": [
+        "DX-035"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes normal demand ventricular pacing; device mode/capture not independently re-adjudicated."
+    },
+    {
+      "id": "ptb-report-dual-chamber-pacing",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "normal dual chamber pacing",
+      "taxonomy_ids": [
+        "DX-038"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes normal dual chamber pacing; device mode/lead function not independently re-adjudicated."
+    },
+    {
+      "id": "ptb-report-wenckebach",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "second degree av block of wenckebach type",
+      "taxonomy_ids": [
+        "DX-043"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes second-degree AV block of Wenckebach type."
+    },
+    {
+      "id": "ptb-report-2to1-avb",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "^(?!.*(?:atrial tachycardia|atrial flutter)).*2:1 av block",
+      "taxonomy_ids": [
+        "DX-045"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes 2:1 AV block outside atrial tachycardia/flutter context; 2:1 conduction may occur in Mobitz I or II and type is not established by this phrase alone."
+    },
+    {
+      "id": "ptb-report-3to1-avb",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "3:1 av block",
+      "taxonomy_ids": [
+        "DX-046"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes 3:1 AV block; some P-QRS relationship remains."
+    },
+    {
+      "id": "ptb-report-short-pq",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "pq-zeit verk",
+      "taxonomy_ids": [
+        "DX-048"
+      ],
+      "limitation_note": "PTB-XL German report \"PQ-Zeit verkürzt\" (shortened PQ/PR interval); translated and mapped with limitation."
+    },
+    {
+      "id": "ptb-report-flutter-2to1",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "atrial flutter with 2:1 av block",
+      "taxonomy_ids": [
+        "DX-050"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes atrial flutter with 2:1 AV block; AV slowing in SVT is generally physiological but clinical distinction requires review."
+    },
+    {
+      "id": "ptb-report-at-2to1-digitalis",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "atrial tachycardia with 2:1 av block.*digitalis effect",
+      "taxonomy_ids": [
+        "DX-051"
+      ],
+      "limitation_note": "PTB-XL report describes atrial tachycardia with 2:1 AV block in the same report as digitalis effect; whether AV slowing is pathological (e.g. digoxin toxicity) is not explicitly adjudicated and requires expert review."
+    },
+    {
+      "id": "ptb-report-complete-av-dissociation",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "complete av dissociation",
+      "taxonomy_ids": [
+        "DX-053"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes complete AV dissociation (complete heart block)."
+    },
+    {
+      "id": "ptb-report-biatrial-enlargement",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "biatrial enlargement",
+      "taxonomy_ids": [
+        "DX-061"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes biatrial enlargement; report-based probability wording may apply."
+    },
+    {
+      "id": "ptb-report-p-broadening",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "p-verbreiterung",
+      "taxonomy_ids": [
+        "DX-062"
+      ],
+      "limitation_note": "PTB-XL German report \"P-Verbreiterung\" (P-wave broadening); nonspecific atrial abnormality wording translated and mapped with limitation."
+    },
+    {
+      "id": "ptb-report-poor-r-progression",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "poor progression of r waves",
+      "taxonomy_ids": [
+        "DX-066"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes poor R-wave progression in anterior chest leads; nonspecific finding with multiple causes."
+    },
+    {
+      "id": "ptb-report-low-limb-voltage",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "low limb lead voltage",
+      "taxonomy_ids": [
+        "DX-067"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes low limb lead voltage."
+    },
+    {
+      "id": "ptb-report-aberrant-iv-conduction",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "aberrant intraventricular conduction",
+      "taxonomy_ids": [
+        "DX-077"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes beat(s) with aberrant intraventricular conduction in supraventricular arrhythmia context."
+    },
+    {
+      "id": "ptb-report-extensive-anterior-old",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "extensive anterior infarct.*probably old",
+      "taxonomy_ids": [
+        "DX-088"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes extensive anterior infarct probably old; stage from report/SCP metadata."
+    },
+    {
+      "id": "ptb-report-reciprocal-st",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "probably\\s+reciprocal",
+      "taxonomy_ids": [
+        "DX-101"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes ST depression as probably reciprocal in early/recent inferior infarction context."
+    },
+    {
+      "id": "ptb-report-lvh-strain",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "left ventricular hypertrophy.*strain",
+      "taxonomy_ids": [
+        "DX-103"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes LVH with probable LV strain as cause of ST-T abnormality; also considers ischaemia, not definitive."
+    },
+    {
+      "id": "ptb-report-tall-t",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "tall t waves(?!.{0,40}probably normal)",
+      "taxonomy_ids": [
+        "DX-108"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes tall T waves but considers them probably normal; not necessarily pathological peaked T waves."
+    },
+    {
+      "id": "ptb-report-prominent-u",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "prominent u wave",
+      "taxonomy_ids": [
+        "DX-110"
+      ],
+      "limitation_note": "PTB-XL report explicitly describes a prominent U wave and suggests excluding hypokalaemia."
+    },
+    {
+      "id": "ptb-report-arm-electrodes-swapped",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "arme?lektroden.*vertauscht",
+      "taxonomy_ids": [
+        "DX-112"
+      ],
+      "limitation_note": "PTB-XL German report states arm electrodes possibly swapped (\"möglicherweise vertauscht\"); possible reversal, not confirmed."
+    },
+    {
+      "id": "ptb-report-skeletal-muscle-artifact",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "skeletal muscle artifact",
+      "taxonomy_ids": [
+        "DX-113"
+      ],
+      "limitation_note": "PTB-XL report explicitly notes skeletal muscle artifact; artifact description from report, not independently quantified."
+    },
+    {
+      "id": "ptb-report-stt-suspect-infarct",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "st-t wave changes which suggest\\s+myocardial ischaemia or non q wave infarction",
+      "taxonomy_ids": [
+        "DX-100"
+      ],
+      "limitation_note": "PTB-XL report describes ST-T changes suggesting ischaemia or non-Q-wave infarction; acute/subacute timing is not firmly established."
+    },
+    {
+      "id": "ptbplus-12sl-capture",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "$SCAPTUR",
+      "taxonomy_ids": [
+        "DX-057"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement \"sinus/atrial capture\"; algorithm output, not physician-confirmed capture beat."
+    },
+    {
+      "id": "ptbplus-12sl-retrograde",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "$SRETC",
+      "taxonomy_ids": [
+        "DX-055"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement \"with retrograde conduction\"; algorithm output, not physician-confirmed retrograde atrial activation from a ventricular focus."
+    },
+    {
+      "id": "ptbplus-12sl-mobitz2",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "MBZII",
+      "taxonomy_ids": [
+        "DX-044"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement Mobitz type II AV block; algorithm output that may disagree with cardiologist report and requires expert confirmation."
+    },
+    {
+      "id": "ptbplus-12sl-pericarditis",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "PCARD",
+      "taxonomy_ids": [
+        "DX-105"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement acute pericarditis; algorithm output, not physician-confirmed; ST-T changes require clinical correlation."
+    },
+    {
+      "id": "ptbplus-12sl-jpoint-dep",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "JSTN",
+      "taxonomy_ids": [
+        "DX-097"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement junctional (J-point) ST depression, probably normal; algorithm output, not physician-confirmed."
+    },
+    {
+      "id": "ptbplus-12sl-rsr",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "RSR",
+      "taxonomy_ids": [
+        "DX-098"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement RSR' or QR pattern in V1/V2 suggesting right ventricular conduction delay; normal-variant status is not confirmed by the algorithm."
+    },
+    {
+      "id": "ptbplus-12sl-qrsw-2st",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "QRSW-2ST",
+      "taxonomy_ids": [
+        "DX-104"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement QRS widening with repolarization abnormality; nonspecific secondary ST-T change context, algorithm output."
+    },
+    {
+      "id": "ptbplus-12sl-lowv",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "LOWV",
+      "taxonomy_ids": [
+        "DX-068"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement low QRS voltages; algorithm does not specify limb vs precordial territory, mapped to precordial low voltage topic only with this limitation."
+    },
+    {
+      "id": "ptbplus-12sl-ear",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "EAR",
+      "taxonomy_ids": [
+        "DX-009"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement unusual P axis, possible ectopic atrial rhythm; algorithm output, not physician-confirmed."
+    },
+    {
+      "id": "ptbplus-12sl-eatach",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "EATACH",
+      "taxonomy_ids": [
+        "DX-015"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement unusual P axis, possible ectopic atrial tachycardia; sustained duration and 1:1 conduction cannot be confirmed from a 10-second recording."
+    },
+    {
+      "id": "ptbplus-12sl-avdis",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "AVDIS",
+      "taxonomy_ids": [
+        "DX-053"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement with AV dissociation; algorithm output, not physician-confirmed."
+    },
+    {
+      "id": "ptbplus-12sl-arm",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.ptbxlplus_12sl.statements[]",
+      "source_value": "ARM",
+      "taxonomy_ids": [
+        "DX-112"
+      ],
+      "role": "suggest",
+      "limitation_note": "PTB-XL+ 12SL automatic statement suspect arm ECG leads reversed; algorithm output, possible rather than confirmed lead reversal."
+    },
+    {
+      "id": "ptb-mi-extensive-anterior-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+combined",
+      "source_value": "ASMI+ALMI (acute_stage)",
+      "taxonomy_ids": [
+        "DX-087"
+      ],
+      "limitation_note": "Derived when both ASMI and ALMI are present at 100 likelihood and infarction_stadium1 indicates acute/subacute stage; extensive anterior terminology is derived, not a single SCP code."
+    },
+    {
+      "id": "ptb-mi-extensive-anterior-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+combined",
+      "source_value": "ASMI+ALMI (scar_or_indeterminate)",
+      "taxonomy_ids": [
+        "DX-088"
+      ],
+      "limitation_note": "Derived when both ASMI and ALMI are present at 100 likelihood and infarction_stadium1 is Stadium III or unknown; extensive anterior scar/indeterminate age is derived, not a single SCP code."
+    },
+    {
+      "id": "ptb-scp-SR",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "SR",
+      "taxonomy_ids": [
+        "DX-001"
+      ],
+      "likelihood_unknown_confirm": "sinus ?rhythm|sinusrhythmus|sinusrytm",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm."
+    },
+    {
+      "id": "ptb-scp-SBRAD",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "SBRAD",
+      "taxonomy_ids": [
+        "DX-003"
+      ],
+      "likelihood_unknown_confirm": "sinus ?bradycardia|sinusbradykardi",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm."
+    },
+    {
+      "id": "ptb-scp-STACH",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "STACH",
+      "taxonomy_ids": [
+        "DX-004"
+      ],
+      "likelihood_unknown_confirm": "sinus ?tachycardia|sinustachykardi|sinustakykardi",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm."
+    },
+    {
+      "id": "ptb-scp-SARRH",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "SARRH",
+      "taxonomy_ids": [
+        "DX-002"
+      ],
+      "likelihood_unknown_confirm": "sinus ?arrhythmia|sinusarrhythmi|sinusarytmi",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm."
+    },
+    {
+      "id": "ptb-scp-AFIB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "AFIB",
+      "taxonomy_ids": [
+        "DX-020"
+      ],
+      "likelihood_unknown_confirm": "atrial fibrillation|vorhofflimmern|förmaksflimmer",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Rhythm statement; PTB-XL stores rhythm likelihood as 0 (unknown), so it is accepted only when the physician report states the same rhythm."
+    },
+    {
+      "id": "ptb-scp-AFLT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "AFLT",
+      "taxonomy_ids": [
+        "DX-019"
+      ],
+      "likelihood_unknown_confirm": "atrial flutter|vorhofflattern|förmaksfladder",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Physician rhythm statement atrial flutter; accepted at likelihood 100 or when the report states atrial flutter."
+    },
+    {
+      "id": "ptb-scp-PSVT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "PSVT",
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "likelihood_unknown_confirm": "supraventricular tachycardia|supraventrikuläre tachykardie",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Paroxysmal supraventricular tachycardia without a stated mechanism maps to the undifferentiated SVT topic."
+    },
+    {
+      "id": "ptb-scp-SVTAC",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "SVTAC",
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "likelihood_unknown_confirm": "supraventricular tachycardia|supraventrikuläre tachykardie",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Supraventricular tachycardia without a stated mechanism maps to the undifferentiated SVT topic."
+    },
+    {
+      "id": "ptb-scp-PAC",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "PAC",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "likelihood_unknown_confirm": "atrial premature|premature atrial|atrial extrasystol|supraventrikuläre extrasystol",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Form statement atrial premature complex; conduction of the premature beat is not specified by the code."
+    },
+    {
+      "id": "ptb-scp-PVC",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "PVC",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ],
+      "likelihood_unknown_confirm": "ventricular premature|premature ventricular|ventricular extrasystol|ventrikuläre extrasystol|\\bpvcs?\\b",
+      "resolve_by_report": [
+        {
+          "pattern": "multiform|polymorph|multifocal",
+          "taxonomy_ids": [
+            "DX-027"
+          ]
+        },
+        {
+          "pattern": "uniform|monomorph|unifocal",
+          "taxonomy_ids": [
+            "DX-026"
+          ]
+        }
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PVC code does not state morphology; the subtype is taken from the physician report (uniform/multiform), otherwise the label stays unresolved for the expert."
+    },
+    {
+      "id": "ptb-scp-LVOLT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LVOLT",
+      "taxonomy_ids": [
+        "DX-067",
+        "DX-068"
+      ],
+      "likelihood_unknown_confirm": "low (limb |precordial |chest |qrs )?(lead )?voltage|niederspannung",
+      "resolve_by_report": [
+        {
+          "pattern": "low limb lead voltage|periphere niederspannung|low voltage in (the )?limb",
+          "taxonomy_ids": [
+            "DX-067"
+          ]
+        },
+        {
+          "pattern": "low (precordial|chest) lead voltage|low voltage in (the )?(precordial|chest)",
+          "taxonomy_ids": [
+            "DX-068"
+          ]
+        }
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "LVOLT covers frontal and horizontal leads; the lead group is taken from the physician report."
+    },
+    {
+      "id": "ptb-scp-LPR",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LPR",
+      "taxonomy_ids": [
+        "DX-042"
+      ],
+      "likelihood_unknown_confirm": "first degree av block|av[- ]block i\\b|1st degree av block|prolonged pr|pr interval is prolonged|pq-zeit verlängert|pq verlängert",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Prolonged PR interval is first-degree AV block; accepted at likelihood 0 only when the report states it."
+    },
+    {
+      "id": "ptb-scp-2AVB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "2AVB",
+      "taxonomy_ids": [
+        "DX-043",
+        "DX-044",
+        "DX-045",
+        "DX-046"
+      ],
+      "resolve_by_report": [
+        {
+          "pattern": "wenckebach|mobitz (type )?(i|1)\\b|av-? ?block 2\\.? grades,? typ (i|1)\\b",
+          "taxonomy_ids": [
+            "DX-043"
+          ]
+        },
+        {
+          "pattern": "mobitz (type )?(ii|2)\\b|av-? ?block 2\\.? grades,? typ (ii|2)\\b",
+          "taxonomy_ids": [
+            "DX-044"
+          ]
+        },
+        {
+          "pattern": "2:1 av block",
+          "taxonomy_ids": [
+            "DX-045"
+          ]
+        },
+        {
+          "pattern": "[3-9]:1 av block|high[- ]grade av block|advanced av block",
+          "taxonomy_ids": [
+            "DX-046"
+          ]
+        }
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Second-degree AV block without type; the subtype is taken from the physician report (Wenckebach / Mobitz II / 2:1 / 3:1 or higher), otherwise unresolved for the expert."
+    },
+    {
+      "id": "ptb-scp-3AVB",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "3AVB",
+      "taxonomy_ids": [
+        "DX-047"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Third-degree (complete) AV block."
+    },
+    {
+      "id": "ptb-scp-PACE",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "PACE",
+      "taxonomy_ids": [
+        "DX-034",
+        "DX-035",
+        "DX-036",
+        "DX-037",
+        "DX-038"
+      ],
+      "likelihood_unknown_confirm": "pacing|paced rhythm|schrittmacherrhythmus",
+      "resolve_by_report": [
+        {
+          "pattern": "dual chamber pacing|\\bddd\\b",
+          "taxonomy_ids": [
+            "DX-038"
+          ]
+        },
+        {
+          "pattern": "demand ventricular pacing|\\bvvi\\b",
+          "taxonomy_ids": [
+            "DX-035"
+          ]
+        },
+        {
+          "pattern": "atrial pacing|\\baai\\b",
+          "taxonomy_ids": [
+            "DX-034"
+          ]
+        }
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Pacemaker statement without mode; the pacing mode is taken from the physician report, otherwise unresolved for the expert."
+    },
+    {
+      "id": "ptb-scp-NDT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "NDT",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Non-diagnostic T-wave abnormalities map to non-specific ST-T changes."
+    },
+    {
+      "id": "ptb-scp-LOWT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "LOWT",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Descriptive ST/T form statement; accepted only at likelihood 100 (never at unknown likelihood, because in infarction or hypertrophy the ST-T change is not non-specific)."
+    },
+    {
+      "id": "ptb-scp-TAB_",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "TAB_",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Descriptive ST/T form statement; accepted only at likelihood 100 (never at unknown likelihood, because in infarction or hypertrophy the ST-T change is not non-specific)."
+    },
+    {
+      "id": "ptb-scp-INVT",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "INVT",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Descriptive ST/T form statement; accepted only at likelihood 100 (never at unknown likelihood, because in infarction or hypertrophy the ST-T change is not non-specific)."
+    },
+    {
+      "id": "ptb-scp-NT_",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "NT_",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Descriptive ST/T form statement; accepted only at likelihood 100 (never at unknown likelihood, because in infarction or hypertrophy the ST-T change is not non-specific)."
+    },
+    {
+      "id": "ptb-scp-STD_",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "STD_",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Descriptive ST/T form statement; accepted only at likelihood 100 (never at unknown likelihood, because in infarction or hypertrophy the ST-T change is not non-specific)."
+    },
+    {
+      "id": "ptb-scp-STE_",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "STE_",
+      "taxonomy_ids": [
+        "DX-106"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Descriptive ST/T form statement; accepted only at likelihood 100 (never at unknown likelihood, because in infarction or hypertrophy the ST-T change is not non-specific)."
+    },
+    {
+      "id": "ptb-scp-ISCAL",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISCAL",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Ischaemic ST-T changes with lead localisation; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-ISCAS",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISCAS",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Ischaemic ST-T changes with lead localisation; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-ISCIN",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISCIN",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Ischaemic ST-T changes with lead localisation; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-ISCIL",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISCIL",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Ischaemic ST-T changes with lead localisation; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-ISCLA",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISCLA",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Ischaemic ST-T changes with lead localisation; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-ISCAN",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "ISCAN",
+      "taxonomy_ids": [
+        "DX-102"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Ischaemic ST-T changes with lead localisation; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-INJAS",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "INJAS",
+      "taxonomy_ids": [
+        "DX-100"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Subendocardial injury pattern: ST-T changes suspicious for acute or subacute infarction; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-INJAL",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "INJAL",
+      "taxonomy_ids": [
+        "DX-100"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Subendocardial injury pattern: ST-T changes suspicious for acute or subacute infarction; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-INJIN",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "INJIN",
+      "taxonomy_ids": [
+        "DX-100"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Subendocardial injury pattern: ST-T changes suspicious for acute or subacute infarction; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-INJLA",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "INJLA",
+      "taxonomy_ids": [
+        "DX-100"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Subendocardial injury pattern: ST-T changes suspicious for acute or subacute infarction; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-scp-INJIL",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]",
+      "source_value": "INJIL",
+      "taxonomy_ids": [
+        "DX-100"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Subendocardial injury pattern: ST-T changes suspicious for acute or subacute infarction; the localisation is kept in the raw label."
+    },
+    {
+      "id": "ptb-mi-AMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "AMI",
+      "taxonomy_ids": [
+        "DX-083"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-AMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "AMI",
+      "taxonomy_ids": [
+        "DX-084"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-ILMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "ILMI",
+      "taxonomy_ids": [
+        "DX-089",
+        "DX-091"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-ILMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "ILMI",
+      "taxonomy_ids": [
+        "DX-090",
+        "DX-092"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-IPMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "IPMI",
+      "taxonomy_ids": [
+        "DX-091",
+        "DX-093"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-IPMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "IPMI",
+      "taxonomy_ids": [
+        "DX-092",
+        "DX-094"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-mi-IPLMI-acute",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:acute_stage",
+      "source_value": "IPLMI",
+      "taxonomy_ids": [
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Acute/subacute stage assigned only when PTB-XL infarction_stadium1 indicates Stadium I/II/II-III or explicit acute stage; unknown/III maps to scar/indeterminate."
+    },
+    {
+      "id": "ptb-mi-IPLMI-scar",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.scp_codes[100]+infarction_stadium1:scar_or_indeterminate",
+      "source_value": "IPLMI",
+      "taxonomy_ids": [
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Stadium III or unknown duration maps to scar/indeterminate-age topic."
+    },
+    {
+      "id": "ptb-report-right-axis-deviation",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "(?<!borderline )(?<!possible )right axis deviation|überdrehter rechtstyp",
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Physician report states right axis deviation without hedging."
+    },
+    {
+      "id": "ptb-report-left-axis-deviation",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "(?<!borderline )(?<!possible )left axis deviation|überdrehter linkstyp",
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Physician report states left axis deviation without hedging."
+    },
+    {
+      "id": "ptb-report-axis-hedged",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "borderline (left|right) axis deviation|possible (left|right) axis deviation|rechtstyp|linkstyp|rightward axis|leftward axis|el-axel",
+      "taxonomy_ids": [
+        "DX-064",
+        "DX-065"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Hedged or non-pathological axis wording; never offered as a wrong answer, never graded."
+    },
+    {
+      "id": "ptb-report-rbbb-mentioned",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "right bundle branch block|rechtsschenkelblock|högersidigt skänkelblock",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-071"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Bundle branch block mentioned without the SCP code; never offered as a wrong answer, never graded."
+    },
+    {
+      "id": "ptb-report-lbbb-mentioned",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.report",
+      "source_value": "left bundle branch block|linksschenkelblock|vänstersidigt skänkelblock",
+      "taxonomy_ids": [
+        "DX-074",
+        "DX-075"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "Bundle branch block mentioned without the SCP code; never offered as a wrong answer, never graded."
+    },
+    {
+      "id": "ptb-axis-LAD",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.heart_axis",
+      "source_value": "LAD",
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PTB-XL heart_axis metadata is used only to keep axis topics out of the wrong-answer options; it is not graded."
+    },
+    {
+      "id": "ptb-axis-ALAD",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.heart_axis",
+      "source_value": "ALAD",
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PTB-XL heart_axis metadata is used only to keep axis topics out of the wrong-answer options; it is not graded."
+    },
+    {
+      "id": "ptb-axis-AXL",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.heart_axis",
+      "source_value": "AXL",
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PTB-XL heart_axis metadata is used only to keep axis topics out of the wrong-answer options; it is not graded."
+    },
+    {
+      "id": "ptb-axis-RAD",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.heart_axis",
+      "source_value": "RAD",
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PTB-XL heart_axis metadata is used only to keep axis topics out of the wrong-answer options; it is not graded."
+    },
+    {
+      "id": "ptb-axis-ARAD",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.heart_axis",
+      "source_value": "ARAD",
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PTB-XL heart_axis metadata is used only to keep axis topics out of the wrong-answer options; it is not graded."
+    },
+    {
+      "id": "ptb-axis-AXR",
+      "dataset_id": "ptb-xl",
+      "source_field": "labels.heart_axis",
+      "source_value": "AXR",
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "role": "suggest",
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "PTB-XL heart_axis metadata is used only to keep axis topics out of the wrong-answer options; it is not graded."
+    },
+    {
+      "id": "ludb-axis-lad",
+      "dataset_id": "ludb",
+      "source_field": "axis",
+      "source_value": "Electric axis of the heart: left axis deviation",
+      "taxonomy_ids": [
+        "DX-064"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-axis-rad",
+      "dataset_id": "ludb",
+      "source_field": "axis",
+      "source_value": "Electric axis of the heart: right axis deviation",
+      "taxonomy_ids": [
+        "DX-065"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-extra-pvc-single",
+      "dataset_id": "ludb",
+      "source_field": "extrasystoles",
+      "source_value": "Ventricular extrasystole, type: single pvc",
+      "taxonomy_ids": [
+        "DX-026"
+      ],
+      "unless_labels": [
+        "Ventricular extrasystole, morphology: polymorphic"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "A single PVC of one origin is counted as monomorphic; when LUDB also labels polymorphic morphology the record maps to DX-027 instead."
+    },
+    {
+      "id": "ludb-ischemia-stemi-inferior",
+      "dataset_id": "ludb",
+      "source_field": "ischemia",
+      "source_value": "Stemi: inferior wall",
+      "taxonomy_ids": [
+        "DX-091"
+      ],
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "ludb-rhythm-aberrant",
+      "dataset_id": "ludb",
+      "source_field": "rhythms",
+      "source_value": "Aberrant conduction",
+      "taxonomy_ids": [
+        "DX-077"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "LUDB rhythm label without the underlying supraventricular rhythm; mapped to possible aberrant intraventricular conduction."
+    },
+    {
+      "id": "vfdb-rhythm-N",
+      "dataset_id": "vfdb",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_value": "N",
+      "taxonomy_ids": [
+        "DX-001"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "VFDB rhythm annotation (N — normal sinus rhythm) in part of the recording."
+    },
+    {
+      "id": "vfdb-rhythm-SVTA",
+      "dataset_id": "vfdb",
+      "source_field": "rhythm_annotations[].rhythm_label",
+      "source_value": "SVTA",
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "mapping_status": "source_label_mapping_rule",
+      "limitation_note": "VFDB rhythm annotation (SVTA — supraventricular tachyarrhythmia) without a stated mechanism maps to the undifferentiated SVT topic."
+    },
+    {
+      "id": "mitbih-beat-suggest-V",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "V",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-A",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "A",
+      "taxonomy_ids": [
+        "DX-010",
+        "DX-011",
+        "DX-012"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-lower-a",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "a",
+      "taxonomy_ids": [
+        "DX-011"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-S",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "S",
+      "taxonomy_ids": [
+        "DX-010",
+        "DX-025"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-R",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "R",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-071"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-L",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "L",
+      "taxonomy_ids": [
+        "DX-074",
+        "DX-075"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-E",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "E",
+      "taxonomy_ids": [
+        "DX-031"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-lower-e",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "e",
+      "taxonomy_ids": [
+        "DX-009"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-paced",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "/",
+      "taxonomy_ids": [
+        "DX-034",
+        "DX-035",
+        "DX-036",
+        "DX-037",
+        "DX-038"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-beat-suggest-lower-f",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.beat_symbol_counts",
+      "source_value": "f",
+      "taxonomy_ids": [
+        "DX-056"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-N",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "N",
+      "taxonomy_ids": [
+        "DX-001"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-B",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "B",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-T",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "T",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-VT",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "VT",
+      "taxonomy_ids": [
+        "DX-030"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-AFIB",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "AFIB",
+      "taxonomy_ids": [
+        "DX-020"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-AFL",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "AFL",
+      "taxonomy_ids": [
+        "DX-019"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-SVTA",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "SVTA",
+      "taxonomy_ids": [
+        "DX-018"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-BII",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "BII",
+      "taxonomy_ids": [
+        "DX-043",
+        "DX-044",
+        "DX-045",
+        "DX-046"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-P",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "P",
+      "taxonomy_ids": [
+        "DX-034",
+        "DX-035",
+        "DX-036",
+        "DX-037",
+        "DX-038"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-PREX",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "PREX",
+      "taxonomy_ids": [
+        "DX-049"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-SBR",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "SBR",
+      "taxonomy_ids": [
+        "DX-003"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-VFL",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "VFL",
+      "taxonomy_ids": [
+        "DX-032"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    },
+    {
+      "id": "mitbih-rhythm-suggest-AB",
+      "dataset_id": "mit-bih-arrhythmia",
+      "source_field": "labels.rhythm_segments",
+      "source_value": "AB",
+      "taxonomy_ids": [
+        "DX-010"
+      ],
+      "role": "suggest",
+      "limitation_note": "MIT-BIH expert beat/rhythm annotation: keeps the topic out of the wrong-answer options; not graded as a whole-record diagnosis (annotations describe beats or segments).",
+      "mapping_status": "source_label_mapping_rule"
+    }
+  ]
+}

@@ -1,0 +1,2281 @@
+{
+  "datasets": {
+    "chapman": {
+      "base_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/",
+      "dataset_files": [
+        "LICENSE.txt",
+        "ConditionNames_SNOMED-CT.csv"
+      ],
+      "records": [
+        {
+          "ecg_id": "chapman-JS00013",
+          "files": [
+            "WFDBRecords/01/010/JS00013.hea",
+            "WFDBRecords/01/010/JS00013.mat"
+          ],
+          "original_id": "JS00013",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels"
+        },
+        {
+          "ecg_id": "chapman-JS00072",
+          "files": [
+            "WFDBRecords/01/010/JS00072.hea",
+            "WFDBRecords/01/010/JS00072.mat"
+          ],
+          "original_id": "JS00072",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels"
+        },
+        {
+          "ecg_id": "chapman-JS00217",
+          "files": [
+            "WFDBRecords/01/012/JS00217.hea",
+            "WFDBRecords/01/012/JS00217.mat"
+          ],
+          "original_id": "JS00217",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels"
+        },
+        {
+          "ecg_id": "chapman-JS00288",
+          "files": [
+            "WFDBRecords/01/012/JS00288.hea",
+            "WFDBRecords/01/012/JS00288.mat"
+          ],
+          "original_id": "JS00288",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels"
+        },
+        {
+          "ecg_id": "chapman-JS11657",
+          "files": [
+            "WFDBRecords/12/122/JS11657.hea",
+            "WFDBRecords/12/122/JS11657.mat"
+          ],
+          "original_id": "JS11657",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-007 (Остановка (пауза) синусового узла)",
+          "selection_rule": "T1.8: topic DX-007 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11811",
+          "files": [
+            "WFDBRecords/12/124/JS11811.hea",
+            "WFDBRecords/12/124/JS11811.mat"
+          ],
+          "original_id": "JS11811",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-007 (Остановка (пауза) синусового узла)",
+          "selection_rule": "T1.8: topic DX-007 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11537",
+          "files": [
+            "WFDBRecords/12/121/JS11537.hea",
+            "WFDBRecords/12/121/JS11537.mat"
+          ],
+          "original_id": "JS11537",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-008 (Блокада выхода из синусового узла)",
+          "selection_rule": "T1.8: topic DX-008 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS12460",
+          "files": [
+            "WFDBRecords/13/130/JS12460.hea",
+            "WFDBRecords/13/130/JS12460.mat"
+          ],
+          "original_id": "JS12460",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-008 (Блокада выхода из синусового узла)",
+          "selection_rule": "T1.8: topic DX-008 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS10808",
+          "files": [
+            "WFDBRecords/11/114/JS10808.hea",
+            "WFDBRecords/11/114/JS10808.mat"
+          ],
+          "original_id": "JS10808",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-009 (Эктопический предсердный ритм)",
+          "selection_rule": "T1.8: topic DX-009 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS10809",
+          "files": [
+            "WFDBRecords/11/114/JS10809.hea",
+            "WFDBRecords/11/114/JS10809.mat"
+          ],
+          "original_id": "JS10809",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-009 (Эктопический предсердный ритм)",
+          "selection_rule": "T1.8: topic DX-009 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11556",
+          "files": [
+            "WFDBRecords/12/121/JS11556.hea",
+            "WFDBRecords/12/121/JS11556.mat"
+          ],
+          "original_id": "JS11556",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-009 (Эктопический предсердный ритм)",
+          "selection_rule": "T1.8: topic DX-009 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11551",
+          "files": [
+            "WFDBRecords/12/121/JS11551.hea",
+            "WFDBRecords/12/121/JS11551.mat"
+          ],
+          "original_id": "JS11551",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-012 (Блокированные предсердные экстрасистолы)",
+          "selection_rule": "T1.8: topic DX-012 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS19977",
+          "files": [
+            "WFDBRecords/20/205/JS19977.hea",
+            "WFDBRecords/20/205/JS19977.mat"
+          ],
+          "original_id": "JS19977",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-023 (Ускоренный АВ-узловой ритм)",
+          "selection_rule": "T1.8: topic DX-023 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS21403",
+          "files": [
+            "WFDBRecords/22/220/JS21403.hea",
+            "WFDBRecords/22/220/JS21403.mat"
+          ],
+          "original_id": "JS21403",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-023 (Ускоренный АВ-узловой ритм)",
+          "selection_rule": "T1.8: topic DX-023 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11514",
+          "files": [
+            "WFDBRecords/12/121/JS11514.hea",
+            "WFDBRecords/12/121/JS11514.mat"
+          ],
+          "original_id": "JS11514",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-031 (Ускоренный идиовентрикулярный ритм)",
+          "selection_rule": "T1.8: topic DX-031 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS04677",
+          "files": [
+            "WFDBRecords/05/054/JS04677.hea",
+            "WFDBRecords/05/054/JS04677.mat"
+          ],
+          "original_id": "JS04677",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-043 (АВ-блокада II степени типа Мобитц I)",
+          "selection_rule": "T1.8: topic DX-043 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS09577",
+          "files": [
+            "WFDBRecords/10/101/JS09577.hea",
+            "WFDBRecords/10/101/JS09577.mat"
+          ],
+          "original_id": "JS09577",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-043 (АВ-блокада II степени типа Мобитц I)",
+          "selection_rule": "T1.8: topic DX-043 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS10058",
+          "files": [
+            "WFDBRecords/10/106/JS10058.hea",
+            "WFDBRecords/10/106/JS10058.mat"
+          ],
+          "original_id": "JS10058",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-043 (АВ-блокада II степени типа Мобитц I)",
+          "selection_rule": "T1.8: topic DX-043 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS12437",
+          "files": [
+            "WFDBRecords/13/130/JS12437.hea",
+            "WFDBRecords/13/130/JS12437.mat"
+          ],
+          "original_id": "JS12437",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-044 (АВ-блокада II степени типа Мобитц II)",
+          "selection_rule": "T1.8: topic DX-044 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11533",
+          "files": [
+            "WFDBRecords/12/121/JS11533.hea",
+            "WFDBRecords/12/121/JS11533.mat"
+          ],
+          "original_id": "JS11533",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-044 (АВ-блокада II степени типа Мобитц II)",
+          "selection_rule": "T1.8: topic DX-044 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS11534",
+          "files": [
+            "WFDBRecords/12/121/JS11534.hea",
+            "WFDBRecords/12/121/JS11534.mat"
+          ],
+          "original_id": "JS11534",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-044 (АВ-блокада II степени типа Мобитц II)",
+          "selection_rule": "T1.8: topic DX-044 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS12436",
+          "files": [
+            "WFDBRecords/13/130/JS12436.hea",
+            "WFDBRecords/13/130/JS12436.mat"
+          ],
+          "original_id": "JS12436",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-044 (АВ-блокада II степени типа Мобитц II)",
+          "selection_rule": "T1.8: topic DX-044 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS12438",
+          "files": [
+            "WFDBRecords/13/130/JS12438.hea",
+            "WFDBRecords/13/130/JS12438.mat"
+          ],
+          "original_id": "JS12438",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-044 (АВ-блокада II степени типа Мобитц II)",
+          "selection_rule": "T1.8: topic DX-044 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS20119",
+          "files": [
+            "WFDBRecords/20/207/JS20119.hea",
+            "WFDBRecords/20/207/JS20119.mat"
+          ],
+          "original_id": "JS20119",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-048 (Укорочение интервала PR при нормальной продолжительности QRS)",
+          "selection_rule": "T1.8: topic DX-048 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS20659",
+          "files": [
+            "WFDBRecords/21/212/JS20659.hea",
+            "WFDBRecords/21/212/JS20659.mat"
+          ],
+          "original_id": "JS20659",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-048 (Укорочение интервала PR при нормальной продолжительности QRS)",
+          "selection_rule": "T1.8: topic DX-048 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS10813",
+          "files": [
+            "WFDBRecords/11/114/JS10813.hea",
+            "WFDBRecords/11/114/JS10813.mat"
+          ],
+          "original_id": "JS10813",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-053 (АВ-диссоциация)",
+          "selection_rule": "T1.8: topic DX-053 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS10652",
+          "files": [
+            "WFDBRecords/11/112/JS10652.hea",
+            "WFDBRecords/11/112/JS10652.mat"
+          ],
+          "original_id": "JS10652",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-066 (Недостаточное нарастание амплитуды зубца R)",
+          "selection_rule": "T1.8: topic DX-066 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        },
+        {
+          "ecg_id": "chapman-JS10685",
+          "files": [
+            "WFDBRecords/11/112/JS10685.hea",
+            "WFDBRecords/11/112/JS10685.mat"
+          ],
+          "original_id": "JS10685",
+          "reason": "physician-labeled 12-lead 10 s waveform with SNOMED CT labels; selected for DX-066 (Недостаточное нарастание амплитуды зубца R)",
+          "selection_rule": "T1.8: topic DX-066 from a Chapman-Shaoxing-Ningbo SNOMED CT code by an explicit mapping rule; every other code of the record mapped or excluded with a reason (R1); Chapman ranks after LUDB, PTB-XL and MIT-BIH; key topics take a main-finding record first; smaller record number first"
+        }
+      ],
+      "title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+      "version": "1.0.0"
+    },
+    "ecg-fragment-dangerous-arrhythmia": {
+      "base_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/",
+      "dataset_files": [
+        "LICENSE.txt"
+      ],
+      "records": [
+        {
+          "ecg_id": "ecgfrag-418c-vttpd-431s",
+          "files": [
+            "2_Special_Form_VTTdP/frag/418_C_VTTdP_431s_frag.hea",
+            "2_Special_Form_VTTdP/frag/418_C_VTTdP_431s_frag.dat"
+          ],
+          "original_id": "418_C_VTTdP_431s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 2_Special_Form_VTTdP (Torsades de pointes) labelled by dataset folder/filename; no beat annotations"
+        },
+        {
+          "ecg_id": "ecgfrag-421c-vttpd-9536s",
+          "files": [
+            "2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.hea",
+            "2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.dat"
+          ],
+          "original_id": "421_C_VTTdP_953_6s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 2_Special_Form_VTTdP (Torsades de pointes) labelled by dataset folder/filename; no beat annotations"
+        },
+        {
+          "ecg_id": "ecgfrag-419c-vttdp-3998s",
+          "files": [
+            "2_Special_Form_VTTdP/frag/419_C_VTTdP_399_8s_frag.hea",
+            "2_Special_Form_VTTdP/frag/419_C_VTTdP_399_8s_frag.dat"
+          ],
+          "original_id": "419_C_VTTdP_399_8s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 2_Special_Form_VTTdP (code VTTdP) labelled by dataset folder/filename; no beat annotations; selected for DX-033 (Тахикардия типа «пируэт» (Torsades de pointes))",
+          "selection_rule": "T1.6 rule 2: topic DX-033 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-425c-vttdp-6457s",
+          "files": [
+            "2_Special_Form_VTTdP/frag/425_C_VTTdP_645_7s_frag.hea",
+            "2_Special_Form_VTTdP/frag/425_C_VTTdP_645_7s_frag.dat"
+          ],
+          "original_id": "425_C_VTTdP_645_7s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 2_Special_Form_VTTdP (code VTTdP) labelled by dataset folder/filename; no beat annotations; selected for DX-033 (Тахикардия типа «пируэт» (Torsades de pointes))",
+          "selection_rule": "T1.6 rule 2: topic DX-033 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-427c-vttdp-7235s",
+          "files": [
+            "2_Special_Form_VTTdP/frag/427_C_VTTdP_723_5s_frag.hea",
+            "2_Special_Form_VTTdP/frag/427_C_VTTdP_723_5s_frag.dat"
+          ],
+          "original_id": "427_C_VTTdP_723_5s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 2_Special_Form_VTTdP (code VTTdP) labelled by dataset folder/filename; no beat annotations; selected for DX-033 (Тахикардия типа «пируэт» (Torsades de pointes))",
+          "selection_rule": "T1.6 rule 2: topic DX-033 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-419c-vf-401s",
+          "files": [
+            "1_Dangerous_VFL_VF/frag/419_C_VF_401s_frag.hea",
+            "1_Dangerous_VFL_VF/frag/419_C_VF_401s_frag.dat"
+          ],
+          "original_id": "419_C_VF_401s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 1_Dangerous_VFL_VF (code VF) labelled by dataset folder/filename; no beat annotations; selected for DX-032 (Фибрилляция желудочков)",
+          "selection_rule": "T1.6 rule 2: topic DX-032 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-421c-vf-9639s",
+          "files": [
+            "1_Dangerous_VFL_VF/frag/421_C_VF_963_9s_frag.hea",
+            "1_Dangerous_VFL_VF/frag/421_C_VF_963_9s_frag.dat"
+          ],
+          "original_id": "421_C_VF_963_9s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 1_Dangerous_VFL_VF (code VF) labelled by dataset folder/filename; no beat annotations; selected for DX-032 (Фибрилляция желудочков)",
+          "selection_rule": "T1.6 rule 2: topic DX-032 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-422c-vf-951s",
+          "files": [
+            "1_Dangerous_VFL_VF/frag/422_C_VF_951s_frag.hea",
+            "1_Dangerous_VFL_VF/frag/422_C_VF_951s_frag.dat"
+          ],
+          "original_id": "422_C_VF_951s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 1_Dangerous_VFL_VF (code VF) labelled by dataset folder/filename; no beat annotations; selected for DX-032 (Фибрилляция желудочков)",
+          "selection_rule": "T1.6 rule 2: topic DX-032 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-423c-vf-624s",
+          "files": [
+            "1_Dangerous_VFL_VF/frag/423_C_VF_624s_frag.hea",
+            "1_Dangerous_VFL_VF/frag/423_C_VF_624s_frag.dat"
+          ],
+          "original_id": "423_C_VF_624s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 1_Dangerous_VFL_VF (code VF) labelled by dataset folder/filename; no beat annotations; selected for DX-032 (Фибрилляция желудочков)",
+          "selection_rule": "T1.6 rule 2: topic DX-032 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-418c-vthr-2707s",
+          "files": [
+            "3_Threatening_VT/frag/418_C_VTHR_270_7s_frag.hea",
+            "3_Threatening_VT/frag/418_C_VTHR_270_7s_frag.dat"
+          ],
+          "original_id": "418_C_VTHR_270_7s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 3_Threatening_VT (code VTHR) labelled by dataset folder/filename; no beat annotations; selected for DX-030 (Желудочковая тахикардия)",
+          "selection_rule": "T1.6 rule 2: topic DX-030 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-419c-vthr-29s",
+          "files": [
+            "3_Threatening_VT/frag/419_C_VTHR_29s_frag.hea",
+            "3_Threatening_VT/frag/419_C_VTHR_29s_frag.dat"
+          ],
+          "original_id": "419_C_VTHR_29s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 3_Threatening_VT (code VTHR) labelled by dataset folder/filename; no beat annotations; selected for DX-030 (Желудочковая тахикардия)",
+          "selection_rule": "T1.6 rule 2: topic DX-030 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-420c-vthr-1047s",
+          "files": [
+            "3_Threatening_VT/frag/420_C_VTHR_1047s_frag.hea",
+            "3_Threatening_VT/frag/420_C_VTHR_1047s_frag.dat"
+          ],
+          "original_id": "420_C_VTHR_1047s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 3_Threatening_VT (code VTHR) labelled by dataset folder/filename; no beat annotations; selected for DX-030 (Желудочковая тахикардия)",
+          "selection_rule": "T1.6 rule 2: topic DX-030 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        },
+        {
+          "ecg_id": "ecgfrag-421c-vthr-7819s",
+          "files": [
+            "3_Threatening_VT/frag/421_C_VTHR_781_9s_frag.hea",
+            "3_Threatening_VT/frag/421_C_VTHR_781_9s_frag.dat"
+          ],
+          "original_id": "421_C_VTHR_781_9s_frag",
+          "reason": "real dangerous-arrhythmia fragment from source category 3_Threatening_VT (code VTHR) labelled by dataset folder/filename; no beat annotations; selected for DX-030 (Желудочковая тахикардия)",
+          "selection_rule": "T1.6 rule 2: topic DX-030 from the dataset category code in the file name; one fragment per source VFDB record not yet used for the topic, earliest fragment first"
+        }
+      ],
+      "title": "ECG Fragment Database for Exploration of Dangerous Arrhythmia",
+      "version": "1.0.0"
+    },
+    "ludb": {
+      "base_url": "https://physionet.org/files/ludb/1.0.1/",
+      "dataset_files": [
+        "LICENSE.txt",
+        "README",
+        "ludb.csv"
+      ],
+      "records": [
+        {
+          "ecg_id": "ludb-1",
+          "files": [
+            "data/1.hea",
+            "data/1.dat",
+            "data/1.i",
+            "data/1.ii",
+            "data/1.iii",
+            "data/1.avr",
+            "data/1.avl",
+            "data/1.avf",
+            "data/1.v1",
+            "data/1.v2",
+            "data/1.v3",
+            "data/1.v4",
+            "data/1.v5",
+            "data/1.v6"
+          ],
+          "original_id": "1",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-7",
+          "files": [
+            "data/7.hea",
+            "data/7.dat",
+            "data/7.i",
+            "data/7.ii",
+            "data/7.iii",
+            "data/7.avr",
+            "data/7.avl",
+            "data/7.avf",
+            "data/7.v1",
+            "data/7.v2",
+            "data/7.v3",
+            "data/7.v4",
+            "data/7.v5",
+            "data/7.v6"
+          ],
+          "original_id": "7",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-13",
+          "files": [
+            "data/13.hea",
+            "data/13.dat",
+            "data/13.i",
+            "data/13.ii",
+            "data/13.iii",
+            "data/13.avr",
+            "data/13.avl",
+            "data/13.avf",
+            "data/13.v1",
+            "data/13.v2",
+            "data/13.v3",
+            "data/13.v4",
+            "data/13.v5",
+            "data/13.v6"
+          ],
+          "original_id": "13",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-21",
+          "files": [
+            "data/21.hea",
+            "data/21.dat",
+            "data/21.i",
+            "data/21.ii",
+            "data/21.iii",
+            "data/21.avr",
+            "data/21.avl",
+            "data/21.avf",
+            "data/21.v1",
+            "data/21.v2",
+            "data/21.v3",
+            "data/21.v4",
+            "data/21.v5",
+            "data/21.v6"
+          ],
+          "original_id": "21",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-22",
+          "files": [
+            "data/22.hea",
+            "data/22.dat",
+            "data/22.i",
+            "data/22.ii",
+            "data/22.iii",
+            "data/22.avr",
+            "data/22.avl",
+            "data/22.avf",
+            "data/22.v1",
+            "data/22.v2",
+            "data/22.v3",
+            "data/22.v4",
+            "data/22.v5",
+            "data/22.v6"
+          ],
+          "original_id": "22",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-23",
+          "files": [
+            "data/23.hea",
+            "data/23.dat",
+            "data/23.i",
+            "data/23.ii",
+            "data/23.iii",
+            "data/23.avr",
+            "data/23.avl",
+            "data/23.avf",
+            "data/23.v1",
+            "data/23.v2",
+            "data/23.v3",
+            "data/23.v4",
+            "data/23.v5",
+            "data/23.v6"
+          ],
+          "original_id": "23",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-24",
+          "files": [
+            "data/24.hea",
+            "data/24.dat",
+            "data/24.i",
+            "data/24.ii",
+            "data/24.iii",
+            "data/24.avr",
+            "data/24.avl",
+            "data/24.avf",
+            "data/24.v1",
+            "data/24.v2",
+            "data/24.v3",
+            "data/24.v4",
+            "data/24.v5",
+            "data/24.v6"
+          ],
+          "original_id": "24",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-34",
+          "files": [
+            "data/34.hea",
+            "data/34.dat",
+            "data/34.i",
+            "data/34.ii",
+            "data/34.iii",
+            "data/34.avr",
+            "data/34.avl",
+            "data/34.avf",
+            "data/34.v1",
+            "data/34.v2",
+            "data/34.v3",
+            "data/34.v4",
+            "data/34.v5",
+            "data/34.v6"
+          ],
+          "original_id": "34",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-35",
+          "files": [
+            "data/35.hea",
+            "data/35.dat",
+            "data/35.i",
+            "data/35.ii",
+            "data/35.iii",
+            "data/35.avr",
+            "data/35.avl",
+            "data/35.avf",
+            "data/35.v1",
+            "data/35.v2",
+            "data/35.v3",
+            "data/35.v4",
+            "data/35.v5",
+            "data/35.v6"
+          ],
+          "original_id": "35",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-38",
+          "files": [
+            "data/38.hea",
+            "data/38.dat",
+            "data/38.i",
+            "data/38.ii",
+            "data/38.iii",
+            "data/38.avr",
+            "data/38.avl",
+            "data/38.avf",
+            "data/38.v1",
+            "data/38.v2",
+            "data/38.v3",
+            "data/38.v4",
+            "data/38.v5",
+            "data/38.v6"
+          ],
+          "original_id": "38",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-44",
+          "files": [
+            "data/44.hea",
+            "data/44.dat",
+            "data/44.i",
+            "data/44.ii",
+            "data/44.iii",
+            "data/44.avr",
+            "data/44.avl",
+            "data/44.avf",
+            "data/44.v1",
+            "data/44.v2",
+            "data/44.v3",
+            "data/44.v4",
+            "data/44.v5",
+            "data/44.v6"
+          ],
+          "original_id": "44",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-72",
+          "files": [
+            "data/72.hea",
+            "data/72.dat",
+            "data/72.i",
+            "data/72.ii",
+            "data/72.iii",
+            "data/72.avr",
+            "data/72.avl",
+            "data/72.avf",
+            "data/72.v1",
+            "data/72.v2",
+            "data/72.v3",
+            "data/72.v4",
+            "data/72.v5",
+            "data/72.v6"
+          ],
+          "original_id": "72",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-83",
+          "files": [
+            "data/83.hea",
+            "data/83.dat",
+            "data/83.i",
+            "data/83.ii",
+            "data/83.iii",
+            "data/83.avr",
+            "data/83.avl",
+            "data/83.avf",
+            "data/83.v1",
+            "data/83.v2",
+            "data/83.v3",
+            "data/83.v4",
+            "data/83.v5",
+            "data/83.v6"
+          ],
+          "original_id": "83",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-90",
+          "files": [
+            "data/90.hea",
+            "data/90.dat",
+            "data/90.i",
+            "data/90.ii",
+            "data/90.iii",
+            "data/90.avr",
+            "data/90.avl",
+            "data/90.avf",
+            "data/90.v1",
+            "data/90.v2",
+            "data/90.v3",
+            "data/90.v4",
+            "data/90.v5",
+            "data/90.v6"
+          ],
+          "original_id": "90",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-105",
+          "files": [
+            "data/105.hea",
+            "data/105.dat",
+            "data/105.i",
+            "data/105.ii",
+            "data/105.iii",
+            "data/105.avr",
+            "data/105.avl",
+            "data/105.avf",
+            "data/105.v1",
+            "data/105.v2",
+            "data/105.v3",
+            "data/105.v4",
+            "data/105.v5",
+            "data/105.v6"
+          ],
+          "original_id": "105",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-118",
+          "files": [
+            "data/118.hea",
+            "data/118.dat",
+            "data/118.i",
+            "data/118.ii",
+            "data/118.iii",
+            "data/118.avr",
+            "data/118.avl",
+            "data/118.avf",
+            "data/118.v1",
+            "data/118.v2",
+            "data/118.v3",
+            "data/118.v4",
+            "data/118.v5",
+            "data/118.v6"
+          ],
+          "original_id": "118",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-125",
+          "files": [
+            "data/125.hea",
+            "data/125.dat",
+            "data/125.i",
+            "data/125.ii",
+            "data/125.iii",
+            "data/125.avr",
+            "data/125.avl",
+            "data/125.avf",
+            "data/125.v1",
+            "data/125.v2",
+            "data/125.v3",
+            "data/125.v4",
+            "data/125.v5",
+            "data/125.v6"
+          ],
+          "original_id": "125",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-127",
+          "files": [
+            "data/127.hea",
+            "data/127.dat",
+            "data/127.i",
+            "data/127.ii",
+            "data/127.iii",
+            "data/127.avr",
+            "data/127.avl",
+            "data/127.avf",
+            "data/127.v1",
+            "data/127.v2",
+            "data/127.v3",
+            "data/127.v4",
+            "data/127.v5",
+            "data/127.v6"
+          ],
+          "original_id": "127",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-175",
+          "files": [
+            "data/175.hea",
+            "data/175.dat",
+            "data/175.i",
+            "data/175.ii",
+            "data/175.iii",
+            "data/175.avr",
+            "data/175.avl",
+            "data/175.avf",
+            "data/175.v1",
+            "data/175.v2",
+            "data/175.v3",
+            "data/175.v4",
+            "data/175.v5",
+            "data/175.v6"
+          ],
+          "original_id": "175",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-184",
+          "files": [
+            "data/184.hea",
+            "data/184.dat",
+            "data/184.i",
+            "data/184.ii",
+            "data/184.iii",
+            "data/184.avr",
+            "data/184.avl",
+            "data/184.avf",
+            "data/184.v1",
+            "data/184.v2",
+            "data/184.v3",
+            "data/184.v4",
+            "data/184.v5",
+            "data/184.v6"
+          ],
+          "original_id": "184",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels"
+        },
+        {
+          "ecg_id": "ludb-17",
+          "files": [
+            "data/17.hea",
+            "data/17.dat",
+            "data/17.i",
+            "data/17.ii",
+            "data/17.iii",
+            "data/17.avr",
+            "data/17.avl",
+            "data/17.avf",
+            "data/17.v1",
+            "data/17.v2",
+            "data/17.v3",
+            "data/17.v4",
+            "data/17.v5",
+            "data/17.v6"
+          ],
+          "original_id": "17",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; explicit hypertrophy/pacing labels"
+        },
+        {
+          "ecg_id": "ludb-45",
+          "files": [
+            "data/45.hea",
+            "data/45.dat",
+            "data/45.i",
+            "data/45.ii",
+            "data/45.iii",
+            "data/45.avr",
+            "data/45.avl",
+            "data/45.avf",
+            "data/45.v1",
+            "data/45.v2",
+            "data/45.v3",
+            "data/45.v4",
+            "data/45.v5",
+            "data/45.v6"
+          ],
+          "original_id": "45",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; explicit hypertrophy/pacing labels"
+        },
+        {
+          "ecg_id": "ludb-63",
+          "files": [
+            "data/63.hea",
+            "data/63.dat",
+            "data/63.i",
+            "data/63.ii",
+            "data/63.iii",
+            "data/63.avr",
+            "data/63.avl",
+            "data/63.avf",
+            "data/63.v1",
+            "data/63.v2",
+            "data/63.v3",
+            "data/63.v4",
+            "data/63.v5",
+            "data/63.v6"
+          ],
+          "original_id": "63",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-002 (Синусовая аритмия)",
+          "selection_rule": "T1.6 rule 2: topic DX-002 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-70",
+          "files": [
+            "data/70.hea",
+            "data/70.dat",
+            "data/70.i",
+            "data/70.ii",
+            "data/70.iii",
+            "data/70.avr",
+            "data/70.avl",
+            "data/70.avf",
+            "data/70.v1",
+            "data/70.v2",
+            "data/70.v3",
+            "data/70.v4",
+            "data/70.v5",
+            "data/70.v6"
+          ],
+          "original_id": "70",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-004 (Синусовая тахикардия)",
+          "selection_rule": "T1.6 rule 2: topic DX-004 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-140",
+          "files": [
+            "data/140.hea",
+            "data/140.dat",
+            "data/140.i",
+            "data/140.ii",
+            "data/140.iii",
+            "data/140.avr",
+            "data/140.avl",
+            "data/140.avf",
+            "data/140.v1",
+            "data/140.v2",
+            "data/140.v3",
+            "data/140.v4",
+            "data/140.v5",
+            "data/140.v6"
+          ],
+          "original_id": "140",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-005 (Миграция водителя ритма предсердий в пределах синусового узла)",
+          "selection_rule": "T1.6 rule 2: topic DX-005 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-52",
+          "files": [
+            "data/52.hea",
+            "data/52.dat",
+            "data/52.i",
+            "data/52.ii",
+            "data/52.iii",
+            "data/52.avr",
+            "data/52.avl",
+            "data/52.avf",
+            "data/52.v1",
+            "data/52.v2",
+            "data/52.v3",
+            "data/52.v4",
+            "data/52.v5",
+            "data/52.v6"
+          ],
+          "original_id": "52",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-019 (Трепетание предсердий)",
+          "selection_rule": "T1.6 rule 2: topic DX-019 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-103",
+          "files": [
+            "data/103.hea",
+            "data/103.dat",
+            "data/103.i",
+            "data/103.ii",
+            "data/103.iii",
+            "data/103.avr",
+            "data/103.avl",
+            "data/103.avf",
+            "data/103.v1",
+            "data/103.v2",
+            "data/103.v3",
+            "data/103.v4",
+            "data/103.v5",
+            "data/103.v6"
+          ],
+          "original_id": "103",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-019 (Трепетание предсердий)",
+          "selection_rule": "T1.6 rule 2: topic DX-019 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-106",
+          "files": [
+            "data/106.hea",
+            "data/106.dat",
+            "data/106.i",
+            "data/106.ii",
+            "data/106.iii",
+            "data/106.avr",
+            "data/106.avl",
+            "data/106.avf",
+            "data/106.v1",
+            "data/106.v2",
+            "data/106.v3",
+            "data/106.v4",
+            "data/106.v5",
+            "data/106.v6"
+          ],
+          "original_id": "106",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-026 (Мономорфные желудочковые экстрасистолы)",
+          "selection_rule": "T1.6 rule 2: topic DX-026 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-104",
+          "files": [
+            "data/104.hea",
+            "data/104.dat",
+            "data/104.i",
+            "data/104.ii",
+            "data/104.iii",
+            "data/104.avr",
+            "data/104.avl",
+            "data/104.avf",
+            "data/104.v1",
+            "data/104.v2",
+            "data/104.v3",
+            "data/104.v4",
+            "data/104.v5",
+            "data/104.v6"
+          ],
+          "original_id": "104",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-037 (Двухкамерный стимулятор: детекция в предсердиях и стимуляция желудочков)",
+          "selection_rule": "T1.6 rule 2: topic DX-037 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-15",
+          "files": [
+            "data/15.hea",
+            "data/15.dat",
+            "data/15.i",
+            "data/15.ii",
+            "data/15.iii",
+            "data/15.avr",
+            "data/15.avl",
+            "data/15.avf",
+            "data/15.v1",
+            "data/15.v2",
+            "data/15.v3",
+            "data/15.v4",
+            "data/15.v5",
+            "data/15.v6"
+          ],
+          "original_id": "15",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-042 (АВ-блокада I степени)",
+          "selection_rule": "T1.6 rule 2: topic DX-042 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-20",
+          "files": [
+            "data/20.hea",
+            "data/20.dat",
+            "data/20.i",
+            "data/20.ii",
+            "data/20.iii",
+            "data/20.avr",
+            "data/20.avl",
+            "data/20.avf",
+            "data/20.v1",
+            "data/20.v2",
+            "data/20.v3",
+            "data/20.v4",
+            "data/20.v5",
+            "data/20.v6"
+          ],
+          "original_id": "20",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-042 (АВ-блокада I степени)",
+          "selection_rule": "T1.6 rule 2: topic DX-042 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-55",
+          "files": [
+            "data/55.hea",
+            "data/55.dat",
+            "data/55.i",
+            "data/55.ii",
+            "data/55.iii",
+            "data/55.avr",
+            "data/55.avl",
+            "data/55.avf",
+            "data/55.v1",
+            "data/55.v2",
+            "data/55.v3",
+            "data/55.v4",
+            "data/55.v5",
+            "data/55.v6"
+          ],
+          "original_id": "55",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-059 (Изменения правого предсердия)",
+          "selection_rule": "T1.6 rule 2: topic DX-059 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-57",
+          "files": [
+            "data/57.hea",
+            "data/57.dat",
+            "data/57.i",
+            "data/57.ii",
+            "data/57.iii",
+            "data/57.avr",
+            "data/57.avl",
+            "data/57.avf",
+            "data/57.v1",
+            "data/57.v2",
+            "data/57.v3",
+            "data/57.v4",
+            "data/57.v5",
+            "data/57.v6"
+          ],
+          "original_id": "57",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-065 (Отклонение электрической оси вправо)",
+          "selection_rule": "T1.6 rule 2: topic DX-065 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-99",
+          "files": [
+            "data/99.hea",
+            "data/99.dat",
+            "data/99.i",
+            "data/99.ii",
+            "data/99.iii",
+            "data/99.avr",
+            "data/99.avl",
+            "data/99.avf",
+            "data/99.v1",
+            "data/99.v2",
+            "data/99.v3",
+            "data/99.v4",
+            "data/99.v5",
+            "data/99.v6"
+          ],
+          "original_id": "99",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-065 (Отклонение электрической оси вправо)",
+          "selection_rule": "T1.6 rule 2: topic DX-065 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-180",
+          "files": [
+            "data/180.hea",
+            "data/180.dat",
+            "data/180.i",
+            "data/180.ii",
+            "data/180.iii",
+            "data/180.avr",
+            "data/180.avl",
+            "data/180.avf",
+            "data/180.v1",
+            "data/180.v2",
+            "data/180.v3",
+            "data/180.v4",
+            "data/180.v5",
+            "data/180.v6"
+          ],
+          "original_id": "180",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-065 (Отклонение электрической оси вправо)",
+          "selection_rule": "T1.6 rule 2: topic DX-065 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-10",
+          "files": [
+            "data/10.hea",
+            "data/10.dat",
+            "data/10.i",
+            "data/10.ii",
+            "data/10.iii",
+            "data/10.avr",
+            "data/10.avl",
+            "data/10.avf",
+            "data/10.v1",
+            "data/10.v2",
+            "data/10.v3",
+            "data/10.v4",
+            "data/10.v5",
+            "data/10.v6"
+          ],
+          "original_id": "10",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-070 (Полная блокада правой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 2: topic DX-070 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-108",
+          "files": [
+            "data/108.hea",
+            "data/108.dat",
+            "data/108.i",
+            "data/108.ii",
+            "data/108.iii",
+            "data/108.avr",
+            "data/108.avl",
+            "data/108.avf",
+            "data/108.v1",
+            "data/108.v2",
+            "data/108.v3",
+            "data/108.v4",
+            "data/108.v5",
+            "data/108.v6"
+          ],
+          "original_id": "108",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-070 (Полная блокада правой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 2: topic DX-070 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-51",
+          "files": [
+            "data/51.hea",
+            "data/51.dat",
+            "data/51.i",
+            "data/51.ii",
+            "data/51.iii",
+            "data/51.avr",
+            "data/51.avl",
+            "data/51.avf",
+            "data/51.v1",
+            "data/51.v2",
+            "data/51.v3",
+            "data/51.v4",
+            "data/51.v5",
+            "data/51.v6"
+          ],
+          "original_id": "51",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-074 (Полная блокада левой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 2: topic DX-074 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-19",
+          "files": [
+            "data/19.hea",
+            "data/19.dat",
+            "data/19.i",
+            "data/19.ii",
+            "data/19.iii",
+            "data/19.avr",
+            "data/19.avl",
+            "data/19.avf",
+            "data/19.v1",
+            "data/19.v2",
+            "data/19.v3",
+            "data/19.v4",
+            "data/19.v5",
+            "data/19.v6"
+          ],
+          "original_id": "19",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-075 (Неполная блокада левой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 2: topic DX-075 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-54",
+          "files": [
+            "data/54.hea",
+            "data/54.dat",
+            "data/54.i",
+            "data/54.ii",
+            "data/54.iii",
+            "data/54.avr",
+            "data/54.avl",
+            "data/54.avf",
+            "data/54.v1",
+            "data/54.v2",
+            "data/54.v3",
+            "data/54.v4",
+            "data/54.v5",
+            "data/54.v6"
+          ],
+          "original_id": "54",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-075 (Неполная блокада левой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 2: topic DX-075 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-109",
+          "files": [
+            "data/109.hea",
+            "data/109.dat",
+            "data/109.i",
+            "data/109.ii",
+            "data/109.iii",
+            "data/109.avr",
+            "data/109.avl",
+            "data/109.avf",
+            "data/109.v1",
+            "data/109.v2",
+            "data/109.v3",
+            "data/109.v4",
+            "data/109.v5",
+            "data/109.v6"
+          ],
+          "original_id": "109",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-077 (Возможное аберрантное внутрижелудочковое проведение при суправентрикулярной аритмии)",
+          "selection_rule": "T1.6 rule 2: topic DX-077 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-26",
+          "files": [
+            "data/26.hea",
+            "data/26.dat",
+            "data/26.i",
+            "data/26.ii",
+            "data/26.iii",
+            "data/26.avr",
+            "data/26.avl",
+            "data/26.avf",
+            "data/26.v1",
+            "data/26.v2",
+            "data/26.v3",
+            "data/26.v4",
+            "data/26.v5",
+            "data/26.v6"
+          ],
+          "original_id": "26",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-090 (Боковой инфаркт, рубцовые изменения или неопределённая давность)",
+          "selection_rule": "T1.6 rule 2: topic DX-090 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        },
+        {
+          "ecg_id": "ludb-128",
+          "files": [
+            "data/128.hea",
+            "data/128.dat",
+            "data/128.i",
+            "data/128.ii",
+            "data/128.iii",
+            "data/128.avr",
+            "data/128.avl",
+            "data/128.avf",
+            "data/128.v1",
+            "data/128.v2",
+            "data/128.v3",
+            "data/128.v4",
+            "data/128.v5",
+            "data/128.v6"
+          ],
+          "original_id": "128",
+          "reason": "manual 12-lead delineation and cardiologist diagnostic labels; selected for DX-096 (Изолированная элевация точки J, феномен ранней реполяризации)",
+          "selection_rule": "T1.6 rule 2: topic DX-096 from LUDB cardiologist labels by existing mapping rules; no answer-key exception; LUDB first (manual delineation), then smaller ID"
+        }
+      ],
+      "title": "Lobachevsky University Electrocardiography Database (LUDB)",
+      "version": "1.0.1"
+    },
+    "mit-bih-arrhythmia": {
+      "base_url": "https://physionet.org/files/mitdb/1.0.0/",
+      "dataset_files": [],
+      "records": [
+        {
+          "ecg_id": "mitbih-200",
+          "files": [
+            "200.hea",
+            "200.dat",
+            "200.atr"
+          ],
+          "original_id": "200",
+          "reason": "long 2-lead rhythm strip with expert beat annotations"
+        },
+        {
+          "ecg_id": "mitbih-208",
+          "files": [
+            "208.hea",
+            "208.dat",
+            "208.atr"
+          ],
+          "original_id": "208",
+          "reason": "long 2-lead rhythm strip with expert beat annotations"
+        },
+        {
+          "ecg_id": "mitbih-124",
+          "files": [
+            "124.hea",
+            "124.dat",
+            "124.atr"
+          ],
+          "original_id": "124",
+          "reason": "long 2-lead rhythm strip with expert beat annotations (junctional premature/escape beats) and annotated NOD/IVR rhythm episodes"
+        },
+        {
+          "ecg_id": "mitbih-201",
+          "files": [
+            "201.hea",
+            "201.dat",
+            "201.atr"
+          ],
+          "original_id": "201",
+          "reason": "long 2-lead rhythm strip with expert beat and rhythm annotations; selected for DX-021 (АВ-узловой ритм)",
+          "selection_rule": "T1.6 rule 2: topic DX-021 from MIT-BIH reference beat/rhythm annotations by existing mapping rules; no answer-key exception; smaller record number"
+        },
+        {
+          "ecg_id": "mitbih-108",
+          "files": [
+            "108.hea",
+            "108.dat",
+            "108.atr"
+          ],
+          "original_id": "108",
+          "reason": "long 2-lead rhythm strip with expert beat and rhythm annotations; selected for DX-024 (АВ-узловые выскальзывающие комплексы)",
+          "selection_rule": "T1.6 rule 2: topic DX-024 from MIT-BIH reference beat/rhythm annotations by existing mapping rules; no answer-key exception; smaller record number"
+        },
+        {
+          "ecg_id": "mitbih-114",
+          "files": [
+            "114.hea",
+            "114.dat",
+            "114.atr"
+          ],
+          "original_id": "114",
+          "reason": "long 2-lead rhythm strip with expert beat and rhythm annotations; selected for DX-025 (Экстрасистолы из АВ-соединения)",
+          "selection_rule": "T1.6 rule 2: topic DX-025 from MIT-BIH reference beat/rhythm annotations by existing mapping rules; no answer-key exception; smaller record number"
+        },
+        {
+          "ecg_id": "mitbih-207",
+          "files": [
+            "207.hea",
+            "207.dat",
+            "207.atr"
+          ],
+          "original_id": "207",
+          "reason": "long 2-lead rhythm strip with expert beat and rhythm annotations; selected for DX-031 (Ускоренный идиовентрикулярный ритм)",
+          "selection_rule": "T1.6 rule 2: topic DX-031 from MIT-BIH reference beat/rhythm annotations by existing mapping rules; no answer-key exception; smaller record number"
+        }
+      ],
+      "title": "MIT-BIH Arrhythmia Database",
+      "version": "1.0.0"
+    },
+    "ptb-xl": {
+      "base_url": "https://physionet.org/files/ptb-xl/1.0.3/",
+      "dataset_files": [
+        "LICENSE.txt",
+        "ptbxl_database.csv",
+        "scp_statements.csv"
+      ],
+      "records": [
+        {
+          "ecg_id": "ptbxl-3",
+          "files": [
+            "records500/00000/00003_hr.hea",
+            "records500/00000/00003_hr.dat"
+          ],
+          "original_id": "3",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-49",
+          "files": [
+            "records500/00000/00049_hr.hea",
+            "records500/00000/00049_hr.dat"
+          ],
+          "original_id": "49",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-32",
+          "files": [
+            "records500/00000/00032_hr.hea",
+            "records500/00000/00032_hr.dat"
+          ],
+          "original_id": "32",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-160",
+          "files": [
+            "records500/00000/00160_hr.hea",
+            "records500/00000/00160_hr.dat"
+          ],
+          "original_id": "160",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-320",
+          "files": [
+            "records500/00000/00320_hr.hea",
+            "records500/00000/00320_hr.dat"
+          ],
+          "original_id": "320",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-532",
+          "files": [
+            "records500/00000/00532_hr.hea",
+            "records500/00000/00532_hr.dat"
+          ],
+          "original_id": "532",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-290",
+          "files": [
+            "records500/00000/00290_hr.hea",
+            "records500/00000/00290_hr.dat"
+          ],
+          "original_id": "290",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-2145",
+          "files": [
+            "records500/02000/02145_hr.hea",
+            "records500/02000/02145_hr.dat"
+          ],
+          "original_id": "2145",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-2417",
+          "files": [
+            "records500/02000/02417_hr.hea",
+            "records500/02000/02417_hr.dat"
+          ],
+          "original_id": "2417",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-4712",
+          "files": [
+            "records500/04000/04712_hr.hea",
+            "records500/04000/04712_hr.dat"
+          ],
+          "original_id": "4712",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-8636",
+          "files": [
+            "records500/08000/08636_hr.hea",
+            "records500/08000/08636_hr.dat"
+          ],
+          "original_id": "8636",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-11944",
+          "files": [
+            "records500/11000/11944_hr.hea",
+            "records500/11000/11944_hr.dat"
+          ],
+          "original_id": "11944",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-13868",
+          "files": [
+            "records500/13000/13868_hr.hea",
+            "records500/13000/13868_hr.dat"
+          ],
+          "original_id": "13868",
+          "reason": "verified SCP-ECG diagnostic labels and 12-lead 10 s waveform"
+        },
+        {
+          "ecg_id": "ptbxl-8505",
+          "files": [
+            "records500/08000/08505_hr.hea",
+            "records500/08000/08505_hr.dat"
+          ],
+          "original_id": "8505",
+          "reason": "sinus pause/arrest report (SA node failure to generate impulse)"
+        },
+        {
+          "ecg_id": "ptbxl-15762",
+          "files": [
+            "records500/15000/15762_hr.hea",
+            "records500/15000/15762_hr.dat"
+          ],
+          "original_id": "15762",
+          "reason": "premature atrial contractions with aberrant conduction report"
+        },
+        {
+          "ecg_id": "ptbxl-4110",
+          "files": [
+            "records500/04000/04110_hr.hea",
+            "records500/04000/04110_hr.dat"
+          ],
+          "original_id": "4110",
+          "reason": "blocked atrial premature beats report"
+        },
+        {
+          "ecg_id": "ptbxl-882",
+          "files": [
+            "records500/00000/00882_hr.hea",
+            "records500/00000/00882_hr.dat"
+          ],
+          "original_id": "882",
+          "reason": "possible chaotic atrial rhythm report (normal-rate context)"
+        },
+        {
+          "ecg_id": "ptbxl-2262",
+          "files": [
+            "records500/02000/02262_hr.hea",
+            "records500/02000/02262_hr.dat"
+          ],
+          "original_id": "2262",
+          "reason": "possible chaotic atrial rhythm during sinus tachycardia report"
+        },
+        {
+          "ecg_id": "ptbxl-3476",
+          "files": [
+            "records500/03000/03476_hr.hea",
+            "records500/03000/03476_hr.dat"
+          ],
+          "original_id": "3476",
+          "reason": "rapid regular SVT with 12SL possible ectopic atrial tachycardia"
+        },
+        {
+          "ecg_id": "ptbxl-3301",
+          "files": [
+            "records500/03000/03301_hr.hea",
+            "records500/03000/03301_hr.dat"
+          ],
+          "original_id": "3301",
+          "reason": "brief run of paroxysmal supraventricular tachycardia report"
+        },
+        {
+          "ecg_id": "ptbxl-9136",
+          "files": [
+            "records500/09000/09136_hr.hea",
+            "records500/09000/09136_hr.dat"
+          ],
+          "original_id": "9136",
+          "reason": "atrial tachycardia with 2:1 AV block and digitalis effect report"
+        },
+        {
+          "ecg_id": "ptbxl-1919",
+          "files": [
+            "records500/01000/01919_hr.hea",
+            "records500/01000/01919_hr.dat"
+          ],
+          "original_id": "1919",
+          "reason": "rapid regular supraventricular tachycardia without evident P waves report"
+        },
+        {
+          "ecg_id": "ptbxl-1346",
+          "files": [
+            "records500/01000/01346_hr.hea",
+            "records500/01000/01346_hr.dat"
+          ],
+          "original_id": "1346",
+          "reason": "AV nodal rhythm report (German av-knotenrhythmus)"
+        },
+        {
+          "ecg_id": "ptbxl-1075",
+          "files": [
+            "records500/01000/01075_hr.hea",
+            "records500/01000/01075_hr.dat"
+          ],
+          "original_id": "1075",
+          "reason": "possible junctional escape rhythm report"
+        },
+        {
+          "ecg_id": "ptbxl-11602",
+          "files": [
+            "records500/11000/11602_hr.hea",
+            "records500/11000/11602_hr.dat"
+          ],
+          "original_id": "11602",
+          "reason": "accelerated AV rhythm report and 12SL retrograde conduction statement"
+        },
+        {
+          "ecg_id": "ptbxl-4438",
+          "files": [
+            "records500/04000/04438_hr.hea",
+            "records500/04000/04438_hr.dat"
+          ],
+          "original_id": "4438",
+          "reason": "monomorphic ventricular extrasystoles report"
+        },
+        {
+          "ecg_id": "ptbxl-3319",
+          "files": [
+            "records500/03000/03319_hr.hea",
+            "records500/03000/03319_hr.dat"
+          ],
+          "original_id": "3319",
+          "reason": "normal demand ventricular pacing report"
+        },
+        {
+          "ecg_id": "ptbxl-16995",
+          "files": [
+            "records500/16000/16995_hr.hea",
+            "records500/16000/16995_hr.dat"
+          ],
+          "original_id": "16995",
+          "reason": "normal dual chamber pacing report"
+        },
+        {
+          "ecg_id": "ptbxl-1222",
+          "files": [
+            "records500/01000/01222_hr.hea",
+            "records500/01000/01222_hr.dat"
+          ],
+          "original_id": "1222",
+          "reason": "second-degree AV block Wenckebach report"
+        },
+        {
+          "ecg_id": "ptbxl-4054",
+          "files": [
+            "records500/04000/04054_hr.hea",
+            "records500/04000/04054_hr.dat"
+          ],
+          "original_id": "4054",
+          "reason": "2:1 AV block report and 12SL Mobitz II statement"
+        },
+        {
+          "ecg_id": "ptbxl-8048",
+          "files": [
+            "records500/08000/08048_hr.hea",
+            "records500/08000/08048_hr.dat"
+          ],
+          "original_id": "8048",
+          "reason": "3:1 AV block and biatrial enlargement report"
+        },
+        {
+          "ecg_id": "ptbxl-8754",
+          "files": [
+            "records500/08000/08754_hr.hea",
+            "records500/08000/08754_hr.dat"
+          ],
+          "original_id": "8754",
+          "reason": "shortened PQ interval report (German pq-zeit verkuerzt)"
+        },
+        {
+          "ecg_id": "ptbxl-3306",
+          "files": [
+            "records500/03000/03306_hr.hea",
+            "records500/03000/03306_hr.dat"
+          ],
+          "original_id": "3306",
+          "reason": "atrial flutter with 2:1 AV block report"
+        },
+        {
+          "ecg_id": "ptbxl-8911",
+          "files": [
+            "records500/08000/08911_hr.hea",
+            "records500/08000/08911_hr.dat"
+          ],
+          "original_id": "8911",
+          "reason": "complete AV dissociation report"
+        },
+        {
+          "ecg_id": "ptbxl-2047",
+          "files": [
+            "records500/02000/02047_hr.hea",
+            "records500/02000/02047_hr.dat"
+          ],
+          "original_id": "2047",
+          "reason": "12SL sinus/atrial capture statement with AV dissociation; 500 Hz original"
+        },
+        {
+          "ecg_id": "ptbxl-50",
+          "files": [
+            "records500/00000/00050_hr.hea",
+            "records500/00000/00050_hr.dat"
+          ],
+          "original_id": "50",
+          "reason": "P-wave broadening report (German p-verbreiterung); SCP non-normal record"
+        },
+        {
+          "ecg_id": "ptbxl-943",
+          "files": [
+            "records500/00000/00943_hr.hea",
+            "records500/00000/00943_hr.dat"
+          ],
+          "original_id": "943",
+          "reason": "low limb lead voltage and poor R-wave progression report"
+        },
+        {
+          "ecg_id": "ptbxl-348",
+          "files": [
+            "records500/00000/00348_hr.hea",
+            "records500/00000/00348_hr.dat"
+          ],
+          "original_id": "348",
+          "reason": "low limb lead voltage report and 12SL low QRS voltage statement"
+        },
+        {
+          "ecg_id": "ptbxl-6451",
+          "files": [
+            "records500/06000/06451_hr.hea",
+            "records500/06000/06451_hr.dat"
+          ],
+          "original_id": "6451",
+          "reason": "atrial fibrillation with aberrant intraventricular conduction report"
+        },
+        {
+          "ecg_id": "ptbxl-3076",
+          "files": [
+            "records500/03000/03076_hr.hea",
+            "records500/03000/03076_hr.dat"
+          ],
+          "original_id": "3076",
+          "reason": "acute anterolateral + anteroseptal MI (extensive anterior) stage I metadata"
+        },
+        {
+          "ecg_id": "ptbxl-2994",
+          "files": [
+            "records500/02000/02994_hr.hea",
+            "records500/02000/02994_hr.dat"
+          ],
+          "original_id": "2994",
+          "reason": "extensive old anterior infarct report"
+        },
+        {
+          "ecg_id": "ptbxl-15059",
+          "files": [
+            "records500/15000/15059_hr.hea",
+            "records500/15000/15059_hr.dat"
+          ],
+          "original_id": "15059",
+          "reason": "acute posterior MI stage I metadata"
+        },
+        {
+          "ecg_id": "ptbxl-2069",
+          "files": [
+            "records500/02000/02069_hr.hea",
+            "records500/02000/02069_hr.dat"
+          ],
+          "original_id": "2069",
+          "reason": "12SL junctional ST depression (J-point depression) statement"
+        },
+        {
+          "ecg_id": "ptbxl-1470",
+          "files": [
+            "records500/01000/01470_hr.hea",
+            "records500/01000/01470_hr.dat"
+          ],
+          "original_id": "1470",
+          "reason": "12SL RSR pattern in V1/V2 statement"
+        },
+        {
+          "ecg_id": "ptbxl-2992",
+          "files": [
+            "records500/02000/02992_hr.hea",
+            "records500/02000/02992_hr.dat"
+          ],
+          "original_id": "2992",
+          "reason": "ST-T changes suspicious for ischaemia/non-Q-wave infarction report and 12SL acute-infarct consideration"
+        },
+        {
+          "ecg_id": "ptbxl-12899",
+          "files": [
+            "records500/12000/12899_hr.hea",
+            "records500/12000/12899_hr.dat"
+          ],
+          "original_id": "12899",
+          "reason": "reciprocal ST depression with early inferior MI report"
+        },
+        {
+          "ecg_id": "ptbxl-3321",
+          "files": [
+            "records500/03000/03321_hr.hea",
+            "records500/03000/03321_hr.dat"
+          ],
+          "original_id": "3321",
+          "reason": "LVH with LV strain repolarization abnormality report"
+        },
+        {
+          "ecg_id": "ptbxl-11896",
+          "files": [
+            "records500/11000/11896_hr.hea",
+            "records500/11000/11896_hr.dat"
+          ],
+          "original_id": "11896",
+          "reason": "right bundle branch block with 12SL QRS widening + repolarization abnormality statement"
+        },
+        {
+          "ecg_id": "ptbxl-11571",
+          "files": [
+            "records500/11000/11571_hr.hea",
+            "records500/11000/11571_hr.dat"
+          ],
+          "original_id": "11571",
+          "reason": "12SL acute pericarditis statement with diffuse ST elevation report"
+        },
+        {
+          "ecg_id": "ptbxl-1959",
+          "files": [
+            "records500/01000/01959_hr.hea",
+            "records500/01000/01959_hr.dat"
+          ],
+          "original_id": "1959",
+          "reason": "tall T waves report (probably normal variant)"
+        },
+        {
+          "ecg_id": "ptbxl-18093",
+          "files": [
+            "records500/18000/18093_hr.hea",
+            "records500/18000/18093_hr.dat"
+          ],
+          "original_id": "18093",
+          "reason": "prominent U wave with hypokalaemia query report"
+        },
+        {
+          "ecg_id": "ptbxl-11641",
+          "files": [
+            "records500/11000/11641_hr.hea",
+            "records500/11000/11641_hr.dat"
+          ],
+          "original_id": "11641",
+          "reason": "possible arm electrode reversal report and 12SL arm-lead reversal statement"
+        },
+        {
+          "ecg_id": "ptbxl-1528",
+          "files": [
+            "records500/01000/01528_hr.hea",
+            "records500/01000/01528_hr.dat"
+          ],
+          "original_id": "1528",
+          "reason": "skeletal muscle tremor artifact report"
+        },
+        {
+          "ecg_id": "ptbxl-2753",
+          "files": [
+            "records500/02000/02753_hr.hea",
+            "records500/02000/02753_hr.dat"
+          ],
+          "original_id": "2753",
+          "reason": "12SL possible ectopic atrial rhythm statement with inconspicuous P waves report"
+        },
+        {
+          "ecg_id": "ptbxl-2434",
+          "files": [
+            "records500/02000/02434_hr.hea",
+            "records500/02000/02434_hr.dat"
+          ],
+          "original_id": "2434",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-027 (Полиморфные желудочковые экстрасистолы)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-027 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-14009",
+          "files": [
+            "records500/14000/14009_hr.hea",
+            "records500/14000/14009_hr.dat"
+          ],
+          "original_id": "14009",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-043 (АВ-блокада II степени типа Мобитц I)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-043 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-3505",
+          "files": [
+            "records500/03000/03505_hr.hea",
+            "records500/03000/03505_hr.dat"
+          ],
+          "original_id": "3505",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-045 (АВ-блокада II степени с проведением 2:1)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-045 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-16401",
+          "files": [
+            "records500/16000/16401_hr.hea",
+            "records500/16000/16401_hr.dat"
+          ],
+          "original_id": "16401",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-046 (АВ-блокада высокой степени)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-046 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-4825",
+          "files": [
+            "records500/04000/04825_hr.hea",
+            "records500/04000/04825_hr.dat"
+          ],
+          "original_id": "4825",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-049 (Предвозбуждение желудочков, феномен WPW)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-049 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-5028",
+          "files": [
+            "records500/05000/05028_hr.hea",
+            "records500/05000/05028_hr.dat"
+          ],
+          "original_id": "5028",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-049 (Предвозбуждение желудочков, феномен WPW)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-049 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-5303",
+          "files": [
+            "records500/05000/05303_hr.hea",
+            "records500/05000/05303_hr.dat"
+          ],
+          "original_id": "5303",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-049 (Предвозбуждение желудочков, феномен WPW)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-049 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-6240",
+          "files": [
+            "records500/06000/06240_hr.hea",
+            "records500/06000/06240_hr.dat"
+          ],
+          "original_id": "6240",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-049 (Предвозбуждение желудочков, феномен WPW)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-049 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-172",
+          "files": [
+            "records500/00000/00172_hr.hea",
+            "records500/00000/00172_hr.dat"
+          ],
+          "original_id": "172",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-070 (Полная блокада правой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-070 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-286",
+          "files": [
+            "records500/00000/00286_hr.hea",
+            "records500/00000/00286_hr.dat"
+          ],
+          "original_id": "286",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-074 (Полная блокада левой ножки пучка Гиса)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-074 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-8191",
+          "files": [
+            "records500/08000/08191_hr.hea",
+            "records500/08000/08191_hr.dat"
+          ],
+          "original_id": "8191",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-083 (Передний инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-083 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-281",
+          "files": [
+            "records500/00000/00281_hr.hea",
+            "records500/00000/00281_hr.dat"
+          ],
+          "original_id": "281",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-085 (Переднебоковой инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-085 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-1239",
+          "files": [
+            "records500/01000/01239_hr.hea",
+            "records500/01000/01239_hr.dat"
+          ],
+          "original_id": "1239",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-085 (Переднебоковой инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-085 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-181",
+          "files": [
+            "records500/00000/00181_hr.hea",
+            "records500/00000/00181_hr.dat"
+          ],
+          "original_id": "181",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-086 (Переднебоковой инфаркт, рубцовые изменения или неопределённая давность)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-086 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-623",
+          "files": [
+            "records500/00000/00623_hr.hea",
+            "records500/00000/00623_hr.dat"
+          ],
+          "original_id": "623",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-088 (Обширный передний инфаркт, рубцовые изменения или неопределённая давность)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-088 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-514",
+          "files": [
+            "records500/00000/00514_hr.hea",
+            "records500/00000/00514_hr.dat"
+          ],
+          "original_id": "514",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-089 (Боковой или высокобоковой инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-089 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-4824",
+          "files": [
+            "records500/04000/04824_hr.hea",
+            "records500/04000/04824_hr.dat"
+          ],
+          "original_id": "4824",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-093 (Задний инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-093 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-2993",
+          "files": [
+            "records500/02000/02993_hr.hea",
+            "records500/02000/02993_hr.dat"
+          ],
+          "original_id": "2993",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-093 (Задний инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-093 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-6962",
+          "files": [
+            "records500/06000/06962_hr.hea",
+            "records500/06000/06962_hr.dat"
+          ],
+          "original_id": "6962",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-093 (Задний инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-093 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-7244",
+          "files": [
+            "records500/07000/07244_hr.hea",
+            "records500/07000/07244_hr.dat"
+          ],
+          "original_id": "7244",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-093 (Задний инфаркт, острая или подострая стадия)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-093 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-234",
+          "files": [
+            "records500/00000/00234_hr.hea",
+            "records500/00000/00234_hr.dat"
+          ],
+          "original_id": "234",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-095 (Подозрение на аневризму желудочка)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-095 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-2833",
+          "files": [
+            "records500/02000/02833_hr.hea",
+            "records500/02000/02833_hr.dat"
+          ],
+          "original_id": "2833",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-095 (Подозрение на аневризму желудочка)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-095 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-414",
+          "files": [
+            "records500/00000/00414_hr.hea",
+            "records500/00000/00414_hr.dat"
+          ],
+          "original_id": "414",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-100 (Изменения ST-T, подозрительные в отношении острого или подострого инфаркта)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-100 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-39",
+          "files": [
+            "records500/00000/00039_hr.hea",
+            "records500/00000/00039_hr.dat"
+          ],
+          "original_id": "39",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-109 (Удлинение интервала QT)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-109 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-260",
+          "files": [
+            "records500/00000/00260_hr.hea",
+            "records500/00000/00260_hr.dat"
+          ],
+          "original_id": "260",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-109 (Удлинение интервала QT)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-109 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-743",
+          "files": [
+            "records500/00000/00743_hr.hea",
+            "records500/00000/00743_hr.dat"
+          ],
+          "original_id": "743",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-109 (Удлинение интервала QT)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-109 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        },
+        {
+          "ecg_id": "ptbxl-840",
+          "files": [
+            "records500/00000/00840_hr.hea",
+            "records500/00000/00840_hr.dat"
+          ],
+          "original_id": "840",
+          "reason": "physician SCP-ECG labels, 500 Hz original; selected for DX-109 (Удлинение интервала QT)",
+          "selection_rule": "T1.6 rule 1: validated_by_human=True, initial_autogenerated_report=False, topic DX-109 from SCP code (likelihood 100 or rhythm/form code confirmed by the report), no 12SL-only answer, no answer-key exception; preference: no electrodes_problems/burst_noise, then smaller ecg_id; one record per patient"
+        }
+      ],
+      "title": "PTB-XL",
+      "version": "1.0.3"
+    },
+    "ptb-xl-plus": {
+      "base_url": "https://physionet.org/files/ptb-xl-plus/1.0.1/",
+      "dataset_files": [
+        "LICENSE.txt",
+        "labels/12sl_statements.csv",
+        "labels/mapping/12slv23ToSNOMED.csv",
+        "labels/snomed_description.csv",
+        "features/12sl_features.csv",
+        "features/unig_features.csv",
+        "features/feature_description.csv"
+      ],
+      "records": [],
+      "title": "PTB-XL+ auxiliary 12SL statements and 12SL/Uni-G features",
+      "version": "1.0.1"
+    },
+    "qtdb": {
+      "base_url": "https://physionet.org/files/qtdb/1.0.0/",
+      "dataset_files": [
+        "ANNOTATORS"
+      ],
+      "records": [
+        {
+          "ecg_id": "qtdb-sel100",
+          "files": [
+            "sel100.hea",
+            "sel100.dat",
+            "sel100.atr",
+            "sel100.q1c"
+          ],
+          "original_id": "sel100",
+          "reason": "manual P/QRS/T delineation (q1c, second pass annotator 1) for reference interval measurements"
+        },
+        {
+          "ecg_id": "qtdb-sel233",
+          "files": [
+            "sel233.hea",
+            "sel233.dat",
+            "sel233.atr",
+            "sel233.q1c"
+          ],
+          "original_id": "sel233",
+          "reason": "manual P/QRS/T delineation (q1c, second pass annotator 1) for reference interval measurements"
+        }
+      ],
+      "title": "QT Database",
+      "version": "1.0.0"
+    },
+    "vfdb": {
+      "base_url": "https://physionet.org/files/vfdb/1.0.0/",
+      "dataset_files": [],
+      "records": [
+        {
+          "ecg_id": "vfdb-426",
+          "files": [
+            "426.hea",
+            "426.dat",
+            "426.atr"
+          ],
+          "original_id": "426",
+          "reason": "expert rhythm annotations for ventricular fibrillation and ventricular tachycardia"
+        }
+      ],
+      "title": "MIT-BIH Malignant Ventricular Ectopy Database",
+      "version": "1.0.0"
+    }
+  },
+  "schema_version": "1.0.0"
+}

@@ -1,0 +1,713 @@
+{
+  "annotation_files": [
+    "208.atr"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      11,
+      11
+    ],
+    "adc_zero": [
+      1024,
+      1024
+    ],
+    "baseline": [
+      1024.0,
+      1024.0
+    ],
+    "gain_per_mv": [
+      200.0,
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/C2F305",
+  "dataset_id": "mit-bih-arrhythmia",
+  "dataset_title": "MIT-BIH Arrhythmia Database",
+  "dataset_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 1805.5555555555557,
+  "ecg_id": "mitbih-208",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "annotation_source": "MIT-BIH .atr beat and rhythm annotations (reference annotations)",
+    "beat_symbol_counts": {
+      "F": 373,
+      "N": 1586,
+      "Q": 2,
+      "S": 2,
+      "V": 992
+    },
+    "beat_symbols": [
+      "Fusion of ventricular and normal beat",
+      "Normal beat",
+      "Premature ventricular contraction",
+      "Supraventricular premature beat",
+      "Unclassifiable beat"
+    ],
+    "rhythm_labels": [
+      "N",
+      "T"
+    ],
+    "rhythm_segments": [
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 110,
+        "end_ms": 62263.888889,
+        "end_sample": 22415,
+        "median_rate_bpm": 109.091,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 25.0,
+        "start_sample": 9
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 23,
+        "end_ms": 75713.888889,
+        "end_sample": 27257,
+        "median_rate_bpm": 106.404,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 62263.888889,
+        "start_sample": 22415
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 35,
+        "end_ms": 96363.888889,
+        "end_sample": 34691,
+        "median_rate_bpm": 104.854,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 75713.888889,
+        "start_sample": 27257
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 100375.0,
+        "end_sample": 36135,
+        "median_rate_bpm": 103.349,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 96363.888889,
+        "start_sample": 34691
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 52,
+        "end_ms": 131744.444444,
+        "end_sample": 47428,
+        "median_rate_bpm": 108.543,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 100375.0,
+        "start_sample": 36135
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 12,
+        "end_ms": 138763.888889,
+        "end_sample": 49955,
+        "median_rate_bpm": 103.349,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 131744.444444,
+        "start_sample": 47428
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 15,
+        "end_ms": 148002.777778,
+        "end_sample": 53281,
+        "median_rate_bpm": 102.857,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 138763.888889,
+        "start_sample": 49955
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 153947.222222,
+        "end_sample": 55421,
+        "median_rate_bpm": 105.882,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 148002.777778,
+        "start_sample": 53281
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 20,
+        "end_ms": 166105.555556,
+        "end_sample": 59798,
+        "median_rate_bpm": 102.857,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 153947.222222,
+        "start_sample": 55421
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 19,
+        "end_ms": 177402.777778,
+        "end_sample": 63865,
+        "median_rate_bpm": 103.846,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 166105.555556,
+        "start_sample": 59798
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 51,
+        "end_ms": 206294.444444,
+        "end_sample": 74266,
+        "median_rate_bpm": 107.463,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 177402.777778,
+        "start_sample": 63865
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 210308.333333,
+        "end_sample": 75711,
+        "median_rate_bpm": 103.846,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 206294.444444,
+        "start_sample": 74266
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 114,
+        "end_ms": 275086.111111,
+        "end_sample": 99031,
+        "median_rate_bpm": 106.931,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 210308.333333,
+        "start_sample": 75711
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 19,
+        "end_ms": 286047.222222,
+        "end_sample": 102977,
+        "median_rate_bpm": 104.854,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 275086.111111,
+        "start_sample": 99031
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 44,
+        "end_ms": 311838.888889,
+        "end_sample": 112262,
+        "median_rate_bpm": 105.366,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 286047.222222,
+        "start_sample": 102977
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 13,
+        "end_ms": 319450.0,
+        "end_sample": 115002,
+        "median_rate_bpm": 101.887,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 311838.888889,
+        "start_sample": 112262
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 104,
+        "end_ms": 376027.777778,
+        "end_sample": 135370,
+        "median_rate_bpm": 111.917,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 319450.0,
+        "start_sample": 115002
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 382036.111111,
+        "end_sample": 137533,
+        "median_rate_bpm": 101.887,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 376027.777778,
+        "start_sample": 135370
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 849,
+        "end_ms": 906372.222222,
+        "end_sample": 326294,
+        "median_rate_bpm": 103.846,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 382036.111111,
+        "start_sample": 137533
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 910647.222222,
+        "end_sample": 327833,
+        "median_rate_bpm": 96.861,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 906372.222222,
+        "start_sample": 326294
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 9,
+        "end_ms": 916086.111111,
+        "end_sample": 329791,
+        "median_rate_bpm": 100.935,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 910647.222222,
+        "start_sample": 327833
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 920463.888889,
+        "end_sample": 331367,
+        "median_rate_bpm": 98.63,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 916086.111111,
+        "start_sample": 329791
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 80,
+        "end_ms": 972411.111111,
+        "end_sample": 350068,
+        "median_rate_bpm": 100.0,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 920463.888889,
+        "start_sample": 331367
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 979127.777778,
+        "end_sample": 352486,
+        "median_rate_bpm": 90.756,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 972411.111111,
+        "start_sample": 350068
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 34,
+        "end_ms": 1001619.444444,
+        "end_sample": 360583,
+        "median_rate_bpm": 100.0,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 979127.777778,
+        "start_sample": 352486
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 13,
+        "end_ms": 1010075.0,
+        "end_sample": 363627,
+        "median_rate_bpm": 90.756,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1001619.444444,
+        "start_sample": 360583
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 37,
+        "end_ms": 1032919.444444,
+        "end_sample": 371851,
+        "median_rate_bpm": 99.539,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1010075.0,
+        "start_sample": 363627
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 23,
+        "end_ms": 1047766.666667,
+        "end_sample": 377196,
+        "median_rate_bpm": 91.139,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1032919.444444,
+        "start_sample": 371851
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 43,
+        "end_ms": 1074705.555556,
+        "end_sample": 386894,
+        "median_rate_bpm": 100.0,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1047766.666667,
+        "start_sample": 377196
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 60,
+        "end_ms": 1114047.222222,
+        "end_sample": 401057,
+        "median_rate_bpm": 93.506,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1074705.555556,
+        "start_sample": 386894
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 20,
+        "end_ms": 1127025.0,
+        "end_sample": 405729,
+        "median_rate_bpm": 97.738,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1114047.222222,
+        "start_sample": 401057
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 70,
+        "end_ms": 1172675.0,
+        "end_sample": 422163,
+        "median_rate_bpm": 93.103,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1127025.0,
+        "start_sample": 405729
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 145,
+        "end_ms": 1251997.222222,
+        "end_sample": 450719,
+        "median_rate_bpm": 110.204,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1172675.0,
+        "start_sample": 422163
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 13,
+        "end_ms": 1260122.222222,
+        "end_sample": 453644,
+        "median_rate_bpm": 95.575,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1251997.222222,
+        "start_sample": 450719
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 142,
+        "end_ms": 1346913.888889,
+        "end_sample": 484889,
+        "median_rate_bpm": 104.348,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1260122.222222,
+        "start_sample": 453644
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 1352961.111111,
+        "end_sample": 487066,
+        "median_rate_bpm": 102.37,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1346913.888889,
+        "start_sample": 484889
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 61,
+        "end_ms": 1388933.333333,
+        "end_sample": 500016,
+        "median_rate_bpm": 104.854,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1352961.111111,
+        "start_sample": 487066
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 10,
+        "end_ms": 1395108.333333,
+        "end_sample": 502239,
+        "median_rate_bpm": 97.297,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1388933.333333,
+        "start_sample": 500016
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 8,
+        "end_ms": 1400236.111111,
+        "end_sample": 504085,
+        "median_rate_bpm": 96.0,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1395108.333333,
+        "start_sample": 502239
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 1404688.888889,
+        "end_sample": 505688,
+        "median_rate_bpm": 95.575,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1400236.111111,
+        "start_sample": 504085
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 47,
+        "end_ms": 1432825.0,
+        "end_sample": 515817,
+        "median_rate_bpm": 103.846,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1404688.888889,
+        "start_sample": 505688
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 7,
+        "end_ms": 1437191.666667,
+        "end_sample": 517389,
+        "median_rate_bpm": 96.861,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1432825.0,
+        "start_sample": 515817
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 14,
+        "end_ms": 1445627.777778,
+        "end_sample": 520426,
+        "median_rate_bpm": 101.408,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1437191.666667,
+        "start_sample": 517389
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 14,
+        "end_ms": 1454155.555556,
+        "end_sample": 523496,
+        "median_rate_bpm": 102.37,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1445627.777778,
+        "start_sample": 520426
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 87,
+        "end_ms": 1506100.0,
+        "end_sample": 542196,
+        "median_rate_bpm": 103.349,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1454155.555556,
+        "start_sample": 523496
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 13,
+        "end_ms": 1513794.444444,
+        "end_sample": 544966,
+        "median_rate_bpm": 100.935,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1506100.0,
+        "start_sample": 542196
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 73,
+        "end_ms": 1556377.777778,
+        "end_sample": 560296,
+        "median_rate_bpm": 104.348,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1513794.444444,
+        "start_sample": 544966
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 85,
+        "end_ms": 1612138.888889,
+        "end_sample": 580370,
+        "median_rate_bpm": 93.103,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1556377.777778,
+        "start_sample": 560296
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 58,
+        "end_ms": 1650066.666667,
+        "end_sample": 594024,
+        "median_rate_bpm": 92.308,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1612138.888889,
+        "start_sample": 580370
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 22,
+        "end_ms": 1664472.222222,
+        "end_sample": 599210,
+        "median_rate_bpm": 92.704,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1650066.666667,
+        "start_sample": 594024
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 181,
+        "end_ms": 1784994.444444,
+        "end_sample": 642598,
+        "median_rate_bpm": 97.297,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1664472.222222,
+        "start_sample": 599210
+      },
+      {
+        "aux_note_raw": "(T",
+        "beat_count": 19,
+        "end_ms": 1797572.222222,
+        "end_sample": 647126,
+        "median_rate_bpm": 92.308,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "T",
+        "start_ms": 1784994.444444,
+        "start_sample": 642598
+      },
+      {
+        "aux_note_raw": "(N",
+        "beat_count": 12,
+        "end_ms": 1805555.555556,
+        "end_sample": 650000,
+        "median_rate_bpm": 94.737,
+        "rate_method": "median adjacent annotated-beat RR within segment",
+        "rhythm_label": "N",
+        "start_ms": 1797572.222222,
+        "start_sample": 647126
+      }
+    ]
+  },
+  "leads": [
+    "MLII",
+    "V1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/content/mitdb/1.0.0/",
+  "metadata": {
+    "header_comments": [
+      "23 F 2546 N/A x1",
+      "None",
+      "The PVCs are uniform.  The couplets, many of which include a fusion PVC, are",
+      "often seen in a bigeminal pattern.   The triplets each consist of two",
+      "PVCs and a fusion PVC."
+    ],
+    "patient_id": "mitbih-208"
+  },
+  "n_leads": 2,
+  "n_samples": 650000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "MIT-BIH reference beat annotation F (fusion of ventricular and normal beat); beat annotation only, not an overall clinical diagnosis.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-beat-F",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Fusion complexes",
+      "name_ru": "Сливные комплексы",
+      "source_field": "labels.beat_symbol_counts",
+      "source_label": "MIT-BIH reference annotation F (count=373)",
+      "source_label_field": "labels.beat_symbol_counts",
+      "taxonomy_id": "DX-056"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Maps presence of reference beat annotations to the project data-literacy topic; no mono/polymorphic PVC inference.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "mitbih-EXT-19",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Annotated beat and rhythm types in digital datasets",
+      "name_ru": "Аннотированные типы ударов и ритмов в цифровых датасетах",
+      "source_field": "annotations[].kind=beat",
+      "source_label": "MIT-BIH reference beat annotations present",
+      "source_label_field": "annotations.beats",
+      "taxonomy_id": "EXT-19"
+    }
+  ],
+  "original_files_fingerprint_sha256": "764109105f436f70f217869da2c3a9e76221bd815d625f724c4c58b6a44c2bab",
+  "original_id": "208",
+  "prepared_files_fingerprint_sha256": "1996cc33e7045cb526e9b8f95ff0f608d7e85053c21f1400fc81475514492086",
+  "prepared_signal_sha256": "e762f753f2d087eb0ae951af53573ca45c9b6d460e98b1322c51d04cd13ec112",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 360.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/mitbih-208.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 2,
+    "n_samples": 650000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "212",
+  "source_url": "https://physionet.org/files/mitdb/1.0.0/208.hea",
+  "transforms": [
+    "decoded WFDB format 212 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

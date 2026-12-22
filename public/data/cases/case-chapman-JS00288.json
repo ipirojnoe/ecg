@@ -1,0 +1,332 @@
+{
+  "case_id": "case-chapman-JS00288",
+  "claim_ids": [
+    "CLM-AFL-FEATURES",
+    "CLM-AFL-MECH-RATES",
+    "CLM-AFL-VARIABLE-AF",
+    "CLM-AT-FOCAL",
+    "CLM-RU-AF-AFL-DEF",
+    "CLM-RU-AF-AFL-ECG-CRITERIA",
+    "CLM-RU-AF-AFL-TYPES",
+    "CLM-RU-AF-CLASSIFICATION",
+    "CLM-RU-AF-ECG-CRITERIA",
+    "CLM-RU-AF-TRIGGER",
+    "CLM-RU-SVT-AFL-1TO1",
+    "CLM-RU-SVT-AFL-CLINICAL",
+    "CLM-RU-SVT-AFL-CONDUCTION",
+    "CLM-RU-SVT-AFL-ECG",
+    "CLM-RU-SVT-AFL-HIDDEN-F",
+    "CLM-RU-SVT-MACROREENTRY",
+    "CLM-RU-SVT-SINUS-TACHY-ECG",
+    "CLM-SINUS-TACHY",
+    "CLM-TREMOR-AF-MIMIC"
+  ],
+  "clinical_context": {
+    "age_display": "59 лет",
+    "medications": [],
+    "note": "Данные из метаданных записи; анамнез отсутствует.",
+    "recording_notes": [],
+    "sex_display": "женский",
+    "source_comments": []
+  },
+  "criteria_ids": [
+    "CRIT-AFL"
+  ],
+  "dataset_id": "chapman",
+  "dataset_version": "1.0.0",
+  "difficulty": 1,
+  "disclaimer": "Образовательный тренажёр, для клинической диагностики не подходит.",
+  "display_number": 4,
+  "ecg_id": "chapman-JS00288",
+  "ecg_summary": {
+    "duration_seconds": 10.0,
+    "leads": [
+      "I",
+      "II",
+      "III",
+      "aVR",
+      "aVL",
+      "aVF",
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6"
+    ],
+    "n_leads": 12,
+    "n_samples": 5000,
+    "sampling_frequency_hz": 500.0,
+    "source_format": "16+24"
+  },
+  "expert_review_status": "not_expert_reviewed",
+  "focus": null,
+  "limitations": [
+    "Анамнеза нет: показаны только данные исходной записи.",
+    "В наборе данных нет эталонной разметки отдельных комплексов, поэтому нет и эталонных измерений.",
+    "Независимый врач метки набора данных для этого проекта не проверял.",
+    "Разметка: Для этой записи нет эталонных измерений интервалов и отметок зубцов."
+  ],
+  "max_score": 110,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164890007: Atrial Flutter",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164890007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164890007 Atrial Flutter",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-019"
+    }
+  ],
+  "passing_score": 70,
+  "patient_context": {
+    "age": "59",
+    "note": "Только данные исходной записи, анамнеза нет.",
+    "patient_id": "chapman-JS00288",
+    "sex": "Female"
+  },
+  "protocol": {
+    "steps": [
+      {
+        "fields": [
+          {
+            "field_id": "rhythm",
+            "graded": true,
+            "input": "select",
+            "options_ref": "protocol_rhythms",
+            "reference": {
+              "correct_ids": [
+                "DX-019"
+              ],
+              "evidence": "labels.conditions: 164890007 Atrial Flutter",
+              "source": "physician_label"
+            }
+          }
+        ],
+        "step_id": "rhythm"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "hr_bpm",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "rate"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "axis_category",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_axis"
+          }
+        ],
+        "step_id": "axis"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "pq_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qrs_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qt_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_bazett_ms",
+            "graded": false,
+            "input": "number"
+          },
+          {
+            "field_id": "qtc_fridericia_ms",
+            "graded": false,
+            "input": "number"
+          }
+        ],
+        "step_id": "intervals"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "st_t",
+            "graded": false,
+            "input": "select",
+            "options_ref": "protocol_st_t"
+          }
+        ],
+        "step_id": "st_t"
+      },
+      {
+        "fields": [
+          {
+            "field_id": "findings",
+            "graded": true,
+            "input": "task",
+            "reference": {
+              "evidence": "normalized_diagnoses",
+              "source": "physician_label"
+            },
+            "task_ref": "case-chapman-JS00288-diagnosis"
+          },
+          {
+            "field_id": "free_text",
+            "graded": false,
+            "input": "text"
+          }
+        ],
+        "step_id": "conclusion"
+      }
+    ]
+  },
+  "provenance": {
+    "annotation_file": "annotations/chapman-JS00288.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "dataset_doi": "10.13026/wgex-er52",
+    "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+    "expert_review_status": "not_expert_reviewed",
+    "license": "CC-BY-4.0",
+    "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+    "measurement_source": null,
+    "original_files_fingerprint_sha256": "72f389f883f82a0d6e0a2d9f97f460eff93111bd566769ff13bfd2e1d3486b9e",
+    "original_id": "JS00288",
+    "prepared_signal_sha256": "873f0c595dc90915d8af5a89dae8a65e869457e1985362019513da44c31c7caf",
+    "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/01/012/JS00288.hea",
+    "verification_status": "source_verified"
+  },
+  "raw_labels": {
+    "conditions": [
+      {
+        "acronym": "AF",
+        "code": "164890007",
+        "name": "Atrial Flutter"
+      }
+    ],
+    "snomed_codes": [
+      "164890007"
+    ]
+  },
+  "schema_version": "1.0.0",
+  "scoring_policy": "В заданиях с выбором балл пропорционален числу верно отмеченных вариантов за вычетом неверно отмеченных. За измерение даётся полный балл, если ответ укладывается в допуск, иначе 0. Баллы за задания складываются, максимум 100. В пошаговом режиме каждое оцениваемое поле протокола добавляет до 10 баллов. Для зачёта нужно 70 % возможных баллов.",
+  "section_titles": [
+    "Нарушения ритма"
+  ],
+  "sections": [
+    "I"
+  ],
+  "source_ids": [
+    "litfl-atrial-flutter-ecg-library",
+    "litfl-atrial-tachycardia-ecg-library",
+    "litfl-ecg-motion-artefacts-ecg-library",
+    "litfl-sinus-tachycardia-ecg-library",
+    "rko-2025-af",
+    "rko-2025-svt"
+  ],
+  "source_labels_note": "Метки показаны так, как они записаны в наборе данных. Темы тренажёра подобраны по этим меткам, врачебным заключением это не считается.",
+  "tasks": [
+    {
+      "claim_ids": [
+        "CLM-AFL-FEATURES",
+        "CLM-AFL-MECH-RATES",
+        "CLM-AFL-VARIABLE-AF",
+        "CLM-AT-FOCAL",
+        "CLM-RU-AF-AFL-DEF",
+        "CLM-RU-AF-AFL-ECG-CRITERIA",
+        "CLM-RU-AF-AFL-TYPES",
+        "CLM-RU-AF-CLASSIFICATION",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-AF-TRIGGER",
+        "CLM-RU-SVT-AFL-1TO1",
+        "CLM-RU-SVT-AFL-CLINICAL",
+        "CLM-RU-SVT-AFL-CONDUCTION",
+        "CLM-RU-SVT-AFL-ECG",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-MACROREENTRY",
+        "CLM-RU-SVT-SINUS-TACHY-ECG",
+        "CLM-SINUS-TACHY",
+        "CLM-TREMOR-AF-MIMIC"
+      ],
+      "correct_ids": [
+        "DX-019"
+      ],
+      "criteria_ids": [
+        "CRIT-AFL"
+      ],
+      "explanation": "По метке врача из набора данных на записи есть: «Трепетание предсердий». Волны F с частотой 250–350 в мин, изолинии между ними нет; при типичном трепетании они пилообразные и отрицательные в II, III, aVF. Желудочковый ответ зависит от АВ-проведения: обычно от 2:1 до 4:1 или с меняющейся кратностью. Типичная ошибка: пропустить трепетание с проведением 2:1: при регулярной тахикардии около 150 в мин волны F скрываются в QRS и T.",
+      "options": [
+        {
+          "id": "DX-017",
+          "label": "Предсердная тахикардия с блокадой АВ-проведения",
+          "rationale": {
+            "claim_ids": [
+              "CLM-AT-FOCAL",
+              "CLM-RU-SVT-AT-AV-BLOCK"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: одинаковые несинусовые P чаще 100 в мин, их больше, чем QRS, изолиния сохранена."
+          }
+        },
+        {
+          "id": "DX-018",
+          "label": "Недифференцированная суправентрикулярная тахикардия",
+          "rationale": {
+            "claim_ids": [
+              "CLM-SVT-PAROXYSMAL",
+              "CLM-RU-SVT-AVNRT-ECG"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: регулярная тахикардия с узкими QRS и внезапным началом, зубцы P скрыты или видны сразу после QRS."
+          }
+        },
+        {
+          "id": "DX-020",
+          "label": "Фибрилляция предсердий",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-AF-ECG-CRITERIA"
+            ],
+            "text": "В метках этой записи такой находки нет. Отличительный признак: интервалы RR абсолютно нерегулярны, зубцов P нет."
+          }
+        },
+        {
+          "id": "DX-019",
+          "label": "Трепетание предсердий",
+          "rationale": {
+            "claim_ids": [
+              "CLM-RU-AF-AFL-ECG-CRITERIA",
+              "CLM-RU-AF-AFL-DEF",
+              "CLM-AFL-FEATURES",
+              "CLM-RU-SVT-AFL-CONDUCTION"
+            ],
+            "text": "По метке врача из набора данных эта находка есть. Признаки: волны F с частотой 250–350 в мин, изолинии между ними нет; при типичном трепетании они пилообразные и отрицательные в II, III, aVF. Желудочковый ответ зависит от АВ-проведения: обычно от 2:1 до 4:1 или с меняющейся кратностью."
+          }
+        }
+      ],
+      "prompt": "Отметьте все находки на этой ЭКГ.",
+      "scoring": {
+        "max_score": 100,
+        "mode": "partial_multi_select",
+        "wrong_selection_penalty": true
+      },
+      "task_id": "case-chapman-JS00288-diagnosis",
+      "type": "multi_select",
+      "weight": 100
+    }
+  ],
+  "title": "ЭКГ № 004",
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

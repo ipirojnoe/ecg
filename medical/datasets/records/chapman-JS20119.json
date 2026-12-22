@@ -1,0 +1,295 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS20119.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS20119",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=713422000 Atrial Tachycardia",
+      "taxonomy_id": "DX-015"
+    },
+    {
+      "source": "excluded label labels.conditions=713422000 Atrial Tachycardia",
+      "taxonomy_id": "DX-016"
+    },
+    {
+      "source": "excluded label labels.conditions=713422000 Atrial Tachycardia",
+      "taxonomy_id": "DX-017"
+    },
+    {
+      "source": "excluded label labels.conditions=426648003 junctional tachycardia",
+      "taxonomy_id": "DX-021"
+    },
+    {
+      "source": "excluded label labels.conditions=426648003 junctional tachycardia",
+      "taxonomy_id": "DX-023"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "APB",
+        "code": "284470004",
+        "name": "atrial premature beats"
+      },
+      {
+        "acronym": "SPRI",
+        "code": "49578007",
+        "name": "shortened pr interval"
+      },
+      {
+        "acronym": "JTach",
+        "code": "426648003",
+        "name": "junctional tachycardia"
+      },
+      {
+        "acronym": "STDD",
+        "code": "429622005",
+        "name": "ST drop down"
+      },
+      {
+        "acronym": "TWO",
+        "code": "59931005",
+        "name": "T wave opposite"
+      },
+      {
+        "acronym": "AT",
+        "code": "713422000",
+        "name": "Atrial Tachycardia"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      }
+    ],
+    "snomed_codes": [
+      "284470004",
+      "49578007",
+      "426648003",
+      "429622005",
+      "59931005",
+      "713422000",
+      "55930002"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "77",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS20119",
+    "rx": "Unknown",
+    "sex": "Female",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-284470004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "labels.conditions[].code",
+      "source_label": "284470004 atrial premature beats",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 49578007: shortened pr interval. shortened PR interval.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-49578007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Shortened PR interval with normal QRS duration",
+      "name_ru": "Укорочение интервала PR при нормальной продолжительности QRS",
+      "source_field": "labels.conditions[].code",
+      "source_label": "49578007 shortened pr interval",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-048"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 429622005: ST drop down. STDD ST depression, as PTB-XL STD_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-429622005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "429622005 ST drop down",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/20/207/JS20119.hea",
+      "sha256": "fc344e0be2a225871396145977963f2af38680f63aeb73f62e8e5d87ceb868d8",
+      "size_bytes": 728,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/207/JS20119.hea"
+    },
+    {
+      "path": "WFDBRecords/20/207/JS20119.mat",
+      "sha256": "9bb008b85e0195fdca3e099d772f9c6810a628ffc9d1aba61e4c0a11e311da8e",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/207/JS20119.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "543897ae492886d0fb832803e6d602ffd601068aa5973cf616d05f4d44ffa29d",
+  "original_id": "JS20119",
+  "prepared_files_fingerprint_sha256": "38a4a96bebe9f41f3172ef9132f83deebf64c8a1c32a7c42e9d8938c98e353a4",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS20119.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "205f6746449889ac278bc618489ecc2530109c5f80d893845eacf525f2a7c858",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS20119.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 77",
+    "Sex: Female",
+    "Dx: 284470004,49578007,426648003,429622005,59931005,713422000,55930002",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/20/207/JS20119",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/20/207/JS20119.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "426648003 junctional tachycardia"
+    },
+    {
+      "field": "labels.conditions",
+      "label": "713422000 Atrial Tachycardia"
+    }
+  ],
+  "verification_status": "source_verified"
+}

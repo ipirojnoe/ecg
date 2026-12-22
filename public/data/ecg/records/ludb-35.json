@@ -1,0 +1,194 @@
+{
+  "annotation_files": [
+    "data/35.i",
+    "data/35.ii",
+    "data/35.iii",
+    "data/35.avr",
+    "data/35.avl",
+    "data/35.avf",
+    "data/35.v1",
+    "data/35.v2",
+    "data/35.v3",
+    "data/35.v4",
+    "data/35.v5",
+    "data/35.v6"
+  ],
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      -11.0,
+      -13.0,
+      -2.0,
+      11.0,
+      -5.0,
+      -7.0,
+      -16.0,
+      -7.0,
+      -10.0,
+      -11.0,
+      -13.0,
+      -13.0
+    ],
+    "gain_per_mv": [
+      905.0,
+      1040.0,
+      1410.0,
+      590.0,
+      1070.0,
+      1157.0,
+      684.0,
+      2375.0,
+      1910.0,
+      1375.0,
+      1440.0,
+      985.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-35",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: vertical"
+    ],
+    "conduction": [],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Right ventricular hypertrophy"
+    ],
+    "ischemia": [],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Atrial flutter, typical"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "metadata": {
+    "age": "69",
+    "patient_id": "ludb-35",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-009",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "rhythms",
+      "source_label": "Atrial flutter, typical",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-024",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Right ventricular hypertrophy",
+      "name_ru": "Гипертрофия правого желудочка",
+      "source_field": "hypertrophies",
+      "source_label": "Right ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-079"
+    }
+  ],
+  "original_files_fingerprint_sha256": "4c91984372cb402f2693b016de39bf190094932aedaa094ae8e72c4ba0da9382",
+  "original_id": "35",
+  "prepared_files_fingerprint_sha256": "fb34f7893efc0ea8f8e16c13f81411c3676128b339858db46eadfd3f5bbaf172",
+  "prepared_signal_sha256": "78250163824f2064badc97724eca49ea3e7e099998c6506bd7e8262d2f654716",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-35.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/35.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.axis",
+      "label": "Electric axis of the heart: vertical"
+    }
+  ],
+  "verification_status": "source_verified"
+}

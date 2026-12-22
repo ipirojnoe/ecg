@@ -1,0 +1,363 @@
+{
+  "annotation_files": [
+    "data/45.i",
+    "data/45.ii",
+    "data/45.iii",
+    "data/45.avr",
+    "data/45.avl",
+    "data/45.avf",
+    "data/45.v1",
+    "data/45.v2",
+    "data/45.v3",
+    "data/45.v4",
+    "data/45.v5",
+    "data/45.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-45.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 96,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 540,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      21.0,
+      -15.0,
+      -36.0,
+      -4.0,
+      28.0,
+      -25.0,
+      -16.0,
+      32.0,
+      10.0,
+      1.0,
+      -6.0,
+      -1.0
+    ],
+    "gain_per_mv": [
+      2940.0,
+      2168.0,
+      3406.0,
+      1911.0,
+      2841.0,
+      2336.0,
+      1779.0,
+      2068.0,
+      2669.0,
+      2163.0,
+      1997.0,
+      1586.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-45",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.extrasystoles=Ventricular extrasystole, localisation: rvot, anterior wall",
+      "taxonomy_id": "DX-027"
+    },
+    {
+      "source": "excluded label labels.extrasystoles=Ventricular extrasystole, localisation: rvot, anterior wall",
+      "taxonomy_id": "DX-028"
+    },
+    {
+      "source": "excluded label labels.pacing=Pacemaker presence, undefined",
+      "taxonomy_id": "DX-035"
+    },
+    {
+      "source": "excluded label labels.pacing=Pacemaker presence, undefined",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "source": "excluded label labels.pacing=Pacemaker presence, undefined",
+      "taxonomy_id": "DX-038"
+    }
+  ],
+  "labels": {
+    "axis": [],
+    "conduction": [],
+    "extrasystoles": [
+      "Ventricular extrasystole, localisation: rvot, anterior wall",
+      "Ventricular extrasystole, type: single pvc"
+    ],
+    "hypertrophies": [],
+    "ischemia": [],
+    "other": [],
+    "pacing": [
+      "Pacemaker presence, undefined",
+      "Unipolar ventricular pacing",
+      "Unipolar atrial pacing"
+    ],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus rhythm"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "84",
+    "patient_id": "ludb-45",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-001",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Normal sinus rhythm",
+      "name_ru": "Синусовый ритм",
+      "source_field": "rhythms",
+      "source_label": "Sinus rhythm",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-001"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "A single PVC of one origin is counted as monomorphic; when LUDB also labels polymorphic morphology the record maps to DX-027 instead.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-extra-pvc-single",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Monomorphic premature ventricular complexes",
+      "name_ru": "Мономорфные желудочковые экстрасистолы",
+      "source_field": "extrasystoles",
+      "source_label": "Ventricular extrasystole, type: single pvc",
+      "source_label_field": "labels.extrasystoles",
+      "taxonomy_id": "DX-026"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label explicitly records unipolar atrial pacing; capture/underlying rhythm details require ECG review.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-atrial",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Single-chamber pacemaker: atrial pacing",
+      "name_ru": "Однокамерный стимулятор: предсердная стимуляция",
+      "source_field": "pacing",
+      "source_label": "Unipolar atrial pacing",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-034"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "LUDB label records unipolar ventricular pacing; effective capture is not separately annotated per beat and requires expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-pacing-ventricular-unipolar",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Single-chamber pacemaker: ventricular pacing with effective capture",
+      "name_ru": "Однокамерный стимулятор: стимуляция с эффективным захватом желудочков",
+      "source_field": "pacing",
+      "source_label": "Unipolar ventricular pacing",
+      "source_label_field": "labels.pacing",
+      "taxonomy_id": "DX-036"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/45.hea",
+      "sha256": "0e65b4d64663460b44a972a1923af9f48f5bf0d03c6de199c357536006c5bb28",
+      "size_bytes": 740,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.hea"
+    },
+    {
+      "path": "data/45.dat",
+      "sha256": "ace12fa3ea336670d40d3b9d535332f2d24b8a93a79b9ed6c2f0722c669ddbf7",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.dat"
+    },
+    {
+      "path": "data/45.i",
+      "sha256": "1370f607f9ff4cf1e6e567cf3faa1b42501cafa83558356c90206f23c16c00a6",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.i"
+    },
+    {
+      "path": "data/45.ii",
+      "sha256": "79692afcffd1b2d4a870fde9f5fd98cbc217625ab02f9e87acba679392244b7d",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.ii"
+    },
+    {
+      "path": "data/45.iii",
+      "sha256": "60fb593a9d07bb7b16fe861d709b0a3fc640111f4fda37a795342e1452f2663e",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.iii"
+    },
+    {
+      "path": "data/45.avr",
+      "sha256": "e853a916977508aba9afc8ecdcaf7085b8392528a27995a2078ac5470be48709",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.avr"
+    },
+    {
+      "path": "data/45.avl",
+      "sha256": "ae887bd3f7463429e0e69115f6ea11159a7a023b5f421f88e6093eab2e306e1b",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.avl"
+    },
+    {
+      "path": "data/45.avf",
+      "sha256": "7ea7077a9bd3e63703bd7b54ce035a64c428e6c604418df727cec1539e2e9c1b",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.avf"
+    },
+    {
+      "path": "data/45.v1",
+      "sha256": "188a4027795b2e6c5a5c943ed6d809abbb26e834f95e206b16fbcb109bc793d9",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.v1"
+    },
+    {
+      "path": "data/45.v2",
+      "sha256": "a670943994114fd28a0af80c075ea756220fb33508bab601420424a51e4a3d5b",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.v2"
+    },
+    {
+      "path": "data/45.v3",
+      "sha256": "fabcc01188d82e2b4465b52ece6c43cc9736a4d19d09e8497ef10ffa8f894fa7",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.v3"
+    },
+    {
+      "path": "data/45.v4",
+      "sha256": "ee8175e507f0ff9cce857b357e9839c832d12f40059a0e3a54b608dbfb537f4b",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.v4"
+    },
+    {
+      "path": "data/45.v5",
+      "sha256": "79a7d90d9702e2f7874c1b1e0843d6a6b4ffac63b2419327fdb02ab2928810a3",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.v5"
+    },
+    {
+      "path": "data/45.v6",
+      "sha256": "3c362e3339d5a7f40b5d4804e36525e082ca53b35ae65328589b30c59e290522",
+      "size_bytes": 92,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/45.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "54a779c780e507a1eac01094df9d45750cc19db7b54f688c08cc9851e5d1b970",
+  "original_id": "45",
+  "prepared_files_fingerprint_sha256": "42c50b843aba7b0f83759ebc9b921406e95008f037f90b077aa69d2f204ee83b",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-45.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "ace12fa3ea336670d40d3b9d535332f2d24b8a93a79b9ed6c2f0722c669ddbf7",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-45.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 84",
+    "<sex>: F",
+    "<diagnoses>:",
+    "Rhythm: Sinus rhythm.",
+    "Ventricular extrasystole, localisation: RVOT, anterior wall.",
+    "Ventricular extrasystole, type: single PVC.",
+    "UNIpolar atrial pacing.",
+    "UNIpolar ventricular pacing."
+  ],
+  "source_record_path": "data/45",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/45.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.extrasystoles",
+      "label": "Ventricular extrasystole, localisation: rvot, anterior wall"
+    },
+    {
+      "field": "labels.pacing",
+      "label": "Pacemaker presence, undefined"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,499 @@
+{
+  "annotation_files": [
+    "data/54.i",
+    "data/54.ii",
+    "data/54.iii",
+    "data/54.avr",
+    "data/54.avl",
+    "data/54.avf",
+    "data/54.v1",
+    "data/54.v2",
+    "data/54.v3",
+    "data/54.v4",
+    "data/54.v5",
+    "data/54.v6"
+  ],
+  "annotation_summary": {
+    "annotation_file": "annotations/ludb-54.json",
+    "annotation_source": "LUDB manual delineation files (.i ... .v6), one annotator per lead",
+    "available": true,
+    "beat_count": 84,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 684,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      1.0,
+      0.0,
+      -2.0,
+      -1.0,
+      1.0,
+      -1.0,
+      0.0,
+      3.0,
+      0.0,
+      -4.0,
+      -3.0,
+      -1.0
+    ],
+    "gain_per_mv": [
+      1518.0,
+      1175.0,
+      1025.0,
+      1242.0,
+      1212.0,
+      713.0,
+      1694.0,
+      4279.0,
+      4879.0,
+      3867.0,
+      3607.0,
+      2104.0
+    ]
+  },
+  "dataset_doi": "10.13026/eegm-h675",
+  "dataset_id": "ludb",
+  "dataset_title": "Lobachevsky University Electrocardiography Database (LUDB)",
+  "dataset_url": "https://physionet.org/content/ludb/1.0.1/",
+  "dataset_version": "1.0.1",
+  "duration_seconds": 10.0,
+  "ecg_id": "ludb-54",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-082"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-082"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-082"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-082"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-084"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-084"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-084"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-084"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-086"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-086"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-086"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-086"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-090"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-090"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-090"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-090"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-092"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-092"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-092"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-092"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-094"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-094"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-094"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-094"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-100"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-100"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-100"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-100"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: anterior wall",
+      "taxonomy_id": "DX-102"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: apical",
+      "taxonomy_id": "DX-102"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "taxonomy_id": "DX-102"
+    },
+    {
+      "source": "excluded label labels.ischemia=Undefined ischemia/scar/supp.nstemi: septal",
+      "taxonomy_id": "DX-102"
+    }
+  ],
+  "labels": {
+    "axis": [
+      "Electric axis of the heart: left axis deviation"
+    ],
+    "conduction": [
+      "Incomplete left bundle branch block"
+    ],
+    "extrasystoles": [],
+    "hypertrophies": [
+      "Left atrial hypertrophy",
+      "Left ventricular hypertrophy"
+    ],
+    "ischemia": [
+      "Undefined ischemia/scar/supp.nstemi: apical",
+      "Undefined ischemia/scar/supp.nstemi: lateral wall",
+      "Undefined ischemia/scar/supp.nstemi: septal",
+      "Undefined ischemia/scar/supp.nstemi: anterior wall"
+    ],
+    "other": [],
+    "pacing": [],
+    "repolarization": [],
+    "rhythms": [
+      "Sinus bradycardia"
+    ]
+  },
+  "leads": [
+    "i",
+    "ii",
+    "iii",
+    "avr",
+    "avl",
+    "avf",
+    "v1",
+    "v2",
+    "v3",
+    "v4",
+    "v5",
+    "v6"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ludb/1.0.1/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "81",
+    "patient_id": "ludb-54",
+    "sex": "F"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-rhythm-002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Sinus bradycardia",
+      "name_ru": "Синусовая брадикардия",
+      "source_field": "rhythms",
+      "source_label": "Sinus bradycardia",
+      "source_label_field": "labels.rhythms",
+      "taxonomy_id": "DX-003"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-025",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left atrial abnormality",
+      "name_ru": "Изменения левого предсердия",
+      "source_field": "hypertrophies",
+      "source_label": "Left atrial hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-060"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-axis-lad",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left axis deviation",
+      "name_ru": "Отклонение электрической оси влево",
+      "source_field": "axis",
+      "source_label": "Electric axis of the heart: left axis deviation",
+      "source_label_field": "labels.axis",
+      "taxonomy_id": "DX-064"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-conduction-015",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Incomplete left bundle branch block",
+      "name_ru": "Неполная блокада левой ножки пучка Гиса",
+      "source_field": "conduction",
+      "source_label": "Incomplete left bundle branch block",
+      "source_label_field": "labels.conduction",
+      "taxonomy_id": "DX-075"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Dataset overload wording is mapped to the modern atrial abnormality/enlargement topic; overload is not silently treated as a separate hypertrophy subtype.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ludb-hypertrophy-023",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Left ventricular hypertrophy with or without ST-T changes",
+      "name_ru": "Гипертрофия левого желудочка с изменениями ST-T или без них",
+      "source_field": "hypertrophies",
+      "source_label": "Left ventricular hypertrophy",
+      "source_label_field": "labels.hypertrophies",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "data/54.hea",
+      "sha256": "a02ca389af26df924c3607cc4878aea52ca157f4eed540c1a2f3b5dc82cbb133",
+      "size_bytes": 909,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.hea"
+    },
+    {
+      "path": "data/54.dat",
+      "sha256": "4c41560e8611819805ac29cb61baec35f032edb61af65998db5312c59e81fa7e",
+      "size_bytes": 120000,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.dat"
+    },
+    {
+      "path": "data/54.i",
+      "sha256": "f23a5073e6f68a968b4739dcf7bb85ba705ec64337595ce2f0f0d744047354ee",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.i"
+    },
+    {
+      "path": "data/54.ii",
+      "sha256": "a6b7f36944507ff64bfcea72b377f60bd546db907479fea295c022b491bf52c6",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.ii"
+    },
+    {
+      "path": "data/54.iii",
+      "sha256": "3c3e4abbdfade3a594f84dd8709a66fe87c74d1b77cca64b7607172071d47c49",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.iii"
+    },
+    {
+      "path": "data/54.avr",
+      "sha256": "6d04560818fdd5ebf272d1bbbee382a6ab6d80f2645194e7773d7eed3e3e41f7",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.avr"
+    },
+    {
+      "path": "data/54.avl",
+      "sha256": "1eceabaaa5916138333713020fa882042a73c6b62c70a49add083983a0bbfe8d",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.avl"
+    },
+    {
+      "path": "data/54.avf",
+      "sha256": "0cca1e3b35dbb079fd158c1be8cbcbce06bb5bbc09eece35bee9a252a90e917f",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.avf"
+    },
+    {
+      "path": "data/54.v1",
+      "sha256": "a0ec8b0416ed474761e1a28984d72f9c1ea2bab365bff259d60a3c94b43c85f9",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.v1"
+    },
+    {
+      "path": "data/54.v2",
+      "sha256": "2bd487b14767a0bb8dae40f18a780520385e409a95833d87e48c3870091f65e5",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.v2"
+    },
+    {
+      "path": "data/54.v3",
+      "sha256": "2e79a966503f674feaf17617be7c2d2134f36ec7f5c63de248f63c1e653c3b05",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.v3"
+    },
+    {
+      "path": "data/54.v4",
+      "sha256": "2e1eedb041df9e1f46f14262e1d4dc559de5de85628b3ce62105054a89a19464",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.v4"
+    },
+    {
+      "path": "data/54.v5",
+      "sha256": "b05c92f984249f54588e36a0f83980087beda3bd7ba091b439ed78430eff0260",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.v5"
+    },
+    {
+      "path": "data/54.v6",
+      "sha256": "8261029c32a30f183e5edc09ba3f685e16d4afab65f02098dc3fa5f967fb42df",
+      "size_bytes": 116,
+      "url": "https://physionet.org/files/ludb/1.0.1/data/54.v6"
+    }
+  ],
+  "original_files_fingerprint_sha256": "dc2f2c32f00ddf4dcc7ab10e73cf544fd50ab6ba3d394c83d3b154099f05e965",
+  "original_id": "54",
+  "prepared_files_fingerprint_sha256": "a20caf3d41553f68a02b8fe27b16e7b7299b1182538958bdc49f63884bc998d8",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ludb-54.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "4c41560e8611819805ac29cb61baec35f032edb61af65998db5312c59e81fa7e",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ludb-54.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [
+    "<age>: 81",
+    "<sex>: F",
+    "<diagnoses>:",
+    "Rhythm: Sinus bradycardia.",
+    "Electric axis of the heart: left axis deviation.",
+    "Incomplete left bundle branch block.",
+    "Left atrial hypertrophy.",
+    "Left ventricular hypertrophy.",
+    "Undefined ischemia/scar/supp.NSTEMI: anterior wall.",
+    "Undefined ischemia/scar/supp.NSTEMI: lateral wall.",
+    "Undefined ischemia/scar/supp.NSTEMI: septal.",
+    "Undefined ischemia/scar/supp.NSTEMI: apical."
+  ],
+  "source_record_path": "data/54",
+  "source_url": "https://physionet.org/files/ludb/1.0.1/data/54.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: anterior wall"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: apical"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: lateral wall"
+    },
+    {
+      "field": "labels.ischemia",
+      "label": "Undefined ischemia/scar/supp.nstemi: septal"
+    }
+  ],
+  "verification_status": "source_verified"
+}

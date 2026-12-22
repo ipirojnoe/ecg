@@ -1,0 +1,203 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS11514.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11514",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "AIVR",
+        "code": "61277005",
+        "name": "accelerated idioventricular rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "61277005"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "85",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11514",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 61277005: accelerated idioventricular rhythm. accelerated idioventricular rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-61277005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Accelerated idioventricular rhythm",
+      "name_ru": "Ускоренный идиовентрикулярный ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "61277005 accelerated idioventricular rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-031"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/12/121/JS11514.hea",
+      "sha256": "0a43d4d66789c78c2ada706bcfd72e78563c5af887499c81bfb724210d64d6da",
+      "size_bytes": 631,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11514.hea"
+    },
+    {
+      "path": "WFDBRecords/12/121/JS11514.mat",
+      "sha256": "d3cf4c2f49b9e94a926dd6702f088fd8ac896843d61c50eba8929188b0c919a4",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11514.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "c660079ebec64d7295aae2da890438b934bad4747dc873b3b3b0844ec22437ec",
+  "original_id": "JS11514",
+  "prepared_files_fingerprint_sha256": "514600137d624edb02ed15b3ef75781be5c845b914f3ceac518d4d126699f96e",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS11514.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "dd69ac4626692490dfb068a2f91600e1fc2979818449a941caf3ca05cd3ef23b",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11514.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 85",
+    "Sex: Male",
+    "Dx: 61277005",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/12/121/JS11514",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11514.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

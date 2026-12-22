@@ -1,0 +1,125 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/ecgfrag-421c-vttpd-9536s.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16
+    ],
+    "adc_zero": [
+      0
+    ],
+    "baseline": [
+      0.0
+    ],
+    "gain_per_mv": [
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/kpfg-xs25",
+  "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+  "dataset_title": "ECG Fragment Database for Exploration of Dangerous Arrhythmia",
+  "dataset_url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 2.884,
+  "ecg_id": "ecgfrag-421c-vttpd-9536s",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "annotation_source": "Source dataset folder/filename category label; no beat annotations",
+    "diagnosis_labels": [
+      "Torsades de pointes (VTTdP special-form polymorphic VT/VF fragments)"
+    ],
+    "filename": "421_C_VTTdP_953_6s_frag.hea",
+    "folder": "2_Special_Form_VTTdP",
+    "source_label_codes": [
+      "VTTdP"
+    ]
+  },
+  "leads": [
+    "col 1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "header_comments": [],
+    "patient_id": null
+  },
+  "n_leads": 1,
+  "n_samples": 721,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Source folder/filename category 2_Special_Form_VTTdP labels a short single-lead dangerous-arrhythmia fragment; not a full 12-lead diagnosis or QT-prolongation strip.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ecgfrag-vttpd",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Torsades de pointes",
+      "name_ru": "Тахикардия типа «пируэт» (Torsades de pointes)",
+      "source_field": "labels.source_label_codes[]",
+      "source_label": "source fragment category VTTdP",
+      "source_label_field": "labels.source_label_codes",
+      "taxonomy_id": "DX-033"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.hea",
+      "sha256": "c06a474817f33aa78c797071aeee97567d1f712647d07cd5176b0da9bea8e14e",
+      "size_bytes": 93,
+      "url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.hea"
+    },
+    {
+      "path": "2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.dat",
+      "sha256": "a5c739d7efdcb437089f1a59629d44f5256e13a099acba1d0c2dc9eb63047548",
+      "size_bytes": 1442,
+      "url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.dat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "1312f0ea6959f87854a631f1c2408eecc382d6085ee030e64cb68850e9cf5189",
+  "original_id": "421_C_VTTdP_953_6s_frag",
+  "prepared_files_fingerprint_sha256": "9c88ce8748a5e5d81f7a69da573224d0410570cfcc26ff4234d791defecd6ca0",
+  "prepared_signal": {
+    "file": "data/ecg/signals/ecgfrag-421c-vttpd-9536s.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "a5c739d7efdcb437089f1a59629d44f5256e13a099acba1d0c2dc9eb63047548",
+    "size_bytes": 1442
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ecgfrag-421c-vttpd-9536s.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 1,
+    "n_samples": 721,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_header_comments": [],
+  "source_record_path": "2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag",
+  "source_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/2_Special_Form_VTTdP/frag/421_C_VTTdP_953_6s_frag.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

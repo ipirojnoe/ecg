@@ -1,0 +1,5382 @@
+{
+  "levels": [
+    {
+      "description": "Электрофизиология, регистрация, калибровка, зубцы, интервалы, частота, ось и QTc.",
+      "level": 1,
+      "title": "Основы ЭКГ"
+    },
+    {
+      "description": "Порядок чтения ЭКГ, норма, предсердия, гипертрофии и вольтаж.",
+      "level": 2,
+      "title": "Систематическая интерпретация"
+    },
+    {
+      "description": "Синусовые и предсердные ритмы, АВ-блокады, WPW, желудочковые аритмии, кардиостимуляция.",
+      "level": 3,
+      "title": "Нарушения ритма и проводимости"
+    },
+    {
+      "description": "Ишемия и инфаркт, ST-T, QT, электролиты, Бругада, ТЭЛА, перикардит.",
+      "level": 4,
+      "title": "Патологические изменения"
+    },
+    {
+      "description": "Сочетанные патологии, дифференциальная диагностика, неотложные состояния, динамика и артефакты.",
+      "level": 5,
+      "title": "Сложная клиническая практика"
+    }
+  ],
+  "module_count": 10,
+  "modules": [
+    {
+      "claim_ids": [
+        "CLM-AHA1-12-LEADS",
+        "CLM-AHA1-DISPLAY",
+        "CLM-AHA1-LIMB-LEAD-DEF",
+        "CLM-AHA1-PRECORDIAL-SITES",
+        "CLM-AHA4-QT-DEF",
+        "CLM-AHA5-AMPLITUDE",
+        "CLM-AXIS-RANGES",
+        "CLM-ECHO-MECHANISM",
+        "CLM-ECTOPIC-ORIGIN",
+        "CLM-ESCAPE-MECHANISM",
+        "CLM-EXAM-CALIBRATION",
+        "CLM-J-POINT",
+        "CLM-LAD-CAUSES",
+        "CLM-LEAD-POSITION",
+        "CLM-LEAD-REVERSAL-CLUES",
+        "CLM-NSR-FEATURES",
+        "CLM-NSR-MECHANISM",
+        "CLM-P-WAVE-FORMATION",
+        "CLM-PR-INTERVAL",
+        "CLM-RATE-CALC",
+        "CLM-ST-SEGMENT"
+      ],
+      "criteria_ids": [
+        "CRIT-AXIS-NORMAL",
+        "CRIT-JUNCTIONAL-ESCAPE",
+        "CRIT-LEAD-REVERSAL",
+        "CRIT-LOW-VOLTAGE-LIMB",
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-NSR-RATE",
+        "CRIT-PR-NORMAL",
+        "CRIT-QRS-NORMAL"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-RATE-CALC",
+          "CLM-AHA1-LIMB-LEAD-DEF"
+        ],
+        "text": "Чаще всего ошибаются в клетках: малая равна 40 мс, большая — 200 мс. Если неверен ответ про отведения, нарисуйте треугольник из рук и левой ноги и подпишите, какие электроды сравнивает каждое из отведений I, II и III."
+      },
+      "estimated_minutes": 25,
+      "examples": [
+        {
+          "caption": "Найдите зубец P перед каждым QRS, убедитесь, что расстояния между R одинаковы, и сверьте калибровочный сигнал со стандартом 10 мм на 1 мВ.",
+          "case_id": "case-ptbxl-3",
+          "claim_ids": [
+            "CLM-NSR-FEATURES",
+            "CLM-AHA5-AMPLITUDE"
+          ]
+        },
+        {
+          "caption": "Ритм синусовый, но ось отклонена влево. Сравните QRS в I и aVF: в первом он направлен вверх, во втором — вниз.",
+          "case_id": "case-chapman-JS00072",
+          "claim_ids": [
+            "CLM-AXIS-RANGES",
+            "CLM-LAD-CAUSES"
+          ]
+        }
+      ],
+      "level": 1,
+      "module_id": "L1-M1",
+      "order": 1,
+      "practice_case_ids": [
+        "case-ptbxl-3",
+        "case-chapman-JS00072",
+        "case-ptbxl-2069",
+        "case-ptbxl-1959"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-NSR-MECHANISM",
+            "CLM-ECHO-MECHANISM"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-NSR-RATE"
+          ],
+          "explanation": "Импульс рождается в синусовом узле и приходит к желудочкам через АВ-узел и систему Гиса–Пуркинье. Обратный порядок бывает, когда источник ритма лежит ниже.",
+          "options": [
+            {
+              "id": "A",
+              "text": "АВ-узел, синусовый узел, предсердия"
+            },
+            {
+              "id": "B",
+              "text": "Синусовый узел, АВ-узел, система Гиса–Пуркинье"
+            },
+            {
+              "id": "C",
+              "text": "Система Гиса–Пуркинье, АВ-узел, синусовый узел"
+            }
+          ],
+          "prompt": "Какая последовательность проведения импульса верна для нормального ритма?",
+          "question_id": "L1-M1-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RATE-CALC"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-MEASURE-INTERVALS"
+          ],
+          "explanation": "Большая клетка состоит из пяти малых, а каждая малая равна 40 мс; вместе это 200 мс.",
+          "options": [
+            {
+              "id": "A",
+              "text": "40 мс"
+            },
+            {
+              "id": "B",
+              "text": "100 мс"
+            },
+            {
+              "id": "C",
+              "text": "200 мс"
+            },
+            {
+              "id": "D",
+              "text": "400 мс"
+            }
+          ],
+          "prompt": "Сколько миллисекунд занимает одна большая клетка при скорости 25 мм/с?",
+          "question_id": "L1-M1-Q2",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA5-AMPLITUDE",
+            "CLM-LEAD-POSITION",
+            "CLM-AHA1-PRECORDIAL-SITES"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-PR-NORMAL"
+          ],
+          "explanation": "Калибровка 10 мм на 1 мВ стандартная, точки V1 и V6 указаны верно. V1 и V2 стоят на одной высоте — в четвёртом межреберье по обе стороны от грудины.",
+          "options": [
+            {
+              "id": "A",
+              "text": "10 мм по вертикали соответствуют 1 мВ"
+            },
+            {
+              "id": "B",
+              "text": "V1 ставят в четвёртое межреберье у правого края грудины"
+            },
+            {
+              "id": "C",
+              "text": "V1 и V2 ставят на разной высоте"
+            },
+            {
+              "id": "D",
+              "text": "V6 ставят в пятое межреберье по средней подмышечной линии"
+            }
+          ],
+          "prompt": "Выберите верные утверждения о стандартной записи ЭКГ.",
+          "question_id": "L1-M1-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA1-LIMB-LEAD-DEF"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-LEAD-REVERSAL"
+          ],
+          "explanation": "Отведение I — разность потенциалов между левой и правой руками. Левая нога участвует в отведениях II и III.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Левую ногу с правой рукой"
+            },
+            {
+              "id": "B",
+              "text": "Левую ногу с левой рукой"
+            },
+            {
+              "id": "C",
+              "text": "Левую руку с правой рукой"
+            },
+            {
+              "id": "D",
+              "text": "Грудной электрод V1 с электродом V6"
+            }
+          ],
+          "prompt": "Что сравнивает отведение I?",
+          "question_id": "L1-M1-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-PR-INTERVAL",
+            "CLM-ST-SEGMENT"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-PR-NORMAL"
+          ],
+          "explanation": "PR измеряют от начала P до начала QRS; он отражает проведение через АВ-узел. Отрезок от конца QRS до начала T — это сегмент ST.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Возбуждение желудочков"
+            },
+            {
+              "id": "B",
+              "text": "Проведение импульса от предсердий к желудочкам через АВ-узел"
+            },
+            {
+              "id": "C",
+              "text": "Восстановление желудочков"
+            },
+            {
+              "id": "D",
+              "text": "Время от конца QRS до начала T"
+            }
+          ],
+          "prompt": "Какую часть сердечного цикла отражает интервал PR?",
+          "question_id": "L1-M1-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-ECTOPIC-ORIGIN",
+            "CLM-ESCAPE-MECHANISM"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-NSR-RATE",
+            "CRIT-JUNCTIONAL-ESCAPE"
+          ],
+          "explanation": "Клетки, способные к самостоятельному возбуждению, есть по всей проводящей системе. Пока импульсы сверху приходят чаще, нижние источники подавлены и проявляются лишь при паузах.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Более частые импульсы сверху подавляют нижние источники"
+            },
+            {
+              "id": "B",
+              "text": "В АВ-соединении нет клеток, способных вырабатывать импульс"
+            },
+            {
+              "id": "C",
+              "text": "АВ-соединение работает быстрее синусового узла"
+            },
+            {
+              "id": "D",
+              "text": "Его импульсы видны только в aVR"
+            }
+          ],
+          "prompt": "Почему при нормальном синусовом ритме не видно собственных импульсов АВ-соединения?",
+          "question_id": "L1-M1-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-EXAM-CALIBRATION",
+            "CLM-AHA5-AMPLITUDE"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-LOW-VOLTAGE-LIMB"
+          ],
+          "explanation": "Амплитуду в миллиметрах можно толковать, только зная калибровку. Стандарт — 10 мм на 1 мВ.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Возраст пациента"
+            },
+            {
+              "id": "B",
+              "text": "Форму зубца T"
+            },
+            {
+              "id": "C",
+              "text": "Длительность QT"
+            },
+            {
+              "id": "D",
+              "text": "Калибровку записи"
+            }
+          ],
+          "prompt": "Что проверяют раньше всего, прежде чем назвать зубцы низкими?",
+          "question_id": "L1-M1-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA1-DISPLAY"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-MEASURE-INTERVALS"
+          ],
+          "explanation": "Четыре колонки по 2,5 секунды — это последовательные части непрерывной записи длиной 10 секунд. Поэтому комплексы в них разные, а разрыва между колонками нет.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Каждая колонка длится 2,5 секунды"
+            },
+            {
+              "id": "B",
+              "text": "Колонки показывают последовательные отрезки одной записи длиной 10 секунд"
+            },
+            {
+              "id": "C",
+              "text": "Во всех колонках записаны одни и те же комплексы"
+            },
+            {
+              "id": "D",
+              "text": "Между колонками пропущено время"
+            }
+          ],
+          "prompt": "Отметьте верное о стандартном листе с четырьмя колонками.",
+          "question_id": "L1-M1-Q8",
+          "type": "multi_choice"
+        }
+      ],
+      "summary": "Как рождается и проводится сердечный импульс, что показывает каждое отведение и почему разбор начинают с калибровки и скорости записи.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-ECTOPIC-ORIGIN",
+            "CLM-ESCAPE-MECHANISM",
+            "CLM-NSR-FEATURES",
+            "CLM-NSR-MECHANISM"
+          ],
+          "heading": "Проведение импульса",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-NSR-MECHANISM",
+                "CLM-NSR-FEATURES"
+              ],
+              "text": "Нормальный ритм задаёт синусовый узел. Его импульс возбуждает предсердия, проходит через АВ-узел и по системе Гиса–Пуркинье попадает в желудочки. Поэтому на ЭКГ события всегда идут в одном порядке: сначала зубец P, затем комплекс QRS."
+            },
+            {
+              "claim_ids": [
+                "CLM-ECTOPIC-ORIGIN",
+                "CLM-ESCAPE-MECHANISM"
+              ],
+              "text": "Способность самостоятельно вырабатывать импульсы есть у клеток по всей проводящей системе, но чем ниже они лежат, тем реже работают: быстрее всех синусовый узел, медленнее всех желудочки. Более частые импульсы сверху подавляют нижние источники. Если же импульсы сверху запаздывают, ритм берёт на себя АВ-соединение или желудочки."
+            },
+            {
+              "claim_ids": [
+                "CLM-NSR-FEATURES"
+              ],
+              "text": "В норме ритм регулярный, с частотой 60–100 в мин. Перед каждым QRS стоит нормальный зубец P, интервал PR постоянный, а сам QRS уже 100 мс. У детей частоту сравнивают с возрастной нормой."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-QT-DEF",
+            "CLM-J-POINT",
+            "CLM-P-WAVE-FORMATION",
+            "CLM-PR-INTERVAL",
+            "CLM-ST-SEGMENT"
+          ],
+          "heading": "Что показывает каждый элемент кривой",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-P-WAVE-FORMATION",
+                "CLM-PR-INTERVAL",
+                "CLM-AHA4-QT-DEF"
+              ],
+              "text": "Зубец P отражает возбуждение предсердий: первая его треть соответствует правому предсердию, последняя — левому, а средняя — обоим. Интервал PR показывает, как импульс проходит через АВ-узел. Комплекс QRS соответствует возбуждению желудочков, а интервал QT охватывает весь путь от начала их возбуждения до конца восстановления."
+            },
+            {
+              "claim_ids": [
+                "CLM-J-POINT",
+                "CLM-ST-SEGMENT"
+              ],
+              "text": "Точка J — это место, где заканчивается QRS. От неё до начала зубца T тянется сегмент ST, в норме ровный и лежащий на изолинии. Самая важная причина его смещения — ишемия или инфаркт миокарда, поэтому точку J нужно уметь находить в каждом отведении."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA1-DISPLAY",
+            "CLM-AHA5-AMPLITUDE",
+            "CLM-EXAM-CALIBRATION",
+            "CLM-RATE-CALC"
+          ],
+          "heading": "Скорость и калибровка",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-RATE-CALC"
+              ],
+              "text": "Клетки на бумаге становятся миллисекундами и милливольтами, только если известны настройки записи. При стандартной скорости 25 мм/с малая клетка равна 40 мс, большая — 200 мс, а пять больших клеток составляют 1 секунду."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA5-AMPLITUDE",
+                "CLM-EXAM-CALIBRATION"
+              ],
+              "text": "По вертикали стандартная калибровка такова: 10 мм соответствуют 1 мВ, а 1 мм — 0,1 мВ. Калибровочный сигнал проверяют раньше всего остального: если усиление уменьшено вдвое, нормальные зубцы покажутся низкими, и наоборот."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA1-DISPLAY"
+              ],
+              "text": "На стандартном листе запись длиной 10 секунд часто делят на четыре колонки по 2,5 секунды. Колонки продолжают друг друга без разрыва, но каждая показывает свой отрезок времени. Поэтому один и тот же комплекс нельзя искать во всех колонках сразу."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA1-12-LEADS",
+            "CLM-AHA1-LIMB-LEAD-DEF",
+            "CLM-AHA1-PRECORDIAL-SITES",
+            "CLM-LEAD-POSITION",
+            "CLM-LEAD-REVERSAL-CLUES"
+          ],
+          "heading": "Отведения",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AHA1-12-LEADS",
+                "CLM-AHA1-LIMB-LEAD-DEF"
+              ],
+              "text": "Стандартная ЭКГ состоит из 12 отведений: трёх стандартных (I, II, III), трёх усиленных (aVR, aVL, aVF) и шести грудных (V1–V6). Не путайте отведение с электродом: отведение записывает разность потенциалов. Например, отведение I сравнивает левую руку с правой, II — левую ногу с правой рукой, III — левую ногу с левой рукой."
+            },
+            {
+              "claim_ids": [
+                "CLM-LEAD-POSITION",
+                "CLM-AHA1-PRECORDIAL-SITES"
+              ],
+              "text": "Грудные электроды ставят по костным ориентирам. V1 и V2 стоят в четвёртом межреберье справа и слева от грудины, V4 в пятом межреберье по среднеключичной линии, V3 посередине между V2 и V4. V5 и V6 ставят на уровне V4 по передней и средней подмышечным линиям."
+            },
+            {
+              "claim_ids": [
+                "CLM-LEAD-REVERSAL-CLUES"
+              ],
+              "text": "Ошибка наложения электродов меняет кривую не хуже болезни: она может имитировать предсердный ритм, увеличение камер сердца, ишемию или инфаркт. Если картина неожиданная, сначала проверьте электроды, а потом думайте о диагнозе."
+            }
+          ]
+        }
+      ],
+      "title": "Электрофизиология и принципы регистрации ЭКГ"
+    },
+    {
+      "claim_ids": [
+        "CLM-AHA3-AXIS-DEF",
+        "CLM-AHA4-QT-DEF",
+        "CLM-AHA4-QT-LIMITS",
+        "CLM-AHA4-QT-LONGEST-LEAD",
+        "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+        "CLM-AHA4-QTC-RECOMMEND",
+        "CLM-AXIS-RANGES",
+        "CLM-EXAM-SYSTEMATIC",
+        "CLM-LAD-CAUSES",
+        "CLM-NSR-FEATURES",
+        "CLM-PR-INTERVAL",
+        "CLM-QRS-WIDTH",
+        "CLM-QT-CAVEAT",
+        "CLM-QT-FORMULAS",
+        "CLM-QT-MEASURE",
+        "CLM-QT-NORMAL",
+        "CLM-RAD-CAUSES",
+        "CLM-RAD-FEATURES",
+        "CLM-RATE-CALC",
+        "CLM-RATE-RWAVE",
+        "CLM-RU-VA-QT-DEF",
+        "CLM-SHORT-PR",
+        "CLM-SVT-PAROXYSMAL"
+      ],
+      "criteria_ids": [
+        "CRIT-AF",
+        "CRIT-AXIS-NORMAL",
+        "CRIT-IVCD",
+        "CRIT-LAD",
+        "CRIT-NSR-RATE",
+        "CRIT-PR-NORMAL",
+        "CRIT-QRS-NORMAL",
+        "CRIT-QT-PROLONGED",
+        "CRIT-QT-SHORT",
+        "CRIT-QTC-FORMULAS",
+        "CRIT-RAD",
+        "CRIT-U-WAVE"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-QT-MEASURE",
+          "CLM-AHA4-QT-LONGEST-LEAD",
+          "CLM-QT-FORMULAS",
+          "CLM-EXAM-SYSTEMATIC"
+        ],
+        "text": "Если ошибка в QT, проверьте три вещи: то ли отведение выбрано, не попал ли в интервал маленький зубец U и подставлен ли в формулу интервал RR в секундах. Если ошибка в оси, начните заново с отведений I и aVF."
+      },
+      "estimated_minutes": 30,
+      "examples": [
+        {
+          "caption": "Найдите конец зубца T и измерьте калиперами интервал от начала QRS до этой точки. Затем повторите в соседних комплексах и сравните результаты.",
+          "case_id": "case-qtdb-sel100",
+          "claim_ids": [
+            "CLM-AHA4-QT-DEF",
+            "CLM-QT-MEASURE"
+          ]
+        },
+        {
+          "caption": "Измерьте PR и QRS в отведении, где границы зубцов видны лучше всего, и сравните с нормой: 120–200 мс и 70–100 мс.",
+          "case_id": "case-ludb-1",
+          "claim_ids": [
+            "CLM-PR-INTERVAL",
+            "CLM-QRS-WIDTH"
+          ]
+        },
+        {
+          "caption": "Ось отклонена вправо. Проверьте это по быстрому правилу: QRS в I направлен вниз, а в II, III и aVF — вверх.",
+          "case_id": "case-chapman-JS00217",
+          "claim_ids": [
+            "CLM-RAD-FEATURES",
+            "CLM-RAD-CAUSES"
+          ]
+        }
+      ],
+      "level": 1,
+      "module_id": "L1-M2",
+      "order": 2,
+      "practice_case_ids": [
+        "case-qtdb-sel100",
+        "case-qtdb-sel233",
+        "case-ludb-1",
+        "case-ludb-72",
+        "case-chapman-JS00217",
+        "case-ptbxl-320"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-PR-INTERVAL"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-PR-NORMAL"
+          ],
+          "explanation": "Норма PR — 120–200 мс, от трёх до пяти малых клеток. Больше 200 мс — уже АВ-блокада I степени.",
+          "options": [
+            {
+              "id": "A",
+              "text": "80–120 мс"
+            },
+            {
+              "id": "B",
+              "text": "120–200 мс"
+            },
+            {
+              "id": "C",
+              "text": "200–280 мс"
+            },
+            {
+              "id": "D",
+              "text": "280–320 мс"
+            }
+          ],
+          "prompt": "Какой интервал PR нормален для взрослого?",
+          "question_id": "L1-M2-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-QT-CAVEAT",
+            "CLM-QT-FORMULAS"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-QTC-FORMULAS"
+          ],
+          "explanation": "При частоте выше 100 в мин Базетт завышает QTc, а ниже 60 — занижает. Есть и другие формулы, например Фридеричиа.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Она завышает QTc"
+            },
+            {
+              "id": "B",
+              "text": "При тахикардии она точнее всего"
+            },
+            {
+              "id": "C",
+              "text": "Она не учитывает RR"
+            },
+            {
+              "id": "D",
+              "text": "Это единственная формула"
+            }
+          ],
+          "prompt": "Что верно о формуле Базетта при частоте 130 в мин?",
+          "question_id": "L1-M2-Q2",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AXIS-RANGES",
+            "CLM-QT-NORMAL",
+            "CLM-AHA4-QT-LIMITS"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-AXIS-NORMAL",
+            "CRIT-QT-PROLONGED",
+            "CRIT-QT-SHORT"
+          ],
+          "explanation": "Отклонением вправо считают ось правее +90°, а +60° лежит внутри нормы. Остальные пороги указаны верно; для QT разные источники приводят разные числа.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нормальная ось QRS — от −30° до +90°"
+            },
+            {
+              "id": "B",
+              "text": "Отклонение влево — ось левее −30°"
+            },
+            {
+              "id": "C",
+              "text": "По LITFL у мужчин QTc больше 440 мс удлинён"
+            },
+            {
+              "id": "D",
+              "text": "По рекомендациям AHA 2009 короткий QT — 390 мс или меньше"
+            },
+            {
+              "id": "E",
+              "text": "Отклонение вправо — ось правее +60°"
+            }
+          ],
+          "prompt": "Выберите верные пороги. Источники в них расходятся.",
+          "question_id": "L1-M2-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RATE-CALC",
+            "CLM-NSR-FEATURES"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-NSR-RATE"
+          ],
+          "explanation": "300 делят на число больших клеток, то есть на 5, и получают 60 в мин. Это нижняя граница нормы.",
+          "options": [
+            {
+              "id": "A",
+              "text": "50 в мин"
+            },
+            {
+              "id": "B",
+              "text": "60 в мин"
+            },
+            {
+              "id": "C",
+              "text": "75 в мин"
+            },
+            {
+              "id": "D",
+              "text": "100 в мин"
+            }
+          ],
+          "prompt": "Ритм регулярный, между соседними R ровно пять больших клеток. Какова частота?",
+          "question_id": "L1-M2-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RATE-RWAVE"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-AF",
+            "CRIT-NSR-RATE"
+          ],
+          "explanation": "Подсчёт комплексов за 10 секунд с умножением на 6 даёт среднюю частоту. Один промежуток при нерегулярном ритме её не отражает.",
+          "options": [
+            {
+              "id": "A",
+              "text": "По самому короткому промежутку RR"
+            },
+            {
+              "id": "B",
+              "text": "По первому промежутку RR"
+            },
+            {
+              "id": "C",
+              "text": "Посчитать комплексы за 10 секунд и умножить на 6"
+            },
+            {
+              "id": "D",
+              "text": "Разделить 1500 на длительность QRS"
+            }
+          ],
+          "prompt": "Как оценить частоту при нерегулярном ритме?",
+          "question_id": "L1-M2-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-LAD-CAUSES",
+            "CLM-RAD-CAUSES"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-LAD",
+            "CRIT-RAD"
+          ],
+          "explanation": "Такое сочетание означает отклонение влево. При отклонении вправо картина обратная: минус в I и плюс в II, III и aVF.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Она нормальная"
+            },
+            {
+              "id": "B",
+              "text": "Отклонена влево"
+            },
+            {
+              "id": "C",
+              "text": "Отклонена вправо"
+            },
+            {
+              "id": "D",
+              "text": "Определить нельзя"
+            }
+          ],
+          "prompt": "QRS положительный в I и отрицательный в II, III и aVF. Куда направлена ось?",
+          "question_id": "L1-M2-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-QTC-RECOMMEND",
+            "CLM-QT-CAVEAT"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-QTC-FORMULAS",
+            "CRIT-AF"
+          ],
+          "explanation": "Рекомендации советуют не корректировать QT, если RR сильно меняется или конец T ненадёжен. При регулярном ритме с нормальной частотой коррекция работает.",
+          "options": [
+            {
+              "id": "A",
+              "text": "При фибрилляции предсердий с сильно различающимися RR"
+            },
+            {
+              "id": "B",
+              "text": "Когда конец зубца T не определяется"
+            },
+            {
+              "id": "C",
+              "text": "При регулярном ритме с частотой 70 в мин"
+            },
+            {
+              "id": "D",
+              "text": "Когда QRS узкий"
+            }
+          ],
+          "prompt": "Когда QT не следует пересчитывать на частоту?",
+          "question_id": "L1-M2-Q7",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-QT-MEASURE",
+            "CLM-AHA4-QT-LONGEST-LEAD"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-QT-PROLONGED",
+            "CRIT-U-WAVE"
+          ],
+          "explanation": "Маленькие и отдельные от T зубцы U исключают, большие и слившиеся с T — включают. Саму длительность берут в отведении, где QT наибольший.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Маленький отдельный U не включать, а большой, слившийся с T, включать"
+            },
+            {
+              "id": "B",
+              "text": "Всегда включать"
+            },
+            {
+              "id": "C",
+              "text": "Всегда измерять QT до начала U"
+            },
+            {
+              "id": "D",
+              "text": "Измерять QT только в aVR"
+            }
+          ],
+          "prompt": "Как поступить с зубцом U при измерении QT?",
+          "question_id": "L1-M2-Q8",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-QRS-WIDTH",
+            "CLM-SVT-PAROXYSMAL"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-QRS-NORMAL",
+            "CRIT-IVCD"
+          ],
+          "explanation": "Норма QRS — 70–100 мс, поэтому комплекс широкий. Но широкий QRS бывает и желудочковым, и наджелудочковым с нарушением проведения.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Он точно желудочковый"
+            },
+            {
+              "id": "B",
+              "text": "Это вариант нормы"
+            },
+            {
+              "id": "C",
+              "text": "Это признак короткого PR"
+            },
+            {
+              "id": "D",
+              "text": "Он широкий; причину ищут по форме QRS и зубцам P"
+            }
+          ],
+          "prompt": "Что можно сказать о комплексе QRS шириной 130 мс?",
+          "question_id": "L1-M2-Q9",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Как измерить частоту, интервалы и ось, с чем сравнить результат и в каких случаях формулам нельзя доверять.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-RATE-CALC",
+            "CLM-RATE-RWAVE"
+          ],
+          "heading": "Частота сердечных сокращений",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-RATE-CALC"
+              ],
+              "text": "При регулярном ритме частоту считают по расстоянию между соседними R. Минута записи при скорости 25 мм/с — это 300 больших или 1500 малых клеток, поэтому 300 делят на число больших клеток, а 1500 — на число малых."
+            },
+            {
+              "claim_ids": [
+                "CLM-RATE-RWAVE"
+              ],
+              "text": "При нерегулярном ритме один промежуток ничего не говорит о средней частоте. Тогда считают комплексы за 10 секунд записи и умножают их число на 6: получается средняя частота в минуту."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-PR-INTERVAL",
+            "CLM-QRS-WIDTH",
+            "CLM-SHORT-PR",
+            "CLM-SVT-PAROXYSMAL"
+          ],
+          "heading": "Интервалы PR и QRS",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-PR-INTERVAL",
+                "CLM-SHORT-PR"
+              ],
+              "text": "Интервал PR начинается вместе с зубцом P и заканчивается в начале QRS. В норме он длится 120–200 мс, то есть от трёх до пяти малых клеток. Если PR длиннее 200 мс, говорят об АВ-блокаде I степени; если он короче 120 мс, думают о дополнительном пути или о ритме из АВ-соединения."
+            },
+            {
+              "claim_ids": [
+                "CLM-QRS-WIDTH",
+                "CLM-SVT-PAROXYSMAL"
+              ],
+              "text": "Нормальный QRS длится 70–100 мс; у здоровых людей иногда встречается и 110 мс. Узкий комплекс означает, что импульс пришёл сверху и прошёл по обычному пути. Широкий может иметь желудочковое происхождение, но бывает и при нарушении проведения наджелудочкового импульса, поэтому одной ширины для вывода мало."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-QT-DEF",
+            "CLM-AHA4-QT-LIMITS",
+            "CLM-AHA4-QT-LONGEST-LEAD",
+            "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+            "CLM-AHA4-QTC-RECOMMEND",
+            "CLM-QT-CAVEAT",
+            "CLM-QT-MEASURE",
+            "CLM-QT-NORMAL",
+            "CLM-RU-VA-QT-DEF"
+          ],
+          "heading": "Интервал QT и его коррекция",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AHA4-QT-DEF",
+                "CLM-AHA4-QT-LONGEST-LEAD",
+                "CLM-QT-MEASURE"
+              ],
+              "text": "QT измеряют от начала QRS до конца зубца T. Берут отведение, где он самый длинный, обычно V2 или V3; если там он отличается от соседних больше чем на 40 мс, подозревают ошибку измерения. Отдельный маленький зубец U в интервал не включают, а большой, слившийся с T, включают."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-VA-QT-DEF",
+                "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+                "CLM-QT-CAVEAT"
+              ],
+              "text": "QT укорачивается при частом ритме и удлиняется при редком, поэтому его пересчитывают на частоту и получают QTc. Формула Базетта делит QT на квадратный корень из RR, формула Фридеричиа — на кубический. Базетт удобен, но при частоте выше 100 в мин завышает результат, а ниже 60 — занижает."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA4-QT-LIMITS",
+                "CLM-QT-NORMAL"
+              ],
+              "text": "Пороги в источниках не совпадают. Американские рекомендации 2009 года считают QTc удлинённым, если у мужчин он больше 450 мс, а у женщин 460 мс или больше. Учебный ресурс LITFL называет 440 мс для мужчин и 460 мс для женщин. QTc больше 500 мс связан с повышенным риском тахикардии «пируэт»."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA4-QTC-RECOMMEND"
+              ],
+              "text": "Если промежутки RR сильно различаются, как при фибрилляции предсердий, или конец T не виден, поправку на частоту делать не следует. В заключении указывают, какой формулой пользовались: без этого число нельзя сравнить с прежним."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA3-AXIS-DEF",
+            "CLM-AXIS-RANGES",
+            "CLM-EXAM-SYSTEMATIC",
+            "CLM-LAD-CAUSES",
+            "CLM-RAD-CAUSES"
+          ],
+          "heading": "Электрическая ось",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AXIS-RANGES",
+                "CLM-AHA3-AXIS-DEF"
+              ],
+              "text": "Ось QRS показывает, куда в среднем направлено возбуждение желудочков. Норма — от −30° до +90°. Левее −30° говорят об отклонении влево, правее +90° — об отклонении вправо, а между −90° и 180° лежит резкое отклонение."
+            },
+            {
+              "claim_ids": [
+                "CLM-EXAM-SYSTEMATIC",
+                "CLM-AXIS-RANGES",
+                "CLM-LAD-CAUSES",
+                "CLM-RAD-CAUSES",
+                "CLM-AHA3-AXIS-DEF"
+              ],
+              "text": "Быстрая проверка начинается с отведений I и aVF. Если в I комплекс QRS положительный, а в II, III и aVF отрицательный, ось отклонена влево. Если наоборот — в I отрицательный, а в II, III и aVF положительный — вправо. С возрастом ось смещается влево."
+            }
+          ]
+        }
+      ],
+      "title": "Зубцы, интервалы, ЧСС, ось и QTc"
+    },
+    {
+      "claim_ids": [
+        "CLM-AF-FEATURES",
+        "CLM-AHA2-LEXICON",
+        "CLM-AHA4-STE-NORMAL-V1V3",
+        "CLM-AHA5-AMPLITUDE",
+        "CLM-AXIS-RANGES",
+        "CLM-ESC-ACS-NSTE-ECG",
+        "CLM-EXAM-CALIBRATION",
+        "CLM-EXAM-SYSTEMATIC",
+        "CLM-J-POINT",
+        "CLM-LAD-FEATURES",
+        "CLM-LEAD-REVERSAL",
+        "CLM-LEAD-REVERSAL-CLUES",
+        "CLM-LVH-INSENSITIVE",
+        "CLM-MAT-FEATURES",
+        "CLM-NSR-FEATURES",
+        "CLM-PR-INTERVAL",
+        "CLM-QRS-WIDTH",
+        "CLM-RATE-CALC",
+        "CLM-SINUS-ARR-PHYSIOLOGY",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-ST-SEGMENT",
+        "CLM-T-INVERSION-CAUSES",
+        "CLM-T-WAVE-NORMAL",
+        "CLM-UDMI4-JPOINT-V2V3",
+        "CLM-UDMI4-SERIAL-ECG"
+      ],
+      "criteria_ids": [
+        "CRIT-AXIS-NORMAL",
+        "CRIT-BER",
+        "CRIT-MEASURE-INTERVALS",
+        "CRIT-NONSPECIFIC-STT",
+        "CRIT-NSR-RATE",
+        "CRIT-PR-NORMAL",
+        "CRIT-QRS-NORMAL",
+        "CRIT-SINUS-ARRHYTHMIA-VAR",
+        "CRIT-STE-THRESHOLD"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-EXAM-SYSTEMATIC",
+          "CLM-AXIS-RANGES",
+          "CLM-PR-INTERVAL"
+        ],
+        "text": "Если вы пропустили находку, найдите шаг, на котором её нужно было заметить, и повторите разбор с него. Обычно пропускают ось и интервал PR: нормальная частота создаёт ложное впечатление, что и остальное в порядке."
+      },
+      "estimated_minutes": 20,
+      "examples": [
+        {
+          "caption": "Пройдите все шаги по порядку и на каждом запишите одно число или одно слово. Если всё в пределах нормы, в заключении останется «нормальная ЭКГ».",
+          "case_id": "case-ptbxl-3",
+          "claim_ids": [
+            "CLM-EXAM-SYSTEMATIC",
+            "CLM-NSR-FEATURES"
+          ]
+        },
+        {
+          "caption": "Частота и ритм нормальны, и легко остановиться на них. Шаг «ось» покажет отклонение влево.",
+          "case_id": "case-chapman-JS00072",
+          "claim_ids": [
+            "CLM-AXIS-RANGES",
+            "CLM-LAD-FEATURES"
+          ]
+        }
+      ],
+      "level": 2,
+      "module_id": "L2-M1",
+      "order": 3,
+      "practice_case_ids": [
+        "case-ptbxl-3",
+        "case-chapman-JS00072",
+        "case-ludb-22",
+        "case-ptbxl-2069",
+        "case-ludb-63"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-EXAM-SYSTEMATIC",
+            "CLM-EXAM-CALIBRATION"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-NSR-RATE"
+          ],
+          "explanation": "Порядок разбора описывает саму запись: от калибровки до ST-T. Выбор лечения — отдельное решение, которое принимают уже по всей клинической картине.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Проверка калибровки и скорости"
+            },
+            {
+              "id": "B",
+              "text": "Оценка частоты и ритма"
+            },
+            {
+              "id": "C",
+              "text": "Расчёт дозы антикоагулянта"
+            },
+            {
+              "id": "D",
+              "text": "Оценка оси, PR и QRS"
+            }
+          ],
+          "prompt": "Какой шаг не относится к систематическому разбору ЭКГ?",
+          "question_id": "L2-M1-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-NSR-FEATURES",
+            "CLM-LEAD-REVERSAL"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-NSR-RATE"
+          ],
+          "explanation": "Синусовый импульс идёт так, что P направлен вверх в I и II и вниз в aVR. Отрицательный P в I или положительный в aVR заставляют проверить электроды.",
+          "options": [
+            {
+              "id": "A",
+              "text": "P отрицателен в I"
+            },
+            {
+              "id": "B",
+              "text": "P положителен в I и II и отрицателен в aVR"
+            },
+            {
+              "id": "C",
+              "text": "P стоит после QRS"
+            },
+            {
+              "id": "D",
+              "text": "P положителен в aVR"
+            }
+          ],
+          "prompt": "Какой признак подтверждает синусовое происхождение зубца P?",
+          "question_id": "L2-M1-Q2",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-NSR-FEATURES",
+            "CLM-PR-INTERVAL",
+            "CLM-QRS-WIDTH",
+            "CLM-AXIS-RANGES"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-NSR-RATE",
+            "CRIT-PR-NORMAL",
+            "CRIT-QRS-NORMAL",
+            "CRIT-AXIS-NORMAL"
+          ],
+          "explanation": "Нормальный QRS длится 70–100 мс; 130–150 мс — уже широкий комплекс. Остальные условия верны.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Частота 60–100 в мин"
+            },
+            {
+              "id": "B",
+              "text": "Интервал PR 120–200 мс"
+            },
+            {
+              "id": "C",
+              "text": "QRS 130–150 мс"
+            },
+            {
+              "id": "D",
+              "text": "Ось от −30° до +90°"
+            }
+          ],
+          "prompt": "Отметьте все условия нормальной ЭКГ.",
+          "question_id": "L2-M1-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-SINUS-ARRHYTHMIA",
+            "CLM-SINUS-ARR-PHYSIOLOGY",
+            "CLM-AF-FEATURES",
+            "CLM-MAT-FEATURES"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-SINUS-ARRHYTHMIA-VAR"
+          ],
+          "explanation": "Одинаковые синусовые P и постоянный PR при плавно меняющемся P–P — синусовая аритмия. При фибрилляции предсердий зубцов P нет, при многофокусной тахикардии их форма меняется.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Синусовая аритмия, вариант нормы"
+            },
+            {
+              "id": "B",
+              "text": "Фибрилляция предсердий"
+            },
+            {
+              "id": "C",
+              "text": "АВ-блокада II степени"
+            },
+            {
+              "id": "D",
+              "text": "Многофокусная предсердная тахикардия"
+            }
+          ],
+          "prompt": "Промежутки P–P плавно меняются больше чем на 120 мс, форма P и PR постоянны, пациент молод и здоров. Что это?",
+          "question_id": "L2-M1-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-T-WAVE-NORMAL",
+            "CLM-T-INVERSION-CAUSES"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-NONSPECIFIC-STT"
+          ],
+          "explanation": "T положителен во всех отведениях, кроме aVR и V1. Отрицательный T в II или V5 требует объяснения.",
+          "options": [
+            {
+              "id": "A",
+              "text": "aVR"
+            },
+            {
+              "id": "B",
+              "text": "V1"
+            },
+            {
+              "id": "C",
+              "text": "V5"
+            },
+            {
+              "id": "D",
+              "text": "II"
+            }
+          ],
+          "prompt": "В каких отведениях отрицательный зубец T бывает в норме?",
+          "question_id": "L2-M1-Q5",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-EXAM-CALIBRATION",
+            "CLM-RATE-CALC"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-MEASURE-INTERVALS"
+          ],
+          "explanation": "От скорости зависят все интервалы, от калибровки — все амплитуды. Пока они не проверены, измерения ничего не значат.",
+          "options": [
+            {
+              "id": "A",
+              "text": "С поиска инфаркта"
+            },
+            {
+              "id": "B",
+              "text": "С формы зубца T"
+            },
+            {
+              "id": "C",
+              "text": "Со скорости и калибровки"
+            },
+            {
+              "id": "D",
+              "text": "С зубца U"
+            }
+          ],
+          "prompt": "С чего начинают разбор незнакомой записи?",
+          "question_id": "L2-M1-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-ESC-ACS-NSTE-ECG",
+            "CLM-UDMI4-SERIAL-ECG"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "При остром коронарном синдроме ЭКГ может быть нормальной, а изменения — появиться позже. При сохраняющихся жалобах записи повторяют каждые 15–30 минут в первые 1–2 часа.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Острый коронарный синдром исключён"
+            },
+            {
+              "id": "B",
+              "text": "Запись нужно повторить: первая может быть нормальной"
+            },
+            {
+              "id": "C",
+              "text": "Запись испорчена"
+            },
+            {
+              "id": "D",
+              "text": "Нужно измерить только QT"
+            }
+          ],
+          "prompt": "Боль в груди сохраняется, а первая ЭКГ нормальна. Какой вывод верен?",
+          "question_id": "L2-M1-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-UDMI4-JPOINT-V2V3",
+            "CLM-AHA4-STE-NORMAL-V1V3"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-STE-THRESHOLD",
+            "CRIT-BER"
+          ],
+          "explanation": "У здоровых мужчин моложе 40 лет подъём в V2–V3 может достигать 2,5 мм. Поэтому пороги для этих отведений выше и зависят от пола и возраста.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Это всегда инфаркт"
+            },
+            {
+              "id": "B",
+              "text": "Это может быть нормой: в V2–V3 небольшой подъём у молодых мужчин обычен"
+            },
+            {
+              "id": "C",
+              "text": "Это признак блокады ножки"
+            },
+            {
+              "id": "D",
+              "text": "Это ошибка калибровки"
+            }
+          ],
+          "prompt": "Точка J в V2 лежит чуть выше изолинии у здорового мужчины 25 лет. Как это оценить?",
+          "question_id": "L2-M1-Q8",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Единый порядок разбора, который не даёт пропустить находку, и чёткое описание того, что считается нормой.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-AHA5-AMPLITUDE",
+            "CLM-EXAM-CALIBRATION",
+            "CLM-EXAM-SYSTEMATIC",
+            "CLM-LEAD-REVERSAL-CLUES"
+          ],
+          "heading": "Зачем нужен порядок",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-EXAM-CALIBRATION",
+                "CLM-EXAM-SYSTEMATIC"
+              ],
+              "text": "Если сразу бросилась в глаза одна находка, остальные легко пропустить. Поэтому любую запись разбирают в одном и том же порядке: тип записи, скорость и калибровка, затем частота и ритм, ось, зубец P, интервал PR, QRS, сегмент ST, зубец T, QT. Заключение пишут только после последнего шага."
+            },
+            {
+              "claim_ids": [
+                "CLM-EXAM-CALIBRATION",
+                "CLM-AHA5-AMPLITUDE",
+                "CLM-LEAD-REVERSAL-CLUES"
+              ],
+              "text": "Первые шаги технические. Если скорость отличается от 25 мм/с или калибровка не равна 10 мм на 1 мВ, все дальнейшие измерения будут неверны. Здесь же проверяют электроды: перепутанные провода создают картину болезни, которой нет."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-EXAM-SYSTEMATIC",
+            "CLM-NSR-FEATURES",
+            "CLM-SINUS-ARR-PHYSIOLOGY",
+            "CLM-SINUS-ARRHYTHMIA"
+          ],
+          "heading": "Вопросы к ритму",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-NSR-FEATURES",
+                "CLM-EXAM-SYSTEMATIC"
+              ],
+              "text": "Сначала считают частоту и смотрят, одинаковы ли промежутки RR. Затем ищут зубец P и проверяют, стоит ли он перед каждым QRS и постоянен ли интервал PR. Если на все вопросы ответ «да», а P положителен в I и II и отрицателен в aVR, ритм синусовый."
+            },
+            {
+              "claim_ids": [
+                "CLM-SINUS-ARRHYTHMIA",
+                "CLM-SINUS-ARR-PHYSIOLOGY"
+              ],
+              "text": "Синусовый ритм не обязан быть идеально ровным. Если промежутки P–P плавно меняются больше чем на 120 мс, а форма P и интервал PR постоянны, это синусовая аритмия. У молодых здоровых людей она связана с дыханием и считается нормой."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-STE-NORMAL-V1V3",
+            "CLM-AXIS-RANGES",
+            "CLM-J-POINT",
+            "CLM-NSR-FEATURES",
+            "CLM-PR-INTERVAL",
+            "CLM-QRS-WIDTH",
+            "CLM-ST-SEGMENT",
+            "CLM-T-WAVE-NORMAL",
+            "CLM-UDMI4-JPOINT-V2V3"
+          ],
+          "heading": "Что считается нормой",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-NSR-FEATURES",
+                "CLM-PR-INTERVAL",
+                "CLM-QRS-WIDTH",
+                "CLM-AXIS-RANGES"
+              ],
+              "text": "Нормальная ЭКГ — это синусовый ритм 60–100 в мин, PR 120–200 мс, QRS 70–100 мс и ось от −30° до +90°. Каждое из этих условий проверяют отдельно: одно отклонение уже требует объяснения."
+            },
+            {
+              "claim_ids": [
+                "CLM-T-WAVE-NORMAL",
+                "CLM-ST-SEGMENT",
+                "CLM-J-POINT"
+              ],
+              "text": "Зубец T обычно положителен во всех отведениях, кроме aVR и V1. Его высота меньше 5 мм в отведениях от конечностей и меньше 10 мм в грудных. Сегмент ST ровный, но точка J может лежать немного выше изолинии, особенно у здоровых молодых мужчин."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA4-STE-NORMAL-V1V3",
+                "CLM-UDMI4-JPOINT-V2V3"
+              ],
+              "text": "Небольшой подъём ST в V1–V3 тоже бывает нормальным; сильнее всего он обычно заметен в V2, а у молодых мужчин выражен больше, чем у женщин. Поэтому пороги для этих отведений выше, чем для остальных."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA2-LEXICON",
+            "CLM-ESC-ACS-NSTE-ECG",
+            "CLM-LVH-INSENSITIVE",
+            "CLM-UDMI4-SERIAL-ECG"
+          ],
+          "heading": "Заключение и границы метода",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AHA2-LEXICON"
+              ],
+              "text": "В заключении перечисляют все находки, а не только главную. Для этого есть единый словарь: основные и дополнительные формулировки, уточнения и сравнение с прежней записью. Благодаря ему разные врачи описывают одно и то же одинаково."
+            },
+            {
+              "claim_ids": [
+                "CLM-ESC-ACS-NSTE-ECG",
+                "CLM-LVH-INSENSITIVE",
+                "CLM-UDMI4-SERIAL-ECG"
+              ],
+              "text": "Нормальная запись не исключает болезнь. При остром коронарном синдроме ЭКГ может оставаться нормальной, а при гипертрофии левого желудочка — почти нормальной. Если жалобы сохраняются, запись повторяют."
+            }
+          ]
+        }
+      ],
+      "title": "Систематический алгоритм и нормальная ЭКГ"
+    },
+    {
+      "claim_ids": [
+        "CLM-AHA5-ATRIAL-RECS",
+        "CLM-AHA5-LVH-ACCURACY",
+        "CLM-AHA5-LVH-AGE",
+        "CLM-AHA5-RVH",
+        "CLM-AHA5-RVH-LOW-SENS",
+        "CLM-AHA5-RVH-RAD-REQUIRED",
+        "CLM-ALTERNANS-TRIAD",
+        "CLM-BIATRIAL-FEATURES",
+        "CLM-EXAM-CALIBRATION",
+        "CLM-LAE-FEATURES",
+        "CLM-LOW-VOLTAGE-FEATURES",
+        "CLM-LOW-VOLTAGE-MECH",
+        "CLM-LVH-INSENSITIVE",
+        "CLM-LVH-NO-SINGLE",
+        "CLM-LVH-PATHO",
+        "CLM-LVH-SOKOLOW",
+        "CLM-P-WAVE-FORMATION",
+        "CLM-POSTERIOR-MI",
+        "CLM-RAE-FEATURES",
+        "CLM-RVH-FEATURES",
+        "CLM-TAMPONADE-URGENT"
+      ],
+      "criteria_ids": [
+        "CRIT-BIATRIAL",
+        "CRIT-ELECTRICAL-ALTERNANS",
+        "CRIT-LAE",
+        "CRIT-LOW-VOLTAGE-LIMB",
+        "CRIT-LOW-VOLTAGE-PRECORDIAL",
+        "CRIT-LVH-SOKOLOW",
+        "CRIT-NONSPEC-ATRIAL",
+        "CRIT-RAD",
+        "CRIT-RAE",
+        "CRIT-RVH",
+        "CRIT-ST-T-HYPERTROPHY"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-RAE-FEATURES",
+          "CLM-LAE-FEATURES",
+          "CLM-LVH-SOKOLOW"
+        ],
+        "text": "Если ошибка в предсердиях, вспомните: правое меняет высоту P, левое — ширину. Если в гипертрофии, проверьте, какие зубцы вы сложили: S берут справа, в V1, а R — слева, в V5."
+      },
+      "estimated_minutes": 25,
+      "examples": [
+        {
+          "caption": "Измерьте S в V1 и R в V5, сложите и сравните с порогом 35 мм. Затем посмотрите, изменены ли ST и T в левых грудных отведениях.",
+          "case_id": "case-ludb-1",
+          "claim_ids": [
+            "CLM-LVH-SOKOLOW"
+          ]
+        },
+        {
+          "caption": "Здесь описана гипертрофия правого желудочка. Проверьте три признака вместе: ось, соотношение R и S в V1 и глубину S в V5–V6.",
+          "case_id": "case-ptbxl-2417",
+          "claim_ids": [
+            "CLM-RVH-FEATURES"
+          ]
+        },
+        {
+          "caption": "Проверьте калибровку, а затем сравните высоту QRS в отведениях от конечностей с порогом 5 мм.",
+          "case_id": "case-ptbxl-348",
+          "claim_ids": [
+            "CLM-LOW-VOLTAGE-FEATURES",
+            "CLM-EXAM-CALIBRATION"
+          ]
+        }
+      ],
+      "level": 2,
+      "module_id": "L2-M2",
+      "order": 4,
+      "practice_case_ids": [
+        "case-ludb-1",
+        "case-ludb-23",
+        "case-ludb-35",
+        "case-ptbxl-2417",
+        "case-ludb-72",
+        "case-ptbxl-348",
+        "case-ludb-17"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-LVH-SOKOLOW",
+            "CLM-LVH-PATHO"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-LVH-SOKOLOW"
+          ],
+          "explanation": "Гипертрофия углубляет S справа и увеличивает R слева, поэтому складывают S в V1 и R в V5. Порог — 35 мм.",
+          "options": [
+            {
+              "id": "A",
+              "text": "R в V1 + S в V5 — 35 мм или больше"
+            },
+            {
+              "id": "B",
+              "text": "R в II + S в aVF — 35 мм или больше"
+            },
+            {
+              "id": "C",
+              "text": "Высота P в II больше 2,5 мм"
+            },
+            {
+              "id": "D",
+              "text": "S в V1 + R в V5 — 35 мм или больше"
+            }
+          ],
+          "prompt": "Как выглядит критерий Соколова–Лайона для левого желудочка?",
+          "question_id": "L2-M2-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RAE-FEATURES",
+            "CLM-LAE-FEATURES"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-RAE",
+            "CRIT-LAE"
+          ],
+          "explanation": "Правое предсердие увеличивает высоту P. Двугорбый широкий P и глубокая отрицательная часть в V1 — признаки левого предсердия.",
+          "options": [
+            {
+              "id": "A",
+              "text": "P выше 2,5 мм в II, III, aVF"
+            },
+            {
+              "id": "B",
+              "text": "P выше 1,5 мм в V1–V2"
+            },
+            {
+              "id": "C",
+              "text": "Отрицательная конечная часть P в V1 длиннее 40 мс"
+            },
+            {
+              "id": "D",
+              "text": "Двугорбый P длиннее 110 мс в II"
+            }
+          ],
+          "prompt": "Какие признаки говорят об изменении правого предсердия?",
+          "question_id": "L2-M2-Q2",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-LVH-NO-SINGLE",
+            "CLM-LVH-SOKOLOW"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-LVH-SOKOLOW",
+            "CRIT-ST-T-HYPERTROPHY"
+          ],
+          "explanation": "Общепринятого единственного критерия нет. Выполненный критерий обычно верен, но его отсутствие болезнь не исключает; изменения ST-T поддерживают вывод.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Критериев несколько, и пороги у них разные"
+            },
+            {
+              "id": "B",
+              "text": "Специфичность высокая, чувствительность низкая"
+            },
+            {
+              "id": "C",
+              "text": "Депрессия ST и отрицательный T в V5 поддерживают диагноз"
+            },
+            {
+              "id": "D",
+              "text": "Один критерий заменяет все остальные"
+            }
+          ],
+          "prompt": "Что верно о критериях гипертрофии левого желудочка?",
+          "question_id": "L2-M2-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA5-LVH-AGE",
+            "CLM-LVH-SOKOLOW"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-LVH-SOKOLOW"
+          ],
+          "explanation": "Вольтажные критерии разработаны для людей старше 35 лет. У молодых и у тренированных спортсменов они часто дают ложный результат.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Гипертрофия доказана"
+            },
+            {
+              "id": "B",
+              "text": "Диагноз по одному вольтажу в этом возрасте ненадёжен"
+            },
+            {
+              "id": "C",
+              "text": "Это признак правожелудочковой гипертрофии"
+            },
+            {
+              "id": "D",
+              "text": "Это низкая амплитуда"
+            }
+          ],
+          "prompt": "У спортсмена 20 лет S в V1 + R в V5 больше 35 мм, других изменений нет. Что верно?",
+          "question_id": "L2-M2-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RVH-FEATURES",
+            "CLM-AHA5-RVH"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-RVH",
+            "CRIT-RAD"
+          ],
+          "explanation": "Вектор QRS смещён вправо и вперёд, поэтому ось отклонена вправо, R растёт в V1, а S — в V5–V6. QRS при этом уже 120 мс: широкий комплекс означал бы блокаду ножки.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Ось +110° или больше, преобладающий R в V1, глубокий S в V5–V6"
+            },
+            {
+              "id": "B",
+              "text": "Ось левее −30°, глубокий S в V1"
+            },
+            {
+              "id": "C",
+              "text": "Широкий QRS с RSR в V1"
+            },
+            {
+              "id": "D",
+              "text": "Высокий R в aVL"
+            }
+          ],
+          "prompt": "Какое сочетание характерно для гипертрофии правого желудочка?",
+          "question_id": "L2-M2-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-ALTERNANS-TRIAD",
+            "CLM-TAMPONADE-URGENT"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-ELECTRICAL-ALTERNANS",
+            "CRIT-LOW-VOLTAGE-LIMB"
+          ],
+          "explanation": "Это классическое сочетание для большого выпота в перикарде. Пациента сразу оценивают клинически и эхокардиографически на тампонаду.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Записать «вариант нормы»"
+            },
+            {
+              "id": "B",
+              "text": "Измерить QT"
+            },
+            {
+              "id": "C",
+              "text": "Повторить ЭКГ через месяц"
+            },
+            {
+              "id": "D",
+              "text": "Срочно проверить, нет ли тампонады"
+            }
+          ],
+          "prompt": "На записи низкая амплитуда, тахикардия и чередование высоты QRS. Что делать в первую очередь?",
+          "question_id": "L2-M2-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA5-ATRIAL-RECS"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-LAE",
+            "CRIT-NONSPEC-ATRIAL"
+          ],
+          "explanation": "Рекомендации советуют слово «изменения»: по P нельзя отличить увеличение от перегрузки или замедленного проведения.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Так короче"
+            },
+            {
+              "id": "B",
+              "text": "Левое предсердие на ЭКГ не видно"
+            },
+            {
+              "id": "C",
+              "text": "Форма P не указывает конкретную причину"
+            },
+            {
+              "id": "D",
+              "text": "Гипертрофии предсердий не бывает"
+            }
+          ],
+          "prompt": "Почему в заключении пишут «изменения левого предсердия», а не «гипертрофия»?",
+          "question_id": "L2-M2-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-LOW-VOLTAGE-FEATURES"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-LOW-VOLTAGE-PRECORDIAL"
+          ],
+          "explanation": "Порог 5 мм относится к отведениям от конечностей. В грудных низкой считают амплитуду всех QRS меньше 10 мм.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Норма, потому что больше 5 мм"
+            },
+            {
+              "id": "B",
+              "text": "Гипертрофия левого желудочка"
+            },
+            {
+              "id": "C",
+              "text": "Низкая амплитуда: порог для грудных отведений — 10 мм"
+            },
+            {
+              "id": "D",
+              "text": "Электрическая альтернация"
+            }
+          ],
+          "prompt": "Все QRS в грудных отведениях высотой 7 мм, калибровка стандартная. Как это назвать?",
+          "question_id": "L2-M2-Q8",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Как по зубцу P судить о предсердиях, как доказывают гипертрофию желудочков и что означает низкая амплитуда.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-AHA5-ATRIAL-RECS",
+            "CLM-BIATRIAL-FEATURES",
+            "CLM-LAE-FEATURES",
+            "CLM-P-WAVE-FORMATION",
+            "CLM-RAE-FEATURES"
+          ],
+          "heading": "Предсердия",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-P-WAVE-FORMATION",
+                "CLM-RAE-FEATURES",
+                "CLM-LAE-FEATURES"
+              ],
+              "text": "Правое предсердие возбуждается раньше левого, поэтому начало зубца P принадлежит правому предсердию, а конец — левому. Отсюда простое правило: болезнь правого предсердия делает P высоким, левого — широким и двугорбым."
+            },
+            {
+              "claim_ids": [
+                "CLM-RAE-FEATURES",
+                "CLM-LAE-FEATURES"
+              ],
+              "text": "О правом предсердии говорит заострённый P выше 2,5 мм в II, III и aVF или выше 1,5 мм в V1–V2. О левом — P длиннее 110 мс с двумя вершинами, между которыми больше 40 мс, в отведении II. В V1 у такого P глубокая отрицательная конечная часть: длиннее 40 мс и глубже 1 мм."
+            },
+            {
+              "claim_ids": [
+                "CLM-BIATRIAL-FEATURES",
+                "CLM-AHA5-ATRIAL-RECS"
+              ],
+              "text": "Если на одной записи выполнены критерии обоих предсердий, изменены оба. В заключении пишут «изменения предсердия», а не «гипертрофия» или «перегрузка»: ЭКГ не различает причины. Вывод делают по нескольким признакам."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA5-LVH-ACCURACY",
+            "CLM-AHA5-LVH-AGE",
+            "CLM-LVH-INSENSITIVE",
+            "CLM-LVH-NO-SINGLE",
+            "CLM-LVH-PATHO",
+            "CLM-LVH-SOKOLOW"
+          ],
+          "heading": "Гипертрофия левого желудочка",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-LVH-PATHO"
+              ],
+              "text": "При гипертензии или аортальном стенозе левый желудочек работает против высокого давления и утолщается. Его электрический вклад растёт: R становится выше в левых отведениях, а S — глубже в правых. Утолщённая стенка позже восстанавливается, поэтому меняются ST и T."
+            },
+            {
+              "claim_ids": [
+                "CLM-LVH-NO-SINGLE",
+                "CLM-LVH-SOKOLOW"
+              ],
+              "text": "Единого критерия нет. Чаще всего применяют критерий Соколова–Лайона: S в V1 плюс R в V5 составляют 35 мм или больше. Депрессия ST и отрицательный T в V5 подкрепляют вывод, но без вольтажного критерия его не доказывают."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA5-LVH-ACCURACY",
+                "CLM-LVH-INSENSITIVE"
+              ],
+              "text": "Такие критерии редко ошибаются, когда выполнены, но многое пропускают: их чувствительность обычно ниже 50 %, а специфичность часто 85–90 %. Поэтому нормальная ЭКГ гипертрофию не исключает; подтверждают её эхокардиографией или МРТ."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA5-LVH-AGE"
+              ],
+              "text": "Вольтажные критерии рассчитаны на взрослых старше 35 лет. У более молодых, и особенно у тренированных спортсменов, высокие зубцы часто ничего не значат, и диагноз по одному вольтажу ненадёжен."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA5-RVH",
+            "CLM-AHA5-RVH-LOW-SENS",
+            "CLM-AHA5-RVH-RAD-REQUIRED",
+            "CLM-POSTERIOR-MI",
+            "CLM-RVH-FEATURES"
+          ],
+          "heading": "Гипертрофия правого желудочка",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AHA5-RVH-LOW-SENS",
+                "CLM-AHA5-RVH"
+              ],
+              "text": "В норме на ЭКГ преобладает левый желудочек. Чтобы правый стал заметен, он должен утолститься значительно, поэтому чувствительность ЭКГ здесь низкая. Когда это происходит, вектор QRS поворачивается вправо и вперёд."
+            },
+            {
+              "claim_ids": [
+                "CLM-RVH-FEATURES",
+                "CLM-AHA5-RVH-RAD-REQUIRED",
+                "CLM-POSTERIOR-MI"
+              ],
+              "text": "Признаки ищут вместе: ось +110° или больше, преобладающий R в V1 и глубокий S в V5 или V6 при QRS уже 120 мс. Высокий R в V1 сам по себе не доказательство: он встречается и при заднем инфаркте, и как вариант нормы."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-ALTERNANS-TRIAD",
+            "CLM-LOW-VOLTAGE-FEATURES",
+            "CLM-LOW-VOLTAGE-MECH",
+            "CLM-TAMPONADE-URGENT"
+          ],
+          "heading": "Низкая амплитуда и альтернация",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-LOW-VOLTAGE-FEATURES",
+                "CLM-LOW-VOLTAGE-MECH"
+              ],
+              "text": "Амплитуду считают низкой, если все QRS меньше 5 мм в отведениях от конечностей или меньше 10 мм в грудных. Сигнал ослабляют жидкость, жир или воздух между сердцем и электродом, а также гибель или инфильтрация самого миокарда."
+            },
+            {
+              "claim_ids": [
+                "CLM-ALTERNANS-TRIAD",
+                "CLM-TAMPONADE-URGENT"
+              ],
+              "text": "Опасное сочетание — низкая амплитуда, тахикардия и чередование высоты QRS от комплекса к комплексу. Так проявляется большой выпот в перикарде, поэтому пациента сразу проверяют на тампонаду."
+            }
+          ]
+        }
+      ],
+      "title": "Предсердия, гипертрофии и вольтаж"
+    },
+    {
+      "claim_ids": [
+        "CLM-AF-COMPLICATIONS",
+        "CLM-AF-FEATURES",
+        "CLM-AFL-FEATURES",
+        "CLM-AFL-MECH-RATES",
+        "CLM-AFL-VARIABLE-AF",
+        "CLM-AT-FOCAL",
+        "CLM-MAT-CONTEXT",
+        "CLM-MAT-EXCLUDE",
+        "CLM-MAT-FEATURES",
+        "CLM-NSR-FEATURES",
+        "CLM-PAC-ABERRANT-BLOCKED",
+        "CLM-PAC-HIDDEN-ABERRANT",
+        "CLM-PAC-NORMAL",
+        "CLM-RU-AF-AFL-DEF",
+        "CLM-RU-AF-DEF",
+        "CLM-RU-AF-ECG-CRITERIA",
+        "CLM-RU-BRADY-ATHLETE-BRADY",
+        "CLM-RU-SVT-AFL-HIDDEN-F",
+        "CLM-RU-SVT-MACROREENTRY",
+        "CLM-RU-SVT-MAT-ECG",
+        "CLM-RU-SVT-ST-COMPENSATORY",
+        "CLM-RU-VA-PVC-DEF",
+        "CLM-SA-BLOCK-PATTERNS",
+        "CLM-SA-BLOCK-VISIBLE",
+        "CLM-SA-EXIT-BLOCK",
+        "CLM-SA-PT-CELLS",
+        "CLM-SINUS-ARREST",
+        "CLM-SINUS-ARRHYTHMIA",
+        "CLM-SINUS-BRADY",
+        "CLM-SINUS-TACHY",
+        "CLM-SINUS-TACHY-SECONDARY",
+        "CLM-WAP-MIGRATION",
+        "CLM-WAP-VS-MAT"
+      ],
+      "criteria_ids": [
+        "CRIT-ABERRANT-SVT",
+        "CRIT-AF",
+        "CRIT-AFL",
+        "CRIT-AT-SUSTAINED",
+        "CRIT-MAT",
+        "CRIT-NSR-RATE",
+        "CRIT-PAC",
+        "CRIT-SA-EXIT",
+        "CRIT-SINUS-ARRHYTHMIA-VAR",
+        "CRIT-SINUS-BRADY",
+        "CRIT-SINUS-TACHY",
+        "CRIT-WAP"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-RU-AF-ECG-CRITERIA",
+          "CLM-MAT-FEATURES",
+          "CLM-RU-AF-AFL-DEF",
+          "CLM-PAC-HIDDEN-ABERRANT"
+        ],
+        "text": "Если вы спутали фибрилляцию с другим нерегулярным ритмом, пройдите три вопроса: есть ли зубцы P, одинаковы ли они, видна ли между ними изолиния. Если ошиблись с паузой, вернитесь к зубцу T перед ней."
+      },
+      "estimated_minutes": 30,
+      "examples": [
+        {
+          "caption": "Измерьте несколько промежутков RR подряд и поищите зубцы P. На этом фоне найдите широкие преждевременные комплексы — желудочковые экстрасистолы.",
+          "case_id": "case-ludb-38",
+          "claim_ids": [
+            "CLM-AF-FEATURES",
+            "CLM-RU-VA-PVC-DEF"
+          ]
+        },
+        {
+          "caption": "Найдите в II, III и aVF пилообразные волны и проверьте, есть ли между ними изолиния. Затем посчитайте, сколько волн приходится на один QRS.",
+          "case_id": "case-chapman-JS00288",
+          "claim_ids": [
+            "CLM-AFL-FEATURES",
+            "CLM-RU-AF-AFL-DEF"
+          ]
+        },
+        {
+          "caption": "Посчитайте частоту, а затем сравните форму зубцов P в одном и том же отведении — источник ритма здесь смещается.",
+          "case_id": "case-ludb-127",
+          "claim_ids": [
+            "CLM-SINUS-BRADY",
+            "CLM-WAP-MIGRATION"
+          ]
+        },
+        {
+          "caption": "Найдите паузу и рассмотрите зубец T перед ней. Спрятанный в нём ранний зубец P объясняет, почему нет следующего QRS.",
+          "case_id": "case-ptbxl-4110",
+          "claim_ids": [
+            "CLM-PAC-HIDDEN-ABERRANT"
+          ]
+        }
+      ],
+      "level": 3,
+      "module_id": "L3-M1",
+      "order": 5,
+      "practice_case_ids": [
+        "case-ludb-38",
+        "case-chapman-JS00288",
+        "case-ludb-127",
+        "case-ludb-44",
+        "case-ludb-184",
+        "case-ludb-175",
+        "case-ptbxl-4110",
+        "case-ptbxl-2262"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-AF-FEATURES",
+            "CLM-AFL-FEATURES",
+            "CLM-MAT-FEATURES"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-AF"
+          ],
+          "explanation": "Фибрилляцию узнают по нерегулярным RR и отсутствию P. Пилообразные волны — признак трепетания, разные формы P — многофокусной тахикардии.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Абсолютно нерегулярные RR без зубцов P"
+            },
+            {
+              "id": "B",
+              "text": "Регулярный ритм с постоянным PR"
+            },
+            {
+              "id": "C",
+              "text": "Пилообразные волны с постоянным проведением"
+            },
+            {
+              "id": "D",
+              "text": "Не менее трёх форм зубца P"
+            }
+          ],
+          "prompt": "Какая картина характерна для фибрилляции предсердий?",
+          "question_id": "L3-M1-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-PAC-ABERRANT-BLOCKED",
+            "CLM-PAC-HIDDEN-ABERRANT"
+          ],
+          "correct_ids": [
+            "A",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-PAC"
+          ],
+          "explanation": "Ранний предсердный импульс не проводится к желудочкам, и QRS нет. Зубец P часто накладывается на T, поэтому паузу принимают за остановку синусового узла.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Преждевременный P не сопровождается QRS"
+            },
+            {
+              "id": "B",
+              "text": "После неё всегда широкий QRS"
+            },
+            {
+              "id": "C",
+              "text": "Её зубец P может прятаться в предыдущем T"
+            },
+            {
+              "id": "D",
+              "text": "Это вид желудочковой экстрасистолы"
+            }
+          ],
+          "prompt": "Что верно о блокированной предсердной экстрасистоле?",
+          "question_id": "L3-M1-Q2",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-MAT-FEATURES",
+            "CLM-MAT-EXCLUDE"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-MAT"
+          ],
+          "explanation": "Импульсы идут из разных очагов, поэтому меняются и форма P, и промежутки. Постоянного водителя ритма при ней нет.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Не менее трёх форм P в одном отведении"
+            },
+            {
+              "id": "B",
+              "text": "Частота больше 100 в мин"
+            },
+            {
+              "id": "C",
+              "text": "Меняются промежутки PP, PR и RR"
+            },
+            {
+              "id": "D",
+              "text": "Один постоянный водитель ритма"
+            }
+          ],
+          "prompt": "Какие признаки соответствуют многофокусной предсердной тахикардии?",
+          "question_id": "L3-M1-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AFL-MECH-RATES",
+            "CLM-RU-SVT-AFL-HIDDEN-F"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-AFL",
+            "CRIT-SINUS-TACHY"
+          ],
+          "explanation": "При трепетании чаще всего проводится каждый второй импульс, и частота желудочков около 150 в мин. Волны F при этом сливаются с QRS и T.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нет ли зубца U"
+            },
+            {
+              "id": "B",
+              "text": "Не перепутаны ли V1 и V2"
+            },
+            {
+              "id": "C",
+              "text": "Нет ли волн F, скрытых в QRS и T"
+            },
+            {
+              "id": "D",
+              "text": "Нет ли низкой амплитуды"
+            }
+          ],
+          "prompt": "Регулярная тахикардия около 150 в мин с узкими QRS. Что обязательно проверить?",
+          "question_id": "L3-M1-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-SA-BLOCK-PATTERNS",
+            "CLM-SA-EXIT-BLOCK",
+            "CLM-SINUS-ARRHYTHMIA"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-SA-EXIT"
+          ],
+          "explanation": "Синусовый узел работает в прежнем темпе, но один импульс не вышел к предсердиям, и пауза кратна промежутку P–P. При синусовой аритмии P–P меняется плавно, без выпадений.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Синусовая аритмия"
+            },
+            {
+              "id": "B",
+              "text": "Синоатриальная блокада II степени типа II"
+            },
+            {
+              "id": "C",
+              "text": "Фибрилляция предсердий"
+            },
+            {
+              "id": "D",
+              "text": "Предсердная тахикардия"
+            }
+          ],
+          "prompt": "Пауза равна двум обычным промежуткам P–P, зубец P в ней отсутствует. О чём это говорит?",
+          "question_id": "L3-M1-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-WAP-VS-MAT",
+            "CLM-WAP-MIGRATION"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-WAP",
+            "CRIT-MAT"
+          ],
+          "explanation": "В обоих случаях форма P меняется. Различие только в частоте: меньше 100 в мин при миграции и больше 100 при тахикардии.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Частотой: при миграции она меньше 100 в мин"
+            },
+            {
+              "id": "B",
+              "text": "Шириной QRS"
+            },
+            {
+              "id": "C",
+              "text": "Отсутствием зубцов P"
+            },
+            {
+              "id": "D",
+              "text": "Направлением оси"
+            }
+          ],
+          "prompt": "Чем миграция водителя ритма отличается от многофокусной предсердной тахикардии?",
+          "question_id": "L3-M1-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-PAC-HIDDEN-ABERRANT"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-PAC",
+            "CRIT-ABERRANT-SVT"
+          ],
+          "explanation": "Ранний импульс застаёт правую ножку невозбудимой, потому что её рефрактерный период длиннее. От желудочковой экстрасистолы такой комплекс отличает предшествующий зубец P.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Импульс рождается в правом желудочке"
+            },
+            {
+              "id": "B",
+              "text": "Левая ножка короче"
+            },
+            {
+              "id": "C",
+              "text": "Так действует дополнительный путь"
+            },
+            {
+              "id": "D",
+              "text": "Правая ножка дольше остаётся невозбудимой, чем левая"
+            }
+          ],
+          "prompt": "Почему у ранней предсердной экстрасистолы QRS часто похож на блокаду правой ножки?",
+          "question_id": "L3-M1-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-SINUS-TACHY",
+            "CLM-SINUS-TACHY-SECONDARY",
+            "CLM-RU-SVT-ST-COMPENSATORY"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-SINUS-TACHY"
+          ],
+          "explanation": "Синусовая тахикардия чаще всего вторична. Описать её мало — нужно найти, на что отвечает организм.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Записать «вариант нормы»"
+            },
+            {
+              "id": "B",
+              "text": "Поставить диагноз трепетания предсердий"
+            },
+            {
+              "id": "C",
+              "text": "Прекратить разбор"
+            },
+            {
+              "id": "D",
+              "text": "Искать причину: лихорадку, анемию, гипоксию, тромбоэмболию"
+            }
+          ],
+          "prompt": "У взрослого в покое синусовый ритм 115 в мин. Какой следующий шаг верен?",
+          "question_id": "L3-M1-Q8",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AT-FOCAL",
+            "CLM-RU-AF-AFL-DEF"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-AT-SUSTAINED",
+            "CRIT-AFL"
+          ],
+          "explanation": "При предсердной тахикардии зубцы P разделены изолинией, а при трепетании волны F переходят одна в другую без неё.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Промежутки RR всегда нерегулярны"
+            },
+            {
+              "id": "B",
+              "text": "QRS всегда широкий"
+            },
+            {
+              "id": "C",
+              "text": "Между одинаковыми зубцами P видна изолиния"
+            },
+            {
+              "id": "D",
+              "text": "Зубцов P нет"
+            }
+          ],
+          "prompt": "Что отличает предсердную тахикардию от трепетания предсердий?",
+          "question_id": "L3-M1-Q9",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "От вариантов синусового ритма до фибрилляции предсердий: как по зубцам P и промежуткам RR найти источник ритма.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-NSR-FEATURES",
+            "CLM-RU-BRADY-ATHLETE-BRADY",
+            "CLM-RU-SVT-ST-COMPENSATORY",
+            "CLM-SINUS-BRADY",
+            "CLM-SINUS-TACHY",
+            "CLM-SINUS-TACHY-SECONDARY"
+          ],
+          "heading": "Синусовый ритм и его частота",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-SINUS-BRADY",
+                "CLM-SINUS-TACHY",
+                "CLM-NSR-FEATURES"
+              ],
+              "text": "Если зубцы P синусовые, остаётся оценить частоту. У взрослых в покое меньше 60 в мин — это синусовая брадикардия, больше 100 — синусовая тахикардия. У детей сравнивают с возрастной нормой."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-BRADY-ATHLETE-BRADY",
+                "CLM-RU-SVT-ST-COMPENSATORY",
+                "CLM-SINUS-TACHY-SECONDARY"
+              ],
+              "text": "Брадикардия не всегда болезнь: у спортсменов она нормальна, если нет симптомов и частота растёт при нагрузке. Тахикардия же чаще всего ответ организма на лихорадку, гипоксию, анемию, потерю жидкости или тромбоэмболию. Поэтому, написав «синусовая тахикардия», ищите её причину."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-PAC-HIDDEN-ABERRANT",
+            "CLM-SA-BLOCK-PATTERNS",
+            "CLM-SA-BLOCK-VISIBLE",
+            "CLM-SA-EXIT-BLOCK",
+            "CLM-SA-PT-CELLS",
+            "CLM-SINUS-ARREST"
+          ],
+          "heading": "Паузы",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-SINUS-ARREST",
+                "CLM-SA-PT-CELLS",
+                "CLM-SA-EXIT-BLOCK"
+              ],
+              "text": "Пауза возникает по двум разным причинам. При остановке синусового узла импульса нет совсем, и пауза длится больше 3 секунд. При синоатриальной блокаде узел работает, но импульс не выходит к предсердиям, и зубец P выпадает."
+            },
+            {
+              "claim_ids": [
+                "CLM-SA-BLOCK-PATTERNS",
+                "CLM-SA-BLOCK-VISIBLE"
+              ],
+              "text": "Отличить их помогает расчёт. При блокаде II степени типа II пауза кратна обычному промежутку P–P. При типе I промежутки P–P перед выпадением постепенно укорачиваются, и картину легко принять за синусовую аритмию. Блокаду I и III степени по обычной ЭКГ распознать нельзя."
+            },
+            {
+              "claim_ids": [
+                "CLM-PAC-HIDDEN-ABERRANT"
+              ],
+              "text": "Чаще всего ошибаются с блокированной предсердной экстрасистолой. Ранний зубец P прячется в предыдущем зубце T, не проводится к желудочкам, и остаётся пауза. Поэтому перед любым выводом о паузе рассмотрите зубец T перед ней."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AT-FOCAL",
+            "CLM-MAT-CONTEXT",
+            "CLM-MAT-FEATURES",
+            "CLM-PAC-ABERRANT-BLOCKED",
+            "CLM-PAC-HIDDEN-ABERRANT",
+            "CLM-PAC-NORMAL",
+            "CLM-RU-AF-AFL-DEF",
+            "CLM-WAP-MIGRATION",
+            "CLM-WAP-VS-MAT"
+          ],
+          "heading": "Предсердные экстрасистолы и ритмы с разными P",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-PAC-NORMAL",
+                "CLM-PAC-ABERRANT-BLOCKED",
+                "CLM-PAC-HIDDEN-ABERRANT"
+              ],
+              "text": "Предсердная экстрасистола — это преждевременный зубец P другой формы. Дальше возможны три варианта: обычный узкий QRS, изменённый QRS, чаще по типу блокады правой ножки, или отсутствие QRS. Правая ножка страдает чаще, потому что дольше остаётся невозбудимой."
+            },
+            {
+              "claim_ids": [
+                "CLM-WAP-MIGRATION",
+                "CLM-WAP-VS-MAT",
+                "CLM-MAT-FEATURES",
+                "CLM-MAT-CONTEXT"
+              ],
+              "text": "Если источник ритма постоянно меняется, меняется и форма P. При частоте до 100 в мин это миграция водителя ритма, выше 100 — многофокусная предсердная тахикардия: не менее трёх форм P в одном отведении и нерегулярные промежутки PP, PR и RR. Эта тахикардия обычно сопровождает тяжёлую болезнь лёгких или сердца."
+            },
+            {
+              "claim_ids": [
+                "CLM-AT-FOCAL",
+                "CLM-RU-AF-AFL-DEF"
+              ],
+              "text": "Предсердная тахикардия из одного очага выглядит иначе: зубцы P чаще 100 в мин, одинаковые между собой, но не синусовые, а между ними видна изолиния. По изолинии её и отличают от трепетания предсердий."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AF-COMPLICATIONS",
+            "CLM-AF-FEATURES",
+            "CLM-AFL-FEATURES",
+            "CLM-AFL-MECH-RATES",
+            "CLM-AFL-VARIABLE-AF",
+            "CLM-RU-AF-AFL-DEF",
+            "CLM-RU-AF-DEF",
+            "CLM-RU-AF-ECG-CRITERIA",
+            "CLM-RU-SVT-AFL-HIDDEN-F",
+            "CLM-RU-SVT-MACROREENTRY",
+            "CLM-RU-SVT-MAT-ECG"
+          ],
+          "heading": "Трепетание и фибрилляция предсердий",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-RU-SVT-MACROREENTRY",
+                "CLM-RU-AF-AFL-DEF",
+                "CLM-AFL-FEATURES"
+              ],
+              "text": "При трепетании возбуждение движется по кругу, и вместо зубцов P появляются волны F без изолинии между ними. При типичном варианте они пилообразные и лучше видны в II, III и aVF. Частота предсердий — около 300 в мин."
+            },
+            {
+              "claim_ids": [
+                "CLM-AFL-MECH-RATES",
+                "CLM-RU-SVT-AFL-HIDDEN-F"
+              ],
+              "text": "К желудочкам проходит часть этих импульсов. Чаще всего каждый второй, и частота желудочков получается около 150 в мин. Регулярная тахикардия с такой частотой — повод искать волны F, спрятанные в QRS и T."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-AF-DEF",
+                "CLM-RU-AF-ECG-CRITERIA",
+                "CLM-AF-FEATURES"
+              ],
+              "text": "При фибрилляции предсердия возбуждаются хаотично. Зубцов P нет, вместо изолинии видны мелкие волны, а промежутки RR абсолютно нерегулярны. QRS обычно узкий, но при блокаде ножки или дополнительном пути бывает широким."
+            },
+            {
+              "claim_ids": [
+                "CLM-AFL-VARIABLE-AF",
+                "CLM-RU-SVT-MAT-ECG",
+                "CLM-AF-COMPLICATIONS"
+              ],
+              "text": "Нерегулярный ритм бывает не только при фибрилляции. Трепетание с меняющимся проведением тоже нерегулярно, но волны F одинаковы; при многофокусной тахикардии видны зубцы P. Пропускать фибрилляцию опасно: она может привести к инсульту и сердечной недостаточности."
+            }
+          ]
+        }
+      ],
+      "title": "Синусовые и предсердные нарушения ритма"
+    },
+    {
+      "claim_ids": [
+        "CLM-1AVB",
+        "CLM-3AVB-FEATURES",
+        "CLM-3AVB-MECHANISM",
+        "CLM-3AVB-SIGNIFICANCE",
+        "CLM-AF-FEATURES",
+        "CLM-AIVR-FEATURES",
+        "CLM-AIVR-MECH-RATE",
+        "CLM-CAPTURE-GENERAL",
+        "CLM-FIXED-AVB",
+        "CLM-FIXED-AVB-CLUES",
+        "CLM-FIXED-AVB-OBSERVE",
+        "CLM-HIGH-GRADE-AVB",
+        "CLM-MITDB-ANNOTATION",
+        "CLM-MOBITZ1",
+        "CLM-MOBITZ1-MECH-PROGNOSIS",
+        "CLM-MOBITZ2",
+        "CLM-MOBITZ2-MECHANISM",
+        "CLM-PACEMAKER-CAPTURE",
+        "CLM-PACEMAKER-DUAL",
+        "CLM-PACEMAKER-MALFUNCTION",
+        "CLM-PACEMAKER-PATTERNS",
+        "CLM-PACEMAKER-SENSING",
+        "CLM-PREEXC-MECHANISM",
+        "CLM-PVC-COUPLET",
+        "CLM-PVT-TDP",
+        "CLM-RU-BRADY-AVB-1-DEF",
+        "CLM-RU-BRADY-AVB-2-DEF",
+        "CLM-RU-BRADY-AVB-3-DEF",
+        "CLM-RU-BRADY-DEMAND-SENSING-PRINCIPLE",
+        "CLM-RU-SVT-WPW-CRITERIA",
+        "CLM-RU-SVT-WPW-PHENOMENON",
+        "CLM-RU-VA-PVC-DEF",
+        "CLM-RU-VA-PVC-MORPHOLOGY",
+        "CLM-RU-VA-TDP-DEF",
+        "CLM-RU-VA-VT-DEF",
+        "CLM-RU-VA-WCT-AS-VT",
+        "CLM-VF-FEATURES",
+        "CLM-VF-SIGNIFICANCE",
+        "CLM-VT-CAPTURE-FUSION",
+        "CLM-VT-FEATURES",
+        "CLM-WCT-DIFFERENTIATION",
+        "CLM-WPW-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-ABERRANT-SVT",
+        "CRIT-AVB-3",
+        "CRIT-AVB-FIXED",
+        "CRIT-AVB-HIGH",
+        "CRIT-AVB-MOBITZ1",
+        "CRIT-AVB-MOBITZ2",
+        "CRIT-CAPTURE",
+        "CRIT-PACEMAKER",
+        "CRIT-PR-SHORT",
+        "CRIT-PVC",
+        "CRIT-QT-PROLONGED",
+        "CRIT-TDP",
+        "CRIT-VF",
+        "CRIT-VT"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-MOBITZ1",
+          "CLM-MOBITZ2",
+          "CLM-PACEMAKER-CAPTURE"
+        ],
+        "text": "Если вы спутали Мобитц I и Мобитц II, выпишите PR каждого комплекса перед выпадением: в первом случае числа растут, во втором стоят на месте. Если ошиблись со стимулятором, пройдите по спайкам и для каждого ответьте, был ли ответ миокарда."
+      },
+      "estimated_minutes": 35,
+      "examples": [
+        {
+          "caption": "Сначала найдите спайки и проверьте, есть ли за каждым QRS. Затем отметьте зубцы P: их ритм не связан с ритмом желудочков.",
+          "case_id": "case-ludb-34",
+          "claim_ids": [
+            "CLM-PACEMAKER-PATTERNS",
+            "CLM-PACEMAKER-CAPTURE",
+            "CLM-3AVB-FEATURES"
+          ]
+        },
+        {
+          "caption": "Здесь несколько находок сразу. Отделите основной ритм без зубцов P от широких преждевременных комплексов и сравните их форму между собой.",
+          "case_id": "case-ludb-83",
+          "claim_ids": [
+            "CLM-AF-FEATURES",
+            "CLM-RU-VA-PVC-MORPHOLOGY"
+          ]
+        },
+        {
+          "caption": "Найдите пологое начало QRS и проверьте, что PR укорочен, а QRS расширен за счёт этой начальной части.",
+          "case_id": "case-ptbxl-2145",
+          "claim_ids": [
+            "CLM-WPW-FEATURES"
+          ]
+        },
+        {
+          "caption": "Сравните участок с регулярными широкими комплексами и участок, где комплексы уже не различимы. Это тахикардия и фибрилляция желудочков.",
+          "case_id": "case-vfdb-426",
+          "claim_ids": [
+            "CLM-VF-FEATURES",
+            "CLM-VT-FEATURES"
+          ]
+        },
+        {
+          "caption": "Это длинная запись с проверенной экспертами разметкой комплексов. Найдите сливной комплекс: по ширине и форме он промежуточный между обычным и желудочковым.",
+          "case_id": "case-mitbih-200",
+          "claim_ids": [
+            "CLM-MITDB-ANNOTATION",
+            "CLM-CAPTURE-GENERAL"
+          ]
+        }
+      ],
+      "level": 3,
+      "module_id": "L3-M2",
+      "order": 6,
+      "practice_case_ids": [
+        "case-ludb-23",
+        "case-ludb-34",
+        "case-ludb-83",
+        "case-ludb-90",
+        "case-ludb-72",
+        "case-vfdb-426",
+        "case-mitbih-200",
+        "case-ptbxl-2145",
+        "case-ptbxl-14009",
+        "case-chapman-JS12437",
+        "case-ptbxl-4054"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-3AVB-FEATURES",
+            "CLM-RU-BRADY-AVB-3-DEF",
+            "CLM-MOBITZ1",
+            "CLM-1AVB"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-AVB-3"
+          ],
+          "explanation": "При полной блокаде предсердия и желудочки сокращаются каждые в своём ритме. Нарастание PR — признак Мобитц I, постоянный длинный PR без выпадений — I степени.",
+          "options": [
+            {
+              "id": "A",
+              "text": "PR постепенно удлиняется перед выпадением QRS"
+            },
+            {
+              "id": "B",
+              "text": "P и QRS идут независимо, ни один импульс не проводится"
+            },
+            {
+              "id": "C",
+              "text": "PR короче 120 мс, есть дельта-волна"
+            },
+            {
+              "id": "D",
+              "text": "PR длиннее 200 мс, но каждый P проводится"
+            }
+          ],
+          "prompt": "Что отличает АВ-блокаду III степени?",
+          "question_id": "L3-M2-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-MOBITZ2",
+            "CLM-MOBITZ2-MECHANISM",
+            "CLM-MOBITZ1"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-AVB-MOBITZ2"
+          ],
+          "explanation": "Проведение прерывается внезапно, обычно в системе Гиса–Пуркинье, а PR проведённых комплексов не меняется. Нарастание PR характерно для Мобитц I.",
+          "options": [
+            {
+              "id": "A",
+              "text": "QRS выпадает без предшествующего удлинения PR"
+            },
+            {
+              "id": "B",
+              "text": "PR проведённых комплексов постоянный"
+            },
+            {
+              "id": "C",
+              "text": "PR всегда нарастает перед выпадением"
+            },
+            {
+              "id": "D",
+              "text": "Блокада обычно лежит ниже АВ-узла"
+            }
+          ],
+          "prompt": "Что характерно для Мобитц II?",
+          "question_id": "L3-M2-Q2",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-PVT-TDP"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-TDP",
+            "CRIT-QT-PROLONGED"
+          ],
+          "explanation": "Нужны оба признака: полиморфная тахикардия и удлинённый QT. Без удлинения QT это другая полиморфная тахикардия.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Полиморфная желудочковая тахикардия"
+            },
+            {
+              "id": "B",
+              "text": "Удлинённый QT"
+            },
+            {
+              "id": "C",
+              "text": "Дельта-волна"
+            },
+            {
+              "id": "D",
+              "text": "Укороченный PR"
+            }
+          ],
+          "prompt": "Что нужно для диагноза тахикардии «пируэт»?",
+          "question_id": "L3-M2-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-FIXED-AVB",
+            "CLM-FIXED-AVB-OBSERVE"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-AVB-FIXED"
+          ],
+          "explanation": "При проведении 2:1 нет двух соседних PR, которые можно сравнить. Ясность вносит длинная запись, где видно, меняется ли PR.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Это точно Мобитц I"
+            },
+            {
+              "id": "B",
+              "text": "Это точно Мобитц II"
+            },
+            {
+              "id": "C",
+              "text": "Это полная блокада"
+            },
+            {
+              "id": "D",
+              "text": "Тип определить нельзя: возможны и Мобитц I, и Мобитц II"
+            }
+          ],
+          "prompt": "Зубцов P ровно вдвое больше, чем QRS. Что можно сказать о типе блокады по короткой записи?",
+          "question_id": "L3-M2-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RU-VA-WCT-AS-VT",
+            "CLM-WCT-DIFFERENTIATION"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-VT",
+            "CRIT-ABERRANT-SVT"
+          ],
+          "explanation": "Вывод о наджелудочковой тахикардии только по хорошему самочувствию — частая клиническая ошибка. По ЭКГ различить эти тахикардии удаётся не всегда.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нормальное давление доказывает наджелудочковое происхождение"
+            },
+            {
+              "id": "B",
+              "text": "Такую тахикардию можно не лечить"
+            },
+            {
+              "id": "C",
+              "text": "Считать её желудочковой, пока уверенно не доказано иное"
+            },
+            {
+              "id": "D",
+              "text": "Это синусовая тахикардия"
+            }
+          ],
+          "prompt": "Регулярная тахикардия с широкими QRS, давление у пациента нормальное. Какая позиция верна?",
+          "question_id": "L3-M2-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-VT-CAPTURE-FUSION"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-VT",
+            "CRIT-CAPTURE"
+          ],
+          "explanation": "Захват возможен, когда предсердия и желудочки работают независимо. Поэтому узкий комплекс на таком фоне подтверждает желудочковую тахикардию.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Желудочковая тахикардия исключена"
+            },
+            {
+              "id": "B",
+              "text": "Синусовый импульс «захватил» желудочки; это поддерживает желудочковую тахикардию"
+            },
+            {
+              "id": "C",
+              "text": "Запись испорчена"
+            },
+            {
+              "id": "D",
+              "text": "Появилась блокада ножки"
+            }
+          ],
+          "prompt": "Во время тахикардии с широкими QRS появился один узкий комплекс. О чём он говорит?",
+          "question_id": "L3-M2-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-WPW-FEATURES",
+            "CLM-RU-SVT-WPW-CRITERIA"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-PR-SHORT"
+          ],
+          "explanation": "Импульс обходит АВ-узел, поэтому PR короткий, а раннее возбуждение даёт дельта-волну и расширяет QRS. QT в критерии не входит.",
+          "options": [
+            {
+              "id": "A",
+              "text": "PR короче 120 мс"
+            },
+            {
+              "id": "B",
+              "text": "Дельта-волна"
+            },
+            {
+              "id": "C",
+              "text": "Расширенный QRS"
+            },
+            {
+              "id": "D",
+              "text": "Удлинённый QT"
+            }
+          ],
+          "prompt": "Какие признаки составляют феномен WPW?",
+          "question_id": "L3-M2-Q7",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-PACEMAKER-CAPTURE",
+            "CLM-PACEMAKER-SENSING"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-PACEMAKER"
+          ],
+          "explanation": "Импульс послан, но миокард не возбудился — это нарушение захвата. При нарушении детекции спайки, наоборот, появляются там, где не нужны.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нарушение захвата"
+            },
+            {
+              "id": "B",
+              "text": "Нарушение детекции"
+            },
+            {
+              "id": "C",
+              "text": "Нормальная работа по требованию"
+            },
+            {
+              "id": "D",
+              "text": "Двухкамерная стимуляция"
+            }
+          ],
+          "prompt": "Спайк стимулятора виден, но QRS за ним нет. Как это называется?",
+          "question_id": "L3-M2-Q8",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-VF-FEATURES",
+            "CLM-VT-FEATURES"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-VF"
+          ],
+          "explanation": "Желудочки возбуждаются беспорядочно, и комплексы не различимы. Регулярные широкие комплексы — признак желудочковой тахикардии.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Регулярные широкие одинаковые комплексы"
+            },
+            {
+              "id": "B",
+              "text": "Пилообразные волны и узкие QRS"
+            },
+            {
+              "id": "C",
+              "text": "Нерегулярные RR с узкими QRS"
+            },
+            {
+              "id": "D",
+              "text": "Хаотичные волны без различимых P, QRS и T"
+            }
+          ],
+          "prompt": "Что видно на записи при фибрилляции желудочков?",
+          "question_id": "L3-M2-Q9",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Как связаны P и QRS, что означает широкий комплекс и как читать запись с кардиостимулятором.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-1AVB",
+            "CLM-3AVB-FEATURES",
+            "CLM-3AVB-MECHANISM",
+            "CLM-3AVB-SIGNIFICANCE",
+            "CLM-FIXED-AVB",
+            "CLM-FIXED-AVB-CLUES",
+            "CLM-FIXED-AVB-OBSERVE",
+            "CLM-HIGH-GRADE-AVB",
+            "CLM-MOBITZ1",
+            "CLM-MOBITZ1-MECH-PROGNOSIS",
+            "CLM-MOBITZ2",
+            "CLM-MOBITZ2-MECHANISM",
+            "CLM-RU-BRADY-AVB-1-DEF",
+            "CLM-RU-BRADY-AVB-2-DEF",
+            "CLM-RU-BRADY-AVB-3-DEF"
+          ],
+          "heading": "АВ-блокады: связь P и QRS",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-1AVB",
+                "CLM-RU-BRADY-AVB-1-DEF",
+                "CLM-RU-BRADY-AVB-2-DEF",
+                "CLM-RU-BRADY-AVB-3-DEF"
+              ],
+              "text": "При АВ-блокаде I степени все импульсы доходят до желудочков, но медленно: PR длиннее 200 мс, а выпадений нет. При II степени часть зубцов P остаётся без QRS. При III степени не проводится ни один."
+            },
+            {
+              "claim_ids": [
+                "CLM-MOBITZ1",
+                "CLM-MOBITZ1-MECH-PROGNOSIS",
+                "CLM-MOBITZ2",
+                "CLM-MOBITZ2-MECHANISM"
+              ],
+              "text": "Тип II степени определяют по интервалу PR. При Мобитц I он удлиняется от комплекса к комплексу, пока QRS не выпадет; проще всего сравнить последний PR перед паузой с первым после неё. При Мобитц II PR постоянен, и QRS выпадает внезапно. Первый тип обычно обратим, второй связан с повреждением системы Гиса–Пуркинье."
+            },
+            {
+              "claim_ids": [
+                "CLM-FIXED-AVB",
+                "CLM-FIXED-AVB-CLUES",
+                "CLM-FIXED-AVB-OBSERVE",
+                "CLM-HIGH-GRADE-AVB"
+              ],
+              "text": "Если проводится каждый второй импульс, сравнить PR не с чем, и тип по короткой записи не определить. Узкий QRS чаще говорит о Мобитц I, широкий — о Мобитц II, но уверенность даёт только длинная запись. При соотношении 3:1 и выше блокаду называют блокадой высокой степени."
+            },
+            {
+              "claim_ids": [
+                "CLM-3AVB-FEATURES",
+                "CLM-3AVB-MECHANISM",
+                "CLM-3AVB-SIGNIFICANCE"
+              ],
+              "text": "При полной блокаде P и QRS идут каждый своим ритмом, а желудочки сокращаются редко, за счёт нижнего источника. Риск остановки желудочков и внезапной смерти высок, поэтому пациента срочно госпитализируют. Но независимость P и QRS бывает и без блокады, например при желудочковой тахикардии."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-PREEXC-MECHANISM",
+            "CLM-RU-SVT-WPW-CRITERIA",
+            "CLM-RU-SVT-WPW-PHENOMENON",
+            "CLM-WPW-FEATURES"
+          ],
+          "heading": "Предвозбуждение желудочков",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-PREEXC-MECHANISM",
+                "CLM-WPW-FEATURES"
+              ],
+              "text": "Дополнительный путь проводит импульс в обход АВ-узла, и часть желудочков возбуждается раньше срока. Отсюда три признака: PR короче 120 мс, пологое начало QRS (дельта-волна) и расширенный QRS. ST и T направлены противоположно главному зубцу QRS."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-SVT-WPW-PHENOMENON",
+                "CLM-RU-SVT-WPW-CRITERIA",
+                "CLM-PREEXC-MECHANISM"
+              ],
+              "text": "Если есть только эти признаки, говорят о феномене WPW, а если к ним добавляются приступы тахикардии — о синдроме. Предвозбуждение легко принять за инфаркт: отрицательная дельта-волна похожа на Q, а высокий R в V1–V3 — на задний инфаркт."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AIVR-FEATURES",
+            "CLM-AIVR-MECH-RATE",
+            "CLM-PVC-COUPLET",
+            "CLM-PVT-TDP",
+            "CLM-RU-VA-PVC-DEF",
+            "CLM-RU-VA-TDP-DEF",
+            "CLM-RU-VA-VT-DEF",
+            "CLM-RU-VA-WCT-AS-VT",
+            "CLM-VF-FEATURES",
+            "CLM-VF-SIGNIFICANCE",
+            "CLM-VT-CAPTURE-FUSION",
+            "CLM-VT-FEATURES"
+          ],
+          "heading": "Желудочковые комплексы и тахикардии",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-RU-VA-PVC-DEF",
+                "CLM-PVC-COUPLET",
+                "CLM-RU-VA-VT-DEF"
+              ],
+              "text": "Желудочковая экстрасистола преждевременна, её QRS длится 120 мс или больше, зубца P перед ним нет, а T направлен противоположно главному зубцу. Две подряд называют парой; три и больше с частотой выше 100 в мин — уже желудочковая тахикардия."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-VA-WCT-AS-VT",
+                "CLM-VT-FEATURES",
+                "CLM-VT-CAPTURE-FUSION"
+              ],
+              "text": "Регулярную тахикардию с широкими QRS считают желудочковой, пока не доказано обратное. Нормальное давление её не исключает. Подтверждают диагноз независимые P и QRS, узкие комплексы-захваты и сливные комплексы промежуточной формы."
+            },
+            {
+              "claim_ids": [
+                "CLM-AIVR-FEATURES",
+                "CLM-AIVR-MECH-RATE"
+              ],
+              "text": "Не любой широкий ритм — тахикардия. Ускоренный желудочковый ритм медленнее: обычно 50–120 в мин. Он типичен для восстановления кровотока при инфаркте и чаще проходит сам."
+            },
+            {
+              "claim_ids": [
+                "CLM-VF-FEATURES",
+                "CLM-VF-SIGNIFICANCE",
+                "CLM-PVT-TDP",
+                "CLM-RU-VA-TDP-DEF"
+              ],
+              "text": "Два ритма требуют немедленных действий. При фибрилляции желудочков видны только хаотичные волны без P, QRS и T. Тахикардия «пируэт» — полиморфная: вершины QRS вращаются вокруг изолинии, а вне приступа удлинён QT. Без удлинённого QT этот диагноз не ставят."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-PACEMAKER-CAPTURE",
+            "CLM-PACEMAKER-DUAL",
+            "CLM-PACEMAKER-MALFUNCTION",
+            "CLM-PACEMAKER-PATTERNS",
+            "CLM-PACEMAKER-SENSING",
+            "CLM-RU-BRADY-DEMAND-SENSING-PRINCIPLE"
+          ],
+          "heading": "Кардиостимуляция",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-PACEMAKER-PATTERNS",
+                "CLM-PACEMAKER-DUAL"
+              ],
+              "text": "Импульс стимулятора виден как узкий вертикальный спайк. Спайк перед P означает стимуляцию предсердий, перед QRS — желудочков, а у двухкамерного стимулятора возможны оба. При некоторых электродах спайки очень малы, поэтому ищите их во всех отведениях."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-BRADY-DEMAND-SENSING-PRINCIPLE",
+                "CLM-PACEMAKER-MALFUNCTION",
+                "CLM-PACEMAKER-CAPTURE",
+                "CLM-PACEMAKER-SENSING"
+              ],
+              "text": "Если собственный ритм достаточен, исправный стимулятор импульсов не посылает. О нарушении захвата говорят, когда спайк есть, а возбуждения за ним нет. О нарушении детекции — когда стимулятор не замечает собственных сокращений и спайки попадают внутрь QRS."
+            }
+          ]
+        }
+      ],
+      "title": "АВ-блокады, WPW, желудочковые аритмии и кардиостимуляция"
+    },
+    {
+      "claim_ids": [
+        "CLM-AHA4-STE-NORMAL-V1V3",
+        "CLM-AHA6-NO-RECIPROCAL",
+        "CLM-AHA6-POSTISCHEMIC-T",
+        "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+        "CLM-AHA6-STE-MEN40",
+        "CLM-ANEURYSM-VS-STEMI",
+        "CLM-ANTERIOR-MI",
+        "CLM-ANTERIOR-PATTERNS",
+        "CLM-ESC-ACS-NSTE-ECG",
+        "CLM-ESC-ACS-POSTERIOR-RV",
+        "CLM-ESC-ACS-STE-CRIT",
+        "CLM-INFERIOR-COMPLICATIONS",
+        "CLM-INFERIOR-MI",
+        "CLM-ISCHEMIA-ST",
+        "CLM-ISCHEMIA-T",
+        "CLM-LATERAL-MI",
+        "CLM-LV-ANEURYSM",
+        "CLM-POSTERIOR-MI",
+        "CLM-POSTERIOR-MIRROR",
+        "CLM-RU-STEMI-RV-V3R-V4R",
+        "CLM-T-PEAKED-HYPERACUTE",
+        "CLM-UDMI4-HYPERACUTE-T",
+        "CLM-UDMI4-JPOINT-V2V3",
+        "CLM-UDMI4-NEW-Q-ARTEFACT",
+        "CLM-UDMI4-Q-CONFOUNDERS",
+        "CLM-UDMI4-RECIPROCAL",
+        "CLM-UDMI4-SERIAL-ECG",
+        "CLM-UDMI4-TABLE2",
+        "CLM-UDMI4-TABLE3"
+      ],
+      "criteria_ids": [
+        "CRIT-ANEURYSM",
+        "CRIT-ISCHEMIA-ST-DEP",
+        "CRIT-Q-WAVE-PATH",
+        "CRIT-RECIPROCAL-ST",
+        "CRIT-STE-THRESHOLD"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-ANTERIOR-PATTERNS",
+          "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+          "CLM-POSTERIOR-MI"
+        ],
+        "text": "При ошибке в локализации сделайте два списка: отведения с подъёмом ST и отведения с депрессией. Первый называет стенку, второй проверяет ответ. Если депрессия видна только в V1–V3, вспомните о задней стенке."
+      },
+      "estimated_minutes": 35,
+      "examples": [
+        {
+          "caption": "Отметьте отведения с подъёмом ST и сравните с группой V1–V4. В каждом измеряйте подъём в точке J.",
+          "case_id": "case-ptbxl-11944",
+          "claim_ids": [
+            "CLM-ANTERIOR-PATTERNS",
+            "CLM-UDMI4-TABLE2"
+          ]
+        },
+        {
+          "caption": "Сравните ST в II, III и aVF, а затем проверьте aVL — там при нижнем инфаркте ищут реципрокную депрессию.",
+          "case_id": "case-ptbxl-532",
+          "claim_ids": [
+            "CLM-INFERIOR-MI"
+          ]
+        },
+        {
+          "caption": "Оцените, есть ли в одних и тех же грудных отведениях и подъём ST, и сформированный Q или QS. При таком сочетании подозревают аневризму.",
+          "case_id": "case-ptbxl-8636",
+          "claim_ids": [
+            "CLM-LV-ANEURYSM"
+          ]
+        },
+        {
+          "caption": "Изменения захватывают несколько групп отведений. Составьте список отведений с подъёмом ST, а потом назовите стенки.",
+          "case_id": "case-ludb-21",
+          "claim_ids": [
+            "CLM-ANTERIOR-PATTERNS",
+            "CLM-LATERAL-MI"
+          ]
+        }
+      ],
+      "level": 4,
+      "module_id": "L4-M1",
+      "order": 7,
+      "practice_case_ids": [
+        "case-ptbxl-11944",
+        "case-ptbxl-532",
+        "case-ptbxl-290",
+        "case-ptbxl-13868",
+        "case-ptbxl-4712",
+        "case-ptbxl-8636",
+        "case-ludb-21",
+        "case-ludb-24",
+        "case-ptbxl-12899",
+        "case-ptbxl-4824"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-AHA6-STE-MEN40",
+            "CLM-UDMI4-TABLE2"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "Для мужчин с 40 лет порог в V2–V3 — 2 мм, то есть 0,2 мВ. Порог 1 мм действует в остальных отведениях.",
+          "options": [
+            {
+              "id": "A",
+              "text": "0,5 мм"
+            },
+            {
+              "id": "B",
+              "text": "1 мм"
+            },
+            {
+              "id": "C",
+              "text": "2 мм"
+            },
+            {
+              "id": "D",
+              "text": "5 мм"
+            }
+          ],
+          "prompt": "Какой подъём ST в V2–V3 значим у мужчины 55 лет?",
+          "question_id": "L4-M1-Q1",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-UDMI4-TABLE3"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-Q-WAVE-PATH"
+          ],
+          "explanation": "В V2–V3 достаточно Q длиннее 0,02 с или QS, в других отведениях нужен Q не короче 0,03 с и не мельче 1 мм в двух смежных. Одного Q в III недостаточно.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Комплекс QS в V2–V3"
+            },
+            {
+              "id": "B",
+              "text": "Q в II и aVF длительностью 0,04 с и глубиной 2 мм"
+            },
+            {
+              "id": "C",
+              "text": "Q только в III"
+            },
+            {
+              "id": "D",
+              "text": "Q в V2 длиннее 0,02 с"
+            }
+          ],
+          "prompt": "Какие изменения подходят под определение зубца Q, связанного с перенесённым инфарктом?",
+          "question_id": "L4-M1-Q2",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-POSTERIOR-MI",
+            "CLM-POSTERIOR-MIRROR"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-Q-WAVE-PATH",
+            "CRIT-RECIPROCAL-ST"
+          ],
+          "explanation": "V1–V3 смотрят на заднюю стенку с обратной стороны, поэтому подъём ST выглядит депрессией, а Q — высоким R. Подтверждают диагноз отведения V7–V9.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Горизонтальная депрессия ST, высокий R и положительный T в V1–V3"
+            },
+            {
+              "id": "B",
+              "text": "Подъём ST в II, III и aVF"
+            },
+            {
+              "id": "C",
+              "text": "Депрессия PR в большинстве отведений"
+            },
+            {
+              "id": "D",
+              "text": "Отрицательный T только в aVR"
+            }
+          ],
+          "prompt": "При какой картине в стандартных отведениях подозревают задний инфаркт?",
+          "question_id": "L4-M1-Q3",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-INFERIOR-MI",
+            "CLM-INFERIOR-COMPLICATIONS"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-RECIPROCAL-ST",
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "aVL — единственное отведение, которое действительно противоположно нижней стенке, поэтому оно чувствительно к нижнему инфаркту.",
+          "options": [
+            {
+              "id": "A",
+              "text": "aVL"
+            },
+            {
+              "id": "B",
+              "text": "aVR"
+            },
+            {
+              "id": "C",
+              "text": "V6"
+            },
+            {
+              "id": "D",
+              "text": "II"
+            }
+          ],
+          "prompt": "Подъём ST в II, III и aVF. Где прежде всего искать реципрокную депрессию?",
+          "question_id": "L4-M1-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-ANTERIOR-PATTERNS",
+            "CLM-LATERAL-MI"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "Изменения охватывают все грудные отведения и боковые I и aVL. При изолированном боковом инфаркте V1–V4 не вовлечены.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Нижний инфаркт"
+            },
+            {
+              "id": "B",
+              "text": "Задний инфаркт"
+            },
+            {
+              "id": "C",
+              "text": "Изолированный боковой инфаркт"
+            },
+            {
+              "id": "D",
+              "text": "Обширный передний инфаркт"
+            }
+          ],
+          "prompt": "Наибольший подъём ST — в V1–V6, I и aVL. Как назвать локализацию?",
+          "question_id": "L4-M1-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RU-STEMI-RV-V3R-V4R",
+            "CLM-INFERIOR-COMPLICATIONS"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "Подъём ST от 1 мм в V3R и V4R указывает на поражение правого желудочка. Это меняет тактику: нитраты у таких пациентов опасны падением давления.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Чтобы измерить QT"
+            },
+            {
+              "id": "B",
+              "text": "Чтобы уточнить ось"
+            },
+            {
+              "id": "C",
+              "text": "Чтобы найти инфаркт правого желудочка"
+            },
+            {
+              "id": "D",
+              "text": "Чтобы исключить фибрилляцию предсердий"
+            }
+          ],
+          "prompt": "Зачем при нижнем инфаркте снимают V3R и V4R?",
+          "question_id": "L4-M1-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-LV-ANEURYSM",
+            "CLM-ANEURYSM-VS-STEMI"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-ANEURYSM"
+          ],
+          "explanation": "Стойкий подъём дольше 2 недель вместе с QS и без изменений в динамике говорит об аневризме. При новом инфаркте ST меняется от записи к записи.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Новый инфаркт"
+            },
+            {
+              "id": "B",
+              "text": "Аневризма желудочка"
+            },
+            {
+              "id": "C",
+              "text": "Ранняя реполяризация"
+            },
+            {
+              "id": "D",
+              "text": "Перикардит"
+            }
+          ],
+          "prompt": "Подъём ST в грудных отведениях держится месяц после инфаркта, там же QS, записи не меняются. Что вероятнее?",
+          "question_id": "L4-M1-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-ISCHEMIA-ST"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-ISCHEMIA-ST-DEP"
+          ],
+          "explanation": "Нужны форма и распространённость: горизонтальная или нисходящая депрессия от 0,5 мм не менее чем в двух смежных отведениях.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Горизонтальная от 0,5 мм в двух смежных отведениях"
+            },
+            {
+              "id": "B",
+              "text": "Нисходящая от 0,5 мм в двух смежных отведениях"
+            },
+            {
+              "id": "C",
+              "text": "Любая в одном отведении"
+            },
+            {
+              "id": "D",
+              "text": "Только депрессия в aVR"
+            }
+          ],
+          "prompt": "Какая депрессия ST указывает на ишемию?",
+          "question_id": "L4-M1-Q8",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA6-NO-RECIPROCAL"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-RECIPROCAL-ST",
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "При подъёме в V3–V6 реципрокной депрессии может не быть, потому что противоположных отведений в стандартной записи нет.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Инфаркт не исключён: напротив этих отведений в обычной записи ничего не снимают"
+            },
+            {
+              "id": "B",
+              "text": "Это точно перикардит"
+            },
+            {
+              "id": "C",
+              "text": "Это вариант нормы"
+            },
+            {
+              "id": "D",
+              "text": "Нужно измерить только PR"
+            }
+          ],
+          "prompt": "Реципрокной депрессии нет, но в V3–V6 новый подъём ST выше порога. Что верно?",
+          "question_id": "L4-M1-Q9",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Пороги подъёма ST, локализация инфаркта по отведениям, реципрокные изменения, зубец Q и картины, которые пропускают чаще всего.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-AHA4-STE-NORMAL-V1V3",
+            "CLM-ESC-ACS-STE-CRIT",
+            "CLM-T-PEAKED-HYPERACUTE",
+            "CLM-UDMI4-HYPERACUTE-T",
+            "CLM-UDMI4-JPOINT-V2V3",
+            "CLM-UDMI4-TABLE2"
+          ],
+          "heading": "Когда подъём ST значим",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-UDMI4-TABLE2",
+                "CLM-ESC-ACS-STE-CRIT"
+              ],
+              "text": "Подъём ST измеряют в точке J и считают значимым, если он новый и есть хотя бы в двух смежных отведениях. Во всех отведениях, кроме V2–V3, порог равен 1 мм. В V2–V3 он выше: 2 мм у мужчин с 40 лет, 2,5 мм у мужчин моложе 40 и 1,5 мм у женщин."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA4-STE-NORMAL-V1V3",
+                "CLM-UDMI4-JPOINT-V2V3",
+                "CLM-ESC-ACS-STE-CRIT"
+              ],
+              "text": "Порог для V2–V3 выше потому, что у здоровых людей, особенно молодых мужчин, ST в этих отведениях часто немного приподнят. Эти числа действуют, если нет гипертрофии левого желудочка и блокады левой ножки: оба состояния сами смещают ST."
+            },
+            {
+              "claim_ids": [
+                "CLM-UDMI4-HYPERACUTE-T",
+                "CLM-T-PEAKED-HYPERACUTE"
+              ],
+              "text": "Подъёму ST может предшествовать другой признак — высокие широкие зубцы T в тех же отведениях. Их размер оценивают относительно QRS: при низком комплексе даже обычный на вид T может оказаться слишком большим."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA6-NO-RECIPROCAL",
+            "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+            "CLM-ANTERIOR-MI",
+            "CLM-ANTERIOR-PATTERNS",
+            "CLM-INFERIOR-MI",
+            "CLM-LATERAL-MI",
+            "CLM-UDMI4-RECIPROCAL"
+          ],
+          "heading": "Локализация инфаркта",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-ANTERIOR-PATTERNS",
+                "CLM-LATERAL-MI",
+                "CLM-INFERIOR-MI"
+              ],
+              "text": "Локализацию называют по отведениям с наибольшим подъёмом ST. Для переднеперегородочного инфаркта это V1–V4, для переднего V2–V5, для переднебокового V3–V6 вместе с I и aVL, для обширного переднего V1–V6 с I и aVL. Подъём в I, aVL, V5–V6 указывает на боковую стенку, в II, III, aVF — на нижнюю."
+            },
+            {
+              "claim_ids": [
+                "CLM-ANTERIOR-PATTERNS",
+                "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+                "CLM-INFERIOR-MI",
+                "CLM-ANTERIOR-MI"
+              ],
+              "text": "Название по отведениям не всегда точно совпадает с местом повреждения, поэтому полезна вторая опора — реципрокные изменения. Отведения, которые смотрят на сердце с противоположной стороны, показывают депрессию ST. При нижнем инфаркте её ищут в aVL, при переднем — в III и aVF."
+            },
+            {
+              "claim_ids": [
+                "CLM-UDMI4-RECIPROCAL",
+                "CLM-AHA6-NO-RECIPROCAL"
+              ],
+              "text": "Реципрокная депрессия помогает отличить инфаркт от перикардита и ранней реполяризации. Но её отсутствие инфаркт не исключает: напротив V3–V6 в стандартной записи просто нет отведений."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-ESC-ACS-POSTERIOR-RV",
+            "CLM-INFERIOR-COMPLICATIONS",
+            "CLM-POSTERIOR-MI",
+            "CLM-POSTERIOR-MIRROR",
+            "CLM-RU-STEMI-RV-V3R-V4R"
+          ],
+          "heading": "Задняя стенка и правый желудочек",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-POSTERIOR-MI",
+                "CLM-POSTERIOR-MIRROR",
+                "CLM-ESC-ACS-POSTERIOR-RV"
+              ],
+              "text": "Заднюю стенку стандартные отведения прямо не видят. V1–V3 показывают её зеркально: вместо подъёма ST — горизонтальная депрессия, вместо Q — высокий широкий R, а T положителен. Увидев такую картину, снимают V7–V9: подъём ST в них подтверждает диагноз."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-STEMI-RV-V3R-V4R",
+                "CLM-INFERIOR-COMPLICATIONS"
+              ],
+              "text": "При нижнем инфаркте дополнительно снимают правые грудные отведения. Подъём ST от 1 мм в V3R и V4R говорит о поражении правого желудочка. Такое сочетание встречается часто, и от нитратов у этих пациентов может резко упасть давление."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA6-POSTISCHEMIC-T",
+            "CLM-ANEURYSM-VS-STEMI",
+            "CLM-LV-ANEURYSM",
+            "CLM-UDMI4-HYPERACUTE-T",
+            "CLM-UDMI4-NEW-Q-ARTEFACT",
+            "CLM-UDMI4-Q-CONFOUNDERS",
+            "CLM-UDMI4-TABLE3"
+          ],
+          "heading": "После острой стадии",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-UDMI4-HYPERACUTE-T",
+                "CLM-UDMI4-TABLE3"
+              ],
+              "text": "Зубец Q появляется при некрозе миокарда. В V2–V3 подозрителен любой Q длиннее 0,02 с или комплекс QS. В остальных отведениях, кроме III и aVR, Q должен длиться не меньше 0,03 с, быть не мельче 1 мм и повторяться в двух смежных отведениях."
+            },
+            {
+              "claim_ids": [
+                "CLM-UDMI4-Q-CONFOUNDERS",
+                "CLM-UDMI4-NEW-Q-ARTEFACT"
+              ],
+              "text": "Q бывает и без инфаркта: при блокаде левой ножки, предвозбуждении, гипертрофии, а также при неверно стоящих электродах. Если Q появился неожиданно, запись повторяют с правильным наложением."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA6-POSTISCHEMIC-T",
+                "CLM-LV-ANEURYSM",
+                "CLM-ANEURYSM-VS-STEMI"
+              ],
+              "text": "Зубцы T после инфаркта могут оставаться отрицательными от нескольких дней до конца жизни. Если же подъём ST держится больше 2 недель вместе с Q или QS, думают об аневризме желудочка. От нового инфаркта её отличают одинаковые записи в динамике и отсутствие реципрокной депрессии."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-ESC-ACS-NSTE-ECG",
+            "CLM-ISCHEMIA-ST",
+            "CLM-ISCHEMIA-T",
+            "CLM-UDMI4-SERIAL-ECG"
+          ],
+          "heading": "Ишемия без подъёма ST",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-ISCHEMIA-ST",
+                "CLM-ISCHEMIA-T"
+              ],
+              "text": "На ишемию указывает горизонтальная или нисходящая депрессия ST от 0,5 мм в двух или более смежных отведениях; депрессия от 1 мм более специфична. Другой признак — отрицательный T глубиной от 1 мм в отведениях с преобладающим R, который появился недавно или меняется со временем."
+            },
+            {
+              "claim_ids": [
+                "CLM-ESC-ACS-NSTE-ECG",
+                "CLM-UDMI4-SERIAL-ECG"
+              ],
+              "text": "Нормальная первая запись ишемию не исключает. Если боль продолжается, ЭКГ повторяют через 15–30 минут в течение первых 1–2 часов и сравнивают с прежними."
+            }
+          ]
+        }
+      ],
+      "title": "Ишемия и инфаркт миокарда"
+    },
+    {
+      "claim_ids": [
+        "CLM-AHA4-INVERTED-U",
+        "CLM-AHA4-MINOR-T",
+        "CLM-AHA4-PRIMARY-REPOL",
+        "CLM-AHA4-QT-LONGEST-LEAD",
+        "CLM-AHA4-SECONDARY-REPOL",
+        "CLM-AHA4-ST-PR-REFERENCE",
+        "CLM-AHA4-TWAVE-REPORT",
+        "CLM-AHA6-PERICARDITIS-REGIONS",
+        "CLM-BER-AGE",
+        "CLM-BER-FEATURES",
+        "CLM-BRUGADA-CLINICAL",
+        "CLM-BRUGADA-TYPE1",
+        "CLM-HYPERK-EARLY",
+        "CLM-HYPERK-PROGRESSION",
+        "CLM-HYPOK-FEATURES",
+        "CLM-INFERIOR-MI",
+        "CLM-ISCHEMIA-ST",
+        "CLM-PE-FEATURES",
+        "CLM-PE-LIMITATIONS",
+        "CLM-PERICARDITIS-FEATURES",
+        "CLM-PR-SEGMENT",
+        "CLM-QT-MEASURE",
+        "CLM-QT-NORMAL",
+        "CLM-QT-RISK-CAUSES",
+        "CLM-RU-NSTE-NONSPECIFIC",
+        "CLM-RU-VA-SQTS-DEF",
+        "CLM-SHORT-QT-DEF",
+        "CLM-T-PEAKED-HYPERACUTE",
+        "CLM-TDP-MECHANISM",
+        "CLM-U-PROMINENT",
+        "CLM-U-WAVE-NORMAL",
+        "CLM-UDMI4-RECIPROCAL"
+      ],
+      "criteria_ids": [
+        "CRIT-BER",
+        "CRIT-BRUGADA-TYPE1",
+        "CRIT-HYPERKALEMIA",
+        "CRIT-HYPOKALEMIA",
+        "CRIT-NONSPECIFIC-STT",
+        "CRIT-PE-ECG",
+        "CRIT-PERICARDITIS",
+        "CRIT-PR-DEPRESSION",
+        "CRIT-QT-PROLONGED",
+        "CRIT-QT-SHORT",
+        "CRIT-QTC-FORMULAS",
+        "CRIT-STE-THRESHOLD",
+        "CRIT-TALL-T",
+        "CRIT-U-WAVE"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-PERICARDITIS-FEATURES",
+          "CLM-UDMI4-RECIPROCAL",
+          "CLM-PR-SEGMENT",
+          "CLM-QT-MEASURE"
+        ],
+        "text": "Если вы смешали причины подъёма ST, задайте три вопроса: распространён ли он, есть ли реципрокная депрессия вне aVR, опущен ли PR. Если ошиблись с QT, проверьте, не вошёл ли в измерение зубец U."
+      },
+      "estimated_minutes": 35,
+      "examples": [
+        {
+          "caption": "Найдите конец QRS в V2–V5 и оцените форму ST. Вогнутый подъём с зазубриной и без реципрокной депрессии характерен для ранней реполяризации.",
+          "case_id": "case-ludb-118",
+          "claim_ids": [
+            "CLM-BER-FEATURES"
+          ]
+        },
+        {
+          "caption": "Выберите отведение с самым длинным QT и измерьте его. Быстрая проверка: в норме QT короче половины предыдущего RR.",
+          "case_id": "case-ptbxl-320",
+          "claim_ids": [
+            "CLM-AHA4-QT-LONGEST-LEAD",
+            "CLM-QT-NORMAL"
+          ]
+        },
+        {
+          "caption": "Оцените величину отклонений ST и T. Если они не достигают порога ишемии, их описывают как неспецифические.",
+          "case_id": "case-ptbxl-160",
+          "claim_ids": [
+            "CLM-RU-NSTE-NONSPECIFIC",
+            "CLM-ISCHEMIA-ST"
+          ]
+        },
+        {
+          "caption": "Найдите после T ещё один небольшой зубец, лучше всего в V2–V3, и сравните его высоту с высотой T.",
+          "case_id": "case-ptbxl-18093",
+          "claim_ids": [
+            "CLM-U-WAVE-NORMAL",
+            "CLM-U-PROMINENT"
+          ]
+        }
+      ],
+      "level": 4,
+      "module_id": "L4-M2",
+      "order": 8,
+      "practice_case_ids": [
+        "case-ludb-118",
+        "case-ptbxl-320",
+        "case-ptbxl-160",
+        "case-ludb-13",
+        "case-ludb-1",
+        "case-ptbxl-18093",
+        "case-ptbxl-39"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-PERICARDITIS-FEATURES",
+            "CLM-INFERIOR-MI"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-PERICARDITIS",
+            "CRIT-PR-DEPRESSION"
+          ],
+          "explanation": "При перикардите изменения распространённые, а в aVR они зеркальны. Подъём в нижних отведениях с депрессией в aVL — картина инфаркта.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Распространённый вогнутый подъём ST и депрессия PR"
+            },
+            {
+              "id": "B",
+              "text": "В aVR депрессия ST и подъём PR"
+            },
+            {
+              "id": "C",
+              "text": "Подъём ST только в II, III, aVF с депрессией в aVL"
+            },
+            {
+              "id": "D",
+              "text": "Дельта-волна"
+            }
+          ],
+          "prompt": "Какие признаки характерны для острого перикардита?",
+          "question_id": "L4-M2-Q1",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-BRUGADA-TYPE1",
+            "CLM-BRUGADA-CLINICAL"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-BRUGADA-TYPE1"
+          ],
+          "explanation": "Это единственный вариант записи, который может стать основой диагноза. Но без клинических признаков синдром Бругада не ставят.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Вогнутый подъём ST во всех отведениях"
+            },
+            {
+              "id": "B",
+              "text": "Подъём ST только в aVR"
+            },
+            {
+              "id": "C",
+              "text": "Куполообразный подъём ST больше 2 мм с отрицательным T в V1–V3"
+            },
+            {
+              "id": "D",
+              "text": "Короткий PR с дельта-волной"
+            }
+          ],
+          "prompt": "Как выглядит картина Бругада типа 1?",
+          "question_id": "L4-M2-Q2",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-PE-LIMITATIONS",
+            "CLM-PE-FEATURES"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-PE-ECG"
+          ],
+          "explanation": "Признак известный, но слабый: у большинства пациентов его нет, и он бывает при других состояниях. Чаще всего при тромбоэмболии видна просто синусовая тахикардия.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Встречается примерно у 20 % пациентов"
+            },
+            {
+              "id": "B",
+              "text": "Не чувствительно и не специфично"
+            },
+            {
+              "id": "C",
+              "text": "Подтверждает диагноз"
+            },
+            {
+              "id": "D",
+              "text": "Его отсутствие исключает диагноз"
+            }
+          ],
+          "prompt": "Что верно о сочетании S в I, Q и отрицательного T в III при тромбоэмболии лёгочной артерии?",
+          "question_id": "L4-M2-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-HYPERK-EARLY",
+            "CLM-HYPERK-PROGRESSION"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-HYPERKALEMIA",
+            "CRIT-TALL-T"
+          ],
+          "explanation": "Первым увеличивается T. Расширение QRS и уплощение P появляются позже, по мере нарастания калия.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Расширение QRS"
+            },
+            {
+              "id": "B",
+              "text": "Рост зубцов T"
+            },
+            {
+              "id": "C",
+              "text": "Исчезновение зубцов P"
+            },
+            {
+              "id": "D",
+              "text": "Отрицательный зубец U"
+            }
+          ],
+          "prompt": "Какое изменение при избытке калия появляется раньше других?",
+          "question_id": "L4-M2-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-HYPOK-FEATURES",
+            "CLM-QT-RISK-CAUSES"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-HYPOKALEMIA",
+            "CRIT-U-WAVE"
+          ],
+          "explanation": "Настоящий QT может быть нормальным: за него принимают расстояние до конца зубца U, слившегося с T.",
+          "options": [
+            {
+              "id": "A",
+              "text": "T сливается с увеличенным U"
+            },
+            {
+              "id": "B",
+              "text": "QRS сильно расширяется"
+            },
+            {
+              "id": "C",
+              "text": "Исчезает зубец P"
+            },
+            {
+              "id": "D",
+              "text": "Укорачивается PR"
+            }
+          ],
+          "prompt": "Почему при нехватке калия QT кажется удлинённым?",
+          "question_id": "L4-M2-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-BER-AGE",
+            "CLM-UDMI4-RECIPROCAL"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-BER",
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "С возрастом ранняя реполяризация встречается реже, а подъём ST чаще означает ишемию. Помогают реципрокная депрессия и сравнение записей.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Принять её, если пациент — мужчина"
+            },
+            {
+              "id": "B",
+              "text": "Принять её без повторной записи"
+            },
+            {
+              "id": "C",
+              "text": "Версия верна, если QT короткий"
+            },
+            {
+              "id": "D",
+              "text": "С осторожностью: после 50 лет она редка, и сначала исключают ишемию"
+            }
+          ],
+          "prompt": "Пациенту 62 года, боль в груди, распространённый подъём ST. Как относиться к версии о ранней реполяризации?",
+          "question_id": "L4-M2-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-T-PEAKED-HYPERACUTE"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-TALL-T",
+            "CRIT-HYPERKALEMIA"
+          ],
+          "explanation": "И те и другие высокие. Узкая острая симметричная вершина типична для калия, широкий несимметричный T — для первых минут инфаркта.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Они отрицательные"
+            },
+            {
+              "id": "B",
+              "text": "Они видны только в aVR"
+            },
+            {
+              "id": "C",
+              "text": "Они узкие и симметричные, а при инфаркте широкие и несимметричные"
+            },
+            {
+              "id": "D",
+              "text": "Ничем"
+            }
+          ],
+          "prompt": "Чем зубцы T при избытке калия отличаются от ранних T при инфаркте?",
+          "question_id": "L4-M2-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RU-NSTE-NONSPECIFIC",
+            "CLM-AHA4-MINOR-T"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-NONSPECIFIC-STT"
+          ],
+          "explanation": "Смещение ST меньше 0,05 мВ и инверсия T меньше 0,1 мВ относятся к неспецифическим. Причину по ним не называют, а сравнивают с прежней записью.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Острый инфаркт миокарда"
+            },
+            {
+              "id": "B",
+              "text": "Аневризма желудочка"
+            },
+            {
+              "id": "C",
+              "text": "Неспецифические изменения ST-T"
+            },
+            {
+              "id": "D",
+              "text": "Синдром Бругада"
+            }
+          ],
+          "prompt": "ST смещён на 0,03 мВ, T слабо отрицательный, меньше 0,1 мВ. Что написать в заключении?",
+          "question_id": "L4-M2-Q8",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Как отличить опасные изменения ST-T и QT от безобидных и чем ЭКГ помогает при нарушениях калия, тромбоэмболии и перикардите.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-AHA4-ST-PR-REFERENCE",
+            "CLM-AHA6-PERICARDITIS-REGIONS",
+            "CLM-BER-AGE",
+            "CLM-BER-FEATURES",
+            "CLM-PERICARDITIS-FEATURES",
+            "CLM-PR-SEGMENT"
+          ],
+          "heading": "Распространённый подъём ST: норма или болезнь",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-BER-FEATURES",
+                "CLM-BER-AGE"
+              ],
+              "text": "Ранняя реполяризация — обычно вариант нормы. Подъём ST вогнутый, сильнее всего в V2–V5, в конце QRS видна зазубрина или сглаженность, реципрокной депрессии нет. После 50 лет она встречается реже, и подъём ST у таких пациентов скорее говорит об ишемии."
+            },
+            {
+              "claim_ids": [
+                "CLM-PERICARDITIS-FEATURES",
+                "CLM-AHA6-PERICARDITIS-REGIONS"
+              ],
+              "text": "При остром перикардите подъём ST тоже вогнутый и распространённый, но к нему добавляется депрессия сегмента PR. В aVR всё наоборот: ST опущен, PR приподнят. Подъём не укладывается в зону одной артерии, потому что воспаление захватывает большую часть поверхности сердца."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA4-ST-PR-REFERENCE",
+                "CLM-PR-SEGMENT"
+              ],
+              "text": "Если PR опущен, измерять ST от него нельзя: подъём покажется больше. Опираются на сегмент TP. А депрессия ST в других отведениях, кроме aVR и V1, говорит против перикардита."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-MINOR-T",
+            "CLM-AHA4-PRIMARY-REPOL",
+            "CLM-AHA4-SECONDARY-REPOL",
+            "CLM-AHA4-TWAVE-REPORT",
+            "CLM-RU-NSTE-NONSPECIFIC"
+          ],
+          "heading": "Первичные и вторичные изменения ST-T",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AHA4-SECONDARY-REPOL",
+                "CLM-AHA4-PRIMARY-REPOL"
+              ],
+              "text": "ST и T меняются по двум причинам. Вторичные изменения возникают, когда желудочки возбуждаются в необычном порядке, например при блокаде ножки. Первичные — когда страдает само восстановление: при ишемии, миокардите, действии лекарств, сдвигах калия и кальция."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-NSTE-NONSPECIFIC",
+                "CLM-AHA4-MINOR-T",
+                "CLM-AHA4-TWAVE-REPORT"
+              ],
+              "text": "Небольшие отклонения называют неспецифическими: смещение ST меньше 0,05 мВ, инверсия T меньше 0,1 мВ. Причину по ним не назвать. В заключении так и пишут, что изменения неопределённые, и сравнивают с прежней записью."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-INVERTED-U",
+            "CLM-QT-NORMAL",
+            "CLM-QT-RISK-CAUSES",
+            "CLM-RU-VA-SQTS-DEF",
+            "CLM-SHORT-QT-DEF",
+            "CLM-TDP-MECHANISM",
+            "CLM-U-PROMINENT",
+            "CLM-U-WAVE-NORMAL"
+          ],
+          "heading": "QT и зубец U",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-QT-RISK-CAUSES",
+                "CLM-TDP-MECHANISM",
+                "CLM-QT-NORMAL"
+              ],
+              "text": "QT удлиняют врождённый синдром, блокаторы натриевых каналов, нехватка магния и кальция, ишемия. Опасность в том, что затянувшееся восстановление может запустить «пируэт». При QTc больше 500 мс этот риск повышен."
+            },
+            {
+              "claim_ids": [
+                "CLM-RU-VA-SQTS-DEF",
+                "CLM-SHORT-QT-DEF"
+              ],
+              "text": "Слишком короткий QT тоже опасен: редкий наследственный синдром короткого QT повышает риск угрожающих жизни аритмий. Единого ЭКГ-критерия для него нет, диагноз ставят по жалобам, семейной истории и записи вместе."
+            },
+            {
+              "claim_ids": [
+                "CLM-U-WAVE-NORMAL",
+                "CLM-U-PROMINENT",
+                "CLM-AHA4-INVERTED-U"
+              ],
+              "text": "Зубец U лучше всего виден в V2–V3 и в норме направлен туда же, куда T. Выше 1–2 мм или выше 25 % высоты T он считается увеличенным: так бывает при редком ритме и тяжёлой нехватке калия. Отрицательный U в V2–V5 — уже отклонение от нормы."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-HYPERK-EARLY",
+            "CLM-HYPERK-PROGRESSION",
+            "CLM-HYPOK-FEATURES",
+            "CLM-T-PEAKED-HYPERACUTE"
+          ],
+          "heading": "Калий",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-HYPERK-EARLY",
+                "CLM-HYPERK-PROGRESSION",
+                "CLM-T-PEAKED-HYPERACUTE"
+              ],
+              "text": "При избытке калия первыми растут зубцы T: они становятся высокими, узкими и симметричными. Затем уплощается P, удлиняется PR, расширяется QRS, ритм замедляется. Изменения обычно появляются при калии от 6,0 ммоль/л, хотя избытком считают уже больше 5,2 ммоль/л."
+            },
+            {
+              "claim_ids": [
+                "CLM-HYPOK-FEATURES"
+              ],
+              "text": "При нехватке калия всё наоборот: T уплощается или становится отрицательным, ST опускается, растёт U. T и U сливаются, и QT кажется удлинённым. Такая картина типична для калия ниже 2,7 ммоль/л."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-BRUGADA-CLINICAL",
+            "CLM-BRUGADA-TYPE1",
+            "CLM-PE-FEATURES",
+            "CLM-PE-LIMITATIONS"
+          ],
+          "heading": "Бругада и тромбоэмболия",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-BRUGADA-TYPE1",
+                "CLM-BRUGADA-CLINICAL"
+              ],
+              "text": "Картина Бругада типа 1 — куполообразный подъём ST больше 2 мм с отрицательным T в правых грудных отведениях V1–V3. Одной этой картины для диагноза мало: нужны клинические признаки, например обморок, желудочковая аритмия или внезапная смерть родственника моложе 45 лет."
+            },
+            {
+              "claim_ids": [
+                "CLM-PE-FEATURES",
+                "CLM-PE-LIMITATIONS"
+              ],
+              "text": "При тромбоэмболии лёгочной артерии чаще всего находят просто синусовую тахикардию. Возможны отрицательные T в V1–V4, блокада правой ножки, отклонение оси вправо. Известное сочетание глубокого S в I, Q и отрицательного T в III встречается примерно у 20 % пациентов, и ни подтвердить, ни исключить диагноз оно не может."
+            }
+          ]
+        }
+      ],
+      "title": "ST-T, QT, электролиты, Бругада, ТЭЛА и перикардит"
+    },
+    {
+      "claim_ids": [
+        "CLM-1AVB",
+        "CLM-AF-FEATURES",
+        "CLM-AHA2-LEXICON",
+        "CLM-AHA3-LBBB",
+        "CLM-AHA3-NIVCD",
+        "CLM-AHA3-RBBB-QRS",
+        "CLM-AHA4-MINOR-T",
+        "CLM-AHA4-SECONDARY-DIRECTION",
+        "CLM-AHA4-TWAVE-REPORT",
+        "CLM-AHA5-LVH-LAFB",
+        "CLM-AHA5-LVH-LBBB",
+        "CLM-AHA5-LVH-STT",
+        "CLM-AHA6-IVCD-ST",
+        "CLM-DIFFERENTIAL-STE",
+        "CLM-ESC-ACS-BBB-PACED",
+        "CLM-EXAM-SYSTEMATIC",
+        "CLM-INTERPOLATED-PVC",
+        "CLM-LAFB-FEATURES",
+        "CLM-LBBB-MECHANISM",
+        "CLM-LPFB-MECH-EXCLUDE",
+        "CLM-PAC-NORMAL",
+        "CLM-RAD-CAUSES",
+        "CLM-RVH-RBBB-CAUSES",
+        "CLM-UDMI4-LBBB-PACED",
+        "CLM-UDMI4-ST-CONFOUNDERS",
+        "CLM-WCT-DIFFERENTIATION",
+        "CLM-WPW-FEATURES"
+      ],
+      "criteria_ids": [
+        "CRIT-ANNOTATION-ORIGIN",
+        "CRIT-BRUGADA-TYPE1",
+        "CRIT-ISCHEMIA-ST-DEP",
+        "CRIT-IVCD",
+        "CRIT-LAFB",
+        "CRIT-LBBB",
+        "CRIT-LPFB",
+        "CRIT-LVH-SOKOLOW",
+        "CRIT-NONSPECIFIC-STT",
+        "CRIT-QRS-NORMAL",
+        "CRIT-RAD",
+        "CRIT-ST-T-HYPERTROPHY",
+        "CRIT-ST-T-IVCD",
+        "CRIT-STE-THRESHOLD"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-EXAM-SYSTEMATIC",
+          "CLM-AHA2-LEXICON",
+          "CLM-AHA4-SECONDARY-DIRECTION"
+        ],
+        "text": "Если вы пропустили одну из находок, перечислите их по порядку разбора и только потом ищите связи. Если приняли вторичные изменения за ишемию, проверьте ширину QRS и направление ST относительно него."
+      },
+      "estimated_minutes": 35,
+      "examples": [
+        {
+          "caption": "Составьте список находок, начиная с ритма. При блокаде левой ножки изменения ST-T ожидаемы и сами по себе не доказывают ишемию.",
+          "case_id": "case-ludb-83",
+          "claim_ids": [
+            "CLM-AHA2-LEXICON",
+            "CLM-AHA4-SECONDARY-DIRECTION"
+          ]
+        },
+        {
+          "caption": "Отсутствие зубцов P и широкий QRS — две независимые находки. Опишите каждую отдельной строкой заключения.",
+          "case_id": "case-ludb-44",
+          "claim_ids": [
+            "CLM-AF-FEATURES",
+            "CLM-AHA3-LBBB",
+            "CLM-AHA2-LEXICON"
+          ]
+        },
+        {
+          "caption": "Здесь есть ранние предсердные комплексы, изменения предсердий, гипертрофия и изменения ST. Решите, какие изменения ST можно объяснить гипертрофией, а какие нет.",
+          "case_id": "case-ludb-7",
+          "claim_ids": [
+            "CLM-PAC-NORMAL",
+            "CLM-AHA5-LVH-STT",
+            "CLM-UDMI4-ST-CONFOUNDERS"
+          ]
+        },
+        {
+          "caption": "Найдите желудочковую экстрасистолу, вставленную между двумя синусовыми комплексами без паузы, и проверьте, не изменился ли интервал P–P.",
+          "case_id": "case-ludb-105",
+          "claim_ids": [
+            "CLM-INTERPOLATED-PVC"
+          ]
+        }
+      ],
+      "level": 5,
+      "module_id": "L5-M1",
+      "order": 9,
+      "practice_case_ids": [
+        "case-ludb-83",
+        "case-ludb-44",
+        "case-ludb-7",
+        "case-ludb-21",
+        "case-ludb-24",
+        "case-ludb-72",
+        "case-ludb-105",
+        "case-ludb-125",
+        "case-ludb-13",
+        "case-ptbxl-2833",
+        "case-ptbxl-8048"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-AHA2-LEXICON"
+          ],
+          "correct_ids": [
+            "A",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-ANNOTATION-ORIGIN"
+          ],
+          "explanation": "Словарь содержит основные и дополнительные формулировки, уточнения и формулировки для сравнения. Поэтому сложную запись описывают несколькими утверждениями.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Несколько отдельных формулировок для одной записи"
+            },
+            {
+              "id": "B",
+              "text": "Только один диагноз на запись"
+            },
+            {
+              "id": "C",
+              "text": "Уточнения и сравнение с прежней ЭКГ"
+            },
+            {
+              "id": "D",
+              "text": "Запрет на дополнительные формулировки"
+            }
+          ],
+          "prompt": "Что предусматривает единый словарь ЭКГ-заключений?",
+          "question_id": "L5-M1-Q1",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-SECONDARY-DIRECTION",
+            "CLM-AHA6-IVCD-ST"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-LBBB",
+            "CRIT-ST-T-IVCD"
+          ],
+          "explanation": "Это вторичные изменения: они есть и без ишемии. Поэтому обычные пороги подъёма ST при блокаде левой ножки не применяют.",
+          "options": [
+            {
+              "id": "A",
+              "text": "QRS становится узким"
+            },
+            {
+              "id": "B",
+              "text": "ST и T исчезают"
+            },
+            {
+              "id": "C",
+              "text": "Блокада исключает инфаркт"
+            },
+            {
+              "id": "D",
+              "text": "Порядок возбуждения изменён, и ST с T закономерно направлены против QRS"
+            }
+          ],
+          "prompt": "Почему при блокаде левой ножки ST-T трудно оценить на ишемию?",
+          "question_id": "L5-M1-Q2",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-UDMI4-LBBB-PACED",
+            "CLM-AHA3-LBBB",
+            "CLM-AHA4-SECONDARY-DIRECTION"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-LBBB",
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "Остальные признаки входят в саму картину блокады. Подъём ST, совпадающий по направлению с QRS, ею не объясняется.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Отсутствие q в I, V5 и V6"
+            },
+            {
+              "id": "B",
+              "text": "T, направленный против QRS"
+            },
+            {
+              "id": "C",
+              "text": "Подъём ST от 1 мм в ту же сторону, куда направлен QRS"
+            },
+            {
+              "id": "D",
+              "text": "QRS 120 мс или шире"
+            }
+          ],
+          "prompt": "Какой признак при блокаде левой ножки подозрителен в отношении острой ишемии?",
+          "question_id": "L5-M1-Q3",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-DIFFERENTIAL-STE",
+            "CLM-1AVB"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-BRUGADA-TYPE1",
+            "CRIT-LBBB",
+            "CRIT-LVH-SOKOLOW"
+          ],
+          "explanation": "Причин подъёма ST в V1 много, и инфаркт лишь одна из них. АВ-блокада I степени меняет PR, а не ST.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Блокада левой ножки"
+            },
+            {
+              "id": "B",
+              "text": "Гипертрофия левого желудочка"
+            },
+            {
+              "id": "C",
+              "text": "Синдром Бругада"
+            },
+            {
+              "id": "D",
+              "text": "АВ-блокада I степени"
+            }
+          ],
+          "prompt": "Какие состояния дают подъём ST в V1?",
+          "question_id": "L5-M1-Q4",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA3-NIVCD",
+            "CLM-WPW-FEATURES"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-IVCD"
+          ],
+          "explanation": "У взрослых QRS больше 110 мс без критериев блокады ножек называют неспецифическим замедлением проведения. Для феномена WPW нужны короткий PR и дельта-волна.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Полная блокада левой ножки"
+            },
+            {
+              "id": "B",
+              "text": "Неспецифическое замедление внутрижелудочкового проведения"
+            },
+            {
+              "id": "C",
+              "text": "Норма"
+            },
+            {
+              "id": "D",
+              "text": "Феномен WPW"
+            }
+          ],
+          "prompt": "QRS 124 мс, но ни блокаде правой, ни блокаде левой ножки форма не соответствует. Как это назвать?",
+          "question_id": "L5-M1-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-UDMI4-ST-CONFOUNDERS",
+            "CLM-AHA5-LVH-STT"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-ST-T-HYPERTROPHY",
+            "CRIT-ISCHEMIA-ST-DEP"
+          ],
+          "explanation": "Гипертрофия смещает ST сама, но постоянно. Новые изменения у пациента с болью требуют исключить ишемию, а прежняя запись помогает отличить новое от старого.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Их нельзя списать на гипертрофию без сравнения с прежней записью"
+            },
+            {
+              "id": "B",
+              "text": "Они всегда вторичны"
+            },
+            {
+              "id": "C",
+              "text": "ЭКГ можно не повторять"
+            },
+            {
+              "id": "D",
+              "text": "Гипертрофия исключает ишемию"
+            }
+          ],
+          "prompt": "У пациента с гипертрофией левого желудочка и болью в груди появились новые изменения ST-T. Что верно?",
+          "question_id": "L5-M1-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-LPFB-MECH-EXCLUDE",
+            "CLM-RAD-CAUSES",
+            "CLM-LAFB-FEATURES"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-LPFB",
+            "CRIT-RAD"
+          ],
+          "explanation": "Это диагноз исключения: ось вправо отклоняют также болезни лёгких, боковой инфаркт и гипертрофия правого желудочка. Ось левее −45° характерна для блокады передней ветви.",
+          "options": [
+            {
+              "id": "A",
+              "text": "При любом отклонении оси вправо"
+            },
+            {
+              "id": "B",
+              "text": "Когда ось левее −45°"
+            },
+            {
+              "id": "C",
+              "text": "Когда QRS шире 160 мс"
+            },
+            {
+              "id": "D",
+              "text": "Когда исключены гипертрофия правого желудочка и другие причины отклонения оси вправо"
+            }
+          ],
+          "prompt": "Когда можно поставить блокаду задней ветви левой ножки?",
+          "question_id": "L5-M1-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA5-LVH-LAFB"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-LAFB",
+            "CRIT-LVH-SOKOLOW"
+          ],
+          "explanation": "Вектор QRS смещается вверх и назад, и R в I и aVL растёт без всякой гипертрофии. Надёжнее критерии, учитывающие S в левых грудных отведениях.",
+          "options": [
+            {
+              "id": "A",
+              "text": "aVL не показывает R"
+            },
+            {
+              "id": "B",
+              "text": "Гипертрофия уменьшает R"
+            },
+            {
+              "id": "C",
+              "text": "При блокаде QRS всегда шире 120 мс"
+            },
+            {
+              "id": "D",
+              "text": "Сама блокада увеличивает R в I и aVL"
+            }
+          ],
+          "prompt": "Почему при блокаде передней ветви не доверяют высокому R в aVL как признаку гипертрофии?",
+          "question_id": "L5-M1-Q8",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Как описать несколько находок на одной записи, какие из них мешают увидеть другие и как перебирать причины одного признака.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-AHA2-LEXICON",
+            "CLM-EXAM-SYSTEMATIC"
+          ],
+          "heading": "Как описывать несколько находок",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-AHA2-LEXICON"
+              ],
+              "text": "У одного пациента могут одновременно быть фибрилляция предсердий, блокада ножки и рубец. Сводить их к одному диагнозу нельзя. Словарь заключений для того и содержит основные и дополнительные формулировки, уточнения и сравнение записей, чтобы назвать каждую находку отдельно."
+            },
+            {
+              "claim_ids": [
+                "CLM-EXAM-SYSTEMATIC",
+                "CLM-AHA2-LEXICON"
+              ],
+              "text": "Чтобы ничего не пропустить, идите по порядку: сначала ритм, затем ось, проведение, амплитуда, ST-T и QT. Только собрав весь список, решают, какие находки связаны, а какие независимы."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA4-SECONDARY-DIRECTION",
+            "CLM-AHA5-LVH-LAFB",
+            "CLM-AHA5-LVH-LBBB",
+            "CLM-AHA5-LVH-STT",
+            "CLM-AHA6-IVCD-ST",
+            "CLM-ESC-ACS-BBB-PACED",
+            "CLM-LBBB-MECHANISM",
+            "CLM-RVH-RBBB-CAUSES",
+            "CLM-UDMI4-LBBB-PACED",
+            "CLM-UDMI4-ST-CONFOUNDERS"
+          ],
+          "heading": "Когда одна находка скрывает другую",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-LBBB-MECHANISM",
+                "CLM-AHA4-SECONDARY-DIRECTION",
+                "CLM-AHA6-IVCD-ST",
+                "CLM-UDMI4-LBBB-PACED"
+              ],
+              "text": "Блокада левой ножки меняет порядок возбуждения желудочков. Исчезают q слева, растёт R в боковых отведениях, а ST и T направлены противоположно QRS. Обычные пороги подъёма ST при ней не работают. Подозрительно другое: подъём ST от 1 мм, направленный туда же, куда QRS."
+            },
+            {
+              "claim_ids": [
+                "CLM-ESC-ACS-BBB-PACED"
+              ],
+              "text": "Если у пациента с болью в груди есть блокада ножки или ритм стимулятора и ишемия вероятна, его ведут так же, как при явном подъёме ST. Ждать «чистой» записи нельзя: она не появится."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA5-LVH-LBBB",
+                "CLM-AHA5-LVH-LAFB",
+                "CLM-RVH-RBBB-CAUSES"
+              ],
+              "text": "Блокады мешают и поиску гипертрофии. При блокаде левой ножки диагноз гипертрофии левого желудочка по ЭКГ обычно не ставят. При блокаде передней ветви высокий R в I и aVL ненадёжен. При блокаде правой ножки не действуют обычные критерии гипертрофии правого желудочка."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA5-LVH-STT",
+                "CLM-UDMI4-ST-CONFOUNDERS"
+              ],
+              "text": "Гипертрофия сама меняет ST и T: точка J опускается, ST выпукло идёт вниз, T несимметрично отрицателен. Это легко принять за ишемию, а ишемию — за гипертрофию. Помогает прежняя запись: новые изменения гипертрофией не объясняют."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA3-LBBB",
+            "CLM-AHA3-NIVCD",
+            "CLM-AHA3-RBBB-QRS",
+            "CLM-AHA4-MINOR-T",
+            "CLM-AHA4-TWAVE-REPORT",
+            "CLM-DIFFERENTIAL-STE",
+            "CLM-LPFB-MECH-EXCLUDE",
+            "CLM-RAD-CAUSES",
+            "CLM-UDMI4-ST-CONFOUNDERS",
+            "CLM-WCT-DIFFERENTIATION"
+          ],
+          "heading": "Разные причины одного признака",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-DIFFERENTIAL-STE"
+              ],
+              "text": "Подъём ST в V1 бывает при гипертрофии левого желудочка, блокаде левой ножки, переднеперегородочном инфаркте, инфаркте правого желудочка, синдроме Бругада и тромбоэмболии лёгочной артерии. Распространённый подъём — при обширном инфаркте, перикардите, ранней реполяризации, аневризме и спазме коронарных артерий."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA3-RBBB-QRS",
+                "CLM-AHA3-LBBB",
+                "CLM-AHA3-NIVCD",
+                "CLM-WCT-DIFFERENTIATION"
+              ],
+              "text": "Широкий QRS тоже бывает по разным причинам. Если он 120 мс или шире, сначала сравните форму с блокадой правой и левой ножки. Если не подходит ни одна, говорят о неспецифическом замедлении проведения; у взрослых его порог больше 110 мс. При частом широком ритме решают, желудочковый он или наджелудочковый."
+            },
+            {
+              "claim_ids": [
+                "CLM-RAD-CAUSES",
+                "CLM-LPFB-MECH-EXCLUDE"
+              ],
+              "text": "Отклонение оси вправо встречается при гипертрофии правого желудочка, болезнях лёгких, боковом инфаркте, блокаде задней ветви, а у детей и худощавых взрослых — в норме. Блокаду задней ветви называют последней, когда остальные причины исключены."
+            },
+            {
+              "claim_ids": [
+                "CLM-UDMI4-ST-CONFOUNDERS",
+                "CLM-AHA4-MINOR-T",
+                "CLM-AHA4-TWAVE-REPORT"
+              ],
+              "text": "Список причин сужают четыре вещи: другие признаки на той же записи, сравнение с прежней ЭКГ, возраст и жалобы. Одной записи часто недостаточно, так и напишите в заключении."
+            }
+          ]
+        }
+      ],
+      "title": "Сочетанные патологии и дифференциальная диагностика"
+    },
+    {
+      "claim_ids": [
+        "CLM-3AVB-FEATURES",
+        "CLM-3AVB-SIGNIFICANCE",
+        "CLM-AHA1-LA-RA-SWITCH",
+        "CLM-AHA1-PRECORDIAL-SWITCH",
+        "CLM-ALTERNANS-TRIAD",
+        "CLM-ANEURYSM-VS-STEMI",
+        "CLM-BRUGADA-CLINICAL",
+        "CLM-BRUGADA-TYPE1",
+        "CLM-ESC-ACS-REPEAT-ECG",
+        "CLM-ESC-ACS-STE-CRIT",
+        "CLM-LEAD-REVERSAL",
+        "CLM-LEAD-REVERSAL-CLUES",
+        "CLM-MOTION-ARTIFACT",
+        "CLM-PACEMAKER-PATTERNS",
+        "CLM-PVT-TDP",
+        "CLM-QT-NORMAL",
+        "CLM-RU-VA-BRUGADA-PHENOCOPY",
+        "CLM-RU-VA-VT-DURATION",
+        "CLM-RU-VA-WCT-AS-VT",
+        "CLM-TAMPONADE-URGENT",
+        "CLM-TDP-MECHANISM",
+        "CLM-TDP-SHORT-RUNS",
+        "CLM-TDP-SIGNIFICANCE",
+        "CLM-TREMOR-AF-MIMIC",
+        "CLM-UDMI4-NEW-Q-ARTEFACT",
+        "CLM-UDMI4-SERIAL-ECG",
+        "CLM-VF-FEATURES",
+        "CLM-VF-SIGNIFICANCE",
+        "CLM-VT-FEATURES",
+        "CLM-VT-SIGNIFICANCE"
+      ],
+      "criteria_ids": [
+        "CRIT-AF",
+        "CRIT-ANEURYSM",
+        "CRIT-BRUGADA-TYPE1",
+        "CRIT-ELECTRICAL-ALTERNANS",
+        "CRIT-LEAD-REVERSAL",
+        "CRIT-PRWP",
+        "CRIT-STE-THRESHOLD",
+        "CRIT-TDP",
+        "CRIT-TREMOR-ARTIFACT",
+        "CRIT-VF",
+        "CRIT-VT"
+      ],
+      "error_review": {
+        "claim_ids": [
+          "CLM-MOTION-ARTIFACT",
+          "CLM-LEAD-REVERSAL-CLUES",
+          "CLM-RU-VA-WCT-AS-VT"
+        ],
+        "text": "Если запись похожа на опасную аритмию, но комплексы QRS идут ровно, ищите помеху и проверьте электроды. Но обратное тоже верно: хорошее самочувствие не исключает желудочковую тахикардию."
+      },
+      "estimated_minutes": 30,
+      "examples": [
+        {
+          "caption": "Найдите границу, за которой комплексы QRS перестают различаться. До неё ещё можно говорить о тахикардии, после — о фибрилляции желудочков.",
+          "case_id": "case-vfdb-426",
+          "claim_ids": [
+            "CLM-VF-FEATURES",
+            "CLM-VT-FEATURES"
+          ]
+        },
+        {
+          "caption": "Ритм спокойный, но посмотрите на QT. Измерьте его и вспомните, чем опасно удлинение.",
+          "case_id": "case-ptbxl-320",
+          "claim_ids": [
+            "CLM-QT-NORMAL",
+            "CLM-PVT-TDP"
+          ]
+        },
+        {
+          "caption": "Проверьте, связаны ли зубцы P с комплексами QRS, и определите, чем поддерживается ритм желудочков.",
+          "case_id": "case-ludb-34",
+          "claim_ids": [
+            "CLM-3AVB-FEATURES",
+            "CLM-PACEMAKER-PATTERNS"
+          ]
+        },
+        {
+          "caption": "При разметке здесь отметили неправильную установку электродов. Сравните отведение I с V6, прежде чем оценивать ось.",
+          "case_id": "case-ptbxl-11641",
+          "claim_ids": [
+            "CLM-AHA1-LA-RA-SWITCH",
+            "CLM-LEAD-REVERSAL"
+          ]
+        },
+        {
+          "caption": "Изолиния дрожит из-за мышц. Найдите отведение, где зубцы P всё же видны, и определите ритм по нему.",
+          "case_id": "case-ptbxl-1528",
+          "claim_ids": [
+            "CLM-MOTION-ARTIFACT",
+            "CLM-TREMOR-AF-MIMIC"
+          ]
+        }
+      ],
+      "level": 5,
+      "module_id": "L5-M2",
+      "order": 10,
+      "practice_case_ids": [
+        "case-vfdb-426",
+        "case-ptbxl-320",
+        "case-ludb-34",
+        "case-ptbxl-11944",
+        "case-mitbih-208",
+        "case-qtdb-sel233",
+        "case-ptbxl-11641",
+        "case-ptbxl-1528",
+        "case-ecgfrag-418c-vttpd-431s"
+      ],
+      "quiz": [
+        {
+          "claim_ids": [
+            "CLM-VF-FEATURES",
+            "CLM-VF-SIGNIFICANCE"
+          ],
+          "correct_ids": [
+            "A",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-VF"
+          ],
+          "explanation": "Комплексы не различимы, а по мере истощения миокарда волны становятся мельче. Узкие QRS и зубцы P исключают этот ритм.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Хаотичные волны без различимых P, QRS и T"
+            },
+            {
+              "id": "B",
+              "text": "Регулярная тахикардия с узкими QRS"
+            },
+            {
+              "id": "C",
+              "text": "Со временем высота волн уменьшается"
+            },
+            {
+              "id": "D",
+              "text": "Перед каждым QRS есть зубец P"
+            }
+          ],
+          "prompt": "Какое описание соответствует фибрилляции желудочков?",
+          "question_id": "L5-M2-Q1",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-LEAD-REVERSAL",
+            "CLM-AHA1-LA-RA-SWITCH"
+          ],
+          "correct_ids": [
+            "A",
+            "B",
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-LEAD-REVERSAL"
+          ],
+          "explanation": "Меняются местами также aVL и aVR. Грудные отведения остаются прежними, поэтому I перестаёт быть похожим на V6.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Отведение I переворачивается"
+            },
+            {
+              "id": "B",
+              "text": "II и III меняются местами"
+            },
+            {
+              "id": "C",
+              "text": "aVF не меняется"
+            },
+            {
+              "id": "D",
+              "text": "Все грудные отведения исчезают"
+            }
+          ],
+          "prompt": "Что происходит, если перепутать электроды правой и левой руки?",
+          "question_id": "L5-M2-Q2",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-MOTION-ARTIFACT",
+            "CLM-TREMOR-AF-MIMIC"
+          ],
+          "correct_ids": [
+            "A",
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-TREMOR-ARTIFACT",
+            "CRIT-AF"
+          ],
+          "explanation": "Помеха меняет изолинию, но не сам ритм: промежутки RR остаются прежними, а зубцы P обычно удаётся найти хотя бы в одном отведении.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Изолиния покрывается нерегулярными колебаниями"
+            },
+            {
+              "id": "B",
+              "text": "Зубцы P теряются среди помех"
+            },
+            {
+              "id": "C",
+              "text": "Промежутки RR всегда становятся нерегулярными"
+            },
+            {
+              "id": "D",
+              "text": "Появляется дельта-волна"
+            }
+          ],
+          "prompt": "Почему дрожь мышц принимают за фибрилляцию предсердий?",
+          "question_id": "L5-M2-Q3",
+          "type": "multi_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-ANEURYSM-VS-STEMI"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-ANEURYSM",
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "При аневризме подъём ST постоянен и сочетается со сформированным Q. Нарастающий подъём и реципрокная депрессия говорят о новом инфаркте.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Измерить PR"
+            },
+            {
+              "id": "B",
+              "text": "Посмотреть на зубец U"
+            },
+            {
+              "id": "C",
+              "text": "Определить ось"
+            },
+            {
+              "id": "D",
+              "text": "Сравнить с прежними записями: при аневризме картина не меняется"
+            }
+          ],
+          "prompt": "Как отличить аневризму желудочка от нового инфаркта?",
+          "question_id": "L5-M2-Q4",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-UDMI4-SERIAL-ECG"
+          ],
+          "correct_ids": [
+            "C"
+          ],
+          "criteria_ids": [
+            "CRIT-STE-THRESHOLD"
+          ],
+          "explanation": "Повторные записи в первые 1–2 часа показывают динамику, но только если электроды остаются на месте.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Через сутки"
+            },
+            {
+              "id": "B",
+              "text": "Сразу, но с другими точками электродов"
+            },
+            {
+              "id": "C",
+              "text": "Через 15–30 минут, не меняя положения электродов"
+            },
+            {
+              "id": "D",
+              "text": "Снимать больше не нужно"
+            }
+          ],
+          "prompt": "Боль продолжается, первая запись неясна. Как снимать следующие?",
+          "question_id": "L5-M2-Q5",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-TDP-SHORT-RUNS",
+            "CLM-PVT-TDP"
+          ],
+          "correct_ids": [
+            "B"
+          ],
+          "criteria_ids": [
+            "CRIT-TDP"
+          ],
+          "explanation": "При коротком приступе или записи в одном отведении вращение может не проявиться. Решает удлинённый QT вне приступа.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Да, без вращения диагноз невозможен"
+            },
+            {
+              "id": "B",
+              "text": "Нет: в коротком эпизоде оно бывает незаметно, нужно измерить QT"
+            },
+            {
+              "id": "C",
+              "text": "Да, если запись сделана в одном отведении"
+            },
+            {
+              "id": "D",
+              "text": "Да, если приступ прошёл сам"
+            }
+          ],
+          "prompt": "Короткий приступ полиморфной желудочковой тахикардии, «вращения» QRS не видно. Можно ли исключить «пируэт»?",
+          "question_id": "L5-M2-Q6",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA1-PRECORDIAL-SWITCH",
+            "CLM-UDMI4-NEW-Q-ARTEFACT"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-LEAD-REVERSAL",
+            "CRIT-PRWP"
+          ],
+          "explanation": "Перестановка электродов имитирует инфаркт, но нарушает ход не только R, но и P с T. Запись повторяют с правильным наложением.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Перепутаны грудные электроды"
+            },
+            {
+              "id": "B",
+              "text": "Переднеперегородочный инфаркт доказан"
+            },
+            {
+              "id": "C",
+              "text": "Синоатриальная блокада"
+            },
+            {
+              "id": "D",
+              "text": "Предвозбуждение"
+            }
+          ],
+          "prompt": "Рост R от V1 к V3 нарушен, и так же странно меняются P и T. Что вероятнее?",
+          "question_id": "L5-M2-Q7",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RU-VA-VT-DURATION"
+          ],
+          "correct_ids": [
+            "A"
+          ],
+          "criteria_ids": [
+            "CRIT-VT"
+          ],
+          "explanation": "Граница — 30 секунд: длительность 30 секунд или больше либо необходимость вмешательства означает устойчивую тахикардию.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Устойчивая"
+            },
+            {
+              "id": "B",
+              "text": "Неустойчивая"
+            },
+            {
+              "id": "C",
+              "text": "Ускоренный желудочковый ритм"
+            },
+            {
+              "id": "D",
+              "text": "Парная экстрасистола"
+            }
+          ],
+          "prompt": "Желудочковая тахикардия длилась 40 секунд. Как её назвать?",
+          "question_id": "L5-M2-Q8",
+          "type": "single_choice"
+        },
+        {
+          "claim_ids": [
+            "CLM-RU-VA-BRUGADA-PHENOCOPY",
+            "CLM-BRUGADA-CLINICAL"
+          ],
+          "correct_ids": [
+            "D"
+          ],
+          "criteria_ids": [
+            "CRIT-BRUGADA-TYPE1"
+          ],
+          "explanation": "Похожую картину дают острый коронарный синдром, тромбоэмболия и перикардит. Для самого синдрома нужны ещё и клинические признаки.",
+          "options": [
+            {
+              "id": "A",
+              "text": "Сразу поставить синдром Бругада"
+            },
+            {
+              "id": "B",
+              "text": "Считать вариантом нормы"
+            },
+            {
+              "id": "C",
+              "text": "Измерить только частоту"
+            },
+            {
+              "id": "D",
+              "text": "Исключить временные причины, например острый коронарный синдром"
+            }
+          ],
+          "prompt": "Записали картину Бругада типа 1 у пациента с острой болью в груди. Что сделать сначала?",
+          "question_id": "L5-M2-Q9",
+          "type": "single_choice"
+        }
+      ],
+      "summary": "Что требует действий в первые минуты, зачем сравнивать записи и как не принять помеху или перепутанные провода за болезнь.",
+      "theory": [
+        {
+          "claim_ids": [
+            "CLM-PVT-TDP",
+            "CLM-RU-VA-VT-DURATION",
+            "CLM-TDP-MECHANISM",
+            "CLM-TDP-SHORT-RUNS",
+            "CLM-TDP-SIGNIFICANCE",
+            "CLM-VF-FEATURES",
+            "CLM-VF-SIGNIFICANCE",
+            "CLM-VT-SIGNIFICANCE"
+          ],
+          "heading": "Ритмы, требующие немедленной помощи",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-VF-FEATURES",
+                "CLM-VF-SIGNIFICANCE"
+              ],
+              "text": "Фибрилляция желудочков — это остановка кровообращения. На записи только хаотичные волны разной высоты, без P, QRS и T. Со временем волны становятся мельче, и ритм легко принять за асистолию. Без немедленной реанимации он смертелен."
+            },
+            {
+              "claim_ids": [
+                "CLM-VT-SIGNIFICANCE",
+                "CLM-RU-VA-VT-DURATION"
+              ],
+              "text": "Желудочковая тахикардия может быстро обрушить давление и перейти в фибрилляцию, поэтому действий требует любая. Если она длится 30 секунд или требует вмешательства, её называют устойчивой, если короче и прекращается сама — неустойчивой."
+            },
+            {
+              "claim_ids": [
+                "CLM-PVT-TDP",
+                "CLM-TDP-MECHANISM",
+                "CLM-TDP-SIGNIFICANCE",
+                "CLM-TDP-SHORT-RUNS"
+              ],
+              "text": "При «пируэте» смотрят на QT вне приступа. Приступ начинается, когда экстрасистола попадает на зубец T, часто быстро проходит, но может перейти в фибрилляцию. В коротком эпизоде или в одном отведении «вращения» QRS может быть не видно."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-3AVB-SIGNIFICANCE",
+            "CLM-ALTERNANS-TRIAD",
+            "CLM-BRUGADA-CLINICAL",
+            "CLM-BRUGADA-TYPE1",
+            "CLM-ESC-ACS-REPEAT-ECG",
+            "CLM-ESC-ACS-STE-CRIT",
+            "CLM-RU-VA-BRUGADA-PHENOCOPY",
+            "CLM-TAMPONADE-URGENT"
+          ],
+          "heading": "Другие неотложные картины",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-ESC-ACS-STE-CRIT",
+                "CLM-ESC-ACS-REPEAT-ECG"
+              ],
+              "text": "Новый подъём ST в двух смежных отведениях выше порога говорит об острой закрытой коронарной артерии. ЭКГ снимают сразу при первом контакте с медиками и расшифровывают в течение 10 минут."
+            },
+            {
+              "claim_ids": [
+                "CLM-3AVB-SIGNIFICANCE",
+                "CLM-ALTERNANS-TRIAD",
+                "CLM-TAMPONADE-URGENT"
+              ],
+              "text": "Полная АВ-блокада опасна остановкой желудочков и требует срочной госпитализации. Низкая амплитуда, тахикардия и чередование высоты QRS вместе заставляют немедленно искать тампонаду."
+            },
+            {
+              "claim_ids": [
+                "CLM-BRUGADA-TYPE1",
+                "CLM-BRUGADA-CLINICAL",
+                "CLM-RU-VA-BRUGADA-PHENOCOPY"
+              ],
+              "text": "Картина Бругада типа 1 угрожает внезапной аритмией, но похожие изменения бывают и преходящими: при остром коронарном синдроме, тромбоэмболии, перикардите. Поэтому сначала исключают временные причины."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-ANEURYSM-VS-STEMI",
+            "CLM-UDMI4-SERIAL-ECG"
+          ],
+          "heading": "Сравнение записей",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-ANEURYSM-VS-STEMI",
+                "CLM-UDMI4-SERIAL-ECG"
+              ],
+              "text": "При остром инфаркте подъём ST от записи к записи растёт или быстро уменьшается после восстановления кровотока, а при аневризме картина одинакова. Поэтому прежняя ЭКГ часто ценнее ещё одного измерения."
+            },
+            {
+              "claim_ids": [
+                "CLM-UDMI4-SERIAL-ECG"
+              ],
+              "text": "Если первая запись неясна, а боль продолжается, ЭКГ повторяют через 15–30 минут. Электроды при этом не переставляют, иначе запись изменится из-за них."
+            }
+          ]
+        },
+        {
+          "claim_ids": [
+            "CLM-AHA1-LA-RA-SWITCH",
+            "CLM-AHA1-PRECORDIAL-SWITCH",
+            "CLM-LEAD-REVERSAL",
+            "CLM-MOTION-ARTIFACT",
+            "CLM-TREMOR-AF-MIMIC"
+          ],
+          "heading": "Ошибки записи",
+          "paragraphs": [
+            {
+              "claim_ids": [
+                "CLM-LEAD-REVERSAL",
+                "CLM-AHA1-LA-RA-SWITCH"
+              ],
+              "text": "Если перепутаны электроды рук, отведение I переворачивается, II и III меняются местами, aVL и aVR тоже, а aVF и грудные отведения не меняются. Подсказка — I не похоже на V6, хотя обычно P и QRS в них направлены одинаково."
+            },
+            {
+              "claim_ids": [
+                "CLM-AHA1-PRECORDIAL-SWITCH"
+              ],
+              "text": "Перепутанные грудные электроды нарушают плавный рост R и имитируют переднеперегородочный инфаркт. Выдают ошибку зубцы P и T: их ход от отведения к отведению тоже нарушен."
+            },
+            {
+              "claim_ids": [
+                "CLM-MOTION-ARTIFACT",
+                "CLM-TREMOR-AF-MIMIC"
+              ],
+              "text": "Дрожь мышц даёт частые мелкие колебания и может выглядеть как фибрилляция предсердий. Если промежутки RR при этом одинаковы, поищите зубцы P во всех отведениях: хотя бы в одном они обычно видны."
+            }
+          ]
+        }
+      ],
+      "title": "Неотложные состояния, динамика и артефакты"
+    }
+  ],
+  "schema_version": "1.0.0",
+  "title": "Образовательная программа по ЭКГ"
+}

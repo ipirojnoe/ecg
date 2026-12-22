@@ -1,0 +1,3310 @@
+{
+  "claims": [
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a general definition of AV block without ECG thresholds; grade-specific criteria must come from the classification.",
+      "claim_id": "CLM-RU-BRADY-AVB-DEF",
+      "end": null,
+      "locator": "Раздел 1.1 «Определение заболевания или состояния»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Предсердножелудочковая блокада (ПЖБ) - частичное или полное прерывание проведения импульса от предсердий к желудочкам.",
+      "supports_ru": "Общее определение АВ-блокады: частичное или полное прерывание проведения от предсердий к желудочкам.",
+      "taxonomy_ids": [
+        "DX-042",
+        "DX-043",
+        "DX-044",
+        "DX-045",
+        "DX-046",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a clinical-electrophysiological definition of sinus node dysfunction, not an ECG criterion for any single finding.",
+      "claim_id": "CLM-RU-BRADY-SND-DEF",
+      "end": "регулярное проведение автоматических импульсов к предсердиям.",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Дисфункция синусового узла (ДСУ) - состояние, когда частота сокращений предсердий не соответствует физиологическим потребностям.",
+      "supports_ru": "Определение дисфункции синусового узла: недостаточная частота предсердий, нарушение автоматизма и синоатриального проведения — основа синусовой брадикардии, остановки синусового узла и синоатриальной блокады.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-007",
+        "DX-008"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a physiological statement; it does not by itself distinguish vagal from structural block on a single ECG.",
+      "claim_id": "CLM-RU-BRADY-AUTONOMIC-AV-CONDUCTION",
+      "end": "улучшает проведение по системе Гиса - Пуркинье.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "На проведение импульсов по ПСС также оказывает существенное влияние автономная нервная система:",
+      "supports_ru": "Парасимпатическая система угнетает проведение именно в АВ-узле, не влияя на внутрижелудочковое проведение, — основа вагусной (функциональной) АВ-блокады I степени и Мобитц I.",
+      "taxonomy_ids": [
+        "DX-042",
+        "DX-043"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a classification by sinoatrial conduction; SA block of first degree is invisible on the surface ECG and third degree is hard to distinguish from sinus arrest.",
+      "claim_id": "CLM-RU-BRADY-SA-BLOCK-GRADES",
+      "end": "полная блокада СП проведения с отсутствием возбуждений предсердий из СПУ,",
+      "locator": "Раздел 1.5 «Классификация», дисфункция синусового узла",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "- СПБ I степени (удлинение времени СП проведения)",
+      "supports_ru": "Классификация синоатриальной блокады: I степень, II степень типа I и II, далеко зашедшая и III степень (отсутствие возбуждения предсердий из синусового узла).",
+      "taxonomy_ids": [
+        "DX-008",
+        "DX-007"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a verbal definition without the numeric PR-interval threshold (over 200 ms in adults), which must be cited from another source.",
+      "claim_id": "CLM-RU-BRADY-AVB-1-DEF",
+      "end": null,
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "ПЖБ I степени - замедление проведения импульса от предсердий к желудочкам с проведением каждого импульса.",
+      "supports_ru": "АВ-блокада I степени: замедление АВ-проведения при проведении каждого предсердного импульса (каждый зубец P сопровождается QRS).",
+      "taxonomy_ids": [
+        "DX-042"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a general definition; the subtype is decided by the behaviour of the PR interval before the blocked P wave.",
+      "claim_id": "CLM-RU-BRADY-AVB-2-DEF",
+      "end": null,
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "ПЖБ II степени - периодические прерывания проведения предсердных импульсов на желудочки. Она имеет три разновидности:",
+      "supports_ru": "АВ-блокада II степени: периодическое непроведение предсердных импульсов на желудочки (выпадение QRS после зубца P); три разновидности.",
+      "taxonomy_ids": [
+        "DX-043",
+        "DX-044",
+        "DX-045",
+        "DX-046"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a verbal definition; atypical Wenckebach periods and 2:1 conduction cannot be classified by this rule alone.",
+      "claim_id": "CLM-RU-BRADY-MOBITZ1-DEF",
+      "end": null,
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Мобитц тип I - блокирование импульса с предшествующим прогрессивным замедлением проведения от предсердий к желудочкам (периодика Венкебаха)",
+      "supports_ru": "Мобитц I: выпадение проведения после прогрессивного удлинения АВ-проведения (интервала PQ) — периодика Венкебаха.",
+      "taxonomy_ids": [
+        "DX-043"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a verbal definition; it requires at least two consecutively conducted beats before the blocked P wave and cannot be applied to 2:1 block.",
+      "claim_id": "CLM-RU-BRADY-MOBITZ2-DEF",
+      "end": null,
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Мобитц тип II - блокирование импульса без предшествующего удлинения времени предсердно-желудочкового проведения",
+      "supports_ru": "Мобитц II: выпадение проведения без предшествующего удлинения интервала PQ (постоянный PQ в проведённых комплексах).",
+      "taxonomy_ids": [
+        "DX-044"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the guideline groups 2:1 block with advanced block; other sources treat 2:1 as a separate, unclassifiable second-degree pattern.",
+      "claim_id": "CLM-RU-BRADY-ADVANCED-AVB-DEF",
+      "end": null,
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Далеко зашедшая ПЖБ II степени - блокирование каждого второго или нескольких подряд предсердных импульсов.",
+      "supports_ru": "Далеко зашедшая (высокой степени) АВ-блокада: блокирование каждого второго (2:1) или нескольких подряд предсердных импульсов.",
+      "taxonomy_ids": [
+        "DX-046",
+        "DX-045"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; AV dissociation is also seen without complete block (for example, with an accelerated subsidiary rhythm), so dissociation alone does not prove third-degree block.",
+      "claim_id": "CLM-RU-BRADY-AVB-3-DEF",
+      "end": null,
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "ПЖБ III степени - полная блокада проведения предсердных импульсов на желудочки с развитием полной предсердно-желудочковой диссоциации.",
+      "supports_ru": "Полная АВ-блокада: ни один предсердный импульс не проводится на желудочки, развивается полная АВ-диссоциация (зубцы P и QRS независимы).",
+      "taxonomy_ids": [
+        "DX-047",
+        "DX-053"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the level of block is anatomical and is confirmed precisely only by intracardiac study; the surface ECG gives indirect clues.",
+      "claim_id": "CLM-RU-BRADY-AVB-LEVEL",
+      "end": "на уровне ветвления ножек пучка Гиса - инфрагисиальные.",
+      "locator": "Раздел 1.5 «Классификация», предсердно-желудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "3. По локализации нарушений проведения в АВС выделяют:",
+      "supports_ru": "Классификация АВ-блокад по уровню: внутрипредсердная, в АВ-узле, интрагисиальная и инфрагисиальная.",
+      "taxonomy_ids": [
+        "DX-042",
+        "DX-043",
+        "DX-044",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a classification list only; it gives no QRS-duration or morphology criteria for these blocks.",
+      "claim_id": "CLM-RU-BRADY-FASCICULAR-CLASS",
+      "end": "БПНПГ в сочетании с ЗНФБ и блокада левой ножки пучка Гиса (БЛНПГ),",
+      "locator": "Раздел 1.5 «Классификация», внутрижелудочковые блокады",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "4. Изолированные блокады разветвлений пучка Гиса обозначают как фасцикулярные (пучковые) блокады:",
+      "supports_ru": "Классификация внутрижелудочковых блокад: блокада правой ножки, передневерхняя и задненижняя фасцикулярные блокады, двухпучковые блокады, включая блокаду левой ножки.",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-072",
+        "DX-074"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a general diagnostic principle; it links the diagnosis to documented ECG findings together with symptoms but lists no specific criteria.",
+      "claim_id": "CLM-RU-BRADY-DX-CRITERIA",
+      "end": "в сочетании с клинической симптоматикой.",
+      "locator": "Раздел 2 «Диагностика», критерии установления диагноза",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Диагноз БА и нарушений проводимости устанавливается в соответствии с классификациями, представленными в разделе 1.5.",
+      "supports_ru": "Диагноз брадиаритмии и нарушения проводимости ставится по классификации раздела 1.5 при документальном подтверждении на ЭКГ или длительном мониторировании ЭКГ.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-007",
+        "DX-008",
+        "DX-042",
+        "DX-043",
+        "DX-044",
+        "DX-046",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a rule for wording the clinical diagnosis; it contains no ECG measurement criteria.",
+      "claim_id": "CLM-RU-BRADY-DX-FORMULATION",
+      "end": "• ДСУ. СПБ II степени тип II.",
+      "locator": "Раздел 2 «Диагностика», принципы формулировки диагноза",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "При нарушениях СПУ: указывается основное состояние - ДСУ, разновидность дисфункции:",
+      "supports_ru": "Формулировка заключения при дисфункции синусового узла: синусовая брадикардия, отказ синусового узла, синоатриальная блокада с указанием степени.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-007",
+        "DX-008"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; an indication statement for the resting ECG; intermittent bradyarrhythmias may be absent from a single recording.",
+      "claim_id": "CLM-RU-BRADY-ECG-12-LEAD",
+      "end": "процессов реполяризации миокарда желудочков.",
+      "locator": "Раздел 2.4.1 «Электрокардиография»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Электрокардиографическое исследование в покое с использованием 12 стандартных отведений показано всем пациентам с имеющимися или предполагаемыми БА.",
+      "supports_ru": "ЭКГ в 12 отведениях в покое показана всем пациентам с брадиаритмией и даёт сведения о частоте ритма, АВ- и внутрижелудочковом проведении даже вне эпизода аритмии.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-042",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; these limits apply to long-term ECG monitoring in adults; they are lower bounds of normal, not the 60/min definition of sinus bradycardia on a resting ECG.",
+      "claim_id": "CLM-RU-BRADY-PHYSIOLOGICAL-SINUS-BRADY",
+      "end": "ночью -35 имп/мин и не зависит от пола и возраста.",
+      "locator": "Раздел 2.4.2 «Мониторинг электрокардиографических данных», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Физиологическая синусовая брадикардия может наблюдаться в дневное время суток в состоянии покоя",
+      "supports_ru": "Физиологическая синусовая брадикардия: нижняя граница нормы частоты синусового ритма в покое днём 40 имп/мин, ночью 35 имп/мин.",
+      "taxonomy_ids": [
+        "DX-003"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the judgement requires symptoms and exercise response, which a single ECG cannot provide.",
+      "claim_id": "CLM-RU-BRADY-ATHLETE-BRADY",
+      "end": "адекватный прирост частоты синусового ритма в ответ на физическую нагрузку.",
+      "locator": "Раздел 2.4.2 «Мониторинг электрокардиографических данных», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Часто у спортсменов высокой квалификации, а также у лиц тяжелого физического труда",
+      "supports_ru": "Брадикардия ниже нормальных пределов у спортсменов считается нормой, только если она бессимптомна и частота синусового ритма адекватно растёт при нагрузке.",
+      "taxonomy_ids": [
+        "DX-003"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the exercise and atropine criteria need testing beyond the resting ECG; narrow QRS alone does not exclude infranodal disease.",
+      "claim_id": "CLM-RU-BRADY-FUNCTIONAL-1AVB",
+      "end": "указывают на функциональный характер нарушения.",
+      "locator": "Раздел 2.4.2 «Мониторинг электрокардиографических данных», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "У здоровых лиц транзиторное развитие ПЖБ I степени не является редкостью.",
+      "supports_ru": "АВ-блокада I степени у здоровых нередка; узкие QRS и исчезновение блокады при нагрузке или атропиновой пробе указывают на её функциональный характер.",
+      "taxonomy_ids": [
+        "DX-042"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; applies to transient nocturnal block in young healthy people and athletes, not to daytime or symptomatic block.",
+      "claim_id": "CLM-RU-BRADY-NOCTURNAL-MOBITZ1",
+      "end": "Прогноз при этом абсолютно благоприятен.",
+      "locator": "Раздел 2.4.2 «Мониторинг электрокардиографических данных», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "В преходящей форме ночью во сне ПЖБ II степени тип I может регистрироваться у молодых здоровых лиц",
+      "supports_ru": "Преходящая ночная АВ-блокада II степени Мобитц I у молодых здоровых лиц и спортсменов прогностически благоприятна.",
+      "taxonomy_ids": [
+        "DX-043"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; refers to nocturnal findings, mostly in young people and athletes; daytime or symptomatic findings need separate assessment.",
+      "claim_id": "CLM-RU-BRADY-NOCTURNAL-BRADYARRHYTHMIAS",
+      "end": "бессимптомные события, которые не требуют вмешательства.",
+      "locator": "Раздел 2.4.4 «Диагностика брадиаритмий и ночного апноэ»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Синусовая брадикардия является наиболее часто встречающейся БА во время сна.",
+      "supports_ru": "Во сне чаще всего встречается синусовая брадикардия; синус-арест, синоатриальные блокады, АВ-блокады любой степени и ритм из АВ-соединения также возможны и обычно физиологичны.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-007",
+        "DX-008",
+        "DX-021",
+        "DX-042",
+        "DX-043"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; the 3-second threshold applies to the carotid sinus massage test, not to spontaneous pauses on a routine ECG.",
+      "claim_id": "CLM-RU-BRADY-CAROTID-SINUS-PAUSE",
+      "end": "(кардиоингибиторный вариант ответа).",
+      "locator": "Раздел 2.5.3 «Массаж каротидного синуса», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "При этом диагностическое значение имеет синусовая пауза продолжительностью более 3 секунд",
+      "supports_ru": "При пробе с массажем каротидного синуса диагностически значима синусовая пауза более 3 секунд (кардиоингибиторный ответ).",
+      "taxonomy_ids": [
+        "DX-007",
+        "DX-003"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; criteria of a pharmacological test, not of the resting ECG; applies to asymptomatic patients being tested.",
+      "claim_id": "CLM-RU-BRADY-ATROPINE-TEST",
+      "end": "указывает на их вагусную природу и локализацию нарушения на уровне ПЖУ.",
+      "locator": "Раздел 2.5.4 «Медикаментозные тесты», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Увеличение частоты синусового ритма более чем на 25% от исходной или более 90 имп/мин",
+      "supports_ru": "Атропиновая проба: прирост синусового ритма более 25% или выше 90 имп/мин указывает на вагусную природу брадикардии; исчезновение АВ-блокады — на вагусный генез и уровень АВ-узла.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-042"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a conceptual model only; no QRS criteria for bundle branch or fascicular blocks are given.",
+      "claim_id": "CLM-RU-BRADY-ECG-FASCICLES",
+      "end": "передней и задней ветвей левой ножки и правой ножки пучка Гиса.",
+      "locator": "Раздел 2.5.7 «Внутрисердечное электрофизиологическое исследование», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Согласно электрокардиографической классификации, проводящая система желудочков состоит из трех пучков:",
+      "supports_ru": "Трёхпучковая модель внутрижелудочковой проводящей системы (правая ножка, передняя и задняя ветви левой ножки) — основа ЭКГ-классификации блокад ножек и ветвей.",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-072",
+        "DX-074"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a prognostic ECG warning sign; the guideline does not define the morphology criteria of each bundle branch block.",
+      "claim_id": "CLM-RU-BRADY-ALTERNATING-BBB",
+      "end": "с редким или отсутствием желудочкового ответа.",
+      "locator": "Раздел 3.3.3 «Кардиостимуляция при нарушениях проводимости», комментарии",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Чередующаяся блокада ветвей (комплексы QRS с чередующимися морфологиями ЛНПГ и ПНПГ)",
+      "supports_ru": "Альтернирующая блокада ножек (чередование морфологии QRS блокады левой и правой ножек) указывает на высокий риск внезапной полной АВ-блокады.",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-074",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; context is patient selection for resynchronisation therapy; the description is brief and not a full diagnostic definition.",
+      "claim_id": "CLM-RU-BRADY-MASKED-BBB",
+      "end": "в сочетании с отклонением электрической оси влево.",
+      "locator": "Раздел 3.3.4 «Имплантация трехкамерного электрокардиостимулятора»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Пациенты с БПНПГ не получают положительного эффекта от СРТ [543], если у них нет так называемой маскированной БЛНПГ",
+      "supports_ru": "Маскированная блокада: на фоне блокады правой ножки широкий двугорбый, иногда зазубренный зубец R в I и aVL с отклонением электрической оси влево.",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-072"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; explains pacing-mode nomenclature only; the ECG appearance of each mode is not described.",
+      "claim_id": "CLM-RU-BRADY-NBG-CODE",
+      "end": "VVIR, DDDR (адаптация по частоте).",
+      "locator": "Раздел 3.6 «Выбор режимов кардиостимуляции»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Как правило, используют первые 3 буквы, а буква R (IV позиция)",
+      "supports_ru": "Код режима стимуляции: обычно используют первые три буквы кода NBG, четвёртая буква R обозначает частотную адаптацию (VVIR, DDDR).",
+      "taxonomy_ids": [
+        "DX-035",
+        "DX-038"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a simplified patient-information text; it does not describe ECG features such as spike position or escape interval.",
+      "claim_id": "CLM-RU-BRADY-DEMAND-PACING-PRINCIPLE",
+      "end": "Электрический импульс стимулирует сердцебиение.",
+      "locator": "Приложение В «Информация для пациента», «Как работает кардиостимулятор?»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "СТИМУЛЯЦИЯ: Кардиостимулятор передает электрический импульс в сердце через электрод, когда собственный ритм сердца замедлен или прерывается.",
+      "supports_ru": "Принцип стимуляции по требованию: стимул наносится при замедлении или прерывании собственного ритма и не наносится, когда стимулятор воспринимает собственную активность.",
+      "taxonomy_ids": [
+        "DX-035",
+        "DX-034"
+      ]
+    },
+    {
+      "applicability_limits": "Russian Ministry of Health 2025 guideline for adult bradyarrhythmias; a simplified patient-information text; it does not describe ECG features such as spike position or escape interval.",
+      "claim_id": "CLM-RU-BRADY-DEMAND-SENSING-PRINCIPLE",
+      "end": "он не отправляет стимулирующий сигнал.",
+      "locator": "Приложение В «Информация для пациента», «Как работает кардиостимулятор?»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Кардиостимулятор также «чувствует» (контролирует) естественную электрическую активность сердца.",
+      "supports_ru": "Принцип работы по требованию: при регистрации собственного ритма стимулятор не наносит стимул (ингибиция).",
+      "taxonomy_ids": [
+        "DX-035",
+        "DX-034"
+      ]
+    },
+    {
+      "applicability_limits": "General definition only; the sentence naming aberrant conduction is split by the journal page layout, so no ECG criteria for aberrancy are given here.",
+      "claim_id": "CLM-AHA3-IVCD-DEF",
+      "end": "in which case",
+      "locator": "Part III: Introduction (definition of intraventricular conduction disturbances)",
+      "source_id": "aha-2009-part3",
+      "start": "The term intraventricular conduction disturbances refers to",
+      "supports_ru": "Определение нарушений внутрижелудочкового проведения: изменение формы и/или продолжительности комплекса QRS; они могут быть постоянными или частотозависимыми, органическими или функциональными (приход наджелудочкового импульса в относительный рефрактерный период).",
+      "taxonomy_ids": [
+        "DX-076",
+        "DX-077"
+      ]
+    },
+    {
+      "applicability_limits": "Terminology and mechanism only; it gives no ECG criteria to tell aberrancy from ventricular ectopy.",
+      "claim_id": "CLM-AHA3-ABERRANCY-PREEXC",
+      "end": "resulting in ventric-ular preexcitation.",
+      "locator": "Part III: Introduction",
+      "source_id": "aha-2009-part3",
+      "start": "the term aberrant ventricular conduction is applied.",
+      "supports_ru": "Функциональное нарушение проведения наджелудочкового импульса называют аберрантным желудочковым проведением; дополнительные предсердно-желудочковые соединения в обход АВ-узла вызывают предвозбуждение желудочков.",
+      "taxonomy_ids": [
+        "DX-077",
+        "DX-049"
+      ]
+    },
+    {
+      "applicability_limits": "Thresholds depend on measurement method (global vs single-lead), age and sex; the committee calls them provisional.",
+      "claim_id": "CLM-AHA3-QRS-NORMAL",
+      "end": "be regarded as abnormal.",
+      "locator": "Part III: Normal QRS duration",
+      "source_id": "aha-2009-part3",
+      "start": "In children less than 4 years of age, a QRS duration of 90 ms or more",
+      "supports_ru": "Нормальная продолжительность комплекса QRS: у взрослых мужчин до 110 мс; продолжительность более 110 мс у лиц старше 16 лет считается патологической; для детей — возрастные пороги 90 и 100 мс.",
+      "taxonomy_ids": [
+        "EXT-04",
+        "EXT-18",
+        "DX-076"
+      ]
+    },
+    {
+      "applicability_limits": "Definition only; thresholds are given in the specific conduction-block criteria.",
+      "claim_id": "CLM-AHA3-RPEAK-TIME",
+      "end": "intrinsicoid deflection)",
+      "locator": "Part III: Review of prior recommendations",
+      "source_id": "aha-2009-part3",
+      "start": "R-wave peak time (defined as the interval from the onset",
+      "supports_ru": "Определение времени внутреннего отклонения (времени пика R): интервал от начала комплекса QRS до вершины зубца R; термин предпочтителен вместо «внутреннее отклонение».",
+      "taxonomy_ids": [
+        "EXT-04"
+      ]
+    },
+    {
+      "applicability_limits": "Conceptual definition; age-specific normal ranges are given in the statement's table.",
+      "claim_id": "CLM-AHA3-AXIS-DEF",
+      "end": "It shifts to the left with increasing age.",
+      "locator": "Part III: Mean frontal plane axis",
+      "source_id": "aha-2009-part3",
+      "start": "The mean frontal plane electrical axis, determined by",
+      "supports_ru": "Средняя электрическая ось во фронтальной плоскости определяется по вектору максимального (преобладающего) отклонения QRS, зависит от возраста и телосложения и с возрастом смещается влево.",
+      "taxonomy_ids": [
+        "EXT-07"
+      ]
+    },
+    {
+      "applicability_limits": "Adult thresholds only; children normally have a more rightward axis.",
+      "claim_id": "CLM-AHA3-AXIS-RAD",
+      "end": "the axis is said to be indeterminate.",
+      "locator": "Part III: Mean frontal plane axis (adults)",
+      "source_id": "aha-2009-part3",
+      "start": "Moderate right-axis deviation in adults is from 90° to 120°",
+      "supports_ru": "У взрослых умеренное отклонение оси вправо — от +90° до +120°, выраженное — от +120° до +180° (часто при блокаде задней ветви левой ножки); при эквифазном QRS ось считается неопределяемой.",
+      "taxonomy_ids": [
+        "DX-065",
+        "EXT-07",
+        "DX-073"
+      ]
+    },
+    {
+      "applicability_limits": "Supplements the QRS-duration and morphology criteria; ischemia interpretation in LBBB is addressed in Part VI.",
+      "claim_id": "CLM-AHA3-LBBB-RPEAK-ST",
+      "end": "are abnor-mal11,12",
+      "locator": "Part III: Complete LBBB, criteria 4-7",
+      "source_id": "aha-2009-part3",
+      "start": "4. R peak time greater than 60 ms in leads V5 and V6",
+      "supports_ru": "Полная блокада левой ножки: время пика R в V5–V6 более 60 мс; сегмент ST и зубец T обычно направлены противоположно QRS; депрессия ST и/или отрицательный T в отведениях с отрицательным QRS (отрицательная конкордантность) патологичны.",
+      "taxonomy_ids": [
+        "DX-074"
+      ]
+    },
+    {
+      "applicability_limits": "Adult thresholds; pediatric thresholds are age-specific; criteria overlap with LVH.",
+      "claim_id": "CLM-AHA3-ILBBB",
+      "end": "4. Absence of q wave in leads I, V5, and V6.",
+      "locator": "Part III: Incomplete LBBB",
+      "source_id": "aha-2009-part3",
+      "start": "Incomplete LBBB 1. QRS duration between 110 and 119 ms in adults",
+      "supports_ru": "Неполная блокада левой ножки: QRS 110–119 мс у взрослых, картина гипертрофии левого желудочка, время пика R в V4–V6 более 60 мс, отсутствие зубца q в I, V5, V6.",
+      "taxonomy_ids": [
+        "DX-075"
+      ]
+    },
+    {
+      "applicability_limits": "Diagnosis of exclusion; pediatric thresholds differ.",
+      "claim_id": "CLM-AHA3-NIVCD",
+      "end": "and vice versa.",
+      "locator": "Part III: Nonspecific or unspecified intraventricular conduction disturbance",
+      "source_id": "aha-2009-part3",
+      "start": "Nonspecific or Unspecified Intraventricular Conduction Disturbance QRS duration greater than 110 ms",
+      "supports_ru": "Неспецифическое нарушение внутрижелудочкового проведения: QRS более 110 мс у взрослых без критериев блокады правой или левой ножки; также при картине блокады правой ножки в грудных и левой — в отведениях от конечностей (и наоборот).",
+      "taxonomy_ids": [
+        "DX-076"
+      ]
+    },
+    {
+      "applicability_limits": "Requires exclusion of other causes of right-axis deviation (clinical context); pediatric use restricted.",
+      "claim_id": "CLM-AHA3-LPFB",
+      "end": "4. QRS duration less than 120 ms.",
+      "locator": "Part III: Left posterior fascicular block",
+      "source_id": "aha-2009-part3",
+      "start": "Left Posterior Fascicular Block 1. Frontal plane axis between 90° and 180° in adults.",
+      "supports_ru": "Блокада задней ветви левой ножки: ось от +90° до +180° у взрослых, rS в I и aVL, qR в III и aVF, QRS менее 120 мс; у детей — только при документированном сдвиге оси вправо.",
+      "taxonomy_ids": [
+        "DX-073",
+        "DX-065"
+      ]
+    },
+    {
+      "applicability_limits": "Criteria suggest full preexcitation; for short PR with normal QRS the quote only supplies the 120 ms PR threshold in the preexcitation context.",
+      "claim_id": "CLM-AHA3-WPW",
+      "end": "4. Secondary ST and T wave changes.",
+      "locator": "Part III: Ventricular preexcitation of Wolff-Parkinson-White type",
+      "source_id": "aha-2009-part3",
+      "start": "Whether preexcitation is full or not cannot be determined from the body surface ECG",
+      "supports_ru": "Критерии полного предвозбуждения: интервал PQ (PR) менее 120 мс у взрослых при синусовом ритме, дельта-волна, QRS более 120 мс, вторичные изменения ST-T; для темы укороченного PQ цитата задаёт порог менее 120 мс у взрослых и менее 90 мс у детей.",
+      "taxonomy_ids": [
+        "DX-049"
+      ]
+    },
+    {
+      "applicability_limits": "Reporting terminology recommendation; many Russian textbooks still use bifascicular block.",
+      "claim_id": "CLM-AHA3-TERMS-NOT-REC",
+      "end": "instead of as bifascicular, trifascicular, or multifascicular block.",
+      "locator": "Part III: Terms not recommended",
+      "source_id": "aha-2009-part3",
+      "start": "The terms atypical LBBB, bilateral bundle-branch block, bifascicular block",
+      "supports_ru": "Термины «атипичная блокада левой ножки», «двухпучковая», «трёхпучковая» блокада не рекомендуются: каждое нарушение проведения следует описывать отдельно по вовлечённым структурам (например, блокада правой ножки и блокада передней ветви).",
+      "taxonomy_ids": [
+        "DX-070",
+        "DX-072",
+        "DX-073",
+        "DX-074"
+      ]
+    },
+    {
+      "applicability_limits": "Caveat for differential diagnosis of an rSr' pattern in V1; not Brugada diagnostic criteria.",
+      "claim_id": "CLM-AHA3-BRUGADA-TERM",
+      "end": "not specific for the Brugada syndrome.",
+      "locator": "Part III: Terms not recommended",
+      "source_id": "aha-2009-part3",
+      "start": "The term Brugada pattern to describe a pattern that simulates incomplete RBBB",
+      "supports_ru": "Картина, имитирующая неполную блокаду правой ножки в V1 с изменениями сегмента ST, может соответствовать картине Бругада; она неспецифична, а сам термин не рекомендуется для автоматических заключений.",
+      "taxonomy_ids": [
+        "DX-071"
+      ]
+    },
+    {
+      "applicability_limits": "Names the criteria; numeric cut-offs are in Table 1 of the statement and vary by sex and population.",
+      "claim_id": "CLM-AHA5-LVH-SOKOLOW-CORNELL",
+      "end": "has been used.8",
+      "locator": "Part V: LVH diagnostic criteria based on QRS voltage",
+      "source_id": "aha-2009-part5",
+      "start": "Many other voltage criteria were introduced after the general acceptance",
+      "supports_ru": "Критерии гипертрофии левого желудочка по вольтажу: Соколова–Лайона (сумма SV1 и RV5 или RV6) и «корнельский вольтаж» (сумма SV3 и RaVL).",
+      "taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "applicability_limits": "Population-level accuracy; varies by criterion and patient group.",
+      "claim_id": "CLM-AHA5-LVH-ACCURACY",
+      "end": "often in the range of 85% to 90%).15",
+      "locator": "Part V: LVH diagnostic criteria based on QRS voltage",
+      "source_id": "aha-2009-part5",
+      "start": "The existence of many different criteria for diagnosing LVH makes clinical application more complex.",
+      "supports_ru": "Чувствительность ЭКГ-критериев гипертрофии левого желудочка низкая (обычно менее 50%), специфичность высокая (85–90%): отсутствие критериев не исключает гипертрофию.",
+      "taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "applicability_limits": "Age limitation of voltage criteria; children use separate age-specific standards.",
+      "claim_id": "CLM-AHA5-LVH-AGE",
+      "end": "especially problematic.",
+      "locator": "Part V: Factors influencing QRS voltage - age",
+      "source_id": "aha-2009-part5",
+      "start": "In general, the commonly used QRS voltage criteria apply to adults older than 35 years.",
+      "supports_ru": "Общепринятые вольтажные критерии гипертрофии левого желудочка применимы у взрослых старше 35 лет; у лиц 16–35 лет и у спортсменов диагноз только по вольтажу малоточен.",
+      "taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "applicability_limits": "Describes LVH-related incomplete LBBB; clinical context and other criteria still needed.",
+      "claim_id": "CLM-AHA5-LVH-ILBBB",
+      "end": "incom-plete left bundle-branch block may be observed.",
+      "locator": "Part V: The diagnostic role of QRS duration",
+      "source_id": "aha-2009-part5",
+      "start": "When the electrocardiographic pattern of LVH with wid-ened QRS is present",
+      "supports_ru": "При гипертрофии левого желудочка с уширенным QRS возможны исчезновение септального зубца Q и зазубренный восходящий отдел R; тогда обоснован диагноз сопутствующей неполной блокады левой ножки.",
+      "taxonomy_ids": [
+        "DX-078",
+        "DX-075"
+      ]
+    },
+    {
+      "applicability_limits": "ST-T changes support but do not by themselves establish LVH; ischemia must be considered clinically.",
+      "claim_id": "CLM-AHA5-LVH-STT",
+      "end": "the term \"secondary ST-T abnormalities\" is preferred.",
+      "locator": "Part V: ST-T abnormalities with LVH",
+      "source_id": "aha-2009-part5",
+      "start": "It consisted of J-point depression, upwardly convex down-sloping depression",
+      "supports_ru": "Изменения ST-T при гипертрофии левого желудочка: депрессия точки J, выпуклая кверху косонисходящая депрессия сегмента ST и асимметричная инверсия зубца T; рекомендуемый термин — «вторичные изменения ST-T».",
+      "taxonomy_ids": [
+        "DX-078"
+      ]
+    },
+    {
+      "applicability_limits": "Supporting criterion only; P-wave changes also occur without LVH.",
+      "claim_id": "CLM-AHA5-LVH-LAA-SUPPORT",
+      "end": "should only be used as a supporting criterion.",
+      "locator": "Part V: Left atrial abnormalities with LVH",
+      "source_id": "aha-2009-part5",
+      "start": "P-wave abnormalities that are known to be associated with left atrial dilatation",
+      "supports_ru": "Изменения зубца P, связанные с левым предсердием, часто сопровождают гипертрофию левого желудочка и могут быть ранним признаком гипертонического сердца, но служат лишь вспомогательным критерием.",
+      "taxonomy_ids": [
+        "DX-078",
+        "DX-060"
+      ]
+    },
+    {
+      "applicability_limits": "Supporting finding; LAD has several possible causes (age, fascicular block).",
+      "claim_id": "CLM-AHA5-LVH-LAD",
+      "end": "rather than to make the diagnosis.",
+      "locator": "Part V: Left axis deviation with LVH",
+      "source_id": "aha-2009-part5",
+      "start": "Left axis deviation may be associated with LVH.",
+      "supports_ru": "Отклонение оси влево может сопровождать гипертрофию левого желудочка, но используется лишь для поддержки диагноза, а не для его установления.",
+      "taxonomy_ids": [
+        "DX-078",
+        "DX-064"
+      ]
+    },
+    {
+      "applicability_limits": "Caveat for LVH assessment when LAFB is present.",
+      "claim_id": "CLM-AHA5-LVH-LAFB",
+      "end": "in the presence of left anterior fascicular block.32-34",
+      "locator": "Part V: LVH in the presence of left anterior fascicular block",
+      "source_id": "aha-2009-part5",
+      "start": "In left anterior fascicular block, the QRS vector shifts in a posterior and superior direction",
+      "supports_ru": "При блокаде передней ветви левой ножки зубцы R в I и aVL увеличиваются, а в V5–V6 R уменьшаются и S углубляются; амплитуда R в I и aVL ненадёжна для диагноза гипертрофии левого желудочка.",
+      "taxonomy_ids": [
+        "DX-072",
+        "DX-078"
+      ]
+    },
+    {
+      "applicability_limits": "The specific criteria (left atrial abnormality, QRS >155 ms, precordial voltage) are named in the preceding sentence, which is split by a page break.",
+      "claim_id": "CLM-AHA5-LVH-LBBB",
+      "end": "should not be attempted when LBBB is present.",
+      "locator": "Part V: LVH in the presence of left bundle-branch block",
+      "source_id": "aha-2009-part5",
+      "start": "high specificity for LVH in the presence of LBBB.",
+      "supports_ru": "При полной блокаде левой ножки диагноз гипертрофии левого желудочка возможен лишь при специфичных признаках; в остальных случаях его ставить не следует.",
+      "taxonomy_ids": [
+        "DX-078",
+        "DX-074"
+      ]
+    },
+    {
+      "applicability_limits": "Caveat about criterion performance; specific RBBB-adjusted cut-offs have modest accuracy.",
+      "claim_id": "CLM-AHA5-LVH-RBBB",
+      "end": "in the presence of RBBB.44-47",
+      "locator": "Part V: LVH in the presence of right bundle-branch block",
+      "source_id": "aha-2009-part5",
+      "start": "Right bundle-branch block (RBBB) reduces the amplitude of the S wave",
+      "supports_ru": "Блокада правой ножки уменьшает амплитуду зубца S в правых грудных отведениях и снижает чувствительность критериев гипертрофии левого желудочка; изменения левого предсердия и отклонение оси влево приобретают большее значение.",
+      "taxonomy_ids": [
+        "DX-078",
+        "DX-070"
+      ]
+    },
+    {
+      "applicability_limits": "Low sensitivity; numeric cut-offs are in Table 2 of the statement.",
+      "claim_id": "CLM-AHA5-RVH-LOW-SENS",
+      "end": "are shown in Table 2.",
+      "locator": "Part V: Right ventricular hypertrophy",
+      "source_id": "aha-2009-part5",
+      "start": "However, considerable degrees of RVH are often required",
+      "supports_ru": "Для изменения ЭКГ нужна значительная гипертрофия правого желудочка, поскольку вектор левого желудочка доминирует; критерии основаны на амплитуде R и S в I, V1, V6 и времени пика R в V1.",
+      "taxonomy_ids": [
+        "DX-079"
+      ]
+    },
+    {
+      "applicability_limits": "Mainly described in congenital heart disease.",
+      "claim_id": "CLM-AHA5-RVH-PATTERNS",
+      "end": "than as \"strain.\"",
+      "locator": "Part V: Right ventricular hypertrophy - ECG patterns",
+      "source_id": "aha-2009-part5",
+      "start": "One pattern is similar to that of incomplete RBBB, suggesting volume overload",
+      "supports_ru": "Два варианта гипертрофии правого желудочка: картина неполной блокады правой ножки (перегрузка объёмом) и высокие зубцы R в правых грудных отведениях (перегрузка давлением); оба с отклонением оси вправо и часто с депрессией ST и инверсией T в правых грудных отведениях.",
+      "taxonomy_ids": [
+        "DX-079",
+        "DX-065",
+        "DX-071"
+      ]
+    },
+    {
+      "applicability_limits": "Low limb-lead voltage is described within the COPD pattern; no numeric low-voltage threshold is given.",
+      "claim_id": "CLM-AHA5-COPD-PATTERN",
+      "end": "only if R-wave amplitude in V1 is relatively increased.",
+      "locator": "Part V: Right ventricular hypertrophy - chronic obstructive pulmonary disease",
+      "source_id": "aha-2009-part5",
+      "start": "This pattern includes low voltage in the limb leads;",
+      "supports_ru": "Картина ХОБЛ: низкий вольтаж в отведениях от конечностей, ось QRS вправо, вверх или неопределяемая, ось зубца P правее +60°, стойкие зубцы S во всех грудных отведениях, низкий R в V6; гипертрофию правого желудочка предполагают лишь при относительно высоком R в V1.",
+      "taxonomy_ids": [
+        "DX-079",
+        "DX-067",
+        "DX-065"
+      ]
+    },
+    {
+      "applicability_limits": "Requirement and caveat; clinical information is especially important for RVH.",
+      "claim_id": "CLM-AHA5-RVH-RAD-REQUIRED",
+      "end": "including a not-infrequent normal variant.",
+      "locator": "Part V: Right ventricular hypertrophy",
+      "source_id": "aha-2009-part5",
+      "start": "Right axis deviation and prominent anterior forces in the right precordial leads should be required",
+      "supports_ru": "Для ЭКГ-диагноза гипертрофии правого желудочка почти всегда требуются отклонение оси вправо и выраженные передние силы в правых грудных отведениях, хотя эти признаки бывают и при других состояниях, в том числе как вариант нормы.",
+      "taxonomy_ids": [
+        "DX-079",
+        "DX-065"
+      ]
+    },
+    {
+      "applicability_limits": "Low sensitivity; the >60 mm V2-V4 criterion is for congenital heart disease.",
+      "claim_id": "CLM-AHA5-BVH",
+      "end": "suggests the presence of LVH.",
+      "locator": "Part V: Biventricular hypertrophy",
+      "source_id": "aha-2009-part5",
+      "start": "Its recognition by ECG has a particularly low sensitivity",
+      "supports_ru": "Гипертрофия обоих желудочков: низкая чувствительность ЭКГ; при критериях гипертрофии левого желудочка на сопутствующую гипертрофию правого указывают глубокие S в V5–V6, отклонение оси вправо, высокие двухфазные R/S в нескольких отведениях, признаки изменений правого предсердия.",
+      "taxonomy_ids": [
+        "DX-080"
+      ]
+    },
+    {
+      "applicability_limits": "Adult criteria; accuracy versus imaging is limited.",
+      "claim_id": "CLM-AHA5-LAA",
+      "end": "appear to have equal value.",
+      "locator": "Part V: Left atrial abnormality",
+      "source_id": "aha-2009-part5",
+      "start": "Delay in the left atrial activation tends to cause a double-peaked or notched P wave",
+      "supports_ru": "Изменения левого предсердия: двугорбый или зазубренный зубец P; критерии — отрицательная фаза зубца P в V1 (P terminal force), продолжительность зубца P 120 мс и более, расстояние между вершинами 40 мс и более.",
+      "taxonomy_ids": [
+        "DX-060"
+      ]
+    },
+    {
+      "applicability_limits": "Adult amplitude criteria at standard calibration.",
+      "claim_id": "CLM-AHA5-RAA",
+      "end": "are supportive signs.",
+      "locator": "Part V: Right atrial abnormality",
+      "source_id": "aha-2009-part5",
+      "start": "A tall upright P wave in lead II (greater than 2.5 mm) is characteristic",
+      "supports_ru": "Изменения правого предсердия: высокий положительный зубец P во II отведении (более 2,5 мм), часто заострённый; положительная начальная фаза P в V1 или V2 1,5 мм и более; отклонение оси P вправо — вспомогательный признак.",
+      "taxonomy_ids": [
+        "DX-059"
+      ]
+    },
+    {
+      "applicability_limits": "Little evidence on accuracy of biatrial criteria.",
+      "claim_id": "CLM-AHA5-COMBINED-ATRIAL",
+      "end": "for combined atrial abnormality.",
+      "locator": "Part V: Combined atrial abnormality",
+      "source_id": "aha-2009-part5",
+      "start": "Combined atrial abnormality is indicated essentially by the presence",
+      "supports_ru": "Изменения обоих предсердий диагностируют по сочетанию признаков изменений правого и левого предсердий; данных о точности таких критериев мало.",
+      "taxonomy_ids": [
+        "DX-061"
+      ]
+    },
+    {
+      "applicability_limits": "Terminology and reporting recommendations.",
+      "claim_id": "CLM-AHA5-ATRIAL-RECS",
+      "end": "increased amplitude of right or left atrial components.",
+      "locator": "Part V: Atrial abnormality recommendations",
+      "source_id": "aha-2009-part5",
+      "start": "1. Abnormal P waves should usually be referred to as right or left",
+      "supports_ru": "Рекомендации: изменённые зубцы P называть «изменениями правого или левого предсердия», использовать несколько критериев; внутрипредсердное замедление проведения — отдельная категория при расширении P без увеличения амплитуды.",
+      "taxonomy_ids": [
+        "DX-062",
+        "DX-059",
+        "DX-060",
+        "DX-061"
+      ]
+    },
+    {
+      "applicability_limits": "Technical description of lead composition.",
+      "claim_id": "CLM-AHA1-12-LEADS",
+      "end": "(V1 through V6).",
+      "locator": "Part I: Standard leads - location of standard limb and precordial electrodes",
+      "source_id": "aha-2007-part1",
+      "start": "The standard 12-lead ECG5,24 consists of 3 limb leads",
+      "supports_ru": "Стандартная ЭКГ в 12 отведениях: 3 стандартных отведения от конечностей (I, II, III), 3 усиленных отведения (aVR, aVL, aVF) с центральной терминалью Гольдбергера и 6 грудных отведений (V1–V6) с центральной терминалью Вильсона.",
+      "taxonomy_ids": [
+        "EXT-03"
+      ]
+    },
+    {
+      "applicability_limits": "Adult standard placement; special situations (large breasts, children) are discussed separately.",
+      "claim_id": "CLM-AHA1-PRECORDIAL-SITES",
+      "end": "in the horizontal plane of V4 at the midaxillary line.",
+      "locator": "Part I: Standard leads - location of precordial electrodes",
+      "source_id": "aha-2007-part1",
+      "start": "Six electrodes are placed on the chest in the following locations:",
+      "supports_ru": "Положение грудных электродов: V1 — IV межреберье у правого края грудины, V2 — IV межреберье у левого края, V3 — между V2 и V4, V4 — V межреберье по среднеключичной линии, V5 и V6 — в горизонтальной плоскости V4 по передней и средней подмышечным линиям.",
+      "taxonomy_ids": [
+        "EXT-03",
+        "EXT-02",
+        "DX-112"
+      ]
+    },
+    {
+      "applicability_limits": "Electrophysiological definition; Einthoven's law follows in the source with symbol artifacts.",
+      "claim_id": "CLM-AHA1-LIMB-LEAD-DEF",
+      "end": "the left leg and the left arm (LL-LA).",
+      "locator": "Part I: Derivation of the standard limb leads",
+      "source_id": "aha-2007-part1",
+      "start": "Lead I is defined as the potential difference between the left arm and the right arm (LA-RA)",
+      "supports_ru": "Определение стандартных отведений: I — разность потенциалов левой и правой руки, II — левой ноги и правой руки, III — левой ноги и левой руки.",
+      "taxonomy_ids": [
+        "EXT-03"
+      ]
+    },
+    {
+      "applicability_limits": "Technical caveat; not quantified per criterion.",
+      "claim_id": "CLM-AHA1-V5V6-LOW",
+      "end": "found between serial tracings.90",
+      "locator": "Part I: Standard leads - clinical implications of precordial electrode misplacement",
+      "source_id": "aha-2007-part1",
+      "start": "Another common error is inferior placement of V5 and V6",
+      "supports_ru": "Установка V5 и V6 в VI межреберье и ниже изменяет амплитуды, используемые для диагностики гипертрофии желудочков; неправильное расположение грудных электродов объясняет значительную часть вариабельности амплитуд между повторными ЭКГ.",
+      "taxonomy_ids": [
+        "DX-112",
+        "DX-078"
+      ]
+    },
+    {
+      "applicability_limits": "Recognition clue; a prior ECG helps confirm.",
+      "claim_id": "CLM-AHA1-LA-RA-SWITCH",
+      "end": "important discordance between lead I and V6.",
+      "locator": "Part I: Lead switches and misplacements",
+      "source_id": "aha-2007-part1",
+      "start": "right arm lead wires produces inversion of limb lead I",
+      "supports_ru": "Перестановка электродов левой и правой руки: инверсия I отведения, взаимная замена II и III, aVR и aVL, aVF не меняется, грудные отведения не изменяются; в отличие от зеркальной декстрокардии появляется выраженное расхождение между I и V6.",
+      "taxonomy_ids": [
+        "DX-112"
+      ]
+    },
+    {
+      "applicability_limits": "Recognition clues; LA-LL reversal is often subtle.",
+      "claim_id": "CLM-AHA1-RA-RL-LA-LL-SWITCH",
+      "end": "has been challenged.137",
+      "locator": "Part I: Lead switches and misplacements",
+      "source_id": "aha-2007-part1",
+      "start": "Transposition of the right arm and right leg lead wires is also easy to recognize",
+      "supports_ru": "Перестановка электродов правой руки и правой ноги: почти нулевая амплитуда во II отведении; перестановка левой руки и левой ноги распознаётся труднее (сдвиг оси, инверсия III отведения, изменение формы зубца P).",
+      "taxonomy_ids": [
+        "DX-112"
+      ]
+    },
+    {
+      "applicability_limits": "Recognition clue for precordial cable switch.",
+      "claim_id": "CLM-AHA1-PRECORDIAL-SWITCH",
+      "end": "in the same leads.",
+      "locator": "Part I: Lead switches and misplacements",
+      "source_id": "aha-2007-part1",
+      "start": "Transposition of lead wires to V1 and V2,toV2 and V3",
+      "supports_ru": "Перестановка проводов грудных отведений может нарушить нарастание зубца R и имитировать переднеперегородочный инфаркт; распознаётся по нарушенной последовательности зубцов P и T в тех же отведениях.",
+      "taxonomy_ids": [
+        "DX-112",
+        "DX-066"
+      ]
+    },
+    {
+      "applicability_limits": "Technical description; tremor is not named specifically, muscle artifact is.",
+      "claim_id": "CLM-AHA1-NOISE-SOURCES",
+      "end": "radiated electromagnetic interference.36",
+      "locator": "Part I: ECG signal processing",
+      "source_id": "aha-2007-part1",
+      "start": "Next, the digital ECG must eliminate or suppress low-frequency noise",
+      "supports_ru": "Источники помех на ЭКГ: низкочастотные (дрейф изолинии, движение, дыхание) и высокочастотные (мышечные артефакты, сетевая и электромагнитная наводка).",
+      "taxonomy_ids": [
+        "DX-113",
+        "EXT-02"
+      ]
+    },
+    {
+      "applicability_limits": "Filter settings are device-level details; relevant as artifact caveat.",
+      "claim_id": "CLM-AHA1-BASELINE-WANDER",
+      "end": "artifactual ST-segment deviation.39",
+      "locator": "Part I: Low-frequency filtering - clinical implications",
+      "source_id": "aha-2007-part1",
+      "start": "Low-frequency noise, such as that produced by respiration, causes the tracing to wander",
+      "supports_ru": "Низкочастотные помехи (например, дыхание) вызывают дрейф изолинии; фильтр нижних частот 0,5 Гц уменьшает дрейф, но может искажать реполяризацию и давать ложное смещение сегмента ST.",
+      "taxonomy_ids": [
+        "DX-113",
+        "EXT-02"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to digital simultaneous recording; manual single-lead values are systematically shorter.",
+      "claim_id": "CLM-AHA1-GLOBAL-INTERVALS",
+      "end": "should be stated on the ECG report.",
+      "locator": "Part I: Global measurement from simultaneously acquired leads - recommendations",
+      "source_id": "aha-2007-part1",
+      "start": "Global measurements of intervals should be obtained from time-coherent data",
+      "supports_ru": "Интервалы следует измерять глобально по синхронно записанным отведениям (от самого раннего начала до самого позднего окончания); в заключении указывать продолжительность P, PQ (PR), QRS и QT.",
+      "taxonomy_ids": [
+        "EXT-04"
+      ]
+    },
+    {
+      "applicability_limits": "Lexicon of statement names; no diagnostic criteria are given (the table layout separates codes from labels).",
+      "claim_id": "CLM-AHA2-OVERALL-TECH",
+      "end": "Posterior electrode(s)",
+      "locator": "Part II: Table 1, sections A-B (overall interpretation, technical conditions)",
+      "source_id": "aha-2007-part2",
+      "start": "Normal ECG Otherwise normal ECG Abnormal ECG Uninterpretable ECG",
+      "supports_ru": "Стандартный перечень заключений включает «нормальная ЭКГ», «в остальном нормальная ЭКГ», а также технические условия: перестановка электродов конечностей, неправильная установка грудных электродов, артефакт, низкое качество записи.",
+      "taxonomy_ids": [
+        "EXT-18",
+        "DX-112",
+        "DX-113"
+      ]
+    },
+    {
+      "applicability_limits": "Statement name only; Part II explicitly does not define criteria for sinus rhythm.",
+      "claim_id": "CLM-AHA2-SINUS-LIST",
+      "end": "Sinus pause or arrest",
+      "locator": "Part II: Table 1, section C (sinus node rhythms and arrhythmias)",
+      "source_id": "aha-2007-part2",
+      "start": "Sinus rhythm Sinus tachycardia Sinus bradycardia Sinus arrhythmia",
+      "supports_ru": "«Синусовый ритм» входит в стандартный перечень первичных заключений наряду с синусовой тахикардией, брадикардией, синусовой аритмией и синоатриальными блокадами.",
+      "taxonomy_ids": [
+        "DX-001"
+      ]
+    },
+    {
+      "applicability_limits": "Statement names only; no criteria (e.g., no low-voltage threshold or R-wave progression definition).",
+      "claim_id": "CLM-AHA2-CONDUCTION-AXIS-LIST",
+      "end": "Biventricular hypertrophy",
+      "locator": "Part II: Table 1, sections I-K (conduction, axis and voltage, hypertrophy)",
+      "source_id": "aha-2007-part2",
+      "start": "Aberrant conduction of supraventricular beat(s) Left anterior fascicular block",
+      "supports_ru": "Стандартный перечень заключений включает аберрантное проведение наджелудочковых комплексов, блокады ветвей и ножек, отклонения оси, низкий вольтаж, нарушение нарастания зубца R в грудных отведениях и гипертрофию обоих желудочков.",
+      "taxonomy_ids": [
+        "DX-077",
+        "DX-066",
+        "DX-067",
+        "DX-068",
+        "DX-080"
+      ]
+    },
+    {
+      "applicability_limits": "Adult guideline definition of SVT by count and rate; it does not by itself identify the specific mechanism on a given ECG.",
+      "claim_id": "CLM-RU-SVT-DEF",
+      "end": "клеток атриовентрикулярного (АВ) соединения.",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-svt",
+      "start": "НЖТ - три и более (по некоторым литературным источникам 5 и более)",
+      "supports_ru": "Определение НЖТ: три и более (или пять и более) последовательных сокращений с ЧСС >100 уд./мин с участием синусового узла, миокарда предсердий, устьев вен или АВ-соединения.",
+      "taxonomy_ids": [
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "Defines the narrow-QRS threshold for adults and notes that some ventricular tachycardias can look relatively narrow, so QRS width alone does not prove a supraventricular origin.",
+      "claim_id": "CLM-RU-SVT-NARROW-QRS",
+      "end": "приводя к относительно узким комплексам QRS (110-140 мс).",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-svt",
+      "start": "Термин \"та -хикардия с узким комплексом QRS\"",
+      "supports_ru": "Тахикардия с узким QRS — продолжительность QRS ≤120 мс, что указывает на источник выше или внутри пучка Гиса; оговорка: фасцикулярная ЖТ может давать относительно узкие QRS (110-140 мс).",
+      "taxonomy_ids": [
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "Adult rate threshold (>100 per minute); paediatric rate norms differ, and the clinical cause must be sought outside the ECG.",
+      "claim_id": "CLM-RU-SVT-SINUS-TACHY-DEF",
+      "end": "эмоциональные нагрузки, не является патологией.",
+      "locator": "Раздел 1.2.1 «Синусовая тахикардия»",
+      "source_id": "rko-2025-svt",
+      "start": "Синусовая тахикардия (СТ) определяется как",
+      "supports_ru": "Синусовая тахикардия — синусовый ритм с частотой >100 в минуту; как правило, физиологическая реакция на нагрузку.",
+      "taxonomy_ids": [
+        "DX-004"
+      ]
+    },
+    {
+      "applicability_limits": "P-wave morphology is the same in physiological, inappropriate and sinus node re-entrant tachycardia, so a single ECG cannot separate these forms; the gradual onset and offset require history or Holter data.",
+      "claim_id": "CLM-RU-SVT-SINUS-TACHY-ECG",
+      "end": "непа-роксизмальный характер тахикардии.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "При физиологической, нефизиологической и ри-ентри узловой СТ ЭКГ в 12 отведениях",
+      "supports_ru": "ЭКГ-признаки синусовой тахикардии: зубец P как при нормальном синусовом ритме — положительный в I, II, aVF, двухфазный или отрицательный в V1; постепенное нарастание и снижение ЧСС.",
+      "taxonomy_ids": [
+        "DX-004"
+      ]
+    },
+    {
+      "applicability_limits": "Adult definition; the atrial rate range overlaps with atrial flutter, so the rate alone does not separate focal atrial tachycardia from macro-re-entry.",
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-DEF",
+      "end": "в зависимости от проводимости АВ-узла.",
+      "locator": "Раздел 1.2.2 «Фокусная (эктопическая) ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Фокусная ПТ - организованный предсердный ритм с ЧСС от 100 до 250-300",
+      "supports_ru": "Фокусная предсердная тахикардия — организованный предсердный ритм 100-250(300) уд./мин с регулярным или нерегулярным проведением на желудочки; частота желудочковых сокращений зависит от АВ-проведения.",
+      "taxonomy_ids": [
+        "DX-015",
+        "DX-016",
+        "DX-017",
+        "DX-050"
+      ]
+    },
+    {
+      "applicability_limits": "An isoelectric baseline between P′ waves favours but does not prove a focal mechanism (the same guideline notes it does not exclude re-entry); hidden P′ waves may require vagal manoeuvres or drug testing to unmask.",
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-ECG",
+      "end": "могут скрываться в комплексах QRS или зубцах T.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "решающее значение для диа-гностики имеет идентификация зубцов Р′",
+      "supports_ru": "Ключевой ЭКГ-признак фокусной предсердной тахикардии — зубцы P′, отличающиеся от синусовых, с изоэлектрическими интервалами между ними; зубцы P′ могут скрываться в QRS или зубцах T.",
+      "taxonomy_ids": [
+        "DX-015",
+        "DX-016",
+        "DX-017"
+      ]
+    },
+    {
+      "applicability_limits": "Describes recognition of atrial tachycardia when AV conduction is slowed; it does not state whether the block is physiological or due to drugs or conduction disease.",
+      "claim_id": "CLM-RU-SVT-AT-AV-BLOCK",
+      "end": "по-могает исключить ФП.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "Диагноз ПТ становится очевидным, когда частота желудочковых сокращений низкая",
+      "supports_ru": "Предсердная тахикардия с АВ-блокадой: зубцов P′ явно больше, чем комплексов QRS; мономорфные P′ со стабильной длиной цикла помогают исключить ФП.",
+      "taxonomy_ids": [
+        "DX-017",
+        "DX-050"
+      ]
+    },
+    {
+      "applicability_limits": "Warm-up and cool-down are visible only if the onset or termination is recorded (Holter, monitor strip); a single 10-second ECG usually cannot show them.",
+      "claim_id": "CLM-RU-SVT-AT-WARMUP",
+      "end": "Это несвой ственно таким НЖТ, как АВУРТ и АВРТ.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "Предположить повышенную активность эктопического очага",
+      "supports_ru": "Признак автоматической предсердной тахикардии — постепенное учащение ритма в начале («разогрев») и замедление перед окончанием («охлаждение»), несвойственное АВУРТ и АВРТ.",
+      "taxonomy_ids": [
+        "DX-015",
+        "DX-016",
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to a structurally normal heart without prior ablation; localisation is used for ablation planning and is beyond the basic recognition expected of students.",
+      "claim_id": "CLM-RU-SVT-AT-LOCALIZATION",
+      "end": "указывают на верхнее расположение источника ПТ.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "Отрицательный зубец Р′ в отведениях I и aVL указыва-ет",
+      "supports_ru": "Локализация источника предсердной тахикардии по морфологии P′: отрицательный P′ в I и aVL — левое предсердие; отрицательный P′ в V1 — латеральная стенка правого предсердия; полярность P′ в нижних отведениях — каудальный или верхний источник.",
+      "taxonomy_ids": [
+        "DX-015",
+        "DX-016",
+        "DX-017"
+      ]
+    },
+    {
+      "applicability_limits": "Defines the tachycardic form only; the guideline gives no separate definition of multifocal atrial rhythm at a rate below 100 per minute.",
+      "claim_id": "CLM-RU-SVT-MAT-DEF",
+      "end": "структурной патологией предсердий (атрио-патией).",
+      "locator": "Раздел 1.2.3 «Полифокусная ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Полифокусная ПТ определяется как учащенный, нерегулярный ритм",
+      "supports_ru": "Полифокусная предсердная тахикардия — учащённый нерегулярный ритм с зубцами P трёх различных морфологий.",
+      "taxonomy_ids": [
+        "DX-014"
+      ]
+    },
+    {
+      "applicability_limits": "Adult tachycardia criteria; atrial fibrillation is named only as the differential diagnosis, and no criteria are given for multifocal atrial rhythm below 100 per minute.",
+      "claim_id": "CLM-RU-SVT-MAT-ECG",
+      "end": "поэтому ее необходимо дифференцировать с ФП.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "О полифокусной ПТ говорят при регистрации на ЭКГ",
+      "supports_ru": "ЭКГ-критерий полифокусной предсердной тахикардии: зубцы P′ трёх и более морфологий, меняющиеся интервалы PP, PR и RR, нерегулярный ритм; дифференциальный диагноз с ФП.",
+      "taxonomy_ids": [
+        "DX-014"
+      ]
+    },
+    {
+      "applicability_limits": "Describes typical cavotricuspid flutter; after ablation or surgery and in left atrial macro-re-entry the ECG pattern may be atypical, as the same section states.",
+      "claim_id": "CLM-RU-SVT-AFL-ECG",
+      "end": "а по часовой стрелке - положительные волны F.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "Обычно ТП проявляется на ЭКГ волнами F",
+      "supports_ru": "ЭКГ-признаки трепетания предсердий: волны F («зубья пилы») с правильным ритмом 240-350 в минуту, наибольшей амплитуды в II, III, aVF, без изолинии; полярность волн F зависит от направления циркуляции.",
+      "taxonomy_ids": [
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "Typical conduction ratios in untreated adults; 1:1 conduction can occur (for example with class IC drugs) and is described elsewhere in the guideline.",
+      "claim_id": "CLM-RU-SVT-AFL-CONDUCTION",
+      "end": "(неправильная фор-ма ТП).",
+      "locator": "Раздел 1.2.4 «Макро-ри-ентри ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Из-за высокой частоты волн деполяризации пред-сердий",
+      "supports_ru": "При трепетании предсердий частота предсердных волн 240-350 в минуту; АВ-проведение обычно 2:1-4:1 (правильная форма) или с изменяющейся кратностью (неправильная форма).",
+      "taxonomy_ids": [
+        "DX-019",
+        "DX-050"
+      ]
+    },
+    {
+      "applicability_limits": "Teaching caveat about masked flutter waves; the drug test mentioned is a clinical procedure, not something a student performs from the tracing.",
+      "claim_id": "CLM-RU-SVT-AFL-HIDDEN-F",
+      "end": "вызывающих транзиторную АВ блокаду.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "Диагноз ТП устанавлива-ется путем оценки электрической активности",
+      "supports_ru": "Диагноз трепетания предсердий основан на оценке предсердной активности; волны F часто маскируются QRS и зубцами T, их выявлению помогает транзиторная АВ-блокада (вагусные приёмы, трифосаденин).",
+      "taxonomy_ids": [
+        "DX-019",
+        "DX-050"
+      ]
+    },
+    {
+      "applicability_limits": "Drug-related special case; QRS widening here reflects drug effect and rate, so it illustrates wide-QRS supraventricular rhythm rather than classic functional aberrancy.",
+      "claim_id": "CLM-RU-SVT-AFL-1TO1",
+      "end": "имитирующим желудочковую тахикардию [34].",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "У пациентов, получавших антиаритмические препараты (ААП) IА или IС классов",
+      "supports_ru": "На фоне препаратов IA/IC класса возможно трепетание предсердий с медленной частотой (≤200 в минуту) и проведением 1:1, часто с расширением QRS, имитирующим желудочковую тахикардию.",
+      "taxonomy_ids": [
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "Adult thresholds; the degree of pre-excitation varies with pathway location and AV-node conduction, so a QRS under 120 ms does not exclude an accessory pathway.",
+      "claim_id": "CLM-RU-SVT-WPW-CRITERIA",
+      "end": "4) рецидивы НЖТ.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "формирующие синдром WPW, включающий [9]:",
+      "supports_ru": "ЭКГ-критерии синдрома WPW: интервал PR <120 мс, QRS >120 мс, дельта-волна в начале зубца R, плюс рецидивы НЖТ.",
+      "taxonomy_ids": [
+        "DX-049"
+      ]
+    },
+    {
+      "applicability_limits": "Terminology passage; concealed pathways produce no pre-excitation on the resting ECG, so a normal ECG does not exclude an accessory pathway.",
+      "claim_id": "CLM-RU-SVT-WPW-PHENOMENON",
+      "end": "только при замедлении АВ проведе-ния.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "При отсутствии НЖТ у больных с признаками предвозбуждения",
+      "supports_ru": "Феномен WPW — признаки предвозбуждения без НЖТ; манифестирующий дополнительный путь проводит антеградно при синусовом ритме, скрытый — только ретроградно, латентный проявляется лишь при замедлении АВ-проведения.",
+      "taxonomy_ids": [
+        "DX-049"
+      ]
+    },
+    {
+      "applicability_limits": "The 70 ms VA criterion requires oesophageal or intracardiac recording and cannot be measured on the surface ECG; ST depression during SVT is not by itself evidence of ischaemia.",
+      "claim_id": "CLM-RU-SVT-ORTHODROMIC",
+      "end": "до начала ретроградной деполяризации пред-сердий превышает 70 мс.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "ЧСС при ортодромной АВРТ обыч-но составляет",
+      "supports_ru": "ЭКГ-признаки ортодромной АВРТ: ЧСС 150-250, RP′ короче P′R, QRS без предвозбуждения, возможна функциональная блокада ножки пучка Гиса (аберрантное проведение), депрессия сегмента ST.",
+      "taxonomy_ids": [
+        "DX-018",
+        "DX-049",
+        "DX-077"
+      ]
+    },
+    {
+      "applicability_limits": "Describes typical slow-fast AVNRT; atypical forms show different RP′ relationships, and the exact mechanism often needs an electrophysiological study.",
+      "claim_id": "CLM-RU-SVT-AVNRT-ECG",
+      "end": "реже определяются в конце QRS-комплекса.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "При АВУРТ на ЭКГ сохраняется нормальная продолжи",
+      "supports_ru": "При АВУРТ QRS обычно <120 мс, кроме аберрантного проведения (чаще по типу блокады правой ножки); при типичной форме ретроградные P′ сливаются с QRS или видны в его конце.",
+      "taxonomy_ids": [
+        "DX-018",
+        "DX-077"
+      ]
+    },
+    {
+      "applicability_limits": "Mechanistic description of AVNRT initiation; it shows that a premature atrial complex may conduct with a prolonged PR, but it is not a general definition of premature atrial complexes.",
+      "claim_id": "CLM-RU-SVT-PAC-PR-JUMP",
+      "end": "имеющего важное диагности-ческое значение.",
+      "locator": "Раздел 1.2.5 «АВ узловая реципрокная тахикардия»",
+      "source_id": "rko-2025-svt",
+      "start": "Для возникновения АВУРТ необходимо, чтобы прежде-временный предсердный импульс",
+      "supports_ru": "Предсердная экстрасистола с критическим интервалом сцепления может проводиться по «медленному» пути с существенным удлинением интервала PR («скачок»), запуская АВУРТ.",
+      "taxonomy_ids": [
+        "DX-010",
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "The >500 per 24 h threshold is an expert-consensus Holter criterion for burden, not an ECG morphology criterion; a standard 12-lead ECG cannot quantify it.",
+      "claim_id": "CLM-RU-SVT-PAC-BURDEN",
+      "end": "по данным холтеровского мониторирования сер-дечного ритма [9, 314].",
+      "locator": "Раздел 5.2 «Лечение предсердной экстрасистолии»",
+      "source_id": "rko-2025-svt",
+      "start": "Наличие частых или групповых наджелудочко-вых экстрасистол",
+      "supports_ru": "Частые или групповые наджелудочковые экстрасистолы — предиктор НЖТ и ФП; высоким бременем считают более 500 экстрасистол за 24 ч по данным холтеровского мониторирования.",
+      "taxonomy_ids": [
+        "DX-010"
+      ]
+    },
+    {
+      "applicability_limits": "The quoted rate range (110-250 per minute) is for junctional tachycardia, faster than the usual definition of accelerated junctional rhythm; the concealed junctional extrasystole statement is a caveat, not a description of conducted premature junctional complexes.",
+      "claim_id": "CLM-RU-SVT-JUNCTIONAL-TACHY",
+      "end": "приводя к ин-термиттирующей рефрактерности АВ-узла.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-svt",
+      "start": "Для не-ри-ентри (автоматической) узловой тахикардии характерны",
+      "supports_ru": "Автоматическая узловая тахикардия: короткий RP′ при проведении 1:1 или АВ-диссоциация, узкие QRS или QRS с морфологией блокады ножки; скрытые узловые экстрасистолы, не проводящиеся на желудочки, могут имитировать эпизоды АВ-блокады.",
+      "taxonomy_ids": [
+        "DX-023",
+        "DX-025"
+      ]
+    },
+    {
+      "applicability_limits": "Comment within an emergency-treatment section; it gives a recognition pattern, not a full diagnostic rule, and wide irregular tachycardia also occurs with AF plus bundle branch block.",
+      "claim_id": "CLM-RU-SVT-PREEXCITED-AF",
+      "end": "могут иметь нерегулярный цикл тахикардии.",
+      "locator": "Раздел 3.1 «Неотложная терапия наджелудочковых тахикардий», комментарий",
+      "source_id": "rko-2025-svt",
+      "start": "Комментарии. Нерегулярная тахикардия с широкими комплексами QRS характерна",
+      "supports_ru": "Нерегулярная тахикардия с широкими QRS характерна для ФП с антеградным проведением по дополнительному пути; редко нерегулярной бывает и желудочковая тахикардия.",
+      "taxonomy_ids": [
+        "DX-049",
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Adult guideline definition; the ventricular rhythm may be regular when AF coexists with complete AV block.",
+      "claim_id": "CLM-RU-AF-DEF",
+      "end": "как правило, нерегулярным ритмом желудочков.",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-af",
+      "start": "Фибрилляция предсердий (ФП) - самая распро-страненная",
+      "supports_ru": "ФП — хаотическая электрическая активность предсердий 350-700 в минуту, отсутствие зубцов P на ЭКГ и, как правило, нерегулярный ритм желудочков.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Adult definition; atrial rates can be slower in treated patients and the macro-re-entry circuit cannot be located from the surface ECG with certainty.",
+      "claim_id": "CLM-RU-AF-AFL-DEF",
+      "end": "(как правило, с участием трикуспидального клапана).",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-af",
+      "start": "Трепетание предсердий (ТП) - наджелудочковая тахиаритмия",
+      "supports_ru": "Трепетание предсердий — возбуждение предсердий с частотой 250-350 в минуту (волны трепетания без изолинии) вследствие макро-ри-ентри.",
+      "taxonomy_ids": [
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "Adult diagnostic criteria; regular electrical activity may be seen in V1, and RR irregularity is absent when AF coexists with complete AV block.",
+      "claim_id": "CLM-RU-AF-ECG-CRITERIA",
+      "end": "тоте предсердного ритма >300 импульсов в минуту.",
+      "locator": "Раздел 2 «Критерии установления диагноза/состояния»",
+      "source_id": "rko-2025-af",
+      "start": "Для установки диагноза ФП необходимо наличие зарегистрированного эпизода",
+      "supports_ru": "ЭКГ-критерии ФП: запись в 12 отведениях или ≥30 с; абсолютно нерегулярные интервалы RR (кроме сочетания с АВ-блокадой III степени), отсутствие отчётливых зубцов P, предсердный цикл (волны f) обычно <200 мс.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "The sawtooth pattern in the inferior leads applies to typical flutter; atypical flutter may lack it.",
+      "claim_id": "CLM-RU-AF-AFL-ECG-CRITERIA",
+      "end": "особенно отчетливо вид-ных в нижних отведениях (II, III, aVF).",
+      "locator": "Раздел 2 «Критерии установления диагноза/состояния»",
+      "source_id": "rko-2025-af",
+      "start": "Для ТП характерными ЭКГ-критериями являются:",
+      "supports_ru": "ЭКГ-критерии ТП: регулярный предсердный ритм (волны F, цикл <240 мс, 250-350 в минуту), проведение обычно 4:1-2:1, редко 1:1; «пилообразные» волны F лучше видны в II, III, aVF.",
+      "taxonomy_ids": [
+        "DX-019",
+        "DX-050"
+      ]
+    },
+    {
+      "applicability_limits": "The 30-second threshold is a consensus convention for ambulatory and single-lead devices with limited evidence; it is not a physiological cut-off.",
+      "claim_id": "CLM-RU-AF-DURATION",
+      "end": "на устройствах ЭКГ с одним или нескольки ми отведениями.",
+      "locator": "Раздел 2 «Критерии установления диагноза/состояния», комментарии",
+      "source_id": "rko-2025-af",
+      "start": "Общепринятым для постановки диагноза ФП явля ется запись аритмии",
+      "supports_ru": "Критерий длительности: для диагноза ФП достаточно записи в 12 отведениях ≥10 с; на устройствах с одним или несколькими отведениями — по консенсусу ≥30 с.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Temporal classification requires history and repeated recordings; a single ECG shows AF or flutter but not its form.",
+      "claim_id": "CLM-RU-AF-CLASSIFICATION",
+      "end": "купированные кардиовер-сией или медикаментозно спустя ≥7 сут.",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния»",
+      "source_id": "rko-2025-af",
+      "start": "Согласно классической классификации аритмии, учитывающей течение",
+      "supports_ru": "Классификация ФП/ТП по течению: впервые диагностированная, пароксизмальная (обычно до 48 ч, до 7 суток), персистирующая (>7 дней).",
+      "taxonomy_ids": [
+        "DX-020",
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "Anatomical classification; the circuit is confirmed by electrophysiological study, and the surface ECG only suggests the type.",
+      "claim_id": "CLM-RU-AF-AFL-TYPES",
+      "end": "область кавотрикуспидального истмуса.",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния»",
+      "source_id": "rko-2025-af",
+      "start": "Согласно классификации H. Wells (1979) выделяют два типа ТП",
+      "supports_ru": "Типы трепетания: типичное (тип I, кавотрикуспидальный истмус, чаще против часовой стрелки, около 90% случаев) и атипичное (тип II, другие варианты макро-ри-ентри).",
+      "taxonomy_ids": [
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "Risk-stratification marker within a management section; the shortest pre-excited RR interval is measured during AF and is not a criterion for diagnosing pre-excitation in sinus rhythm.",
+      "claim_id": "CLM-RU-AF-WPW-RR",
+      "end": "или постоянное проведение по ДПП.",
+      "locator": "Раздел 3.3.2 «ФП и ТП у пациентов с синдромом Вольфа-Паркинсона-Уайта», комментарии",
+      "source_id": "rko-2025-af",
+      "start": "Комментарии. Для определения риска внезапной сер дечной смерти у пациентов с синдромом ВПУ и ФП",
+      "supports_ru": "При ФП у больных с синдромом WPW маркер высокого риска внезапной смерти — минимальный интервал RR <250 мс или постоянное проведение по дополнительному пути.",
+      "taxonomy_ids": [
+        "DX-049",
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Conceptual definition from an adult management guideline; RR irregularity is not expected when complete AV block coexists.",
+      "claim_id": "CLM-ESC-AF-DEF-ECG",
+      "end": "in the absence of an atrio -ventricular block.",
+      "locator": "Section 3.1 Definition and classification of AF",
+      "source_id": "esc-2024-af",
+      "start": "A supraventricular arrhythmia with uncoordinated atrial activation",
+      "supports_ru": "ФП — наджелудочковая аритмия с некоординированной активацией предсердий; на ЭКГ нет различимых регулярных зубцов P, активация желудочков нерегулярна, интервалы RR без закономерности при отсутствии АВ-блокады.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Consensus duration threshold for monitoring devices; the guideline itself flags weak evidence and lists the 30-second definition as a gap in evidence.",
+      "claim_id": "CLM-ESC-AF-DURATION",
+      "end": "albeit with limited evidence.",
+      "locator": "Section 3.2 Diagnostic criteria for AF",
+      "source_id": "esc-2024-af",
+      "start": "The time period of AF required for diagnosis on monitoring devices is not clear cut.",
+      "supports_ru": "Критерий длительности: стандартная ЭКГ в 12 отведениях длится 10 с; для одно- и многоканальных устройств консенсусом считают ≥30 с, доказательная база ограничена.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "This sentence is the 2020 recommendation as reproduced in the 2024 table of revised recommendations; the 2024 version keeps ECG confirmation but drops the explicit wording.",
+      "claim_id": "CLM-ESC-AF-2020-CRITERIA",
+      "end": "is diagnostic of clinical AF.",
+      "locator": "Table 4 Revised recommendations, Section 3.2 (wording of the 2020 version)",
+      "source_id": "esc-2024-af",
+      "start": "ECG documentation is required to establish the diagnosis of AF. A standard 12-lead ECG recording",
+      "supports_ru": "ЭКГ-диагноз ФП: запись в 12 отведениях или одноканальная запись ≥30 с без различимых повторяющихся зубцов P и с нерегулярными интервалами RR (при сохранном АВ-проведении).",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Temporal categories describe observed episodes and require history or repeated monitoring; a single ECG cannot assign them.",
+      "claim_id": "CLM-ESC-AF-TEMPORAL",
+      "end": "after a shared decision between the patient and physician.",
+      "locator": "Table 5 Definitions and classifications for the temporal pattern of AF",
+      "source_id": "esc-2024-af",
+      "start": "First-diagnosed AF AF that has not been diagnosed before",
+      "supports_ru": "Классификация ФП по течению: впервые диагностированная, пароксизмальная (прекращается в течение 7 дней, чаще <48 ч), персистирующая, длительно персистирующая (≥12 месяцев), постоянная.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Clinical risk statement; it gives no ECG criteria for pre-excitation itself.",
+      "claim_id": "CLM-ESC-AF-WPW",
+      "end": "potentially leading to ven-tricular fibrillation and sudden death.",
+      "locator": "Section 9.11 (inherited cardiomyopathies and primary arrhythmia syndromes), paragraph on Wolff-Parkinson-White syndrome",
+      "source_id": "esc-2024-af",
+      "start": "Patients with Wolff-Parkinson-White syndrome and AF are at risk of fast ventricular rates",
+      "supports_ru": "При синдроме WPW и ФП возможна очень высокая частота желудочковых сокращений из-за проведения по дополнительному пути с риском фибрилляции желудочков и внезапной смерти.",
+      "taxonomy_ids": [
+        "DX-049",
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Textbook-style definition of a PVC for adults; the 120 ms QRS threshold and absent preceding P wave are typical features, not exclusive criteria (aberrant supraventricular beats can mimic them).",
+      "claim_id": "CLM-RU-VA-PVC-DEF",
+      "end": "перед желудочковым комплексом.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Желудочковая экстрасистола (ЖЭ) - преждевре-менная",
+      "supports_ru": "Определение ЖЭ: преждевременный комплекс QRS ≥120 мс, дискордантный зубец T, отсутствие зубца P перед комплексом.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "applicability_limits": "Defines mono- vs polymorphic PVCs only by QRS morphology on the recording; the guideline treats 'monofocal' and 'monomorphic' as synonyms, which is a simplification.",
+      "claim_id": "CLM-RU-VA-PVC-MORPHOLOGY",
+      "end": "с раз-ной морфологией комплекса QRS.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Монофокусные или мономорфные ЖЭ",
+      "supports_ru": "Мономорфные ЖЭ - одна морфология QRS, полиморфные - разная морфология QRS.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "applicability_limits": "Describes short-coupled PVCs falling on the preceding T wave; no numeric coupling-interval threshold is given.",
+      "claim_id": "CLM-RU-VA-PVC-SHORT-COUPLING",
+      "end": "предшествующего проведенного сокращения.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "ЖЭ с коротким интервалом сцепления - ЖЭ",
+      "supports_ru": "ЖЭ с коротким интервалом сцепления накладываются на зубец T предшествующего проведённого комплекса.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "applicability_limits": "Adult rate threshold (>100/min); the definition notes independence from atrial and AV nodal conduction but does not itself list AV dissociation, capture or fusion beats as criteria.",
+      "claim_id": "CLM-RU-VA-VT-DEF",
+      "end": "узлового проведения [5].",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "ЖТ - ≥3 последовательных сокращения",
+      "supports_ru": "Определение ЖТ: ≥3 последовательных желудочковых комплекса с частотой >100 в минуту, независимо от предсердного и АВ-узлового проведения.",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Guideline term 'accelerated ventricular rhythm' with a 40-100/min rate window for adults; context (e.g., reperfusion) is not described here.",
+      "claim_id": "CLM-RU-VA-AIVR-DEF",
+      "end": "исходящие из желудочков.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "У скоренный желудочковый ритм - ≥3",
+      "supports_ru": "Ускоренный желудочковый (идиовентрикулярный) ритм: ≥3 последовательных желудочковых комплекса с частотой >40 и <100 в минуту.",
+      "taxonomy_ids": [
+        "DX-031"
+      ]
+    },
+    {
+      "applicability_limits": "Duration-based definitions require a recording long enough to time the episode; a single 10-second ECG often cannot classify a run as sustained.",
+      "claim_id": "CLM-RU-VA-VT-DURATION",
+      "end": "требующая вмешательства для купирования.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Неустойчивая ЖТ (НУЖТ) - ЖТ продолжитель",
+      "supports_ru": "Неустойчивая ЖТ - <30 с и прекращается спонтанно; устойчивая ЖТ - ≥30 с или требует вмешательства для купирования.",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Morphology-based definitions of monomorphic, polymorphic and bidirectional VT; the listed causes of bidirectional VT are not exhaustive.",
+      "claim_id": "CLM-RU-VA-VT-MORPHOLOGY",
+      "end": "остром миокардите).",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Мономорфная ЖТ - ЖТ при наличии",
+      "supports_ru": "Мономорфная ЖТ - одинаковая конфигурация QRS; полиморфная - меняющаяся; двунаправленная - альтернация фронтальной оси QRS от комплекса к комплексу.",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Defines torsades de pointes as a QT-associated subtype of polymorphic VT; polymorphic VT with a normal QT (e.g., ischaemic) should not be labelled torsades.",
+      "claim_id": "CLM-RU-VA-TDP-DEF",
+      "end": "вокруг базовой изолинии ЭКГ.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "ЖТ типа \"пируэт\" - тахикардия типа",
+      "supports_ru": "ЖТ типа «пируэт» - подтип полиморфной ЖТ на фоне удлинения QT, комплексы QRS постоянно меняются и «закручиваются» вокруг изолинии.",
+      "taxonomy_ids": [
+        "DX-033",
+        "DX-109"
+      ]
+    },
+    {
+      "applicability_limits": "Rate thresholds (>250/min for flutter, ≥300/min for VF) are descriptive; on a real tracing VF is recognised by chaotic morphology rather than by counting rate.",
+      "claim_id": "CLM-RU-VA-VF-FLUTTER-DEF",
+      "end": "от 300 и выше в 1 мин.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Трепетание желудочков - ритмичные, высокоам",
+      "supports_ru": "ФЖ - хаотические полиморфные осцилляции с меняющейся формой, амплитудой и частотой (от 300 в минуту); трепетание желудочков - ритмичные широкие колебания >250 в минуту без различимых зубцов T.",
+      "taxonomy_ids": [
+        "DX-032"
+      ]
+    },
+    {
+      "applicability_limits": "The burden thresholds (>10% of beats, >10/h in acute MI) refer to Holter monitoring, not to a single resting 12-lead ECG.",
+      "claim_id": "CLM-RU-VA-FREQUENT-PVC",
+      "end": "тахи-аритмий (ЖТА).",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Частые ЖЭ - доля эктопических комплексов",
+      "supports_ru": "«Частые» ЖЭ: >10% комплексов по данным ХМЭКГ; при остром инфаркте миокарда - >10 ЖЭ в час.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027"
+      ]
+    },
+    {
+      "applicability_limits": "Classification table for diagnosis wording; table layout is flattened in the text extraction, so column boundaries are lost.",
+      "claim_id": "CLM-RU-VA-CLASS-TYPES",
+      "end": "несмотря на повторные попытки купирования)",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния», таблица 1 «Классификация ЖА РКО 2023г (ЖА-РКО-23)»",
+      "source_id": "rko-2025-va",
+      "start": "Типы ЖА ЖЭ: одиночная, парная",
+      "supports_ru": "Классификация ЖА: ЖЭ одиночная и парная, ЖТ, ФЖ, трепетание желудочков; ЖТ устойчивая (≥30 с), неустойчивая (<30 с) и непрерывно-рецидивирующая.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-028",
+        "DX-030",
+        "DX-032"
+      ]
+    },
+    {
+      "applicability_limits": "Classification by QRS morphology within one VT episode; text extracted from a table, with column text merged.",
+      "claim_id": "CLM-RU-VA-CLASS-QRS-MORPH",
+      "end": "не является постоянно изменяющейся)",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния», таблица 1 «Классификация ЖА РКО 2023г (ЖА-РКО-23)»",
+      "source_id": "rko-2025-va",
+      "start": "По морфологии QRS Мономорфная (все QRS",
+      "supports_ru": "По морфологии QRS ЖТ бывает мономорфной (все QRS похожи), полиморфной (QRS различаются) и плеоморфной (несколько устойчивых морфологий в одном эпизоде).",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Adult rate/cycle-length categories from a classification table; the intervening table text about clinical significance is included verbatim.",
+      "claim_id": "CLM-RU-VA-CLASS-RATE",
+      "end": "Быстрая ЖТ, ≥150 уд./мин (цикл ≤400 мс)",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния», таблица 1 «Классификация ЖА РКО 2023г (ЖА-РКО-23)»",
+      "source_id": "rko-2025-va",
+      "start": "По частоте (циклу) ЖТ Ускоренный желудочковый ритм",
+      "supports_ru": "Ускоренный желудочковый ритм <100 в минуту (цикл >600 мс), медленная ЖТ <150 в минуту (цикл >400 мс), быстрая ЖТ ≥150 в минуту (цикл ≤400 мс).",
+      "taxonomy_ids": [
+        "DX-030",
+        "DX-031"
+      ]
+    },
+    {
+      "applicability_limits": "General ECG features of ventricular arrhythmias; the text lists them without stating sensitivity, and fusion complexes are named without a definition.",
+      "claim_id": "CLM-RU-VA-COMMON-ECG-SIGNS",
+      "end": "наличие сливных комплек-сов.",
+      "locator": "Раздел 2 «Диагностика заболевания или состояния», вводная часть",
+      "source_id": "rko-2025-va",
+      "start": "Общими ЭКГ-признаками для всех ЖНР",
+      "supports_ru": "Общие ЭКГ-признаки ЖНР: широкий деформированный QRS ≥120 мс, отсутствие предшествующего зубца P, дискордантный зубец T, наличие сливных комплексов.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-030",
+        "DX-056"
+      ]
+    },
+    {
+      "applicability_limits": "Emergency-care rule for wide-QRS tachycardia, not an ECG discrimination algorithm; it does not give morphological VT criteria.",
+      "claim_id": "CLM-RU-VA-WCT-AS-VT",
+      "end": "распространённой клинической ошибкой.",
+      "locator": "Раздел 3.1.3 «Купирование УМЖТ»",
+      "source_id": "rko-2025-va",
+      "start": "При оказании неотложной медицинской помо-щи пароксизмы",
+      "supports_ru": "Тахикардию с широкими QRS следует расценивать как ЖТ, если диагноз НЖТ не бесспорен; стабильная гемодинамика не исключает ЖТ.",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Caveat on a VT mimic (pre-excited atrial fibrillation); recognition details are limited to the 'fast, broad, irregular' description.",
+      "claim_id": "CLM-RU-VA-PREEXCITED-AF-MIMIC",
+      "end": "Она может имитировать ЖТ",
+      "locator": "Раздел 3.1.3 «Купирование УМЖТ»",
+      "source_id": "rko-2025-va",
+      "start": "ФП при наличии дополнительного пути проведе-ния",
+      "supports_ru": "ФП с проведением по дополнительному пути («быстрая, широкая, нерегулярная») может имитировать ЖТ - важный дифференциальный диагноз.",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Normal QTc ranges here (340-480 ms women, 340-460 ms men) are wider than in other standards (e.g., AHA 2009); formula choice affects the value.",
+      "claim_id": "CLM-RU-VA-QT-DEF",
+      "end": "при значении >500 мс.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния» (интервал QT)",
+      "source_id": "rko-2025-va",
+      "start": "Интервал QT - отражает электрическую систо",
+      "supports_ru": "Интервал QT измеряют от начала QRS до конца зубца T; он зависит от пола, возраста и ЧСС, поэтому оценивают QTc по формулам Базетта и Фридерика; QTc >500 мс - патологический.",
+      "taxonomy_ids": [
+        "DX-109",
+        "EXT-08"
+      ]
+    },
+    {
+      "applicability_limits": "Diagnostic thresholds for congenital long QT syndrome; they apply after secondary causes of QT prolongation are excluded and are not a general report threshold for 'prolonged QT'.",
+      "claim_id": "CLM-RU-VA-LQTS-DX-CRITERIA",
+      "end": "доста-точно для постановки диагноза СУИQT.",
+      "locator": "Раздел 3.3.13 «СУИQT (в том числе приобретенный)»",
+      "source_id": "rko-2025-va",
+      "start": "Группа экспертов ЕОК, разрабатывающая клиниче-ские",
+      "supports_ru": "Диагноз синдрома удлинённого QT: QTc ≥480 мс или >3 баллов по шкале Шварца; при аритмогенном обмороке или остановке сердца достаточно QTc ≥460 мс.",
+      "taxonomy_ids": [
+        "DX-109"
+      ]
+    },
+    {
+      "applicability_limits": "Score for congenital long QT syndrome combining ECG, history, family and genetic data; ECG items alone do not establish the diagnosis. Table text is flattened.",
+      "claim_id": "CLM-RU-VA-SCHWARTZ-SCORE",
+      "end": "Ключ (интерпретация): Диагноз СУИQT правомочен при наличии >3 баллов.",
+      "locator": "Приложение Г1 «Модифицированная шкала для диагностики СУИQT (шкала Шварца)»",
+      "source_id": "rko-2025-va",
+      "start": "Признаки Баллы ЭКГ QTc ≥480 мс",
+      "supports_ru": "ЭКГ-пункты шкалы Шварца: QTc ≥480 мс (3,5 балла), 460-479 мс (2), ЖТ типа «пируэт» (2), альтернация и зазубренность зубца T; диагноз при >3 баллах.",
+      "taxonomy_ids": [
+        "DX-109",
+        "DX-033"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to suspected congenital long QT syndrome during exercise testing, not to routine resting ECG interpretation.",
+      "claim_id": "CLM-RU-VA-QTC-EXERCISE",
+      "end": "сопоставимый с наличием альтернации зубца Т)",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования», подраздел «Провокационные пробы в диагностике ЖТА»",
+      "source_id": "rko-2025-va",
+      "start": "Оценивается динамика показателя QTс в исходе",
+      "supports_ru": "QTc ≥480 мс на 4-й минуте восстановления после нагрузки - один из диагностических критериев врождённого синдрома удлинённого QT.",
+      "taxonomy_ids": [
+        "DX-109"
+      ]
+    },
+    {
+      "applicability_limits": "Conceptual definition without a numeric QTc threshold; see the diagnostic score for cut-offs.",
+      "claim_id": "CLM-RU-VA-SQTS-DEF",
+      "end": "жизнеугрожающих аритмий.",
+      "locator": "Раздел «Термины и определения» / 1.1 «Определение заболевания или состояния»",
+      "source_id": "rko-2025-va",
+      "start": "Синдром короткого интервала QT (СКИQT) - ред",
+      "supports_ru": "Синдром короткого QT - наследственная каналопатия с укорочением интервала QT и риском жизнеугрожающих аритмий.",
+      "taxonomy_ids": [
+        "EXT-12"
+      ]
+    },
+    {
+      "applicability_limits": "Adult diagnosis refers to the Gollob score; the QTc <316 ms and J-Tpeak <181 ms criteria apply only to children and adolescents under 20 years.",
+      "claim_id": "CLM-RU-VA-SQTS-PEDIATRIC",
+      "end": "ранней реполяризации желудочков [576].",
+      "locator": "Раздел 3.3.14 «Синдром короткого интервала QT (СКИQT)»",
+      "source_id": "rko-2025-va",
+      "start": "Диагноз у взрослых уста-навливается по критериям",
+      "supports_ru": "У детей и подростков до 20 лет критерии синдрома короткого QT: QTc <316 мс, корригированный J-Tpeak <181 мс и ранняя реполяризация желудочков.",
+      "taxonomy_ids": [
+        "EXT-12"
+      ]
+    },
+    {
+      "applicability_limits": "Adult probabilistic score (Gollob 2011); ECG items need clinical, family and genetic context, and table text is flattened.",
+      "claim_id": "CLM-RU-VA-SQTS-GOLLOB",
+      "end": "≤2 баллов - низкая.",
+      "locator": "Приложение Г2 «Шкала для диагностики СКИQT»",
+      "source_id": "rko-2025-va",
+      "start": "Критерии диагностики СКИQT Баллы Интервал QTc",
+      "supports_ru": "Шкала Gollob: QTc <370/350/330 мс (1/2/3 балла), интервал J-Tpeak <120 мс (1 балл); ≥4 баллов - высокая вероятность синдрома короткого QT.",
+      "taxonomy_ids": [
+        "EXT-12"
+      ]
+    },
+    {
+      "applicability_limits": "Measurement rule for the short QT score; it does not specify which QT correction formula to use.",
+      "claim_id": "CLM-RU-VA-SQTS-MEASURE",
+      "end": "с наибольшей амплитудой зубца Т.",
+      "locator": "Приложение Г2 «Шкала для диагностики СКИQT», пояснения",
+      "source_id": "rko-2025-va",
+      "start": "Пояснения: ЭКГ должна быть записана в отсутствие факторов",
+      "supports_ru": "ЭКГ для оценки короткого QT записывают без факторов, укорачивающих QT; J-Tpeak измеряют в грудном отведении с наибольшей амплитудой зубца T.",
+      "taxonomy_ids": [
+        "EXT-12",
+        "EXT-08"
+      ]
+    },
+    {
+      "applicability_limits": "Diagnostic ECG criterion for Brugada syndrome (type 1, ≥2 mm, V1-V2); the quote does not describe type 1 morphology in detail or type 2-3 patterns.",
+      "claim_id": "CLM-RU-VA-BRUGADA-DX",
+      "end": "электродов в V1 и V2).",
+      "locator": "Раздел 3.3.15 «Синдром Бругада»",
+      "source_id": "rko-2025-va",
+      "start": "Синдром Бругада диагностируется у паци-ентов",
+      "supports_ru": "Синдром Бругада: подъём сегмента ST с морфологией 1 типа ≥2 мм в V1 и/или V2 (во 2-4 межреберье), спонтанно или при провокационной пробе.",
+      "taxonomy_ids": [
+        "EXT-11"
+      ]
+    },
+    {
+      "applicability_limits": "Caveat that Brugada-like ECG changes have transient causes (phenocopies) that must be excluded; no ECG discrimination criteria are given.",
+      "claim_id": "CLM-RU-VA-BRUGADA-PHENOCOPY",
+      "end": "перикардита и др.)",
+      "locator": "Раздел 2.3 «Лабораторные диагностические исследования»",
+      "source_id": "rko-2025-va",
+      "start": "Пациентам, у которых на ЭКГ регистрируется Бругада- паттерн",
+      "supports_ru": "Бругада-паттерн на ЭКГ требует исключения преходящих причин: ОКС, тромбоэмболии лёгочной артерии, перикардита и др.",
+      "taxonomy_ids": [
+        "EXT-11"
+      ]
+    },
+    {
+      "applicability_limits": "General screening statement; it names conditions detectable on the 12-lead ECG but gives no diagnostic thresholds.",
+      "claim_id": "CLM-RU-VA-ECG-INHERITED",
+      "end": "удлинению комплекса QRS.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования»",
+      "source_id": "rko-2025-va",
+      "start": "Стандартная ЭКГ в 12 отведениях может способ",
+      "supports_ru": "ЭКГ в 12 отведениях помогает выявить каналопатии (синдромы удлинённого и короткого QT, синдром Бругада) и признаки структурной патологии сердца.",
+      "taxonomy_ids": [
+        "DX-109",
+        "EXT-11",
+        "EXT-12"
+      ]
+    },
+    {
+      "applicability_limits": "Defines the QT interval and lists measurement problems; it is a standardisation statement for adult ECG reporting.",
+      "claim_id": "CLM-AHA4-QT-DEF",
+      "end": "adjusting the QT interval for increases in QRS duration, gender, and rate.",
+      "locator": "Part IV: QT interval, measurement",
+      "source_id": "aha-2009-part4",
+      "start": "The QT interval is defined as the interval from the onset",
+      "supports_ru": "Интервал QT - от начала QRS до конца зубца T; требуется поправка на длительность QRS, пол и ЧСС.",
+      "taxonomy_ids": [
+        "DX-109",
+        "EXT-08"
+      ]
+    },
+    {
+      "applicability_limits": "Describes how the Bazett and Fridericia formulas are computed; their limitations are covered by the accompanying recommendation, not by this quote.",
+      "claim_id": "CLM-AHA4-QTC-BAZETT-FRIDERICIA",
+      "end": "uses the cube root of RR.",
+      "locator": "Part IV: QT Correction for Rate",
+      "source_id": "aha-2009-part4",
+      "start": "The most widely used is the formula derived by Bazett",
+      "supports_ru": "Формула Базетта делит измеренный QT на квадратный корень из RR, формула Фридерика - на кубический корень из RR.",
+      "taxonomy_ids": [
+        "EXT-08",
+        "DX-109"
+      ]
+    },
+    {
+      "applicability_limits": "Standardisation recommendation for ECG reporting; it does not name a specific linear formula.",
+      "claim_id": "CLM-AHA4-QTC-RECOMMEND",
+      "end": "identification of the end of the T wave is unreliable.",
+      "locator": "Part IV: QT Correction for Rate, Recommendation",
+      "source_id": "aha-2009-part4",
+      "start": "It is recommended that linear regression functions rather than",
+      "supports_ru": "Для коррекции QT предпочтительны линейные регрессионные формулы, метод коррекции указывают в заключении; при ФП и неясном конце зубца T коррекцию не проводят.",
+      "taxonomy_ids": [
+        "EXT-08"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to wide QRS (bundle-branch block, pacing); JT normal values are not given in the quote.",
+      "claim_id": "CLM-AHA4-QT-QRS-CORRECTION",
+      "end": "normal standards established specifically for the JT interval should be used (55).",
+      "locator": "Part IV: Correction for QRS Duration",
+      "source_id": "aha-2009-part4",
+      "start": "The QT interval prolongs in ventricular conduction defects",
+      "supports_ru": "При нарушениях внутрижелудочкового проведения QT удлиняется; нужна поправка на длительность QRS или оценка интервала JT (QT минус QRS).",
+      "taxonomy_ids": [
+        "EXT-08",
+        "DX-109"
+      ]
+    },
+    {
+      "applicability_limits": "Adult threshold criteria for new J-point ST elevation in two contiguous leads; they require the absence of LV hypertrophy and LBBB and must be interpreted together with symptoms and troponin.",
+      "claim_id": "CLM-RU-STEMI-ECG-STE-CRIT",
+      "end": "(при отсутствии гипертрофии левого желудочка (ЛЖ) или блокады ЛНПГ).",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния», изменения на ЭКГ, характерные для ишемии миокарда, п. 1",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Изменения на ЭКГ, характерные для ишемии миокарда: 1. Остро возникшие подъемы сегмента ST на уровне точки J",
+      "supports_ru": "Пороги подъёма сегмента ST в точке J: ≥0,1 мВ во всех отведениях, кроме V2-V3, где пороги зависят от пола и возраста (≥0,2/≥0,25/≥0,15 мВ); основа распознавания переднеперегородочного и переднего ИМпST.",
+      "taxonomy_ids": [
+        "DX-100",
+        "DX-081",
+        "DX-083",
+        "EXT-15"
+      ]
+    },
+    {
+      "applicability_limits": "Criteria for new ischaemic ST depression and T-wave inversion in adults; they are not specific for infarction and do not by themselves distinguish reciprocal from primary ischaemic changes.",
+      "claim_id": "CLM-RU-STEMI-ECG-STD-T-CRIT",
+      "end": "с доминирующим зубцом R или соотношением амплитуды зубцов R/S > 1 [5].",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния», изменения на ЭКГ, характерные для ишемии миокарда, п. 2",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "2. Остро возникшие горизонтальные или косонисходящие снижения сегмента ST",
+      "supports_ru": "Ишемические изменения ST-T: горизонтальная или косонисходящая депрессия сегмента ST ≥0,05 мВ и/или инверсия зубца T >0,1 мВ в двух смежных отведениях с доминирующим зубцом R.",
+      "taxonomy_ids": [
+        "DX-100",
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Clinical definition of STEMI (persistent ST elevation >20 min or new LBBB); the ECG thresholds themselves are given elsewhere and the diagnosis of infarction also requires troponin dynamics.",
+      "claim_id": "CLM-RU-STEMI-DEF",
+      "end": "К этой категории также относят пациентов с остро возникшей блокадой ЛНПГ.",
+      "locator": "Раздел 1.1 «Определение заболевания или состояния», определение ИМпST",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "ИМ со стойким подъемом сегмента ST на ЭКГ (ИМпST) - ИМ, при котором",
+      "supports_ru": "ИМпST определяется по стойкому (более 20 минут) подъёму сегмента ST как минимум в двух смежных отведениях; к этой категории относят и остро возникшую блокаду ЛНПГ.",
+      "taxonomy_ids": [
+        "DX-100",
+        "EXT-15"
+      ]
+    },
+    {
+      "applicability_limits": "Anatomical classification of infarct location by LV wall; it lists the territories used in ECG reports but does not specify which leads define each territory.",
+      "claim_id": "CLM-RU-STEMI-LOCALIZATION",
+      "end": "9. Возможны сочетанные локализации: задненижний, переднебоковой и др.",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния», классификация ИМ по локализации",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Классификация ИМ на основании локализации очага острого ишемического повреждения / некроза:",
+      "supports_ru": "Официальная классификация локализаций ИМ: передний, боковой, нижний, задний, ИМ межжелудочковой перегородки, правого желудочка и сочетанные (переднебоковой, задненижний).",
+      "taxonomy_ids": [
+        "DX-083",
+        "DX-085",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to patients with ongoing clinical suspicion of acute coronary syndrome and a non-diagnostic ECG; the 15-30 min interval is an example, not a fixed rule.",
+      "claim_id": "CLM-RU-STEMI-NONDIAG-ECG",
+      "end": "или начать мониторирование смещения сегмента ST в 12 отведениях.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования», комментарий к рекомендации о регистрации ЭКГ в 12 отведениях",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Если изменения на ЭКГ в 12 стандартных отведениях неинформативны",
+      "supports_ru": "При неинформативной ЭКГ используют дополнительные отведения V7-V9 и V3R-V4R и повторяют ЭКГ (например, каждые 15-30 минут) для выявления динамики ишемических изменений.",
+      "taxonomy_ids": [
+        "EXT-17",
+        "DX-100",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Recommendation on which supplemental leads to record; it names the leads but does not give the ST thresholds for them.",
+      "claim_id": "CLM-RU-STEMI-EXTRA-LEADS",
+      "end": "для диагностики распространения зоны инфаркта на правый желудочек и/или задние отделы ЛЖ",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования», рекомендация о дополнительных отведениях",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Рекомендуется использовать дополнительные отведения ЭКГ (V 3R-V4R и/или V7-V9)",
+      "supports_ru": "При нижнем ИМпST и подозрении на ИМ правого желудочка или задней стенки ЛЖ регистрируют V3R-V4R и/или V7-V9.",
+      "taxonomy_ids": [
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to inferior STEMI with suspected right ventricular involvement; changes in right precordial leads are transient, so early recording is needed.",
+      "claim_id": "CLM-RU-STEMI-RV-V3R-V4R",
+      "end": "является признаком ИМ правого желудочка)",
+      "locator": "Раздел 3.5 «ИМпST правого желудочка»",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "У пациентов с ИМпST нижней локализации для исключения / выявления вовлечения",
+      "supports_ru": "При нижнем ИМпST подъём сегмента ST ≥1 мм в V3R и V4R является признаком ИМ правого желудочка.",
+      "taxonomy_ids": [
+        "DX-091"
+      ]
+    },
+    {
+      "applicability_limits": "Reperfusion criterion after thrombolysis, assessed against the baseline ECG in the lead with maximal ST elevation; not a general rule for serial ECG interpretation.",
+      "claim_id": "CLM-RU-STEMI-ST-RESOLUTION",
+      "end": "достаточно снижения подъема сегмента ST на 50% и более от исходного.",
+      "locator": "Раздел 3.1.3 «Фармакоинвазивный подход», комментарий о критериях успешности ТЛТ",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Критерии успешности ТЛТ многочисленны",
+      "supports_ru": "Сравнение с исходной ЭКГ: снижение подъёма сегмента ST на 50% и более в наиболее информативном отведении считают признаком эффективной реперфузии.",
+      "taxonomy_ids": [
+        "EXT-17"
+      ]
+    },
+    {
+      "applicability_limits": "A list of conditions that confound STEMI recognition, without ECG criteria for distinguishing each of them from acute infarction.",
+      "claim_id": "CLM-RU-STEMI-CONFOUNDERS",
+      "end": "Ритм сердца, навязанный с помощью электростимуляции желудочков",
+      "locator": "Приложение А3, перечень «Заболевания и состояния, затрудняющие ЭКГ диагностику ИМпST»",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Заболевания и состояния, затрудняющие ЭКГ диагностику ИМпST",
+      "supports_ru": "Подъём сегмента ST может быть обусловлен не острым ИМ: ранней реполяризацией, блокадой ЛНПГ, предвозбуждением, гипертрофией ЛЖ, перикардитом, электростимуляцией желудочков, а также перенесённым ИМ с сохраняющимся подъёмом ST (хроническая аневризма ЛЖ).",
+      "taxonomy_ids": [
+        "DX-100",
+        "DX-095"
+      ]
+    },
+    {
+      "applicability_limits": "States that pathological Q waves indicate prior infarction once non-ischaemic causes are excluded; the numeric Q-wave criteria are not given in this passage.",
+      "claim_id": "CLM-RU-STEMI-PRIOR-MI",
+      "end": "при отсутствии не ишемических причин для появления патологических зубцов Q;",
+      "locator": "Приложение А3, «Критерии диагностики ранее перенесенного ИМ»",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Критерии диагностики ранее перенесенного ИМ [5]:",
+      "supports_ru": "Патологические зубцы Q на ЭКГ (с симптомами в анамнезе или без них) при отсутствии неишемических причин являются критерием ранее перенесённого ИМ.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-088",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "applicability_limits": "An optional classification by later ECG evolution; it does not define what a pathological Q wave is.",
+      "claim_id": "CLM-RU-STEMI-Q-CLASS",
+      "end": "2. ИМ без формирования патологических зубцов Q.",
+      "locator": "Раздел 1.5 «Классификация заболевания или состояния», классификация по последующим изменениям ЭКГ",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Классификация ИМ на основании последующих изменений на ЭКГ (не обязательна к применению):",
+      "supports_ru": "По последующим изменениям ЭКГ выделяют ИМ с формированием патологических зубцов Q и без них.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-092"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to patients with persistent or recurrent symptoms or an initial non-diagnostic ECG; fixed electrode positions are needed for valid comparison.",
+      "claim_id": "CLM-UDMI4-SERIAL-ECG",
+      "end": "Reperfusion is usually associated with a large and prompt reduction in ST-segment elevation.",
+      "locator": "Section 27 Electrocardiographic detection of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Acute myocardial ischaemia is often associated with dynamic changes in ECG waveform",
+      "supports_ru": "Острая ишемия сопровождается динамикой ЭКГ; повторные ЭКГ каждые 15-30 минут в первые 1-2 часа помогают её выявить, а реперфузия обычно проявляется быстрым уменьшением подъёма сегмента ST.",
+      "taxonomy_ids": [
+        "EXT-17",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Lists non-ischaemic causes of ST deviation and the value of a prior ECG; it gives no criteria for distinguishing them.",
+      "claim_id": "CLM-UDMI4-ST-CONFOUNDERS",
+      "end": "but should not delay the decision for treatment.",
+      "locator": "Section 27 Electrocardiographic detection of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "The ECG by itself is often insufficient to diagnose acute myocardial ischaemia",
+      "supports_ru": "Смещение сегмента ST бывает при перикардите, гипертрофии ЛЖ, блокаде ЛНПГ, синдроме Бругада, синдроме такоцубо и ранней реполяризации; предыдущая ЭКГ помогает отличить новое изменение от хронического.",
+      "taxonomy_ids": [
+        "DX-100",
+        "EXT-17"
+      ]
+    },
+    {
+      "applicability_limits": "Qualitative statement on convex ST elevation with reciprocal depression; absence of reciprocal changes does not exclude acute occlusion.",
+      "claim_id": "CLM-UDMI4-RECIPROCAL",
+      "end": "from pericarditis or early repolarization changes.",
+      "locator": "Section 27 Electrocardiographic detection of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Prolonged new convex ST-segment elevation",
+      "supports_ru": "Новый стойкий выпуклый подъём сегмента ST с реципрокной депрессией обычно отражает острую коронарную окклюзию; реципрокные изменения помогают отличить ИМпST от перикардита и ранней реполяризации.",
+      "taxonomy_ids": [
+        "DX-101",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Describes early T-wave and Q-wave evolution qualitatively; no amplitude threshold is given for hyperacute T waves.",
+      "claim_id": "CLM-UDMI4-HYPERACUTE-T",
+      "end": "during acute MI with successful reper-fusion.",
+      "locator": "Section 27 Electrocardiographic detection of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Some of the earlier manifestations of myocardial ischaemia are typical T wave",
+      "supports_ru": "Ранний признак ишемии: высокие симметричные (сверхострые) зубцы T в двух смежных отведениях могут предшествовать подъёму сегмента ST; новые зубцы Q указывают на некроз.",
+      "taxonomy_ids": [
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Adult J-point thresholds; the text itself notes that modest ST elevation confined to V2-V3 may be normal, so clinical context is required.",
+      "claim_id": "CLM-UDMI4-JPOINT-V2V3",
+      "end": "may represent a normal finding.",
+      "locator": "Section 27 Electrocardiographic detection of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "New, or presumed new, J-point elevation >_ 1 mm (1 mm = 0.1 mV)",
+      "supports_ru": "Подъём точки J ≥1 мм требуется во всех отведениях, кроме V2-V3; в V2-V3 у здоровых мужчин до 40 лет он достигает 2,5 мм, у женщин меньше; изменения должны быть в двух смежных отведениях.",
+      "taxonomy_ids": [
+        "DX-081",
+        "DX-083",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Valid only in the absence of LV hypertrophy and bundle branch block; adult thresholds that suggest ischaemia, not infarction by themselves.",
+      "claim_id": "CLM-UDMI4-TABLE2",
+      "end": "with prominent R wave or R/S ratio > 1.",
+      "locator": "Table 2 Electrocardiographic manifestations suggestive of acute myocardial ischaemia",
+      "source_id": "udmi-4-2018",
+      "start": "New ST-elevation at the J-point in two contiguous leads with the cut-point",
+      "supports_ru": "Таблица критериев острой ишемии: подъём ST в точке J ≥1 мм (в V2-V3 ≥2 мм у мужчин ≥40 лет, ≥2,5 мм у мужчин <40 лет, ≥1,5 мм у женщин), новая горизонтальная или косонисходящая депрессия ST ≥0,5 мм и инверсия зубца T >1 мм.",
+      "taxonomy_ids": [
+        "DX-100",
+        "DX-101",
+        "EXT-15"
+      ]
+    },
+    {
+      "applicability_limits": "Describes ECG patterns associated with significant LAD occlusion and the prognostic meaning of aVR elevation; these patterns lack formal sensitivity and specificity data in this text.",
+      "claim_id": "CLM-UDMI4-LAD-AVR",
+      "end": "is associated with increased 30 day mortality in patients with acute MI.",
+      "locator": "Section 27 Electrocardiographic detection of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Absence of ST-elevation in the precordial leads, tall, prominent",
+      "supports_ru": "Без подъёма ST в грудных отведениях окклюзию передней нисходящей артерии могут отражать высокие симметричные зубцы T, косовосходящая депрессия ST >1 мм в точке J, подъём ST в aVR или глубокие инверсии зубца T; подъём ST в aVR >1 мм может сопровождать передний или нижний ИМпST.",
+      "taxonomy_ids": [
+        "DX-083",
+        "DX-087",
+        "DX-091",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Thresholds for posterior leads V7-V9 in suspected circumflex occlusion; the quote begins mid-sentence (preceded by isolated ST depression of at least 0.5 mm in V1-V3).",
+      "claim_id": "CLM-UDMI4-POSTERIOR-LEADS",
+      "end": "this cut-off point should be used in men < 40 years old.",
+      "locator": "Section 28 Application of supplemental electrocardiogram leads",
+      "source_id": "udmi-4-2018",
+      "start": "may indicate left circumflex occlusion and can best be captured using posterior leads",
+      "supports_ru": "Задние отведения V7-V9 в пятом межреберье; порог подъёма ST в V7-V9 0,5 мм (≥1 мм повышает специфичность и применяется у мужчин моложе 40 лет); их регистрируют при депрессии ST в V1-V3.",
+      "taxonomy_ids": [
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "The sign is explicitly called non-specific; confirmation with posterior leads is advisable.",
+      "claim_id": "CLM-UDMI4-POSTERIOR-V1V3",
+      "end": "however, this is non-specific.",
+      "locator": "Section 28 Application of supplemental electrocardiogram leads",
+      "source_id": "udmi-4-2018",
+      "start": "ST-segment depression in leads V1-V3 may be suggestive of inferobasal myocardial ischaemia",
+      "supports_ru": "Депрессия сегмента ST в V1-V3, особенно с положительной терминальной частью зубца T (эквивалент подъёма ST), может указывать на ишемию нижнебазальных отделов (ранее называемую задним инфарктом).",
+      "taxonomy_ids": [
+        "DX-093",
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Concerns prior or silent infarction; Q-wave findings need exclusion of non-ischaemic causes and do not date the infarct.",
+      "claim_id": "CLM-UDMI4-Q-SPECIFICITY",
+      "end": "if accompanied by inverted T waves in the same lead group.",
+      "locator": "Section 30 Prior or silent/unrecognized myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "The specificity of the ECG diagnosis for MI is greatest when Q waves occur",
+      "supports_ru": "Специфичность зубцов Q максимальна, если они есть в нескольких отведениях или группах отведений либо шире 0,04 с; сочетание зубца Q с изменениями ST-T в тех же отведениях повышает вероятность ИМ.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-088",
+        "DX-090",
+        "DX-092"
+      ]
+    },
+    {
+      "applicability_limits": "Valid in the absence of LV hypertrophy and LBBB; criteria for prior infarction that do not establish infarct age.",
+      "claim_id": "CLM-UDMI4-TABLE3",
+      "end": "The same criteria are used for supplemental leads V7-V9.",
+      "locator": "Table 3 Electrocardiographic changes associated with prior myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Any Q wave in leads V2-V3 > 0.02 s or QS complex in leads V2-V3.",
+      "supports_ru": "Критерии перенесённого ИМ: любой зубец Q >0,02 с или QS в V2-V3; зубец Q ≥0,03 с и ≥1 мм или QS в двух отведениях смежной группы (I, aVL; V1-V6; II, III, aVF); зубец R >0,04 с в V1-V2 с R/S >1 и положительным зубцом T (задний ИМ); те же критерии для V7-V9.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-088",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    },
+    {
+      "applicability_limits": "Caveat for comparing serial ECGs: a new Q wave versus a prior tracing must be verified before diagnosing silent infarction.",
+      "claim_id": "CLM-UDMI4-NEW-Q-ARTEFACT",
+      "end": "or by an imaging study.",
+      "locator": "Section 30 Prior or silent/unrecognized myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Improper lead placement, QRS abnormalities, or technical errors",
+      "supports_ru": "Неправильное наложение электродов, изменения QRS и технические ошибки могут дать новые зубцы Q или QS по сравнению с прежней ЭКГ; новый бессимптомный ИМ с зубцом Q подтверждают повторной ЭКГ с правильным наложением электродов или визуализацией.",
+      "taxonomy_ids": [
+        "EXT-17",
+        "DX-082",
+        "DX-092"
+      ]
+    },
+    {
+      "applicability_limits": "Lists normal septal Q waves and non-infarct causes of Q waves or QS complexes; it does not give criteria to tell them apart from infarction.",
+      "claim_id": "CLM-UDMI4-Q-CONFOUNDERS",
+      "end": "may be associated with Q waves or QS complexes in the absence of MI.",
+      "locator": "Section 31 Conditions that confound the electrocardiographic diagnosis of myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Septal Q waves are small, non-pathological Q waves",
+      "supports_ru": "Септальные зубцы Q (<0,03 с и <1/4 амплитуды R в I, aVL, aVF, V4-V6) нормальны; зубцы Q или QS без ИМ бывают при предвозбуждении, кардиомиопатии, амилоидозе, блокаде ЛНПГ, блокаде передней ветви, гипертрофии желудочков, миокардите, остром лёгочном сердце, гиперкалиемии.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-090",
+        "DX-092"
+      ]
+    },
+    {
+      "applicability_limits": "A single concordance criterion for LBBB and right ventricular pacing; it is specific but insensitive and requires clinical correlation.",
+      "claim_id": "CLM-UDMI4-LBBB-PACED",
+      "end": "in patients with right ventricular paced rhythms.",
+      "locator": "Section 32 Conduction disturbances and pacemakers",
+      "source_id": "udmi-4-2018",
+      "start": "In patients with LBBB, ST-segment elevation >_ 1 mm concordant",
+      "supports_ru": "При блокаде ЛНПГ конкордантный комплексу QRS подъём сегмента ST ≥1 мм в любом отведении может указывать на острую ишемию; аналогичные признаки полезны при стимуляции правого желудочка.",
+      "taxonomy_ids": [
+        "DX-100",
+        "EXT-15"
+      ]
+    },
+    {
+      "applicability_limits": "Concerns suspected re-infarction within 28 days; the ECG findings must be combined with troponin dynamics and clinical findings.",
+      "claim_id": "CLM-UDMI4-REINFARCTION",
+      "end": "should lead to additional diagnostic evaluation.",
+      "locator": "Section 15 Re-infarction",
+      "source_id": "udmi-4-2018",
+      "start": "The ECG diagnosis of suspected re-infarction following the initial MI",
+      "supports_ru": "При сравнении с ЭКГ после первого ИМ: повторный подъём сегмента ST ≥1 мм или новые патологические зубцы Q в двух смежных отведениях позволяют заподозрить повторный инфаркт; повторный подъём ST бывает также при угрозе разрыва миокарда и перикардите.",
+      "taxonomy_ids": [
+        "EXT-17",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Adult STEMI working-diagnosis criteria that require an appropriate clinical context and the absence of LV hypertrophy or LBBB.",
+      "claim_id": "CLM-ESC-ACS-STE-CRIT",
+      "end": "(in the absence of left ventricular [LV] hypertrophy or left bundle branch block [LBBB]).",
+      "locator": "Section 3.2.1 Acute coronary syndrome with persistent ST-segment elevation (suspected ST-elevation myocardial infarction)",
+      "source_id": "esc-2023-acs",
+      "start": "In the appropriate clinical context, ST-segment elevation (measured at the J-point)",
+      "supports_ru": "Новый подъём ST в точке J в двух смежных отведениях: в V2-V3 ≥2,5 мм у мужчин <40 лет, ≥2 мм у мужчин ≥40 лет, ≥1,5 мм у женщин; в остальных отведениях ≥1 мм; указывает на продолжающуюся острую окклюзию.",
+      "taxonomy_ids": [
+        "DX-100",
+        "DX-081",
+        "DX-083",
+        "EXT-15"
+      ]
+    },
+    {
+      "applicability_limits": "Recommendation on recording supplemental leads; it does not state ST thresholds for these leads.",
+      "claim_id": "CLM-ESC-ACS-EXTRA-LEADS",
+      "end": "an inconclusive standard 12-lead ECG.",
+      "locator": "Section 3.2.1 Acute coronary syndrome with persistent ST-segment elevation (suspected ST-elevation myocardial infarction)",
+      "source_id": "esc-2023-acs",
+      "start": "In patients with suspected inferior STEMI, it is recommended to re-cord right precordial leads",
+      "supports_ru": "При подозрении на нижний ИМпST регистрируют правые грудные отведения V3R и V4R; задние отведения V7-V9 помогают выявить задний ИМпST при неинформативной стандартной ЭКГ.",
+      "taxonomy_ids": [
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Qualitative occlusion patterns without numeric thresholds; they support urgent triage rather than a definitive diagnosis.",
+      "claim_id": "CLM-ESC-ACS-POSTERIOR-RV",
+      "end": "is highly sug-gestive of ongoing RV ischaemia.",
+      "locator": "Section 3.2.1 Acute coronary syndrome with persistent ST-segment elevation (suspected ST-elevation myocardial infarction)",
+      "source_id": "esc-2023-acs",
+      "start": "ST-segment depression in leads V1-V3 (especially when the terminal T wave is positive)",
+      "supports_ru": "Депрессия ST в V1-V3 (особенно с положительной терминальной частью зубца T) и/или подъём ST в V7-V9 указывают на окклюзию в заднем бассейне (часто огибающая артерия); подъём ST в V3R и V4R указывает на ишемию правого желудочка.",
+      "taxonomy_ids": [
+        "DX-093",
+        "DX-091",
+        "DX-101",
+        "EXT-15"
+      ]
+    },
+    {
+      "applicability_limits": "General caveat that acute occlusion may occur without ST elevation; specific alternative patterns are described in the following text and supplementary data.",
+      "claim_id": "CLM-ESC-ACS-OMI-NO-STE",
+      "end": "despite the absence of ST-segment elevation.",
+      "locator": "Section 3.2.1 Acute coronary syndrome with persistent ST-segment elevation (suspected ST-elevation myocardial infarction)",
+      "source_id": "esc-2023-acs",
+      "start": "The diagnosis of ongoing acute coronary artery occlusion on ECG can sometimes be challenging",
+      "supports_ru": "Отсутствие подъёма сегмента ST не исключает острой окклюзии коронарной артерии; часть таких пациентов требует немедленной реперфузии.",
+      "taxonomy_ids": [
+        "EXT-15",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Management-oriented statement for patients with high clinical suspicion of ischaemia; it gives no ECG criteria for infarction in bundle branch block or paced rhythm.",
+      "claim_id": "CLM-ESC-ACS-BBB-PACED",
+      "end": "regardless of whether the BBB is previously known",
+      "locator": "Section 3.2.1, paragraph Bundle branch block (BBB)",
+      "source_id": "esc-2023-acs",
+      "start": "Bundle branch block (BBB). In patients with a high clinical sus-picion",
+      "supports_ru": "Блокада ЛНПГ, блокада ПНПГ или ритм электрокардиостимулятора не позволяют точно оценить подъём сегмента ST; при высоком подозрении на ишемию таких пациентов ведут как при явном подъёме ST.",
+      "taxonomy_ids": [
+        "EXT-15",
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Lists ECG changes seen in non-ST-elevation ACS without thresholds; a normal ECG does not exclude ACS.",
+      "claim_id": "CLM-ESC-ACS-NSTE-ECG",
+      "end": "Alternatively, the ECG may be normal.",
+      "locator": "Section 3.2 Diagnostic tools | Electrocardiogram, working diagnosis NSTE-ACS",
+      "source_id": "esc-2023-acs",
+      "start": "These patients may exhibit other ECG alterations, including transient ST-segment elevation",
+      "supports_ru": "При ОКС без стойкого подъёма ST возможны преходящий подъём ST, депрессия ST, сверхострые, инвертированные, двухфазные, сглаженные зубцы T и псевдонормализация зубца T; ЭКГ может быть нормальной.",
+      "taxonomy_ids": [
+        "DX-100"
+      ]
+    },
+    {
+      "applicability_limits": "Timing recommendation for initial and repeat ECG in suspected ACS; it does not define what change on a repeat ECG is significant.",
+      "claim_id": "CLM-ESC-ACS-REPEAT-ECG",
+      "end": "especially if symptoms have waned at FMC.",
+      "locator": "Section 3.2 Diagnostic tools | Electrocardiogram",
+      "source_id": "esc-2023-acs",
+      "start": "The resting 12-lead ECG is the first-line diagnostic tool",
+      "supports_ru": "ЭКГ в 12 отведениях регистрируют и интерпретируют в течение 10 минут от первого медицинского контакта и повторяют при необходимости, особенно если симптомы к этому моменту стихли.",
+      "taxonomy_ids": [
+        "EXT-15",
+        "EXT-17"
+      ]
+    },
+    {
+      "applicability_limits": "Electrophysiological principle; the same section notes that reciprocal depression may be absent when no lead faces the opposite direction or when confounders reduce voltage.",
+      "claim_id": "CLM-AHA6-RECIPROCAL-PRINCIPLE",
+      "end": "the leads that show the ST-segment elevation and vice versa.",
+      "locator": "Section Meaning and Importance of ST-Segment Elevation and Depression",
+      "source_id": "aha-2009-part6",
+      "start": "A second principle is that the ST-segment elevation in any lead will usually be associated with reciprocal",
+      "supports_ru": "Подъём сегмента ST обычно сопровождается реципрокной депрессией ST в отведениях, положительный полюс которых направлен противоположно (около 180°), и наоборот.",
+      "taxonomy_ids": [
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Illustrative lead pairs; the magnitude of elevation and reciprocal depression need not be identical, especially in aVL.",
+      "claim_id": "CLM-AHA6-RECIPROCAL-LEAD-PAIRS",
+      "end": "as in the V8 and V9 positions.",
+      "locator": "Section Meaning and Importance of ST-Segment Elevation and Depression",
+      "source_id": "aha-2009-part6",
+      "start": "For instance, ST-segment depression in a lead with its positive pole to the left",
+      "supports_ru": "Реципрокные пары: депрессия ST в aVL соответствует подъёму ST в III и наоборот; депрессия ST в V1-V2 соответствует подъёму ST, который регистрировался бы в задних отведениях V8-V9.",
+      "taxonomy_ids": [
+        "DX-101",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Single-sentence statement without thresholds; ST depression in V1-V2 also occurs in other conditions.",
+      "claim_id": "CLM-AHA6-V1V2-STD-POST-LAT",
+      "end": "lateral ST-segment elevation infarction.",
+      "locator": "Section Meaning and Importance of ST-Segment Elevation and Depression",
+      "source_id": "aha-2009-part6",
+      "start": "Indeed, depression of the ST segment in leads V1 and V2 is a common manifestation",
+      "supports_ru": "Депрессия сегмента ST в V1 и V2 часто является проявлением заднего или бокового инфаркта с подъёмом ST (реципрокное изменение).",
+      "taxonomy_ids": [
+        "DX-093",
+        "DX-089",
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Lead-territory correlation for acute anterior ischaemia; the extent of involved chest leads varies with occlusion site.",
+      "claim_id": "CLM-AHA6-ANTERIOR-LAD",
+      "end": "This will be expressed as ST elevation in some or all of leads V1 through V6.",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel",
+      "source_id": "aha-2009-part6",
+      "start": "Anterior wall ischemia/infarction is invariably due to occlusion",
+      "supports_ru": "Ишемия или инфаркт передней стенки обусловлены окклюзией передней нисходящей артерии и проявляются подъёмом сегмента ST в некоторых или во всех отведениях V1-V6.",
+      "taxonomy_ids": [
+        "DX-081",
+        "DX-083",
+        "DX-085",
+        "DX-087"
+      ]
+    },
+    {
+      "applicability_limits": "Angiographic correlation pattern for proximal LAD occlusion in acute STEMI; individual anatomy may modify the lead distribution.",
+      "claim_id": "CLM-AHA6-PROXIMAL-LAD",
+      "end": "that is, leads II, III, aVF, and often V5 (15,16).",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel",
+      "source_id": "aha-2009-part6",
+      "start": "Occlusion of the proximal left anterior descending coro-nary artery above the first septal",
+      "supports_ru": "Проксимальная окклюзия передней нисходящей артерии вызывает подъём ST в V1-V4, I, aVL и часто aVR с реципрокной депрессией ST в II, III, aVF и часто V5 (обширный передний ИМ с вовлечением перегородки).",
+      "taxonomy_ids": [
+        "DX-087",
+        "DX-081",
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Describes a specific LAD occlusion site; isolated high-lateral infarction from a diagonal or circumflex branch is not covered here.",
+      "claim_id": "CLM-AHA6-HIGH-LATERAL-DIAG",
+      "end": "which will show depression of the ST segment (14).",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel",
+      "source_id": "aha-2009-part6",
+      "start": "When the occlusion is located between the first septal and first diagonal branches",
+      "supports_ru": "Когда базальные отделы перегородки не вовлечены, ST в V1 не поднят, вектор ST направлен к aVL с подъёмом ST в aVL и реципрокной депрессией ST в III.",
+      "taxonomy_ids": [
+        "DX-089",
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Recommendation addressed to automated interpretation; the lead pattern is useful for teaching but needs clinical confirmation.",
+      "claim_id": "CLM-AHA6-EXTENSIVE-ANTERIOR-REC",
+      "end": "due to occlusion of the proximal portion of the left anterior descending coronary artery.",
+      "locator": "Section Correlation of ST-Segment Elevation..., Recommendation 3",
+      "source_id": "aha-2009-part6",
+      "start": "3. When ST-segment elevation is present in I and aVL, as well as in leads V1 through V4",
+      "supports_ru": "Подъём ST в I, aVL и V1-V4 (иногда V6) с депрессией ST в II, III, aVF соответствует обширной передней (переднебазальной) ишемии или инфаркту при проксимальной окклюзии передней нисходящей артерии.",
+      "taxonomy_ids": [
+        "DX-087",
+        "DX-085"
+      ]
+    },
+    {
+      "applicability_limits": "Recommendation addressed to automated interpretation; the absence of inferior ST depression is one feature, not a stand-alone localization rule.",
+      "claim_id": "CLM-AHA6-MID-DISTAL-LAD-REC",
+      "end": "mid or distal portion of the left anterior descending coronary artery.",
+      "locator": "Section Correlation of ST-Segment Elevation..., Recommendation 4",
+      "source_id": "aha-2009-part6",
+      "start": "4. When ST-segment elevation is present in leads V3 through V6, and ST-segment depression is not present",
+      "supports_ru": "Подъём ST в V3-V6 без депрессии ST в II, III, aVF соответствует ишемии или инфаркту передней стенки при окклюзии средней или дистальной части передней нисходящей артерии.",
+      "taxonomy_ids": [
+        "DX-083",
+        "DX-085"
+      ]
+    },
+    {
+      "applicability_limits": "Culprit-artery correlation for inferior STEMI; ratios between leads II and III are tendencies, not absolute rules.",
+      "claim_id": "CLM-AHA6-INFERIOR-RCA-LCX",
+      "end": "oriented to the left and superiorly (17,18).",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel",
+      "source_id": "aha-2009-part6",
+      "start": "Inferior wall infarction that results in ST-segment elevation in only leads II, III, and aVF",
+      "supports_ru": "Нижний инфаркт проявляется подъёмом ST в II, III, aVF; при окклюзии правой коронарной артерии подъём ST в III больше, чем в II, часто с реципрокной депрессией ST в I и aVL.",
+      "taxonomy_ids": [
+        "DX-091",
+        "DX-101"
+      ]
+    },
+    {
+      "applicability_limits": "Right-sided lead changes are transient, so a late recording may miss right ventricular involvement.",
+      "claim_id": "CLM-AHA6-RV-V4R",
+      "end": "leads V3R and V4R should be recorded as rapidly as possible after the onset of chest pain (14).",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel (right ventricular involvement)",
+      "source_id": "aha-2009-part6",
+      "start": "When the RCA is occluded in its proximal portion, ischemia/infarction of the right ventricle",
+      "supports_ru": "При проксимальной окклюзии правой коронарной артерии с инфарктом правого желудочка подъём ST регистрируется в V3R, V4R и часто в V1; V4R особенно ценен при нижнем инфаркте, и его регистрируют как можно раньше.",
+      "taxonomy_ids": [
+        "DX-091"
+      ]
+    },
+    {
+      "applicability_limits": "Terminology recommendation; the same document notes that imaging often attributes these changes to the lateral rather than the posterior wall.",
+      "claim_id": "CLM-AHA6-POSTERIOR-TERM",
+      "end": "as described in the previously published section concerning terminology (27).",
+      "locator": "Section Correlation of ST-Segment Elevation..., Recommendation on posterior terminology",
+      "source_id": "aha-2009-part6",
+      "start": "Recommendation 1. It is the opinion of the committee",
+      "supports_ru": "Термин «задний» сохраняется для описания депрессии ST в V1 и V2 и последующего появления широких зубцов R в этих отведениях.",
+      "taxonomy_ids": [
+        "DX-093",
+        "DX-094"
+      ]
+    },
+    {
+      "applicability_limits": "Cites one MRI correlation study of healed infarcts; tall R waves in V1-V2 also have non-infarct causes.",
+      "claim_id": "CLM-AHA6-TALL-R-V1V2",
+      "end": "was involvement of the lateral and not the posterior wall of the left ventricle.",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel (posterior versus lateral terminology)",
+      "source_id": "aha-2009-part6",
+      "start": "They reported that the most frequent cause of abnormally tall and broad R waves",
+      "supports_ru": "Аномально высокие и широкие зубцы R в V1 и V2 у пациентов, перенёсших инфаркт, чаще всего отражают поражение боковой, а не задней стенки ЛЖ; это важно при трактовке «заднего» инфаркта.",
+      "taxonomy_ids": [
+        "DX-094",
+        "DX-090"
+      ]
+    },
+    {
+      "applicability_limits": "Explains why reciprocal changes may be missing on a standard 12-lead ECG; absence of reciprocity should not be used to exclude infarction.",
+      "claim_id": "CLM-AHA6-NO-RECIPROCAL",
+      "end": "because no body surface leads are routinely placed opposite to these leads.",
+      "locator": "Section Correlation of ST-Segment Elevation and Depression to the Region Involved and to the Occluded Vessel",
+      "source_id": "aha-2009-part6",
+      "start": "For instance, when ST elevation is localized to leads with positive poles that overlie",
+      "supports_ru": "При подъёме ST только в V3-V6 реципрокной депрессии может не быть, так как напротив этих отведений нет стандартных отведений; изолированная депрессия ST в V2-V3 может не сопровождаться видимым подъёмом ST.",
+      "taxonomy_ids": [
+        "DX-101",
+        "DX-083"
+      ]
+    },
+    {
+      "applicability_limits": "Defines primary repolarization abnormalities and lists broad causes; it does not give lead-specific criteria and cannot identify the cause from a single tracing.",
+      "claim_id": "CLM-AHA4-PRIMARY-REPOL",
+      "end": "particularly abnormalities of serum calcium and potassium.",
+      "locator": "Distinction Between Primary and Secondary Repolarization Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Abnormalities in the ST segment and T wave, which are the result of changes in the shape and/or duration",
+      "supports_ru": "Первичные изменения ST-T возникают без изменения деполяризации (без изменения QRS) и могут быть обусловлены ишемией, миокардитом, лекарствами, токсинами и нарушениями уровня калия и кальция.",
+      "taxonomy_ids": [
+        "DX-106",
+        "DX-102",
+        "EXT-10"
+      ]
+    },
+    {
+      "applicability_limits": "Conceptual definition of secondary repolarization changes; it does not exclude coexisting primary (e.g., ischaemic) changes.",
+      "claim_id": "CLM-AHA4-SECONDARY-REPOL",
+      "end": "ectopic and paced ventricular complexes are exam-ples of secondary repolarization abnormalities.",
+      "locator": "Distinction Between Primary and Secondary Repolarization Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Abnormalities in the ST segment and T wave that occur as the direct result of changes in the sequence",
+      "supports_ru": "Вторичные изменения ST-T обусловлены изменением последовательности или длительности деполяризации (изменение формы/ширины QRS): блокады ножек пучка Гиса, предвозбуждение, эктопические и стимулированные желудочковые комплексы.",
+      "taxonomy_ids": [
+        "DX-104",
+        "DX-107"
+      ]
+    },
+    {
+      "applicability_limits": "Describes the usual (discordant) direction of secondary ST-T changes; deviations from this pattern may indicate concurrent primary changes and need clinical context.",
+      "claim_id": "CLM-AHA4-SECONDARY-DIRECTION",
+      "end": "dependent on the magnitude of the QRS-waveform changes when the excitation pathways change.",
+      "locator": "Distinction Between Primary and Secondary Repolarization Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Recognition of secondary repolarization abnormalities is usu-ally not difficult.",
+      "supports_ru": "При БЛНПГ векторы ST и T направлены противоположно основному вектору QRS, при БПНПГ — противоположно медленной терминальной части QRS, при предвозбуждении — противоположно дельта-волне; выраженность изменений ST-T зависит от изменений QRS.",
+      "taxonomy_ids": [
+        "DX-104",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "General statement on the time course of secondary repolarization changes; it gives no criteria for post-extrasystolic T-wave changes in sinus beats.",
+      "claim_id": "CLM-AHA4-TRANSIENT-SECONDARY",
+      "end": "The repolarization changes associated with prolonged ventricular pacing are examples of this phenomenon (12).",
+      "locator": "Distinction Between Primary and Secondary Repolarization Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "The secondary ST- and T-wave changes associated with transiently altered ventricular conduction",
+      "supports_ru": "Вторичные изменения ST-T при преходящем нарушении проведения (экстрасистолы, преходящие блокады ножек) обычно быстро исчезают, но после длительной желудочковой стимуляции могут сохраняться часы и дни («память сердца»).",
+      "taxonomy_ids": [
+        "DX-107",
+        "DX-104"
+      ]
+    },
+    {
+      "applicability_limits": "Explains the mixed mechanism of ST-T changes in ventricular hypertrophy; it does not state voltage criteria for hypertrophy.",
+      "claim_id": "CLM-AHA4-HYPERTROPHY-MIXED",
+      "end": "should also be considered when T-wave polarity does not change as anticipated by the changes in the QRS complex.",
+      "locator": "Distinction Between Primary and Secondary Repolarization Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Primary and secondary repolarization abnormalities may occur concurrently.",
+      "supports_ru": "При гипертрофии желудочков изменения ST-T могут быть обусловлены как вторичными (изменения амплитуды и длительности QRS), так и первичными механизмами; сочетание следует предполагать, если полярность зубца T не соответствует изменениям QRS.",
+      "taxonomy_ids": [
+        "DX-103",
+        "DX-104"
+      ]
+    },
+    {
+      "applicability_limits": "Technical caveat about the reference baseline; it does not describe pericarditis or give a PR-depression threshold.",
+      "claim_id": "CLM-AHA4-ST-PR-REFERENCE",
+      "end": "ST depression may reflect PR/TP elevation, true ST depression, or both (14-16).",
+      "locator": "ST-Segment Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "ST- and T-wave amplitudes are referenced against the TP or PR segments of the ECG.",
+      "supports_ru": "Амплитуда ST и T отсчитывается от сегментов TP или PR, поэтому кажущийся подъём сегмента ST может отражать депрессию сегмента PR/TP, истинный подъём ST или их сочетание.",
+      "taxonomy_ids": [
+        "DX-063",
+        "DX-105"
+      ]
+    },
+    {
+      "applicability_limits": "Normal-variant statement for adults; reference values depend on age, sex and ethnicity and were derived from selected populations.",
+      "claim_id": "CLM-AHA4-STE-NORMAL-V1V3",
+      "end": "ST elevation is usually most pronounced in chest lead V2.",
+      "locator": "ST-Segment Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Elevation of the ST segment in leads V1,V2, and V3 should be referenced against the elevation that occurs normally",
+      "supports_ru": "Небольшой подъём сегмента ST в V1–V3 встречается в норме, он больше у молодых и средних лет мужчин, чем у женщин, и обычно максимален в V2.",
+      "taxonomy_ids": [
+        "DX-096"
+      ]
+    },
+    {
+      "applicability_limits": "Morphological guidance for distinguishing normal J-point elevation from ischaemia; not a validated stand-alone rule and requires clinical context.",
+      "claim_id": "CLM-AHA4-ST-NORMAL-WAVEFORM",
+      "end": "rather than with the more horizontal ST segment present in myocardial ischemia.",
+      "locator": "ST-Segment Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "In the evaluation of ST elevation, it is important to consider ST-segment waveform",
+      "supports_ru": "При нормальном подъёме точки J в V1–V2 сегмент ST круто нисходит, нормальный подъём ST через 60 мс после точки J сочетается с косовосходящим сегментом ST, тогда как при ишемии сегмент ST более горизонтален.",
+      "taxonomy_ids": [
+        "DX-096",
+        "DX-102",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "Lists the main causes of ST elevation and stresses that differentiation is often difficult; specific differentiating criteria are only cited, not given.",
+      "claim_id": "CLM-AHA4-STE-CAUSES",
+      "end": "it is important to recognize that in practice it is often difficult to differentiate between them.",
+      "locator": "ST-Segment Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "ST-segment elevation can most often be attributed to 3 specific causes:",
+      "supports_ru": "Основные причины подъёма сегмента ST: вариант нормы (ранняя реполяризация с подъёмом точки J и косовосходящим или нормальным ST), ток повреждения при острой ишемии или дискинезии, ток повреждения при перикардите.",
+      "taxonomy_ids": [
+        "DX-096",
+        "DX-105",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "Lists causes of ST depression without thresholds or morphology criteria; the cause must be inferred from other ECG findings and clinical data.",
+      "claim_id": "CLM-AHA4-ST-DEP-CAUSES",
+      "end": "as secondary repolarization abnormalities, in ventricular con-duction disturbances.",
+      "locator": "ST-Segment Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "ST depression may be caused by various physiological, pathological, and pharmacological interventions",
+      "supports_ru": "Депрессия сегмента ST может быть первичной (ишемия, гипокалиемия, лекарства) или сочетаться с изменениями зубца T при гипертрофии и (вторично) при нарушениях внутрижелудочкового проведения.",
+      "taxonomy_ids": [
+        "DX-102",
+        "DX-103",
+        "DX-104",
+        "EXT-10",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "Age-dependent normal T-wave polarity; the persistence of a juvenile pattern in adults still requires exclusion of pathology.",
+      "claim_id": "CLM-AHA4-T-NORMAL-AGE",
+      "end": "and upright in leads I and II and in chest leads V3 through V6.",
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "In children older than 1 month, the T wave is often inverted in leads V1,V2, and V3.",
+      "supports_ru": "У детей старше 1 месяца зубец T часто отрицательный в V1–V3; у подростков с 12 лет и молодых людей до 20 лет допустим отрицательный T в V2 и слегка отрицательный в aVF; у взрослых T положительный в I, II и V3–V6.",
+      "taxonomy_ids": [
+        "DX-099"
+      ]
+    },
+    {
+      "applicability_limits": "Population prevalence data for older adults; it does not state the cause of lateral T-wave inversion.",
+      "claim_id": "CLM-AHA4-T-LATERAL-NEG",
+      "end": "it is negative by 0.1 mV or more in 5% of black men and women 60 years of age and older (21).",
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "In evaluations of T-wave abnormalities, T-wave negativity in lateral chest leads V5 and V6 is clinically particularly important.",
+      "supports_ru": "Отрицательный зубец T в V5–V6 клинически особенно важен; по популяционным данным слабоотрицательный T (менее 0,1 мВ) в этих отведениях встречается лишь примерно у 2% лиц старшего возраста.",
+      "taxonomy_ids": [
+        "DX-106",
+        "DX-102"
+      ]
+    },
+    {
+      "applicability_limits": "Upper normal T-wave amplitude ranges vary by age, sex and population; exceeding them does not by itself establish hyperkalaemia or ischaemia.",
+      "claim_id": "CLM-AHA4-T-AMPLITUDE-V2",
+      "end": "and from 0.7 up to 1.0 mV in women.",
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "In normal adults, the T-wave amplitude is most positive in lead V2 or V3.",
+      "supports_ru": "У здоровых взрослых зубец T максимален в V2–V3; верхняя граница нормы в V2 — 1,0–1,4 мВ у мужчин (до 1,6 мВ в 18–29 лет) и 0,7–1,0 мВ у женщин.",
+      "taxonomy_ids": [
+        "DX-108"
+      ]
+    },
+    {
+      "applicability_limits": "Descriptive definition only; a low T wave is nonspecific and has many causes.",
+      "claim_id": "CLM-AHA4-T-LOW",
+      "end": null,
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "In addition, the T wave may be called low when its amplitude is less than 10% of the R-wave amplitude in the same lead",
+      "supports_ru": "Зубец T называют низким, если его амплитуда меньше 10% амплитуды зубца R в том же отведении.",
+      "taxonomy_ids": [
+        "DX-106"
+      ]
+    },
+    {
+      "applicability_limits": "Reporting guidance; giant T-wave inversion causes are listed as typical, not exhaustive, and clinical correlation is required.",
+      "claim_id": "CLM-AHA4-ISOLATED-T",
+      "end": "a statement listing the most common causes is appropriate.",
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Interpreting isolated T-wave abnormalities is difficult",
+      "supports_ru": "Изолированные изменения зубца T трудны для интерпретации, частая ошибка — гипердиагностика ишемии; изменения при гипертрофии, гипокалиемии и приёме лекарств можно связать с этими причинами; гигантские отрицательные T характерны для ГКМП, ИМ без подъёма ST и внутричерепного кровоизлияния.",
+      "taxonomy_ids": [
+        "DX-106",
+        "DX-102",
+        "DX-103",
+        "EXT-10",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "Reporting guidance for minor T-wave changes; it gives no numeric thresholds.",
+      "claim_id": "CLM-AHA4-MINOR-T",
+      "end": "comparison with prior ECGs (if available) is often helpful.",
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "It is virtually impossible to develop a cause-specific classification for minor T-wave abnormalities.",
+      "supports_ru": "Для незначительных изменений зубца T невозможна классификация по причинам; уместна формулировка «незначительные/неопределённые изменения зубца T», а сравнение с предыдущими ЭКГ часто полезно.",
+      "taxonomy_ids": [
+        "DX-106"
+      ]
+    },
+    {
+      "applicability_limits": "Practical measurement hint; the 150 ms value applies at heart rates of 50-100 bpm.",
+      "claim_id": "CLM-AHA4-T-NOTCH-VS-U",
+      "end": "which usually exceeds 150 ms at heart rates of 50 to 100 bpm (26).",
+      "locator": "T-Wave Abnormalities",
+      "source_id": "aha-2009-part4",
+      "start": "Notching of the T wave may be difficult to discriminate from a U wave",
+      "supports_ru": "Зазубренность зубца T трудно отличить от зубца U, наложенного на нисходящее колено T; T редко зазубрен во всех 12 отведениях, а интервал от вершины T до зубца U обычно превышает 150 мс.",
+      "taxonomy_ids": [
+        "DX-110",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "Describes the normal U wave and its rate dependence; it does not define a pathological U-wave amplitude.",
+      "claim_id": "CLM-AHA4-U-RATE",
+      "end": "at heart rates less than 65 complexes per minute (28).",
+      "locator": "The U Wave",
+      "source_id": "aha-2009-part4",
+      "start": "Its presence is heart-rate dependent; it is rarely present at rates greater than 95 bpm.",
+      "supports_ru": "Зубец U зависит от ЧСС: редко виден при ЧСС более 95 в минуту, брадикардия увеличивает его амплитуду, при ЧСС менее 65 в минуту он выявляется в 90% случаев.",
+      "taxonomy_ids": [
+        "DX-110"
+      ]
+    },
+    {
+      "applicability_limits": "The potassium value is illustrative; the source notes that apparent U-wave enlargement may reflect T-U fusion, and the ECG cannot replace a serum potassium measurement.",
+      "claim_id": "CLM-AHA4-U-HYPOK",
+      "end": "rather than to an increase in U-wave amplitude per se.",
+      "locator": "The U Wave",
+      "source_id": "aha-2009-part4",
+      "start": "It has long been held that an increase in U-wave amplitude",
+      "supports_ru": "Увеличение зубца U в сочетании с депрессией ST и снижением амплитуды T описано при гипокалиемии и действии хинидиноподобных препаратов; при калии менее 2,7 ммоль/л U может превышать T в том же отведении.",
+      "taxonomy_ids": [
+        "DX-110",
+        "EXT-10"
+      ]
+    },
+    {
+      "applicability_limits": "States detection difficulty and reader responsibility; it does not define abnormal U-wave criteria.",
+      "claim_id": "CLM-AHA4-U-SUBTLE",
+      "end": "to recognize abnormal U waves and to determine their clinical relevance.",
+      "locator": "The U Wave",
+      "source_id": "aha-2009-part4",
+      "start": "An abnormal U wave is often quite subtle and is rarely an isolated ECG abnormality.",
+      "supports_ru": "Патологический зубец U часто малозаметен, редко бывает изолированной находкой и нередко пропускается врачами и автоматическими системами; его выявление и оценка — задача врача.",
+      "taxonomy_ids": [
+        "DX-110",
+        "DX-111"
+      ]
+    },
+    {
+      "applicability_limits": "Single morphological clue; diffuse ST elevation also occurs in other conditions, and the full pericarditis pattern is not described here.",
+      "claim_id": "CLM-AHA6-PERICARDITIS-REGIONS",
+      "end": "involving large portions of the epicardial surface (7).",
+      "locator": "ST-segment changes in more than 1 region",
+      "source_id": "aha-2009-part6",
+      "start": "ST-segment elevation in more than 1 discrete region is characteristic of pericarditis",
+      "supports_ru": "Подъём сегмента ST более чем в одной сосудистой зоне характерен для перикардита с поражением большой площади эпикарда.",
+      "taxonomy_ids": [
+        "DX-105"
+      ]
+    },
+    {
+      "applicability_limits": "Describes the mechanism of diffuse ST depression in ischaemia; non-ischaemic causes (hypertrophy, drugs, hypokalaemia) must be excluded.",
+      "claim_id": "CLM-AHA6-DIFFUSE-STDEP",
+      "end": "Such diffuse ST-segment depression usually implies nontransmural ischemia or injury and is characteristic of 2 situations.",
+      "locator": "ST-segment changes in more than 1 region",
+      "source_id": "aha-2009-part6",
+      "start": "ST-segment depression in more than 1 discrete region that occurs in the absence of ST-segment elevation",
+      "supports_ru": "Депрессия ST в нескольких зонах без подъёма ST указывает на ток повреждения, направленный к полости желудочка, и обычно означает нетрансмуральную ишемию; при этом возможен подъём ST в aVR и V1.",
+      "taxonomy_ids": [
+        "DX-102"
+      ]
+    },
+    {
+      "applicability_limits": "Interpretive recommendation for a specific pattern; it requires clinical context and does not establish the diagnosis without coronary imaging or neurological assessment.",
+      "claim_id": "CLM-AHA6-DEEP-T-LAD",
+      "end": "or with a recent intracranial hemorrhage (CVA [cerebrovascular accident] pattern).",
+      "locator": "Postischemic T-Wave Changes, Recommendation 1",
+      "source_id": "aha-2009-part6",
+      "start": "The specific pattern of deeply inverted T waves with QT prolongation in leads V2 through V4 should be interpreted",
+      "supports_ru": "Глубокие отрицательные зубцы T с удлинением QT в V2–V4 следует расценивать как признак тяжёлого проксимального стеноза ПМЖА либо недавнего внутричерепного кровоизлияния.",
+      "taxonomy_ids": [
+        "DX-102",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "States the general effect of conduction disturbances on ST criteria; specific criteria for ischaemia in LBBB are given elsewhere in the document.",
+      "claim_id": "CLM-AHA6-IVCD-ST",
+      "end": "because of the more pronounced secondary ST- and T-wave changes that occur in this setting.",
+      "locator": "Diagnosis of Ischemia/Infarction in the Setting of Intraventricular Conduction Disturbances",
+      "source_id": "aha-2009-part6",
+      "start": "ST-segment criteria for the diagnosis of acute ischemia/ infarction are not affected by the presence of fascicular blocks",
+      "supports_ru": "Фасцикулярные блокады и БПНПГ не мешают применять критерии ST, а при БЛНПГ выраженные вторичные изменения ST-T затрудняют оценку ишемии.",
+      "taxonomy_ids": [
+        "DX-104"
+      ]
+    },
+    {
+      "applicability_limits": "Lists confounders of reciprocal ST changes in the ischaemia context; it gives no criteria for the confounding conditions themselves.",
+      "claim_id": "CLM-AHA6-CONFOUNDERS",
+      "end": "an intraventricular conduction disturbance with secondary ST- and T-wave changes, or pericarditis (7).",
+      "locator": "Meaning and Importance of ST-Segment Elevation and Depression",
+      "source_id": "aha-2009-part6",
+      "start": "In addition, reciprocal ST-segment change may be absent in leads in which it would be expected",
+      "supports_ru": "Гипертрофия ЛЖ с изменениями ST-T, нарушение внутрижелудочкового проведения со вторичными изменениями ST-T и перикардит могут маскировать ожидаемые реципрокные изменения ST.",
+      "taxonomy_ids": [
+        "DX-103",
+        "DX-104",
+        "DX-105"
+      ]
+    },
+    {
+      "applicability_limits": "Criteria apply to patients with suspected NSTE-ACS; ECG changes must be interpreted together with symptoms and troponin, and a normal ECG does not exclude NSTE-ACS.",
+      "claim_id": "CLM-RU-NSTE-ISCHEMIA-SIGNS",
+      "end": "с высокой долей вероят-ности предполагают наличие острой ишемии миокарда.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования», комментарии",
+      "source_id": "rko-2024-nste-acs",
+      "start": "Для ОКСбпST характерно наличие следующих ЭКГ-признаков ишемии миокарда:",
+      "supports_ru": "ЭКГ-признаки ишемии при ОКС без подъёма сегмента ST: преходящий подъём ST менее 20 мин, депрессия ST ≥0,05 мВ (особенно горизонтальная или косонисходящая) и инверсия T >0,1 мВ минимум в двух смежных отведениях; глубокие (≥0,2 мВ) симметричные отрицательные T в грудных отведениях.",
+      "taxonomy_ids": [
+        "DX-102"
+      ]
+    },
+    {
+      "applicability_limits": "Thresholds are given for patients with suspected ACS; outside this setting minor ST-T changes have many causes.",
+      "claim_id": "CLM-RU-NSTE-NONSPECIFIC",
+      "end": null,
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования», комментарии",
+      "source_id": "rko-2024-nste-acs",
+      "start": "К неспецифическим признакам относят смещение сег-мента ST <0,05 мВ и инверсию зубца Т <0,1 мВ.",
+      "supports_ru": "Неспецифическими считают смещение сегмента ST менее 0,05 мВ и инверсию зубца T менее 0,1 мВ.",
+      "taxonomy_ids": [
+        "DX-106"
+      ]
+    },
+    {
+      "applicability_limits": "Criterion for new ischaemic changes in the diagnosis of MI; requires an acute clinical context and is not applicable in LBBB, paced rhythm or LVH with repolarization changes.",
+      "claim_id": "CLM-RU-NSTE-UDMI-ST-T",
+      "end": "с доминирующим зубцом R или соот -ношением амплитуды зубцов R/S >1 [5].",
+      "locator": "Раздел 1.1 «Определение заболевания», изменения на ЭКГ, характерные для ишемии миокарда, п. 3",
+      "source_id": "rko-2024-nste-acs",
+      "start": "Остро возникшие горизонтальные или косо-нисходящие снижения сегмента ST ≥0,05",
+      "supports_ru": "Ишемическими считают остро возникшие горизонтальную или косонисходящую депрессию ST ≥0,05 мВ и/или инверсию T >0,1 мВ минимум в двух смежных отведениях с доминирующим зубцом R или R/S >1.",
+      "taxonomy_ids": [
+        "DX-102"
+      ]
+    },
+    {
+      "applicability_limits": "Organisational recommendation for suspected ACS; the 15-30 min interval is an example, not a fixed rule.",
+      "claim_id": "CLM-RU-NSTE-SERIAL-ECG",
+      "end": "сравнение с ЭКГ, зарегистрирован-ной до наступления настоящего приступа.",
+      "locator": "Раздел 2.4 «Инструментальные диагностические исследования», комментарии",
+      "source_id": "rko-2024-nste-acs",
+      "start": "При неинформативной ЭКГ у пациентов с сохраняющимся подозрением на ОКС",
+      "supports_ru": "При неинформативной ЭКГ её регистрируют повторно (например, каждые 15–30 мин в первый час) или проводят мониторирование ST; отсутствие ишемических изменений не исключает ОКС без подъёма сегмента ST, важно сравнение с предыдущей ЭКГ.",
+      "taxonomy_ids": [
+        "DX-102",
+        "DX-106"
+      ]
+    },
+    {
+      "applicability_limits": "Describes post-infarction pericarditis in NSTEMI patients; it is not a full set of diagnostic criteria for acute pericarditis.",
+      "claim_id": "CLM-RU-NSTE-PERICARDITIS",
+      "end": "Перикардит может сопровождаться сни-жением амплитуды зубцов QRS во всех отведениях ЭКГ.",
+      "locator": "Раздел 3.4.4 «Перикардит»",
+      "source_id": "rko-2024-nste-acs",
+      "start": "На ЭКГ появляются конкордантные подъемы сегмента ST, иногда в сочетании с депрессией сег-мента PQ.",
+      "supports_ru": "При перикардите на ЭКГ появляются конкордантные подъёмы сегмента ST, иногда с депрессией сегмента PQ (PR); возможно снижение амплитуды QRS во всех отведениях.",
+      "taxonomy_ids": [
+        "DX-105",
+        "DX-063"
+      ]
+    },
+    {
+      "applicability_limits": "Pattern described for patients with NSTE-ACS (typically recorded in a pain-free interval); not applicable without an appropriate clinical context.",
+      "claim_id": "CLM-RU-NSTE-WELLENS",
+      "end": "иногда - в V1, V4, V5 или V6 (тип B)",
+      "locator": "Приложение А3, таблица «Изменения на ЭКГ у пациентов с ОКСбпST, указывающие на окклюзирующее поражение КА», синдром Велленса",
+      "source_id": "rko-2024-nste-acs",
+      "start": "Синдром Велленса 1. Точка J расположена на изолинии",
+      "supports_ru": "Синдром Велленса: точка J на изолинии или приподнята менее 0,1 мВ, двухфазный зубец T в V2–V3 (тип A) или глубокий симметричный отрицательный T в V2–V3, иногда в V1, V4–V6 (тип B).",
+      "taxonomy_ids": [
+        "DX-102",
+        "EXT-14"
+      ]
+    },
+    {
+      "applicability_limits": "Lists ECG findings possible in NSTE-ACS without thresholds; none is specific, and a normal ECG does not exclude ACS.",
+      "claim_id": "CLM-ESC-ACS-NSTE-ECG-ALTERATIONS",
+      "end": "Alternatively, the ECG may be normal.",
+      "locator": "Section 3.2 Working diagnosis (non-ST-elevation acute coronary syndrome)",
+      "source_id": "esc-2023-acs",
+      "start": "These patients may exhibit other ECG alterations, including transient ST-segment elevation",
+      "supports_ru": "При ОКС без подъёма ST возможны преходящий подъём ST, стойкая или преходящая депрессия ST и изменения зубца T (сверхострые, инвертированные, двухфазные, сглаженные T, псевдонормализация); ЭКГ может быть нормальной.",
+      "taxonomy_ids": [
+        "DX-102",
+        "DX-106"
+      ]
+    },
+    {
+      "applicability_limits": "Qualitative statement without thresholds; Wellens' sign requires clinical context.",
+      "claim_id": "CLM-ESC-ACS-NSTE-ECG-ABNORMALITIES",
+      "end": "related to severe proximal left anterior descending ar -tery stenosis]),",
+      "locator": "Section 3.2.2 Acute coronary syndrome without persistent ST-segment elevation",
+      "source_id": "esc-2023-acs",
+      "start": "While the ECG in the setting of NSTE-ACS may be normal in more than one-third of patients",
+      "supports_ru": "При ОКС без подъёма ST ЭКГ нормальна более чем у трети пациентов; характерны депрессия ST и изменения зубца T, особенно двухфазные или глубокие отрицательные T (признак Велленса при тяжёлом проксимальном стенозе ПМЖА).",
+      "taxonomy_ids": [
+        "DX-102"
+      ]
+    },
+    {
+      "applicability_limits": "Lists causes; the ECG alone does not identify the cause.",
+      "claim_id": "CLM-RU-SVT-ST-COMPENSATORY",
+      "end": "тревожных состояниях и др.",
+      "locator": "Раздел 1.2.1 «Синусовая тахикардия»",
+      "source_id": "rko-2025-svt",
+      "start": "Она может быть компенсаторным механиз-мом",
+      "supports_ru": "Синусовая тахикардия — физиологическая реакция или компенсаторный механизм; перечень состояний.",
+      "taxonomy_ids": [
+        "DX-004"
+      ]
+    },
+    {
+      "applicability_limits": "Clinical triggers, not ECG criteria.",
+      "claim_id": "CLM-RU-SVT-ST-TRIGGERS",
+      "end": "аортальная или митральная регургитация)",
+      "locator": "Раздел 1.6.1 «СТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Триггеры этой тахикардии могут быть физиологи-ческими",
+      "supports_ru": "Физиологические и патологические причины синусовой тахикардии.",
+      "taxonomy_ids": [
+        "DX-004"
+      ]
+    },
+    {
+      "applicability_limits": "A diagnosis of exclusion; cannot be made from a single ECG.",
+      "claim_id": "CLM-RU-SVT-INAPPROPRIATE-ST",
+      "end": "при отсут-ствии очевидных причин.",
+      "locator": "Раздел 1.2.1 «Синусовая тахикардия»",
+      "source_id": "rko-2025-svt",
+      "start": "Нефизиологическая СТ - неадекватное повыше-ние",
+      "supports_ru": "Нефизиологическая синусовая тахикардия: неадекватное повышение частоты без очевидных причин.",
+      "taxonomy_ids": [
+        "DX-004"
+      ]
+    },
+    {
+      "applicability_limits": "Associated conditions, not diagnostic criteria.",
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-CAUSES",
+      "end": "сердечных гликозидов.",
+      "locator": "Раздел 1.2.2 «Фокусная (эктопическая) ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Известно, что возникновению ПТ могут",
+      "supports_ru": "Состояния, способствующие фокусной предсердной тахикардии, включая передозировку сердечных гликозидов.",
+      "taxonomy_ids": [
+        "DX-015",
+        "DX-016",
+        "DX-017"
+      ]
+    },
+    {
+      "applicability_limits": "The mechanism is not distinguishable on a surface ECG.",
+      "claim_id": "CLM-RU-SVT-FOCAL-AT-MECH",
+      "end": "устьев ле-гочных вен.",
+      "locator": "Раздел 1.2.2 «Фокусная (эктопическая) ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Выделяют три основных ее механизма",
+      "supports_ru": "Механизмы и типичные места возникновения фокусной предсердной тахикардии.",
+      "taxonomy_ids": [
+        "DX-005",
+        "DX-010",
+        "DX-015",
+        "DX-016",
+        "DX-017"
+      ]
+    },
+    {
+      "applicability_limits": "Clinical context of multifocal atrial tachycardia.",
+      "claim_id": "CLM-RU-SVT-MAT-CONTEXT",
+      "end": "теофиллинотерапия).",
+      "locator": "Раздел 1.2.3 «Полифокусная ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "у пациентов с \"хроническим легочным сердцем\"",
+      "supports_ru": "Клинический контекст полифокусной предсердной тахикардии.",
+      "taxonomy_ids": [
+        "DX-013",
+        "DX-014"
+      ]
+    },
+    {
+      "applicability_limits": "Electrophysiological mechanism; circuit location requires further study.",
+      "claim_id": "CLM-RU-SVT-MACROREENTRY",
+      "end": "межпредсердные [4].",
+      "locator": "Раздел 1.2.4 «Макро-ри-ентри ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Макро-ри-ентри ПТ, большую часть из которых составляет ТП",
+      "supports_ru": "Трепетание предсердий — внутрипредсердный повторный вход с большим кругом.",
+      "taxonomy_ids": [
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "Clinical course data; not ECG criteria.",
+      "claim_id": "CLM-RU-SVT-AFL-CLINICAL",
+      "end": "возможны гипотензия,",
+      "locator": "Раздел 1.6.4 «Макро-ри-ентри ПТ»",
+      "source_id": "rko-2025-svt",
+      "start": "Примерно у 50% пациентов с ТП",
+      "supports_ru": "Трепетание часто сменяется фибрилляцией предсердий; проявления зависят от частоты желудочков.",
+      "taxonomy_ids": [
+        "DX-019"
+      ]
+    },
+    {
+      "applicability_limits": "One of several SVT mechanisms; not applicable to every SVT.",
+      "claim_id": "CLM-RU-SVT-AVNRT-MECH",
+      "end": "проведения возбуждения.",
+      "locator": "Раздел 1.2.5 «АВ узловая реципрокная тахикардия»",
+      "source_id": "rko-2025-svt",
+      "start": "АВ узловая реципрокная тахикардия (АВУРТ) свя-зана",
+      "supports_ru": "Механизм АВ-узловой реципрокной тахикардии.",
+      "taxonomy_ids": [
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "Epidemiology; the ECG of a single episode needs its own analysis.",
+      "claim_id": "CLM-RU-SVT-SHARES",
+      "end": "предвозбуждения (преэкзитации) желудочков.",
+      "locator": "Раздел 1.3 «Эпидемиология»",
+      "source_id": "rko-2025-svt",
+      "start": "самая распространенная - пароксизмальная АВУРТ, составляющая",
+      "supports_ru": "Самые частые причины наджелудочковой тахикардии.",
+      "taxonomy_ids": [
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to non-paroxysmal junctional tachycardia.",
+      "claim_id": "CLM-RU-SVT-JUNCTIONAL-AUTOMATIC",
+      "end": "миокардит.",
+      "locator": "Раздел 1.2.6 «Не-ри-ентри (автоматическая) узловая тахикардия»",
+      "source_id": "rko-2025-svt",
+      "start": "Непароксизмальная тахикардия из АВ соедине-ния",
+      "supports_ru": "Причины непароксизмальной тахикардии из АВ-соединения.",
+      "taxonomy_ids": [
+        "DX-021",
+        "DX-023"
+      ]
+    },
+    {
+      "applicability_limits": "Mechanism of accessory pathway tachycardia.",
+      "claim_id": "CLM-RU-SVT-AVRT-MECH",
+      "end": "желудочковой экстрасистолой.",
+      "locator": "Раздел 1.2.7 «АВ реципрокные тахикардии»",
+      "source_id": "rko-2025-svt",
+      "start": "Пароксизмальные АВ реципрокные тахикардии",
+      "supports_ru": "Механизм АВ-реципрокной тахикардии при дополнительном пути.",
+      "taxonomy_ids": [
+        "DX-049",
+        "DX-018"
+      ]
+    },
+    {
+      "applicability_limits": "A normal ECG does not exclude a concealed accessory pathway.",
+      "claim_id": "CLM-RU-SVT-AP-FORMS",
+      "end": "(скрытое ДАВС).",
+      "locator": "Раздел 1.2.7 «АВ реципрокные тахикардии»",
+      "source_id": "rko-2025-svt",
+      "start": "Антеградное проведение возбуж-дения по ДАВС может носить",
+      "supports_ru": "Манифестирующий, интермиттирующий и скрытый дополнительный путь.",
+      "taxonomy_ids": [
+        "DX-049"
+      ]
+    },
+    {
+      "applicability_limits": "Prognostic statement; individual risk is assessed clinically.",
+      "claim_id": "CLM-RU-SVT-WPW-SCD",
+      "end": "причиной ВСС.",
+      "locator": "Раздел 2.1 «Жалобы и анамнез»",
+      "source_id": "rko-2025-svt",
+      "start": "При манифестирующем синдроме WPW НЖТ могут",
+      "supports_ru": "При манифестирующем синдроме WPW тахикардия может привести к внезапной сердечной смерти.",
+      "taxonomy_ids": [
+        "DX-049"
+      ]
+    },
+    {
+      "applicability_limits": "The mechanism is not distinguishable on a single surface ECG.",
+      "claim_id": "CLM-RU-VA-MECHANISMS",
+      "end": "ускоренный нормальный автоматизм.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "rko-2025-va",
+      "start": "Основными механизмами ЖА являются",
+      "supports_ru": "Основные механизмы желудочковых аритмий.",
+      "taxonomy_ids": [
+        "DX-026",
+        "DX-027",
+        "DX-028",
+        "DX-030",
+        "DX-031"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to re-entrant paroxysmal VT; idiopathic VT also exists.",
+      "claim_id": "CLM-RU-VA-SUBSTRATE",
+      "end": "инфильтративные заболевания миокарда.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "rko-2025-va",
+      "start": "Формирование условий для возникновения фено",
+      "supports_ru": "Пароксизмальная желудочковая тахикардия обычно осложняет тяжёлые болезни сердца.",
+      "taxonomy_ids": [
+        "DX-030"
+      ]
+    },
+    {
+      "applicability_limits": "Epidemiological data on sudden cardiac death.",
+      "claim_id": "CLM-RU-VA-ARREST",
+      "end": "в результате асистолии",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "rko-2025-va",
+      "start": "Остановка кровообращения как механизм ВСС",
+      "supports_ru": "Остановка кровообращения чаще всего вызвана фибрилляцией желудочков или желудочковой тахикардией.",
+      "taxonomy_ids": [
+        "DX-030",
+        "DX-032"
+      ]
+    },
+    {
+      "applicability_limits": "Refers to the congenital syndrome, not to acquired QT prolongation.",
+      "claim_id": "CLM-RU-VA-LQTS",
+      "end": "адренергической активацией.",
+      "locator": "Раздел 1.1 «Определение»",
+      "source_id": "rko-2025-va",
+      "start": "частый наследственный синдром из группы каналопатий",
+      "supports_ru": "Синдром удлинённого QT сопровождается жизнеугрожающими желудочковыми аритмиями.",
+      "taxonomy_ids": [
+        "DX-033",
+        "DX-109"
+      ]
+    },
+    {
+      "applicability_limits": "Pathogenesis; not an ECG criterion.",
+      "claim_id": "CLM-RU-AF-TRIGGER",
+      "end": "миокарда предсердий.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "rko-2025-af",
+      "start": "невозможно без наличия триггера, запускающего аритмию",
+      "supports_ru": "Фибрилляции и трепетанию нужны пусковой фактор и поддерживающий субстрат в предсердиях.",
+      "taxonomy_ids": [
+        "DX-019",
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Risk factor statement; stroke risk is assessed with clinical scales.",
+      "claim_id": "CLM-RU-AF-HYPERTENSION",
+      "end": "осложнений (ТЭО).",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "rko-2025-af",
+      "start": "Артериальная гипертензия (АГ); повышает рис-ки",
+      "supports_ru": "Артериальная гипертензия повышает риск фибрилляции предсердий и тромбоэмболий.",
+      "taxonomy_ids": [
+        "DX-020"
+      ]
+    },
+    {
+      "applicability_limits": "Symptoms are nonspecific and do not localise the block level.",
+      "claim_id": "CLM-RU-BRADY-CLINICAL",
+      "end": "Эдамса - Стокса.",
+      "locator": "Раздел 1.6 «Клиническая картина»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Клинические проявления БА разнообразны",
+      "supports_ru": "Клинические проявления брадиаритмий — от бессимптомного течения до обмороков.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-007",
+        "DX-008",
+        "DX-022",
+        "DX-024",
+        "DX-044",
+        "DX-045",
+        "DX-046",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Aetiology; the ECG does not separate reversible from irreversible causes.",
+      "claim_id": "CLM-RU-BRADY-CAUSES",
+      "end": "предсердно-желудочкового соединения (ПЖС) и ПСС.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "БА можно разделить на обратимые",
+      "supports_ru": "Обратимые и необратимые причины приобретённых брадиаритмий.",
+      "taxonomy_ids": [
+        "DX-003",
+        "DX-007",
+        "DX-042",
+        "DX-043",
+        "DX-045",
+        "DX-046",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Morphological cause; not visible on the ECG.",
+      "claim_id": "CLM-RU-BRADY-SND-FIBROSIS",
+      "end": "предсердно-желудочковый узел (ПЖУ).",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Важнейшей внутренней причиной ДСУ является",
+      "supports_ru": "Главная внутренняя причина дисфункции синусового узла — фиброз.",
+      "taxonomy_ids": [
+        "DX-007",
+        "DX-008"
+      ]
+    },
+    {
+      "applicability_limits": "Aetiology of chronic AV block.",
+      "claim_id": "CLM-RU-BRADY-LENEGRE",
+      "end": "(болезнь Лева).",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Основной причиной медленно прогрессирующей ПЖБ",
+      "supports_ru": "Дегенеративно-склеротические причины прогрессирующей АВ-блокады.",
+      "taxonomy_ids": [
+        "DX-044",
+        "DX-046",
+        "DX-047"
+      ]
+    },
+    {
+      "applicability_limits": "Aetiology; applies to conduction system damage in general.",
+      "claim_id": "CLM-RU-BRADY-IHD",
+      "end": "артериальной гипертонии.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "При ИБС поражение ПСС происходит",
+      "supports_ru": "Ишемическое поражение проводящей системы.",
+      "taxonomy_ids": [
+        "DX-047",
+        "DX-070",
+        "DX-072",
+        "DX-074"
+      ]
+    },
+    {
+      "applicability_limits": "Explains pauses after tachycardia termination.",
+      "claim_id": "CLM-RU-BRADY-OVERDRIVE",
+      "end": "синдроме тахикардии-брадикардии.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2025-bradyarrhythmias",
+      "start": "Важную роль в проявлениях ДСУ играет феномен",
+      "supports_ru": "Подавление автоматизма после тахикардии.",
+      "taxonomy_ids": [
+        "DX-007"
+      ]
+    },
+    {
+      "applicability_limits": "Clinical significance of an aneurysm; it is confirmed by imaging.",
+      "claim_id": "CLM-RU-STEMI-REMODEL",
+      "end": "большого круга кровообращения.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Наиболее неблагоприятным проявлением ремоделирования ЛЖ",
+      "supports_ru": "Аневризма левого желудочка: сердечная недостаточность, тромб, эмболии.",
+      "taxonomy_ids": [
+        "DX-095"
+      ]
+    },
+    {
+      "applicability_limits": "Prognosis; infarct size is not measured by the ECG alone.",
+      "claim_id": "CLM-RU-STEMI-NECROSIS",
+      "end": "разрыва миокарда.",
+      "locator": "Раздел 1.2 «Этиология и патогенез»",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Количество погибающего и погибшего миокарда",
+      "supports_ru": "Размер некроза определяет риск фатальных аритмий и разрыва миокарда.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-088",
+        "DX-090",
+        "DX-092",
+        "DX-094",
+        "DX-081",
+        "DX-083",
+        "DX-085",
+        "DX-087",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Applies to persistent ST elevation acute coronary syndrome.",
+      "claim_id": "CLM-RU-STEMI-REPERFUSION",
+      "end": "ОКСпST / ИМпST.",
+      "locator": "Раздел 3 «Лечение»",
+      "source_id": "minzdrav-2024-stemi",
+      "start": "Устранение острой окклюзии и восстановление проходимости",
+      "supports_ru": "Основа лечения инфаркта с подъёмом ST — восстановление проходимости артерии.",
+      "taxonomy_ids": [
+        "DX-081",
+        "DX-083",
+        "DX-085",
+        "DX-087",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ]
+    },
+    {
+      "applicability_limits": "Electrode position must be checked before interpretation.",
+      "claim_id": "CLM-AHA3-IRBBB-HEALTHY",
+      "end": "to the right of normal position",
+      "locator": "Part III: Incomplete RBBB",
+      "source_id": "aha-2009-part3",
+      "start": "The ECG pattern of incomplete RBBB may be present",
+      "supports_ru": "Картина неполной БПНПГ бывает без болезни сердца, особенно при высоком положении V1.",
+      "taxonomy_ids": [
+        "DX-071"
+      ]
+    },
+    {
+      "applicability_limits": "Association; the document calls for further investigation.",
+      "claim_id": "CLM-AHA5-LVH-ST-RISK",
+      "end": "QRS voltage alone.",
+      "locator": "Part V: ST-T abnormalities with LVH",
+      "source_id": "aha-2009-part5",
+      "start": "there is evidence to suggest that the presence of ST-T abnormalities",
+      "supports_ru": "Изменения ST-T при гипертрофии левого желудочка связаны с большей массой миокарда и большим риском.",
+      "taxonomy_ids": [
+        "DX-078",
+        "DX-103"
+      ]
+    },
+    {
+      "applicability_limits": "Requires exclusion of non-ischaemic causes of Q waves.",
+      "claim_id": "CLM-UDMI-PRIOR-MI",
+      "end": "findings of a prior MI.",
+      "locator": "Criteria for prior or silent/unrecognized myocardial infarction",
+      "source_id": "udmi-4-2018",
+      "start": "Any one of the following criteria meets the diagnosis for prior",
+      "supports_ru": "Критерии перенесённого или безболевого инфаркта миокарда.",
+      "taxonomy_ids": [
+        "DX-082",
+        "DX-084",
+        "DX-086",
+        "DX-088",
+        "DX-090",
+        "DX-092",
+        "DX-094"
+      ]
+    }
+  ],
+  "note": "Exact-quote claims from clinical guidelines, scientific statements and consensus documents added in task T2.3. build_evidence.py slices each quote from the checksum-locked source cache with start/end anchors; build_knowledge_cards.py links each claim to the listed taxonomy topics. Candidate passages were selected with automated search and reviewed for direct support; the link between quote and topic is not physician-reviewed.",
+  "schema_version": "1.0.0"
+}

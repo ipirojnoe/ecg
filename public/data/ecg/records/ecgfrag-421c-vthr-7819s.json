@@ -1,0 +1,91 @@
+{
+  "annotation_files": [],
+  "calibration": {
+    "adc_resolution": [
+      16
+    ],
+    "adc_zero": [
+      0
+    ],
+    "baseline": [
+      0.0
+    ],
+    "gain_per_mv": [
+      200.0
+    ]
+  },
+  "dataset_doi": "10.13026/kpfg-xs25",
+  "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+  "dataset_title": "ECG Fragment Database for Exploration of Dangerous Arrhythmia",
+  "dataset_url": "https://physionet.org/content/ecg-fragment-high-risk-label/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 2.884,
+  "ecg_id": "ecgfrag-421c-vthr-7819s",
+  "expert_review_status": "not_expert_reviewed",
+  "labels": {
+    "annotation_source": "Source dataset folder/filename category label; no beat annotations",
+    "diagnosis_labels": [
+      "Ventricular tachycardia, high rate (VTHR fragments of category 3_Threatening_VT)"
+    ],
+    "filename": "421_C_VTHR_781_9s_frag.hea",
+    "folder": "3_Threatening_VT",
+    "source_label_codes": [
+      "VTHR"
+    ]
+  },
+  "leads": [
+    "col 1"
+  ],
+  "license": "ODC-By-1.0",
+  "license_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/LICENSE.txt",
+  "metadata": {
+    "header_comments": [],
+    "patient_id": null
+  },
+  "n_leads": 1,
+  "n_samples": 721,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "Source folder/filename category 3_Threatening_VT, code VTHR (ventricular tachycardia, high rate), labels a short single-lead fragment cut from a VFDB rhythm episode; morphology subtype and 12-lead features are not available.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "ecgfrag-vthr",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ventricular tachycardia",
+      "name_ru": "Желудочковая тахикардия",
+      "source_field": "labels.source_label_codes[]",
+      "source_label": "source fragment category VTHR",
+      "source_label_field": "labels.source_label_codes",
+      "taxonomy_id": "DX-030"
+    }
+  ],
+  "original_files_fingerprint_sha256": "3c4abaff08280a0ca7a09fe52c2ccd5779949608c9a6a2c09dace0e5572189c4",
+  "original_id": "421_C_VTHR_781_9s_frag",
+  "prepared_files_fingerprint_sha256": "1c849ab7f6a3a706207ea7320b435bce3dfcee2154be5bd5b70b3323b0dfa708",
+  "prepared_signal_sha256": "d5027b9cef49cefb1d92e8ce18479b066e5cb5a2ba6ecb4029d87059e79efc23",
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 250.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/ecgfrag-421c-vthr-7819s.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 1,
+    "n_samples": 721,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16",
+  "source_url": "https://physionet.org/files/ecg-fragment-high-risk-label/1.0.0/3_Threatening_VT/frag/421_C_VTHR_781_9s_frag.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

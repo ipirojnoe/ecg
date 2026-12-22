@@ -1,0 +1,267 @@
+.viewer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  min-width: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+/* Title of a group on the left, its controls on the right: three rows with one left edge. */
+.section {
+  display: grid;
+  grid-template-columns: 84px minmax(0, 1fr);
+  align-items: start;
+  gap: var(--space-2);
+}
+
+.sectionTitle {
+  display: flex;
+  align-items: center;
+  min-height: var(--target-size);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+}
+
+.group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.toolbar button,
+.toolbar select {
+  min-width: var(--target-size);
+  min-height: var(--target-size);
+  padding: var(--space-1) var(--space-2);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.toolbar button {
+  display: inline-flex;
+  white-space: nowrap;
+  align-items: center;
+  justify-content: center;
+}
+
+.toolbar button:hover:not(:disabled, [aria-pressed='true']) {
+  background: var(--color-surface-sunken);
+}
+
+.toolbar button[aria-pressed='true'] {
+  border-color: var(--color-primary);
+  background: var(--color-primary-container);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.toolbar button:disabled {
+  border-color: var(--color-border);
+  color: var(--color-text-muted);
+}
+
+.scrubber {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+}
+
+.scrubber input {
+  flex: 1;
+  min-width: 180px;
+  min-height: var(--target-size);
+  accent-color: var(--color-primary);
+}
+
+.scroll {
+  overflow-x: auto;
+  max-width: 100%;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--ecg-paper);
+}
+
+.sheet {
+  position: relative;
+}
+
+.sheet canvas {
+  max-width: none;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* Drawn over the point; the canvas below gets the pointer and finds the nearest handle itself. */
+.handle {
+  position: absolute;
+  top: -9px;
+  left: -9px;
+  width: 18px;
+  height: 18px;
+  border: 2px solid var(--ecg-caliper);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.highlight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  border: 2px solid var(--ecg-highlight);
+  border-radius: 2px;
+  background: color-mix(in srgb, var(--ecg-highlight) 16%, transparent);
+  pointer-events: none;
+}
+
+.loupe {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 30;
+  border: 2px solid var(--color-border-strong);
+  border-radius: 50%;
+  background: var(--ecg-paper);
+  box-shadow: var(--shadow-2);
+  pointer-events: none;
+}
+
+.help {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-sunken);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.keys {
+  display: grid;
+  gap: var(--space-2);
+  margin: 0;
+}
+
+.keys > div {
+  display: grid;
+  grid-template-columns: 140px minmax(0, 1fr);
+  gap: var(--space-3);
+}
+
+.keys dd {
+  margin: 0;
+}
+
+.keys > div {
+  align-items: center;
+}
+
+.keys dt {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.keys kbd {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  min-height: 26px;
+  padding: 0 var(--space-2);
+  border: 1px solid var(--color-border-strong);
+  border-bottom-width: 2px;
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  font: inherit;
+  font-weight: 500;
+}
+
+.scale {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: var(--space-3);
+}
+
+/* The negative margin keeps the line low: only the click area is taller than the text. */
+.calibrate {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--target-size);
+  margin-block: calc(-1 * var(--space-1));
+}
+
+.viewer:fullscreen {
+  overflow: auto;
+  padding: var(--space-4);
+  background: var(--color-bg);
+}
+
+.sheet canvas:focus-visible {
+  outline-offset: -2px;
+}
+
+.status {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  color: var(--color-text-muted);
+  font-size: var(--text-sm);
+  line-height: var(--leading-sm);
+}
+
+.measurement {
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  background: var(--color-primary-container);
+  color: var(--color-text);
+  font-size: var(--text-lg);
+  font-weight: 600;
+}
+
+@media (max-width: 767.98px) {
+  /* One line per group: the ECG must stay on the first screen. The line scrolls sideways. */
+  .section {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  /* The groups keep their names for screen readers. */
+  .sectionTitle {
+    display: none;
+  }
+
+  .controls,
+  .controls .group {
+    flex-wrap: nowrap;
+  }
+
+  .controls {
+    overflow-x: auto;
+    padding: 2px;
+  }
+
+  .controls > * {
+    flex: none;
+  }
+}

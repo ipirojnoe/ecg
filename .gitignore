@@ -1,0 +1,49 @@
+# Dependencies and build output
+node_modules/
+dist/
+/coverage/
+.coverage
+/reports/
+tmp/
+playwright-report/
+test-results/
+blob-report/
+.stryker-tmp/
+.vite/
+*.tsbuildinfo
+
+# Local environment
+.venv/
+.env
+.env.*
+
+# Local source / dataset caches. These contain third-party copyrighted documents
+# and raw WFDB data that must not be redistributed from this repository.
+.cache/
+*.pdf
+*.docx
+*.epub
+
+# Local tooling
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+.pytest_cache/
+.hypothesis/
+*.pyc
+
+# Not part of the published project: documents, plans, the release gate and the review tooling.
+# The files stay on disk for local use; only the app, its data pipeline and its tests are published.
+/docs/
+/IMPLEMENTATION_PLAN.md
+/AGENTS.md
+/scripts/release_checks.sh
+/scripts/quality/
+/scripts/security/
+/scripts/docs/
+/scripts/local_reviews/
+/.github/workflows/ci.yml
+/.github/workflows/nightly.yml
+/tests/acceptance/test_release_tooling.py
+/tests/medical/test_release_gate_regressions.py

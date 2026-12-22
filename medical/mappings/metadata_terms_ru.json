@@ -1,0 +1,283 @@
+{
+  "beat_annotation_symbols": [
+    {
+      "description_en": "Normal beat",
+      "original": "N",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "нормальный комплекс"
+    },
+    {
+      "description_en": "Left bundle branch block beat",
+      "original": "L",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "комплекс с блокадой левой ножки пучка Гиса"
+    },
+    {
+      "description_en": "Right bundle branch block beat",
+      "original": "R",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "комплекс с блокадой правой ножки пучка Гиса"
+    },
+    {
+      "description_en": "Bundle branch block beat (unspecified)",
+      "original": "B",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "комплекс с блокадой ножки пучка Гиса (сторона не указана)"
+    },
+    {
+      "description_en": "Atrial premature beat",
+      "original": "A",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "предсердная экстрасистола"
+    },
+    {
+      "description_en": "Aberrant atrial premature beat",
+      "original": "a",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "предсердная экстрасистола с аберрантным проведением"
+    },
+    {
+      "description_en": "Nodal (junctional) premature beat",
+      "original": "J",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "экстрасистола из АВ-соединения"
+    },
+    {
+      "description_en": "Supraventricular premature beat",
+      "original": "S",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "наджелудочковая экстрасистола"
+    },
+    {
+      "description_en": "Premature ventricular contraction",
+      "original": "V",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "желудочковая экстрасистола"
+    },
+    {
+      "description_en": "R-on-T premature ventricular contraction",
+      "original": "r",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "желудочковая экстрасистола «R на T»"
+    },
+    {
+      "description_en": "Fusion of ventricular and normal beat",
+      "original": "F",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "сливной комплекс (желудочковый и нормальный)"
+    },
+    {
+      "description_en": "Atrial escape beat",
+      "original": "e",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "предсердный выскальзывающий комплекс"
+    },
+    {
+      "description_en": "Nodal (junctional) escape beat",
+      "original": "j",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "выскальзывающий комплекс из АВ-соединения"
+    },
+    {
+      "description_en": "Ventricular escape beat",
+      "original": "E",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "желудочковый выскальзывающий комплекс"
+    },
+    {
+      "description_en": "Paced beat",
+      "original": "/",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "навязанный (стимулированный) комплекс"
+    },
+    {
+      "description_en": "Fusion of paced and normal beat",
+      "original": "f",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "сливной комплекс (стимулированный и нормальный)"
+    },
+    {
+      "description_en": "Unclassifiable beat",
+      "original": "Q",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "неклассифицируемый комплекс"
+    },
+    {
+      "description_en": "Beat not classified during learning",
+      "original": "?",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "комплекс, не классифицированный при обучении алгоритма"
+    },
+    {
+      "description_en": "Supraventricular escape beat",
+      "original": "n",
+      "source": "PhysioNet, коды аннотаций формата MIT (wfdb); перевод по словарю терминов",
+      "text_ru": "наджелудочковый выскальзывающий комплекс"
+    }
+  ],
+  "medications": [
+    {
+      "inn": "methyldopa",
+      "original": "Aldomet",
+      "source": "МНН по ГРЛС; Aldomet — торговое название метилдопы",
+      "text_ru": "метилдопа"
+    },
+    {
+      "inn": "digoxin",
+      "original": "Digoxin",
+      "source": "МНН по ГРЛС",
+      "text_ru": "дигоксин"
+    },
+    {
+      "inn": "phenytoin",
+      "original": "Dilantin",
+      "source": "МНН по ГРЛС; Dilantin — торговое название фенитоина",
+      "text_ru": "фенитоин"
+    },
+    {
+      "inn": "hydrochlorothiazide",
+      "original": "Hydrochlorthiazide",
+      "source": "МНН по ГРЛС; в заголовке MIT-BIH написание Hydrochlorthiazide",
+      "text_ru": "гидрохлоротиазид"
+    },
+    {
+      "inn": "propranolol",
+      "original": "Inderal",
+      "source": "МНН по ГРЛС; Inderal — торговое название пропранолола",
+      "text_ru": "пропранолол"
+    },
+    {
+      "inn": "isosorbide dinitrate",
+      "original": "Isordil",
+      "source": "МНН по ГРЛС; Isordil — торговое название изосорбида динитрата",
+      "text_ru": "изосорбида динитрат"
+    },
+    {
+      "inn": "potassium chloride",
+      "original": "KCl",
+      "source": "МНН по ГРЛС; KCl — химическая формула калия хлорида",
+      "text_ru": "калия хлорид"
+    },
+    {
+      "inn": null,
+      "original": "None",
+      "source": "MIT-BIH: «None» во второй строке заголовка означает, что препараты не указаны как принимаемые",
+      "text_ru": "нет"
+    },
+    {
+      "inn": "quinidine",
+      "original": "Quinaglute",
+      "source": "МНН по ГРЛС; Quinaglute — торговое название хинидина глюконата",
+      "text_ru": "хинидин"
+    },
+    {
+      "inn": "quinidine",
+      "original": "Quinidine",
+      "source": "МНН по ГРЛС",
+      "text_ru": "хинидин"
+    }
+  ],
+  "policy": "Deterministic dictionary for real record metadata shown in clinical_context (decision D-08). Medications are translated to the Russian international nonproprietary name (МНН) as registered in ГРЛС; brand names are resolved to their active substance. Quality-flag words of PTB-XL (German annotator shorthand) are translated literally. The original text is always kept next to the translation. A value missing here stops the build. Expert review: CHK-EXP-06.",
+  "recording_flag_phrases": [
+    {
+      "original": "elektroden vertauscht",
+      "source": "нем. Elektroden vertauscht",
+      "text_ru": "электроды перепутаны"
+    },
+    {
+      "original": "noisy recording",
+      "source": "англ. noisy recording",
+      "text_ru": "запись с шумом"
+    }
+  ],
+  "recording_flag_words": [
+    {
+      "original": "abl",
+      "source": "нем. Ableitung — отведение",
+      "text_ru": "отв."
+    },
+    {
+      "original": "alle",
+      "source": "нем. alle — все",
+      "text_ru": "все отведения"
+    },
+    {
+      "original": "alles",
+      "source": "нем. alles — всё",
+      "text_ru": "все отведения"
+    },
+    {
+      "original": "drift",
+      "source": "англ./нем. drift",
+      "text_ru": "дрейф"
+    },
+    {
+      "original": "ja",
+      "source": "нем. ja — да",
+      "text_ru": "есть"
+    },
+    {
+      "original": "kontaktprobleme",
+      "source": "нем. Kontaktprobleme — проблемы контакта",
+      "text_ru": "плохой контакт электродов"
+    },
+    {
+      "original": "leicht",
+      "source": "нем. leicht — лёгкий, слабый",
+      "text_ru": "слабый"
+    },
+    {
+      "original": "mittel",
+      "source": "нем. mittel — средний",
+      "text_ru": "умеренный"
+    },
+    {
+      "original": "noise",
+      "source": "англ. noise",
+      "text_ru": "шум"
+    },
+    {
+      "original": "stark",
+      "source": "нем. stark — сильный",
+      "text_ru": "выраженный"
+    },
+    {
+      "original": "starke",
+      "source": "нем. starke — сильный",
+      "text_ru": "выраженный"
+    },
+    {
+      "original": "stufe",
+      "source": "нем. Stufe — ступень",
+      "text_ru": "ступенчатое смещение изолинии"
+    },
+    {
+      "original": "stufen",
+      "source": "нем. Stufen — ступени",
+      "text_ru": "ступенчатые смещения изолинии"
+    }
+  ],
+  "recording_flags": [
+    {
+      "field": "baseline_drift",
+      "source": "PTB-XL: поле baseline_drift",
+      "text_ru": "Дрейф изолинии"
+    },
+    {
+      "field": "burst_noise",
+      "source": "PTB-XL: поле burst_noise",
+      "text_ru": "Импульсные помехи"
+    },
+    {
+      "field": "electrodes_problems",
+      "source": "PTB-XL: поле electrodes_problems",
+      "text_ru": "Проблемы с электродами"
+    },
+    {
+      "field": "static_noise",
+      "source": "PTB-XL: поле static_noise",
+      "text_ru": "Постоянный шум"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

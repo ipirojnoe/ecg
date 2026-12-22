@@ -1,0 +1,668 @@
+{
+  "description": "Russian text of the Marquette 12SL automatic statements (PTB-XL+ labels/12sl_statements.csv). Originals are the FullText column of labels/mapping/12slv23ToSNOMED.csv. Shown to the student only as «автоматическое заключение аппарата», never used as a reference.",
+  "join_rules": "new — starts a statement; open — starts a statement and takes the next code; add — continues the current statement; link — joins the current statement with the next code; end — ends the current statement.",
+  "schema_version": "1.0.0",
+  "statements": [
+    {
+      "code": "$SAND",
+      "join": "link",
+      "original": "and",
+      "text_ru": " и"
+    },
+    {
+      "code": "$SCAPTUR",
+      "join": "new",
+      "original": "sinus/atrial capture",
+      "text_ru": "синусовые или предсердные захваты"
+    },
+    {
+      "code": "$SFUS",
+      "join": "new",
+      "original": "fusion complexes",
+      "text_ru": "сливные комплексы"
+    },
+    {
+      "code": "$SOR",
+      "join": "link",
+      "original": "or",
+      "text_ru": " или"
+    },
+    {
+      "code": "$SRETC",
+      "join": "add",
+      "original": "with retrograde conduction",
+      "text_ru": ", с ретроградным проведением"
+    },
+    {
+      "code": "$SWITH",
+      "join": "end",
+      "original": "with",
+      "text_ru": ""
+    },
+    {
+      "code": "AB",
+      "join": "new",
+      "original": "Abnormal ECG",
+      "text_ru": "ЭКГ отклоняется от нормы"
+    },
+    {
+      "code": "ABER",
+      "join": "add",
+      "original": "with premature ventricular or aberrantly conducted complexes",
+      "text_ru": ", с преждевременными желудочковыми или аберрантно проведёнными комплексами"
+    },
+    {
+      "code": "ABR",
+      "join": "new",
+      "original": "Otherwise normal ECG",
+      "text_ru": "в остальном нормальная ЭКГ"
+    },
+    {
+      "code": "AC",
+      "join": "add",
+      "original": ", possibly acute",
+      "text_ru": ", возможно острый"
+    },
+    {
+      "code": "ACCEL",
+      "join": "open",
+      "original": "Accelerated",
+      "text_ru": "ускоренный"
+    },
+    {
+      "code": "AFB",
+      "join": "new",
+      "original": "Left anterior fascicular block",
+      "text_ru": "блокада передней ветви левой ножки пучка Гиса"
+    },
+    {
+      "code": "AFIB",
+      "join": "new",
+      "original": "Atrial fibrillation",
+      "text_ru": "фибрилляция предсердий"
+    },
+    {
+      "code": "AIOHAI",
+      "join": "new",
+      "original": "ST elevation, consider anterior injury or acute infarct",
+      "text_ru": "подъём ST, возможно повреждение или острый инфаркт передней стенки"
+    },
+    {
+      "code": "ALMI",
+      "join": "new",
+      "original": "Anterolateral infarct",
+      "text_ru": "переднебоковой инфаркт"
+    },
+    {
+      "code": "AMI",
+      "join": "new",
+      "original": "Anterior infarct",
+      "text_ru": "передний инфаркт"
+    },
+    {
+      "code": "ARM",
+      "join": "new",
+      "original": "*** Suspect arm lead reversal, interpretation assumes no reversal",
+      "text_ru": "подозрение на перепутанные электроды рук; заключение составлено без учёта этого"
+    },
+    {
+      "code": "ASBINJ",
+      "join": "new",
+      "original": "Marked ST abnormality, possible anterior subendocardial injury",
+      "text_ru": "выраженные изменения ST, возможно субэндокардиальное повреждение передней стенки"
+    },
+    {
+      "code": "ASMI",
+      "join": "new",
+      "original": "Anteroseptal infarct",
+      "text_ru": "переднеперегородочный инфаркт"
+    },
+    {
+      "code": "AU",
+      "join": "add",
+      "original": ", age undetermined",
+      "text_ru": ", давность не определена"
+    },
+    {
+      "code": "AVDIS",
+      "join": "add",
+      "original": "with AV dissociation",
+      "text_ru": ", с АВ-диссоциацией"
+    },
+    {
+      "code": "BAE",
+      "join": "new",
+      "original": "Biatrial enlargement",
+      "text_ru": "увеличение обоих предсердий"
+    },
+    {
+      "code": "BIFB",
+      "join": "new",
+      "original": "*** Bifascicular block ***",
+      "text_ru": "двухпучковая блокада"
+    },
+    {
+      "code": "BLKED",
+      "join": "open",
+      "original": "blocked",
+      "text_ru": "блокированные"
+    },
+    {
+      "code": "BORDE",
+      "join": "new",
+      "original": "Borderline ECG",
+      "text_ru": "пограничная ЭКГ"
+    },
+    {
+      "code": "CHB",
+      "join": "add",
+      "original": "with complete heart block",
+      "text_ru": ", с полной АВ-блокадой"
+    },
+    {
+      "code": "COMMA",
+      "join": "link",
+      "original": ",",
+      "text_ru": ","
+    },
+    {
+      "code": "CORNPROD",
+      "join": "new",
+      "original": "Cornell Product",
+      "text_ru": "Корнельское произведение"
+    },
+    {
+      "code": "CRVI",
+      "join": "new",
+      "original": "Consider right ventricular involvement in acute inferior infarct",
+      "text_ru": "при остром нижнем инфаркте возможно вовлечение правого желудочка"
+    },
+    {
+      "code": "CSEC",
+      "join": "link",
+      "original": "and consecutive",
+      "text_ru": " и следующие подряд"
+    },
+    {
+      "code": "EAR",
+      "join": "new",
+      "original": "Unusual P axis, possible ectopic atrial rhythm",
+      "text_ru": "необычная ось P, возможен эктопический предсердный ритм"
+    },
+    {
+      "code": "EATACH",
+      "join": "new",
+      "original": "Unusual P axis, possible ectopic atrial tachycardia",
+      "text_ru": "необычная ось P, возможна эктопическая предсердная тахикардия"
+    },
+    {
+      "code": "FAV",
+      "join": "add",
+      "original": "with 1st degree AV block",
+      "text_ru": ", с АВ-блокадой I степени"
+    },
+    {
+      "code": "FLUT",
+      "join": "new",
+      "original": "Atrial flutter",
+      "text_ru": "трепетание предсердий"
+    },
+    {
+      "code": "FREQ",
+      "join": "open",
+      "original": "with frequent",
+      "text_ru": "частые"
+    },
+    {
+      "code": "IIOHAI",
+      "join": "new",
+      "original": "ST elevation, consider inferior injury or acute infarct",
+      "text_ru": "подъём ST, возможно повреждение или острый инфаркт нижней стенки"
+    },
+    {
+      "code": "ILIHAI",
+      "join": "new",
+      "original": "ST elevation, consider inferolateral injury or acute infarct",
+      "text_ru": "подъём ST, возможно повреждение или острый инфаркт нижнебоковой стенки"
+    },
+    {
+      "code": "ILT",
+      "join": "new",
+      "original": "T wave abnormality, consider inferolateral ischemia",
+      "text_ru": "изменения T, возможна ишемия нижнебоковой стенки"
+    },
+    {
+      "code": "IMI",
+      "join": "new",
+      "original": "Inferior infarct",
+      "text_ru": "нижний инфаркт"
+    },
+    {
+      "code": "IPMI",
+      "join": "new",
+      "original": "Inferior-posterior infarct",
+      "text_ru": "нижнезадний инфаркт"
+    },
+    {
+      "code": "IRBBB",
+      "join": "new",
+      "original": "Incomplete right bundle branch block",
+      "text_ru": "неполная блокада правой ножки пучка Гиса"
+    },
+    {
+      "code": "ISBINJ",
+      "join": "new",
+      "original": "Marked ST abnormality, possible inferior subendocardial injury",
+      "text_ru": "выраженные изменения ST, возможно субэндокардиальное повреждение нижней стенки"
+    },
+    {
+      "code": "IT",
+      "join": "new",
+      "original": "T wave abnormality, consider inferior ischemia",
+      "text_ru": "изменения T, возможна ишемия нижней стенки"
+    },
+    {
+      "code": "IVCB",
+      "join": "new",
+      "original": "Nonspecific intraventricular block",
+      "text_ru": "неспецифическая внутрижелудочковая блокада"
+    },
+    {
+      "code": "JSTN",
+      "join": "new",
+      "original": "Junctional ST depression, probably normal",
+      "text_ru": "депрессия ST в точке J, вероятно вариант нормы"
+    },
+    {
+      "code": "JUNBRAD",
+      "join": "new",
+      "original": "Junctional bradycardia",
+      "text_ru": "редкий ритм из АВ-соединения"
+    },
+    {
+      "code": "JUNCT-R",
+      "join": "new",
+      "original": "Junctional rhythm",
+      "text_ru": "ритм из АВ-соединения"
+    },
+    {
+      "code": "LAD3",
+      "join": "new",
+      "original": "Left axis deviation",
+      "text_ru": "отклонение оси влево"
+    },
+    {
+      "code": "LAE",
+      "join": "new",
+      "original": "Left atrial enlargement",
+      "text_ru": "увеличение левого предсердия"
+    },
+    {
+      "code": "LBBB",
+      "join": "new",
+      "original": "Left bundle branch block",
+      "text_ru": "блокада левой ножки пучка Гиса"
+    },
+    {
+      "code": "LINJ",
+      "join": "new",
+      "original": "Lateral injury pattern",
+      "text_ru": "картина повреждения боковой стенки"
+    },
+    {
+      "code": "LMI",
+      "join": "new",
+      "original": "Lateral infarct",
+      "text_ru": "боковой инфаркт"
+    },
+    {
+      "code": "LNGQT",
+      "join": "new",
+      "original": "Prolonged QT",
+      "text_ru": "удлинение QT"
+    },
+    {
+      "code": "LOWV",
+      "join": "new",
+      "original": "Low voltage QRS",
+      "text_ru": "низкий вольтаж QRS"
+    },
+    {
+      "code": "LPAREN",
+      "join": "link",
+      "original": "(",
+      "text_ru": " ("
+    },
+    {
+      "code": "LT",
+      "join": "new",
+      "original": "T wave abnormality, consider lateral ischemia",
+      "text_ru": "изменения T, возможна ишемия боковой стенки"
+    },
+    {
+      "code": "LVH2",
+      "join": "new",
+      "original": "Left ventricular hypertrophy",
+      "text_ru": "гипертрофия левого желудочка"
+    },
+    {
+      "code": "LVH3",
+      "join": "new",
+      "original": "Moderate voltage criteria for LVH, may be normal variant",
+      "text_ru": "умеренные вольтажные критерии гипертрофии левого желудочка, возможен вариант нормы"
+    },
+    {
+      "code": "MALT",
+      "join": "new",
+      "original": "Marked T wave abnormality, consider anterolateral ischemia",
+      "text_ru": "выраженные изменения T, возможна ишемия переднебоковой стенки"
+    },
+    {
+      "code": "MBZI",
+      "join": "add",
+      "original": "with 2nd degree AV block (Mobitz I)",
+      "text_ru": ", с АВ-блокадой II степени типа Мобитц I"
+    },
+    {
+      "code": "MBZII",
+      "join": "add",
+      "original": "with 2nd degree AV block (Mobitz II)",
+      "text_ru": ", с АВ-блокадой II степени типа Мобитц II"
+    },
+    {
+      "code": "MILT",
+      "join": "new",
+      "original": "Marked T wave abnormality, consider inferolateral ischemia",
+      "text_ru": "выраженные изменения T, возможна ишемия нижнебоковой стенки"
+    },
+    {
+      "code": "MSAR",
+      "join": "add",
+      "original": "with marked sinus arrhythmia",
+      "text_ru": ", с выраженной синусовой аритмией"
+    },
+    {
+      "code": "MSTDAL",
+      "join": "new",
+      "original": "Marked ST abnormality, possible anterolateral subendocardial injury",
+      "text_ru": "выраженные изменения ST, возможно субэндокардиальное повреждение переднебоковой стенки"
+    },
+    {
+      "code": "MSTDAS",
+      "join": "new",
+      "original": "Marked ST abnormality, possible anteroseptal subendocardial injury",
+      "text_ru": "выраженные изменения ST, возможно субэндокардиальное повреждение переднеперегородочной области"
+    },
+    {
+      "code": "NML",
+      "join": "new",
+      "original": "Normal ECG",
+      "text_ru": "нормальная ЭКГ"
+    },
+    {
+      "code": "NSR",
+      "join": "new",
+      "original": "Normal sinus rhythm",
+      "text_ru": "синусовый ритм, частота в норме"
+    },
+    {
+      "code": "NSTT",
+      "join": "new",
+      "original": "Nonspecific ST and T wave abnormality",
+      "text_ru": "неспецифические изменения ST и T"
+    },
+    {
+      "code": "NT",
+      "join": "new",
+      "original": "Nonspecific T wave abnormality",
+      "text_ru": "неспецифические изменения T"
+    },
+    {
+      "code": "OCC",
+      "join": "open",
+      "original": "with occasional",
+      "text_ru": "единичные"
+    },
+    {
+      "code": "PAC",
+      "join": "new",
+      "original": "premature atrial complexes",
+      "text_ru": "предсердные экстрасистолы"
+    },
+    {
+      "code": "PCARD",
+      "join": "new",
+      "original": "Acute pericarditis",
+      "text_ru": "острый перикардит"
+    },
+    {
+      "code": "PO",
+      "join": "open",
+      "original": "Possible",
+      "text_ru": "возможно:"
+    },
+    {
+      "code": "PSVC",
+      "join": "new",
+      "original": "premature supraventricular complexes",
+      "text_ru": "наджелудочковые экстрасистолы"
+    },
+    {
+      "code": "PULD",
+      "join": "new",
+      "original": "Pulmonary disease pattern",
+      "text_ru": "картина, характерная для болезни лёгких"
+    },
+    {
+      "code": "PVC",
+      "join": "new",
+      "original": "premature ventricular complexes",
+      "text_ru": "желудочковые экстрасистолы"
+    },
+    {
+      "code": "QCERR",
+      "join": "new",
+      "original": "*** Poor data quality, interpretation may be adversely affected",
+      "text_ru": "плохое качество записи, заключение может быть неточным"
+    },
+    {
+      "code": "QRSV",
+      "join": "new",
+      "original": "Minimal voltage criteria for LVH, may be normal variant",
+      "text_ru": "минимальные вольтажные критерии гипертрофии левого желудочка, возможен вариант нормы"
+    },
+    {
+      "code": "QRSW-2ST",
+      "join": "add",
+      "original": "with QRS widening and repolarization abnormality",
+      "text_ru": ", с расширением QRS и нарушением реполяризации"
+    },
+    {
+      "code": "RAD",
+      "join": "new",
+      "original": "Rightward axis",
+      "text_ru": "смещение оси вправо"
+    },
+    {
+      "code": "RAD4",
+      "join": "new",
+      "original": "Right axis deviation",
+      "text_ru": "отклонение оси вправо"
+    },
+    {
+      "code": "RAE",
+      "join": "new",
+      "original": "Right atrial enlargement",
+      "text_ru": "увеличение правого предсердия"
+    },
+    {
+      "code": "RAVL",
+      "join": "new",
+      "original": "R in aVL",
+      "text_ru": "R в aVL"
+    },
+    {
+      "code": "RBBB",
+      "join": "new",
+      "original": "Right bundle branch block",
+      "text_ru": "блокада правой ножки пучка Гиса"
+    },
+    {
+      "code": "ROMESTES",
+      "join": "new",
+      "original": "Romhilt-Estes",
+      "text_ru": "шкала Ромхильта–Эстеса"
+    },
+    {
+      "code": "RPAREN",
+      "join": "add",
+      "original": ")",
+      "text_ru": ")"
+    },
+    {
+      "code": "RSR",
+      "join": "new",
+      "original": "RSR' or QR pattern in V1 suggests right ventricular conduction delay",
+      "text_ru": "форма RSR' или QR в V1: вероятна задержка проведения в правом желудочке"
+    },
+    {
+      "code": "RVH",
+      "join": "new",
+      "original": "Right ventricular hypertrophy",
+      "text_ru": "гипертрофия правого желудочка"
+    },
+    {
+      "code": "RVR",
+      "join": "add",
+      "original": "with rapid ventricular response",
+      "text_ru": ", с частым желудочковым ответом"
+    },
+    {
+      "code": "SAR",
+      "join": "add",
+      "original": "with sinus arrhythmia",
+      "text_ru": ", с синусовой аритмией"
+    },
+    {
+      "code": "SAV",
+      "join": "add",
+      "original": "with 2nd degree AV block",
+      "text_ru": ", с АВ-блокадой II степени"
+    },
+    {
+      "code": "SBRAD",
+      "join": "new",
+      "original": "Sinus bradycardia",
+      "text_ru": "синусовая брадикардия"
+    },
+    {
+      "code": "SMI",
+      "join": "new",
+      "original": "Septal infarct",
+      "text_ru": "перегородочный инфаркт"
+    },
+    {
+      "code": "SOKOLYON",
+      "join": "new",
+      "original": "Sokolow-Lyon",
+      "text_ru": "критерий Соколова–Лайона"
+    },
+    {
+      "code": "SPR",
+      "join": "add",
+      "original": "with short PR",
+      "text_ru": ", с коротким PR"
+    },
+    {
+      "code": "SRTH",
+      "join": "new",
+      "original": "Sinus rhythm",
+      "text_ru": "синусовый ритм"
+    },
+    {
+      "code": "ST&",
+      "join": "open",
+      "original": "ST &",
+      "text_ru": "изменения ST и"
+    },
+    {
+      "code": "STACH",
+      "join": "new",
+      "original": "Sinus tachycardia",
+      "text_ru": "синусовая тахикардия"
+    },
+    {
+      "code": "STDEP2",
+      "join": "new",
+      "original": "ST depression, consider subendocardial injury",
+      "text_ru": "депрессия ST, возможно субэндокардиальное повреждение"
+    },
+    {
+      "code": "STEMI",
+      "join": "new",
+      "original": "** ** ACUTE MI / STEMI ** **",
+      "text_ru": "острый инфаркт миокарда с подъёмом ST"
+    },
+    {
+      "code": "SVCX",
+      "join": "new",
+      "original": "supraventricular complexes",
+      "text_ru": "наджелудочковые комплексы"
+    },
+    {
+      "code": "SVT",
+      "join": "new",
+      "original": "Supraventricular tachycardia",
+      "text_ru": "наджелудочковая тахикардия"
+    },
+    {
+      "code": "VAVB",
+      "join": "add",
+      "original": "with variable AV block",
+      "text_ru": ", с АВ-блокадой переменной кратности"
+    },
+    {
+      "code": "VPR",
+      "join": "new",
+      "original": "Ventricular-paced rhythm",
+      "text_ru": "ритм желудочковой стимуляции"
+    },
+    {
+      "code": "W2T1",
+      "join": "add",
+      "original": "with 2:1 AV conduction",
+      "text_ru": ", с АВ-проведением 2:1"
+    },
+    {
+      "code": "W3T1",
+      "join": "add",
+      "original": "with 3:1 AV conduction",
+      "text_ru": ", с АВ-проведением 3:1"
+    },
+    {
+      "code": "WPW",
+      "join": "new",
+      "original": "Wolff-Parkinson-White",
+      "text_ru": "синдром Вольфа–Паркинсона–Уайта"
+    },
+    {
+      "code": "WPWA",
+      "join": "new",
+      "original": "Ventricular pre-excitation, WPW pattern type A",
+      "text_ru": "предвозбуждение желудочков, WPW типа A"
+    },
+    {
+      "code": "WPWB",
+      "join": "new",
+      "original": "Ventricular pre-excitation, WPW pattern type B",
+      "text_ru": "предвозбуждение желудочков, WPW типа B"
+    }
+  ],
+  "translation_status": "unreviewed",
+  "undocumented_codes": [
+    {
+      "code": "2ST",
+      "reason": "The code has no text in the published PTB-XL+ statement table, so it is not translated and not shown."
+    }
+  ]
+}

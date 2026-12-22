@@ -1,0 +1,260 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS10813.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS10813",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "AVD",
+        "code": "50799005",
+        "name": "atrioventricular dissociation"
+      },
+      {
+        "acronym": "AF",
+        "code": "164890007",
+        "name": "Atrial Flutter"
+      },
+      {
+        "acronym": "AVJR",
+        "code": "29320008",
+        "name": "atrioventricular junctional rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "55930002",
+      "50799005",
+      "164890007",
+      "29320008"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "72",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS10813",
+    "rx": "Unknown",
+    "sex": "Male",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 164890007: Atrial Flutter",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-164890007",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Atrial flutter",
+      "name_ru": "Трепетание предсердий",
+      "source_field": "labels.conditions[].code",
+      "source_label": "164890007 Atrial Flutter",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-019"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 29320008: atrioventricular junctional rhythm. atrioventricular junctional rhythm.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-29320008",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV junctional rhythm",
+      "name_ru": "АВ-узловой ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "29320008 atrioventricular junctional rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-021"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 50799005: atrioventricular dissociation. atrioventricular dissociation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-50799005",
+      "mapping_status": "source_label_mapped",
+      "name_en": "AV dissociation",
+      "name_ru": "АВ-диссоциация",
+      "source_field": "labels.conditions[].code",
+      "source_label": "50799005 atrioventricular dissociation",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-053"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 55930002: s t changes. 's t changes', as PTB-XL NST_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-55930002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "55930002 s t changes",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/11/114/JS10813.hea",
+      "sha256": "932e649498474e1e90870f36d617d6fc1854e22db5f5723d9ef2f49b99ce855d",
+      "size_bytes": 688,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/114/JS10813.hea"
+    },
+    {
+      "path": "WFDBRecords/11/114/JS10813.mat",
+      "sha256": "33cddad0b841a3dd1d780b10b53169476dea917582906beccbf01a47b035baa3",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/114/JS10813.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "65f27192e8ce552663d92665ea1984b0d35845afa34f4bc791beb228c674a2d3",
+  "original_id": "JS10813",
+  "prepared_files_fingerprint_sha256": "aeafba14631d2e24cd59a63ff57fa74d995eab813b6f7898b3cf7c525f3bb287",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS10813.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "2f96a92b58f769c3a82329a339881ae1e01c706cb9a2edf2f97bac7ba12cd76f",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS10813.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 72",
+    "Sex: Male",
+    "Dx: 55930002,50799005,164890007,29320008",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/11/114/JS10813",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/11/114/JS10813.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [],
+  "verification_status": "source_verified"
+}

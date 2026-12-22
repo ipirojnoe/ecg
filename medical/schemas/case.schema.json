@@ -1,0 +1,1043 @@
+{
+  "$defs": {
+    "CaseGroup": {
+      "additionalProperties": false,
+      "properties": {
+        "correct_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Correct Ids",
+          "type": "array"
+        },
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "options": {
+          "items": {
+            "$ref": "#/$defs/CaseOption"
+          },
+          "minItems": 1,
+          "title": "Options",
+          "type": "array"
+        },
+        "prompt": {
+          "minLength": 1,
+          "title": "Prompt",
+          "type": "string"
+        },
+        "scoring": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Scoring"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "prompt",
+        "options",
+        "correct_ids"
+      ],
+      "title": "CaseGroup",
+      "type": "object"
+    },
+    "CaseOption": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "title": "Id",
+          "type": "string"
+        },
+        "label": {
+          "minLength": 1,
+          "title": "Label",
+          "type": "string"
+        },
+        "rationale": {
+          "$ref": "#/$defs/OptionRationale"
+        },
+        "taxonomy_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Taxonomy Id"
+        }
+      },
+      "required": [
+        "id",
+        "label",
+        "rationale"
+      ],
+      "title": "CaseOption",
+      "type": "object"
+    },
+    "CaseTask": {
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/NumericAnswer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "correct_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Correct Ids"
+        },
+        "criteria_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Criteria Ids",
+          "type": "array"
+        },
+        "explanation": {
+          "minLength": 1,
+          "title": "Explanation",
+          "type": "string"
+        },
+        "groups": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/CaseGroup"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Groups"
+        },
+        "options": {
+          "anyOf": [
+            {
+              "items": {
+                "$ref": "#/$defs/CaseOption"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Options"
+        },
+        "prompt": {
+          "minLength": 1,
+          "title": "Prompt",
+          "type": "string"
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reference"
+        },
+        "scoring": {
+          "additionalProperties": true,
+          "title": "Scoring",
+          "type": "object"
+        },
+        "task_id": {
+          "minLength": 1,
+          "title": "Task Id",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "multi_select",
+            "grouped_select",
+            "numeric"
+          ],
+          "title": "Type",
+          "type": "string"
+        },
+        "weight": {
+          "exclusiveMinimum": 0,
+          "title": "Weight",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "task_id",
+        "type",
+        "prompt",
+        "weight",
+        "scoring",
+        "criteria_ids",
+        "claim_ids",
+        "explanation"
+      ],
+      "title": "CaseTask",
+      "type": "object"
+    },
+    "ClinicalContext": {
+      "additionalProperties": false,
+      "description": "Human-readable real record metadata (decision D-08). Nothing is invented.",
+      "properties": {
+        "age_display": {
+          "pattern": "^(\\d{1,3} (год|года|лет)|старше 89 лет|не указан)$",
+          "title": "Age Display",
+          "type": "string"
+        },
+        "height_cm": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Height Cm"
+        },
+        "medications": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "title": "Medications",
+          "type": "array"
+        },
+        "note": {
+          "minLength": 1,
+          "title": "Note",
+          "type": "string"
+        },
+        "recording_notes": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "title": "Recording Notes",
+          "type": "array"
+        },
+        "sex_display": {
+          "enum": [
+            "мужской",
+            "женский",
+            "не указан"
+          ],
+          "title": "Sex Display",
+          "type": "string"
+        },
+        "source_comments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ContextItem"
+          },
+          "title": "Source Comments",
+          "type": "array"
+        },
+        "weight_kg": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Weight Kg"
+        }
+      },
+      "required": [
+        "age_display",
+        "sex_display",
+        "note"
+      ],
+      "title": "ClinicalContext",
+      "type": "object"
+    },
+    "ContextItem": {
+      "additionalProperties": false,
+      "description": "A real metadata value shown to the student: Russian text plus the source original.",
+      "properties": {
+        "original": {
+          "minLength": 1,
+          "title": "Original",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "title": "Text",
+          "type": "string"
+        },
+        "translation_status": {
+          "enum": [
+            "dictionary",
+            "unreviewed",
+            "expert_reviewed"
+          ],
+          "title": "Translation Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "original",
+        "translation_status"
+      ],
+      "title": "ContextItem",
+      "type": "object"
+    },
+    "EcgSummary": {
+      "additionalProperties": false,
+      "properties": {
+        "duration_seconds": {
+          "title": "Duration Seconds",
+          "type": "number"
+        },
+        "leads": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Leads",
+          "type": "array"
+        },
+        "n_leads": {
+          "title": "N Leads",
+          "type": "integer"
+        },
+        "n_samples": {
+          "title": "N Samples",
+          "type": "integer"
+        },
+        "sampling_frequency_hz": {
+          "title": "Sampling Frequency Hz",
+          "type": "number"
+        },
+        "source_format": {
+          "title": "Source Format",
+          "type": "string"
+        }
+      },
+      "required": [
+        "n_leads",
+        "leads",
+        "sampling_frequency_hz",
+        "duration_seconds",
+        "n_samples",
+        "source_format"
+      ],
+      "title": "EcgSummary",
+      "type": "object"
+    },
+    "MachineStatement": {
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "minLength": 1,
+          "title": "Code",
+          "type": "string"
+        },
+        "original": {
+          "minLength": 1,
+          "title": "Original",
+          "type": "string"
+        },
+        "text_ru": {
+          "minLength": 1,
+          "title": "Text Ru",
+          "type": "string"
+        }
+      },
+      "required": [
+        "code",
+        "text_ru",
+        "original"
+      ],
+      "title": "MachineStatement",
+      "type": "object"
+    },
+    "MachineStatements": {
+      "additionalProperties": false,
+      "properties": {
+        "source": {
+          "const": "12sl",
+          "title": "Source",
+          "type": "string"
+        },
+        "statements": {
+          "items": {
+            "$ref": "#/$defs/MachineStatement"
+          },
+          "title": "Statements",
+          "type": "array"
+        }
+      },
+      "required": [
+        "source",
+        "statements"
+      ],
+      "title": "MachineStatements",
+      "type": "object"
+    },
+    "MachineValue": {
+      "additionalProperties": false,
+      "description": "Automatic device statement (Marquette 12SL): shown after submission, never a reference.",
+      "properties": {
+        "source": {
+          "const": "12sl",
+          "title": "Source",
+          "type": "string"
+        },
+        "text_ru": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Text Ru"
+        },
+        "value": {
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "source"
+      ],
+      "title": "MachineValue",
+      "type": "object"
+    },
+    "NumericAnswer": {
+      "additionalProperties": false,
+      "properties": {
+        "tolerance": {
+          "exclusiveMinimum": 0,
+          "title": "Tolerance",
+          "type": "number"
+        },
+        "tolerance_type": {
+          "title": "Tolerance Type",
+          "type": "string"
+        },
+        "unit": {
+          "title": "Unit",
+          "type": "string"
+        },
+        "value": {
+          "title": "Value",
+          "type": "number"
+        }
+      },
+      "required": [
+        "value",
+        "unit",
+        "tolerance",
+        "tolerance_type"
+      ],
+      "title": "NumericAnswer",
+      "type": "object"
+    },
+    "OptionRationale": {
+      "additionalProperties": false,
+      "description": "Why an option is right or wrong for this ECG (scripts/medical/case_explanations.py).",
+      "properties": {
+        "claim_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "text": {
+          "minLength": 40,
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "text",
+        "claim_ids"
+      ],
+      "title": "OptionRationale",
+      "type": "object"
+    },
+    "PatientContext": {
+      "additionalProperties": false,
+      "description": "Dataset metadata only (decision D-08); never an invented anamnesis.",
+      "properties": {
+        "age": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Age"
+        },
+        "note": {
+          "title": "Note",
+          "type": "string"
+        },
+        "patient_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Patient Id"
+        },
+        "sex": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Sex"
+        }
+      },
+      "required": [
+        "note"
+      ],
+      "title": "PatientContext",
+      "type": "object"
+    },
+    "Protocol": {
+      "additionalProperties": false,
+      "properties": {
+        "steps": {
+          "items": {
+            "$ref": "#/$defs/ProtocolStep"
+          },
+          "minItems": 1,
+          "title": "Steps",
+          "type": "array"
+        }
+      },
+      "required": [
+        "steps"
+      ],
+      "title": "Protocol",
+      "type": "object"
+    },
+    "ProtocolField": {
+      "additionalProperties": false,
+      "properties": {
+        "field_id": {
+          "minLength": 1,
+          "title": "Field Id",
+          "type": "string"
+        },
+        "graded": {
+          "title": "Graded",
+          "type": "boolean"
+        },
+        "input": {
+          "enum": [
+            "select",
+            "number",
+            "task",
+            "text"
+          ],
+          "title": "Input",
+          "type": "string"
+        },
+        "machine_value": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/MachineValue"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "options_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Options Ref"
+        },
+        "reference": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ProtocolReference"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "task_ref": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Task Ref"
+        }
+      },
+      "required": [
+        "field_id",
+        "input",
+        "graded"
+      ],
+      "title": "ProtocolField",
+      "type": "object"
+    },
+    "ProtocolReference": {
+      "additionalProperties": false,
+      "properties": {
+        "annotation_file": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Annotation File"
+        },
+        "correct_ids": {
+          "anyOf": [
+            {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Correct Ids"
+        },
+        "evidence": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Evidence"
+        },
+        "method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Method"
+        },
+        "source": {
+          "enum": [
+            "manual_annotation",
+            "physician_label"
+          ],
+          "title": "Source",
+          "type": "string"
+        },
+        "tolerance": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tolerance"
+        },
+        "unit": {
+          "anyOf": [
+            {
+              "enum": [
+                "ms",
+                "bpm",
+                "deg"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Unit"
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        }
+      },
+      "required": [
+        "source"
+      ],
+      "title": "ProtocolReference",
+      "type": "object"
+    },
+    "ProtocolStep": {
+      "additionalProperties": false,
+      "properties": {
+        "fields": {
+          "items": {
+            "$ref": "#/$defs/ProtocolField"
+          },
+          "minItems": 1,
+          "title": "Fields",
+          "type": "array"
+        },
+        "step_id": {
+          "enum": [
+            "rhythm",
+            "rate",
+            "axis",
+            "intervals",
+            "st_t",
+            "conclusion"
+          ],
+          "title": "Step Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "step_id",
+        "fields"
+      ],
+      "title": "ProtocolStep",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "case_id": {
+      "title": "Case Id",
+      "type": "string"
+    },
+    "claim_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Claim Ids",
+      "type": "array"
+    },
+    "clinical_context": {
+      "$ref": "#/$defs/ClinicalContext"
+    },
+    "criteria_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Criteria Ids",
+      "type": "array"
+    },
+    "dataset_id": {
+      "title": "Dataset Id",
+      "type": "string"
+    },
+    "dataset_version": {
+      "title": "Dataset Version",
+      "type": "string"
+    },
+    "difficulty": {
+      "maximum": 3,
+      "minimum": 1,
+      "title": "Difficulty",
+      "type": "integer"
+    },
+    "disclaimer": {
+      "title": "Disclaimer",
+      "type": "string"
+    },
+    "display_number": {
+      "maximum": 999,
+      "minimum": 1,
+      "title": "Display Number",
+      "type": "integer"
+    },
+    "ecg_id": {
+      "title": "Ecg Id",
+      "type": "string"
+    },
+    "ecg_summary": {
+      "$ref": "#/$defs/EcgSummary"
+    },
+    "expert_review_status": {
+      "enum": [
+        "not_expert_reviewed",
+        "disputed",
+        "expert_reviewed"
+      ],
+      "title": "Expert Review Status",
+      "type": "string"
+    },
+    "focus": {
+      "anyOf": [
+        {
+          "additionalProperties": true,
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Focus"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Limitations",
+      "type": "array"
+    },
+    "machine_statements": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/MachineStatements"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "max_score": {
+      "title": "Max Score",
+      "type": "integer"
+    },
+    "normalized_diagnoses": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Normalized Diagnoses",
+      "type": "array"
+    },
+    "passing_score": {
+      "title": "Passing Score",
+      "type": "integer"
+    },
+    "patient_context": {
+      "$ref": "#/$defs/PatientContext"
+    },
+    "protocol": {
+      "$ref": "#/$defs/Protocol"
+    },
+    "provenance": {
+      "additionalProperties": true,
+      "title": "Provenance",
+      "type": "object"
+    },
+    "raw_labels": {
+      "additionalProperties": true,
+      "title": "Raw Labels",
+      "type": "object"
+    },
+    "review_note": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Review Note"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "scoring_policy": {
+      "title": "Scoring Policy",
+      "type": "string"
+    },
+    "section_titles": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Section Titles",
+      "type": "array"
+    },
+    "sections": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Sections",
+      "type": "array"
+    },
+    "source_ids": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Source Ids",
+      "type": "array"
+    },
+    "source_labels_note": {
+      "title": "Source Labels Note",
+      "type": "string"
+    },
+    "tasks": {
+      "items": {
+        "$ref": "#/$defs/CaseTask"
+      },
+      "minItems": 1,
+      "title": "Tasks",
+      "type": "array"
+    },
+    "title": {
+      "pattern": "^ЭКГ № \\d{3}$",
+      "title": "Title",
+      "type": "string"
+    },
+    "unmapped_raw_labels": {
+      "default": [],
+      "items": {},
+      "title": "Unmapped Raw Labels",
+      "type": "array"
+    },
+    "verification_status": {
+      "title": "Verification Status",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schema_version",
+    "case_id",
+    "ecg_id",
+    "title",
+    "display_number",
+    "dataset_id",
+    "dataset_version",
+    "difficulty",
+    "sections",
+    "normalized_diagnoses",
+    "raw_labels",
+    "tasks",
+    "criteria_ids",
+    "claim_ids",
+    "source_ids",
+    "max_score",
+    "passing_score",
+    "verification_status",
+    "expert_review_status",
+    "disclaimer",
+    "limitations",
+    "clinical_context",
+    "patient_context",
+    "provenance",
+    "ecg_summary",
+    "scoring_policy",
+    "source_labels_note",
+    "protocol"
+  ],
+  "title": "CaseDoc",
+  "type": "object"
+}

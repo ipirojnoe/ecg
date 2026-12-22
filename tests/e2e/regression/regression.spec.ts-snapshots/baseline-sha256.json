@@ -1,0 +1,10 @@
+{
+  "baselines": {
+    "regression.spec.ts-snapshots/dashboard-desktop-linux.png": "bdc457dec5f6aa329f46e58ff82d4ecc53eab07527d245859289605de1f82874",
+    "regression.spec.ts-snapshots/dashboard-mobile-linux.png": "2b672baa578fa0dcced97eac0f02d93f598c192c08cebffd0f793c7ed776441a",
+    "regression.spec.ts-snapshots/reference-card-dx020-linux.png": "a3f758fed61adb4b7a096b42f3350eaeb2a5b0b0f6f5330140c344333c54bee7",
+    "regression.spec.ts-snapshots/workbench-12lead-linux.png": "0673e207516df444d3de3a75d025d785775113cf166f658b19821f872fe51b50"
+  },
+  "note": "Pinned visual regression baseline hashes; update deliberately with reviewed diff and update this file in the same change.",
+  "schema_version": "1.0.0"
+}

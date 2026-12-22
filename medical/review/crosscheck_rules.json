@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Автоматическая сверка ключей ответов с независимыми измерениями (не экспертная проверка)",
+  "policy": "A rule takes its threshold from medical/criteria/criteria.json (traceable to claims). A correct answer is flagged only when at least two independent measurers place the value beyond the threshold by more than the guard band; a single measurer gives a note. The guard band must exceed the 95th percentile of the disagreement between measurers measured by the script itself, otherwise the rule is reported as disabled. Flags never change an answer key: they send the case to the expert queue.",
+  "parameters": {
+    "heart_rate": { "unit": "bpm", "guard": 5 },
+    "pr_interval": { "unit": "ms", "guard": 20 },
+    "qrs_duration": { "unit": "ms", "guard": 10 },
+    "qtc": { "unit": "ms", "guard": 20 },
+    "qrs_axis": { "unit": "degrees", "guard": 15 },
+    "qrs_amplitude_limb": { "unit": "mV", "guard": 0.2 },
+    "qrs_amplitude_precordial": { "unit": "mV", "guard": 0.2 }
+  },
+  "rules": [
+    { "criterion_id": "CRIT-SINUS-BRADY", "taxonomy_id": "DX-003", "parameter": "heart_rate" },
+    { "criterion_id": "CRIT-SINUS-TACHY", "taxonomy_id": "DX-004", "parameter": "heart_rate" },
+    { "criterion_id": "CRIT-PR-LONG", "taxonomy_id": "DX-042", "parameter": "pr_interval" },
+    { "criterion_id": "CRIT-PR-SHORT", "taxonomy_id": "DX-048", "parameter": "pr_interval" },
+    { "criterion_id": "CRIT-RBBB", "taxonomy_id": "DX-070", "parameter": "qrs_duration" },
+    { "criterion_id": "CRIT-IRBBB", "taxonomy_id": "DX-071", "parameter": "qrs_duration" },
+    { "criterion_id": "CRIT-LBBB", "taxonomy_id": "DX-074", "parameter": "qrs_duration" },
+    { "criterion_id": "CRIT-ILBBB", "taxonomy_id": "DX-075", "parameter": "qrs_duration" },
+    { "criterion_id": "CRIT-IVCD", "taxonomy_id": "DX-076", "parameter": "qrs_duration" },
+    { "criterion_id": "CRIT-QT-PROLONGED", "taxonomy_id": "DX-109", "parameter": "qtc" },
+    { "criterion_id": "CRIT-LAD", "taxonomy_id": "DX-064", "parameter": "qrs_axis" },
+    { "criterion_id": "CRIT-LAD", "taxonomy_id": "DX-072", "parameter": "qrs_axis", "note": "Left anterior fascicular block requires left axis deviation." },
+    { "criterion_id": "CRIT-RAD", "taxonomy_id": "DX-065", "parameter": "qrs_axis" },
+    { "criterion_id": "CRIT-LOW-VOLTAGE-LIMB", "taxonomy_id": "DX-067", "parameter": "qrs_amplitude_limb" },
+    { "criterion_id": "CRIT-LOW-VOLTAGE-PRECORDIAL", "taxonomy_id": "DX-068", "parameter": "qrs_amplitude_precordial" }
+  ]
+}

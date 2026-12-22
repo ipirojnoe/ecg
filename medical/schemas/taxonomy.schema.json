@@ -1,0 +1,121 @@
+{
+  "$defs": {
+    "TaxonomyItem": {
+      "additionalProperties": false,
+      "properties": {
+        "classification_source": {
+          "title": "Classification Source",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "enum": [
+            "mandatory",
+            "additional"
+          ],
+          "title": "Kind",
+          "type": "string"
+        },
+        "name_en": {
+          "title": "Name En",
+          "type": "string"
+        },
+        "name_ru": {
+          "title": "Name Ru",
+          "type": "string"
+        },
+        "section": {
+          "title": "Section",
+          "type": "string"
+        },
+        "section_title": {
+          "title": "Section Title",
+          "type": "string"
+        },
+        "subsection": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Subsection"
+        },
+        "taxonomy_number": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Taxonomy Number"
+        }
+      },
+      "required": [
+        "id",
+        "taxonomy_number",
+        "kind",
+        "section",
+        "section_title",
+        "subsection",
+        "name_ru",
+        "name_en",
+        "classification_source"
+      ],
+      "title": "TaxonomyItem",
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "additional_count": {
+      "title": "Additional Count",
+      "type": "integer"
+    },
+    "classification_note": {
+      "title": "Classification Note",
+      "type": "string"
+    },
+    "items": {
+      "items": {
+        "$ref": "#/$defs/TaxonomyItem"
+      },
+      "title": "Items",
+      "type": "array"
+    },
+    "mandatory_count": {
+      "default": 113,
+      "title": "Mandatory Count",
+      "type": "integer"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "title": {
+      "title": "Title",
+      "type": "string"
+    },
+    "toc_verification": {
+      "default": null,
+      "title": "Toc Verification"
+    }
+  },
+  "required": [
+    "schema_version",
+    "title",
+    "additional_count",
+    "classification_note",
+    "items"
+  ],
+  "title": "TaxonomyDoc",
+  "type": "object"
+}

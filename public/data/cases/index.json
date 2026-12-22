@@ -1,0 +1,6440 @@
+{
+  "case_count": 175,
+  "cases": [
+    {
+      "case_id": "case-chapman-JS00013",
+      "case_path": "cases/case-chapman-JS00013.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 1,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00013",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-042"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 001"
+    },
+    {
+      "case_id": "case-chapman-JS00072",
+      "case_path": "cases/case-chapman-JS00072.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 2,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00072",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-064"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 002"
+    },
+    {
+      "case_id": "case-chapman-JS00217",
+      "case_path": "cases/case-chapman-JS00217.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 3,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00217",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-065"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 003"
+    },
+    {
+      "case_id": "case-chapman-JS00288",
+      "case_path": "cases/case-chapman-JS00288.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 4,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS00288",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-019"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 004"
+    },
+    {
+      "case_id": "case-chapman-JS04677",
+      "case_path": "cases/case-chapman-JS04677.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 152,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS04677",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-043",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 152"
+    },
+    {
+      "case_id": "case-chapman-JS09577",
+      "case_path": "cases/case-chapman-JS09577.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 2,
+      "display_number": 153,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS09577",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-042",
+        "DX-043"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 153"
+    },
+    {
+      "case_id": "case-chapman-JS10058",
+      "case_path": "cases/case-chapman-JS10058.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 154,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10058",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-043",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U"
+      ],
+      "sections": [
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 154"
+    },
+    {
+      "case_id": "case-chapman-JS10652",
+      "case_path": "cases/case-chapman-JS10652.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 155,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10652",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-065",
+        "DX-066",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "V"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 155"
+    },
+    {
+      "case_id": "case-chapman-JS10685",
+      "case_path": "cases/case-chapman-JS10685.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 156,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10685",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-066",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 156"
+    },
+    {
+      "case_id": "case-chapman-JS10808",
+      "case_path": "cases/case-chapman-JS10808.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 157,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10808",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-009"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 157"
+    },
+    {
+      "case_id": "case-chapman-JS10809",
+      "case_path": "cases/case-chapman-JS10809.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 158,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10809",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-009"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 158"
+    },
+    {
+      "case_id": "case-chapman-JS10813",
+      "case_path": "cases/case-chapman-JS10813.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 159,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS10813",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-021",
+        "DX-053",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "III",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 159"
+    },
+    {
+      "case_id": "case-chapman-JS11514",
+      "case_path": "cases/case-chapman-JS11514.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 160,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11514",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-031"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 160"
+    },
+    {
+      "case_id": "case-chapman-JS11533",
+      "case_path": "cases/case-chapman-JS11533.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 161,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11533",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-042",
+        "DX-044",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 161"
+    },
+    {
+      "case_id": "case-chapman-JS11534",
+      "case_path": "cases/case-chapman-JS11534.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 162,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11534",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-024",
+        "DX-042",
+        "DX-044",
+        "DX-096"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 162"
+    },
+    {
+      "case_id": "case-chapman-JS11537",
+      "case_path": "cases/case-chapman-JS11537.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 163,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11537",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-008",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 163"
+    },
+    {
+      "case_id": "case-chapman-JS11551",
+      "case_path": "cases/case-chapman-JS11551.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 164,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11551",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-010",
+        "DX-012",
+        "DX-024",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 164"
+    },
+    {
+      "case_id": "case-chapman-JS11556",
+      "case_path": "cases/case-chapman-JS11556.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 165,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11556",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-009",
+        "DX-010",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 165"
+    },
+    {
+      "case_id": "case-chapman-JS11657",
+      "case_path": "cases/case-chapman-JS11657.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 166,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11657",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-003",
+        "DX-007",
+        "DX-024",
+        "DX-042",
+        "DX-070",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 166"
+    },
+    {
+      "case_id": "case-chapman-JS11811",
+      "case_path": "cases/case-chapman-JS11811.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 167,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS11811",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-007",
+        "DX-042",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 167"
+    },
+    {
+      "case_id": "case-chapman-JS12436",
+      "case_path": "cases/case-chapman-JS12436.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 168,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12436",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-024",
+        "DX-044",
+        "DX-047",
+        "DX-070"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 168"
+    },
+    {
+      "case_id": "case-chapman-JS12437",
+      "case_path": "cases/case-chapman-JS12437.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 169,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12437",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-009",
+        "DX-044"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 169"
+    },
+    {
+      "case_id": "case-chapman-JS12438",
+      "case_path": "cases/case-chapman-JS12438.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 170,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12438",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-044",
+        "DX-074",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 170"
+    },
+    {
+      "case_id": "case-chapman-JS12460",
+      "case_path": "cases/case-chapman-JS12460.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 171,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS12460",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-008",
+        "DX-012",
+        "DX-021",
+        "DX-053",
+        "DX-072",
+        "DX-106",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "III",
+        "IX",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 171"
+    },
+    {
+      "case_id": "case-chapman-JS19977",
+      "case_path": "cases/case-chapman-JS19977.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 172,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS19977",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-010",
+        "DX-023",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 172"
+    },
+    {
+      "case_id": "case-chapman-JS20119",
+      "case_path": "cases/case-chapman-JS20119.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 173,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS20119",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-010",
+        "DX-048",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 173"
+    },
+    {
+      "case_id": "case-chapman-JS20659",
+      "case_path": "cases/case-chapman-JS20659.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 174,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS20659",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-048"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 174"
+    },
+    {
+      "case_id": "case-chapman-JS21403",
+      "case_path": "cases/case-chapman-JS21403.json",
+      "dataset_id": "chapman",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 175,
+      "duration_seconds": 10.0,
+      "ecg_id": "chapman-JS21403",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-023",
+        "DX-056",
+        "DX-070"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "III",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 175"
+    },
+    {
+      "case_id": "case-ecgfrag-418c-vthr-2707s",
+      "case_path": "cases/case-ecgfrag-418c-vthr-2707s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 89,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-418c-vthr-2707s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 089"
+    },
+    {
+      "case_id": "case-ecgfrag-418c-vttpd-431s",
+      "case_path": "cases/case-ecgfrag-418c-vttpd-431s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 5,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-418c-vttpd-431s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 005"
+    },
+    {
+      "case_id": "case-ecgfrag-419c-vf-401s",
+      "case_path": "cases/case-ecgfrag-419c-vf-401s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 90,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-419c-vf-401s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 090"
+    },
+    {
+      "case_id": "case-ecgfrag-419c-vthr-29s",
+      "case_path": "cases/case-ecgfrag-419c-vthr-29s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 91,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-419c-vthr-29s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 091"
+    },
+    {
+      "case_id": "case-ecgfrag-419c-vttdp-3998s",
+      "case_path": "cases/case-ecgfrag-419c-vttdp-3998s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 92,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-419c-vttdp-3998s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 092"
+    },
+    {
+      "case_id": "case-ecgfrag-420c-vthr-1047s",
+      "case_path": "cases/case-ecgfrag-420c-vthr-1047s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 93,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-420c-vthr-1047s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 093"
+    },
+    {
+      "case_id": "case-ecgfrag-421c-vf-9639s",
+      "case_path": "cases/case-ecgfrag-421c-vf-9639s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 94,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-421c-vf-9639s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 094"
+    },
+    {
+      "case_id": "case-ecgfrag-421c-vthr-7819s",
+      "case_path": "cases/case-ecgfrag-421c-vthr-7819s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 95,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-421c-vthr-7819s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-030"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 095"
+    },
+    {
+      "case_id": "case-ecgfrag-421c-vttpd-9536s",
+      "case_path": "cases/case-ecgfrag-421c-vttpd-9536s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 6,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-421c-vttpd-9536s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 006"
+    },
+    {
+      "case_id": "case-ecgfrag-422c-vf-951s",
+      "case_path": "cases/case-ecgfrag-422c-vf-951s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 96,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-422c-vf-951s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 096"
+    },
+    {
+      "case_id": "case-ecgfrag-423c-vf-624s",
+      "case_path": "cases/case-ecgfrag-423c-vf-624s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 97,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-423c-vf-624s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 097"
+    },
+    {
+      "case_id": "case-ecgfrag-425c-vttdp-6457s",
+      "case_path": "cases/case-ecgfrag-425c-vttdp-6457s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 98,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-425c-vttdp-6457s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 098"
+    },
+    {
+      "case_id": "case-ecgfrag-427c-vttdp-7235s",
+      "case_path": "cases/case-ecgfrag-427c-vttdp-7235s.json",
+      "dataset_id": "ecg-fragment-dangerous-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 1,
+      "display_number": 99,
+      "duration_seconds": 2.884,
+      "ecg_id": "ecgfrag-427c-vttdp-7235s",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 1,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-033"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 099"
+    },
+    {
+      "case_id": "case-ludb-1",
+      "case_path": "cases/case-ludb-1.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 7,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-1",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 6628.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-064",
+        "DX-078",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 007"
+    },
+    {
+      "case_id": "case-ludb-10",
+      "case_path": "cases/case-ludb-10.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 100,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-10",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5290.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-092"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 100"
+    },
+    {
+      "case_id": "case-ludb-103",
+      "case_path": "cases/case-ludb-103.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 101,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-103",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3008.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-076",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 101"
+    },
+    {
+      "case_id": "case-ludb-104",
+      "case_path": "cases/case-ludb-104.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 2,
+      "display_number": 102,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-104",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "i",
+        "reason": "reference annotation beat",
+        "time_ms": 5198.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-037",
+        "DX-047"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 102"
+    },
+    {
+      "case_id": "case-ludb-105",
+      "case_path": "cases/case-ludb-105.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 8,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-105",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4676.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-058",
+        "DX-060",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "III",
+        "IV",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 008"
+    },
+    {
+      "case_id": "case-ludb-106",
+      "case_path": "cases/case-ludb-106.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 103,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-106",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3922.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-094",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VII",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 103"
+    },
+    {
+      "case_id": "case-ludb-108",
+      "case_path": "cases/case-ludb-108.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 104,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-108",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3340.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-010",
+        "DX-060",
+        "DX-064",
+        "DX-070",
+        "DX-072",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 104"
+    },
+    {
+      "case_id": "case-ludb-109",
+      "case_path": "cases/case-ludb-109.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 105,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-109",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3518.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-077",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 105"
+    },
+    {
+      "case_id": "case-ludb-118",
+      "case_path": "cases/case-ludb-118.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 9,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-118",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5424.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-096"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 009"
+    },
+    {
+      "case_id": "case-ludb-125",
+      "case_path": "cases/case-ludb-125.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 10,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-125",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 6426.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-027",
+        "DX-028",
+        "DX-060",
+        "DX-064",
+        "DX-071",
+        "DX-072",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 010"
+    },
+    {
+      "case_id": "case-ludb-127",
+      "case_path": "cases/case-ludb-127.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 11,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-127",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5786.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-005",
+        "DX-060",
+        "DX-078",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VII",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 011"
+    },
+    {
+      "case_id": "case-ludb-128",
+      "case_path": "cases/case-ludb-128.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 106,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-128",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 6038.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-096"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 106"
+    },
+    {
+      "case_id": "case-ludb-13",
+      "case_path": "cases/case-ludb-13.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 12,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-13",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5920.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-092"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IV",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 012"
+    },
+    {
+      "case_id": "case-ludb-140",
+      "case_path": "cases/case-ludb-140.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 107,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-140",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4286.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-005",
+        "DX-096"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 107"
+    },
+    {
+      "case_id": "case-ludb-15",
+      "case_path": "cases/case-ludb-15.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 108,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-15",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5478.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-060",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IV",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 108"
+    },
+    {
+      "case_id": "case-ludb-17",
+      "case_path": "cases/case-ludb-17.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 13,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-17",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4968.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-078",
+        "DX-079",
+        "DX-080"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 013"
+    },
+    {
+      "case_id": "case-ludb-175",
+      "case_path": "cases/case-ludb-175.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 14,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-175",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5130.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-008"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 014"
+    },
+    {
+      "case_id": "case-ludb-180",
+      "case_path": "cases/case-ludb-180.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 109,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-180",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4544.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-065",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 109"
+    },
+    {
+      "case_id": "case-ludb-184",
+      "case_path": "cases/case-ludb-184.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 15,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-184",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4432.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-005"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 015"
+    },
+    {
+      "case_id": "case-ludb-19",
+      "case_path": "cases/case-ludb-19.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 110,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-19",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5782.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 110"
+    },
+    {
+      "case_id": "case-ludb-20",
+      "case_path": "cases/case-ludb-20.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 111,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-20",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5578.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-060",
+        "DX-078",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IV",
+        "IX",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 111"
+    },
+    {
+      "case_id": "case-ludb-21",
+      "case_path": "cases/case-ludb-21.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 16,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-21",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4426.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-072",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 016"
+    },
+    {
+      "case_id": "case-ludb-22",
+      "case_path": "cases/case-ludb-22.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 17,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-22",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4028.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-010",
+        "DX-060",
+        "DX-071",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 017"
+    },
+    {
+      "case_id": "case-ludb-23",
+      "case_path": "cases/case-ludb-23.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 18,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-23",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5492.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-070"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 018"
+    },
+    {
+      "case_id": "case-ludb-24",
+      "case_path": "cases/case-ludb-24.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 19,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-24",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 6046.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-074",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 019"
+    },
+    {
+      "case_id": "case-ludb-26",
+      "case_path": "cases/case-ludb-26.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 112,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-26",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5566.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-064",
+        "DX-072",
+        "DX-082",
+        "DX-084",
+        "DX-090"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 112"
+    },
+    {
+      "case_id": "case-ludb-34",
+      "case_path": "cases/case-ludb-34.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 20,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-34",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5516.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-047"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 020"
+    },
+    {
+      "case_id": "case-ludb-35",
+      "case_path": "cases/case-ludb-35.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 21,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-35",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 2430.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-079"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 021"
+    },
+    {
+      "case_id": "case-ludb-38",
+      "case_path": "cases/case-ludb-38.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 22,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-38",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3060.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-026",
+        "DX-058",
+        "DX-064",
+        "DX-078",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения сегмента ST, зубцов T и U",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "III",
+        "IX",
+        "V",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 022"
+    },
+    {
+      "case_id": "case-ludb-44",
+      "case_path": "cases/case-ludb-44.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 23,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-44",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5008.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-074",
+        "DX-082",
+        "DX-084"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 023"
+    },
+    {
+      "case_id": "case-ludb-45",
+      "case_path": "cases/case-ludb-45.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 2,
+      "display_number": 24,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-45",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5088.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-026",
+        "DX-034",
+        "DX-036"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 024"
+    },
+    {
+      "case_id": "case-ludb-51",
+      "case_path": "cases/case-ludb-51.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 113,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-51",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5914.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-079"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 113"
+    },
+    {
+      "case_id": "case-ludb-52",
+      "case_path": "cases/case-ludb-52.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 114,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-52",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4668.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 114"
+    },
+    {
+      "case_id": "case-ludb-54",
+      "case_path": "cases/case-ludb-54.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 115,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-54",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5574.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-003",
+        "DX-060",
+        "DX-064",
+        "DX-075",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 115"
+    },
+    {
+      "case_id": "case-ludb-55",
+      "case_path": "cases/case-ludb-55.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 116,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-55",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5620.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-059",
+        "DX-064",
+        "DX-072",
+        "DX-078",
+        "DX-081",
+        "DX-082",
+        "DX-083",
+        "DX-084",
+        "DX-089",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Изменения сегмента ST, зубцов T и U",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "IX",
+        "V",
+        "VI",
+        "VII",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 116"
+    },
+    {
+      "case_id": "case-ludb-57",
+      "case_path": "cases/case-ludb-57.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 117,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-57",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3896.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-060",
+        "DX-065",
+        "DX-078",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VII",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 117"
+    },
+    {
+      "case_id": "case-ludb-63",
+      "case_path": "cases/case-ludb-63.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 118,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-63",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4646.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-002"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 118"
+    },
+    {
+      "case_id": "case-ludb-7",
+      "case_path": "cases/case-ludb-7.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 25,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-7",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5712.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-059",
+        "DX-060",
+        "DX-078",
+        "DX-081",
+        "DX-083",
+        "DX-089"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VII",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 025"
+    },
+    {
+      "case_id": "case-ludb-70",
+      "case_path": "cases/case-ludb-70.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 119,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-70",
+      "expert_review_status": "disputed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3414.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-060",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения зубца P",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 119"
+    },
+    {
+      "case_id": "case-ludb-72",
+      "case_path": "cases/case-ludb-72.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 26,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-72",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5666.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-037",
+        "DX-060",
+        "DX-071",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения зубца P",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 026"
+    },
+    {
+      "case_id": "case-ludb-83",
+      "case_path": "cases/case-ludb-83.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 27,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-83",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 4338.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-027",
+        "DX-028",
+        "DX-064",
+        "DX-072",
+        "DX-074",
+        "DX-082",
+        "DX-084",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 027"
+    },
+    {
+      "case_id": "case-ludb-90",
+      "case_path": "cases/case-ludb-90.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 1,
+      "display_number": 28,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-90",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 5456.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-036",
+        "DX-047"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 028"
+    },
+    {
+      "case_id": "case-ludb-99",
+      "case_path": "cases/case-ludb-99.json",
+      "dataset_id": "ludb",
+      "dataset_version": "1.0.1",
+      "difficulty": 3,
+      "display_number": 120,
+      "duration_seconds": 10.0,
+      "ecg_id": "ludb-99",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ii",
+        "reason": "reference annotation beat",
+        "time_ms": 3484.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 12,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-002",
+        "DX-065",
+        "DX-071",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 120"
+    },
+    {
+      "case_id": "case-mitbih-108",
+      "case_path": "cases/case-mitbih-108.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 2,
+      "display_number": 121,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-108",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 943050.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 3,
+      "normalized_taxonomy_ids": [
+        "DX-024",
+        "DX-056",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 121"
+    },
+    {
+      "case_id": "case-mitbih-114",
+      "case_path": "cases/case-mitbih-114.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 2,
+      "display_number": 122,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-114",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "V5",
+        "reason": "reference RR annotation",
+        "time_ms": 1019763.889
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 3,
+      "normalized_taxonomy_ids": [
+        "DX-025",
+        "DX-056",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 122"
+    },
+    {
+      "case_id": "case-mitbih-124",
+      "case_path": "cases/case-mitbih-124.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 29,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-124",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 922426.389
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 3,
+      "normalized_taxonomy_ids": [
+        "DX-021",
+        "DX-024",
+        "DX-025",
+        "DX-031",
+        "DX-056",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 029"
+    },
+    {
+      "case_id": "case-mitbih-200",
+      "case_path": "cases/case-mitbih-200.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 2,
+      "display_number": 30,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-200",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 740527.778
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-056",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Комбинированные аритмии с участием АВ-соединения"
+      ],
+      "sections": [
+        "EXT",
+        "III"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 030"
+    },
+    {
+      "case_id": "case-mitbih-201",
+      "case_path": "cases/case-mitbih-201.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 123,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-201",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 574623.611
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 3,
+      "normalized_taxonomy_ids": [
+        "DX-021",
+        "DX-024",
+        "DX-025",
+        "DX-056",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I",
+        "III"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 123"
+    },
+    {
+      "case_id": "case-mitbih-207",
+      "case_path": "cases/case-mitbih-207.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 2,
+      "display_number": 124,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-207",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 845568.056
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 3,
+      "normalized_taxonomy_ids": [
+        "DX-031",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 124"
+    },
+    {
+      "case_id": "case-mitbih-208",
+      "case_path": "cases/case-mitbih-208.json",
+      "dataset_id": "mit-bih-arrhythmia",
+      "dataset_version": "1.0.0",
+      "difficulty": 2,
+      "display_number": 31,
+      "duration_seconds": 1805.5555555555557,
+      "ecg_id": "mitbih-208",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference RR annotation",
+        "time_ms": 1176850.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 2,
+      "normalized_taxonomy_ids": [
+        "DX-056",
+        "EXT-19"
+      ],
+      "sampling_frequency_hz": 360.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Комбинированные аритмии с участием АВ-соединения"
+      ],
+      "sections": [
+        "EXT",
+        "III"
+      ],
+      "task_types": [
+        "multi_select",
+        "numeric"
+      ],
+      "title": "ЭКГ № 031"
+    },
+    {
+      "case_id": "case-ptbxl-1075",
+      "case_path": "cases/case-ptbxl-1075.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 32,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1075",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-022",
+        "DX-071",
+        "DX-100"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 032"
+    },
+    {
+      "case_id": "case-ptbxl-11571",
+      "case_path": "cases/case-ptbxl-11571.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 33,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11571",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 033"
+    },
+    {
+      "case_id": "case-ptbxl-11602",
+      "case_path": "cases/case-ptbxl-11602.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 34,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11602",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-023"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 034"
+    },
+    {
+      "case_id": "case-ptbxl-11641",
+      "case_path": "cases/case-ptbxl-11641.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 35,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11641",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-112"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма",
+        "Прочие нарушения"
+      ],
+      "sections": [
+        "I",
+        "X"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 035"
+    },
+    {
+      "case_id": "case-ptbxl-11896",
+      "case_path": "cases/case-ptbxl-11896.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 36,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11896",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-092",
+        "DX-094"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 036"
+    },
+    {
+      "case_id": "case-ptbxl-11944",
+      "case_path": "cases/case-ptbxl-11944.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 37,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-11944",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-081"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 037"
+    },
+    {
+      "case_id": "case-ptbxl-1222",
+      "case_path": "cases/case-ptbxl-1222.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 38,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1222",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-043",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U"
+      ],
+      "sections": [
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 038"
+    },
+    {
+      "case_id": "case-ptbxl-1239",
+      "case_path": "cases/case-ptbxl-1239.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 125,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1239",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-064",
+        "DX-072",
+        "DX-081",
+        "DX-085",
+        "DX-087"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Аномалии электрической оси и амплитуды QRS",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "V",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 125"
+    },
+    {
+      "case_id": "case-ptbxl-12899",
+      "case_path": "cases/case-ptbxl-12899.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 39,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-12899",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-091",
+        "DX-101"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 039"
+    },
+    {
+      "case_id": "case-ptbxl-1346",
+      "case_path": "cases/case-ptbxl-1346.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 40,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1346",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-021",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 040"
+    },
+    {
+      "case_id": "case-ptbxl-13868",
+      "case_path": "cases/case-ptbxl-13868.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 41,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-13868",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-086"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 041"
+    },
+    {
+      "case_id": "case-ptbxl-14009",
+      "case_path": "cases/case-ptbxl-14009.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 126,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-14009",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-043"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении"
+      ],
+      "sections": [
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 126"
+    },
+    {
+      "case_id": "case-ptbxl-1470",
+      "case_path": "cases/case-ptbxl-1470.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 42,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1470",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 042"
+    },
+    {
+      "case_id": "case-ptbxl-15059",
+      "case_path": "cases/case-ptbxl-15059.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 43,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-15059",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 043"
+    },
+    {
+      "case_id": "case-ptbxl-1528",
+      "case_path": "cases/case-ptbxl-1528.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 44,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1528",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-064",
+        "DX-072",
+        "DX-113"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма",
+        "Прочие нарушения"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI",
+        "X"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 044"
+    },
+    {
+      "case_id": "case-ptbxl-15762",
+      "case_path": "cases/case-ptbxl-15762.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 45,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-15762",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-011"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 045"
+    },
+    {
+      "case_id": "case-ptbxl-160",
+      "case_path": "cases/case-ptbxl-160.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 46,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-160",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 046"
+    },
+    {
+      "case_id": "case-ptbxl-16401",
+      "case_path": "cases/case-ptbxl-16401.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 127,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-16401",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-046"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 127"
+    },
+    {
+      "case_id": "case-ptbxl-16995",
+      "case_path": "cases/case-ptbxl-16995.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 47,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-16995",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-038"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 047"
+    },
+    {
+      "case_id": "case-ptbxl-172",
+      "case_path": "cases/case-ptbxl-172.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 128,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-172",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-070",
+        "DX-072"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 128"
+    },
+    {
+      "case_id": "case-ptbxl-18093",
+      "case_path": "cases/case-ptbxl-18093.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 48,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-18093",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-110"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 048"
+    },
+    {
+      "case_id": "case-ptbxl-181",
+      "case_path": "cases/case-ptbxl-181.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 129,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-181",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q"
+      ],
+      "sections": [
+        "VIII"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 129"
+    },
+    {
+      "case_id": "case-ptbxl-1919",
+      "case_path": "cases/case-ptbxl-1919.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 49,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1919",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-018"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 049"
+    },
+    {
+      "case_id": "case-ptbxl-1959",
+      "case_path": "cases/case-ptbxl-1959.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 50,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-1959",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 050"
+    },
+    {
+      "case_id": "case-ptbxl-2047",
+      "case_path": "cases/case-ptbxl-2047.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 51,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2047",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-047",
+        "DX-091"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 051"
+    },
+    {
+      "case_id": "case-ptbxl-2069",
+      "case_path": "cases/case-ptbxl-2069.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 52,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2069",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 052"
+    },
+    {
+      "case_id": "case-ptbxl-2145",
+      "case_path": "cases/case-ptbxl-2145.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 53,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2145",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении"
+      ],
+      "sections": [
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 053"
+    },
+    {
+      "case_id": "case-ptbxl-2262",
+      "case_path": "cases/case-ptbxl-2262.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 54,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2262",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-014",
+        "DX-070",
+        "DX-072"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 054"
+    },
+    {
+      "case_id": "case-ptbxl-234",
+      "case_path": "cases/case-ptbxl-234.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 130,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-234",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-042",
+        "DX-082",
+        "DX-095"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 130"
+    },
+    {
+      "case_id": "case-ptbxl-2417",
+      "case_path": "cases/case-ptbxl-2417.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 55,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2417",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-079"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 055"
+    },
+    {
+      "case_id": "case-ptbxl-2434",
+      "case_path": "cases/case-ptbxl-2434.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 131,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2434",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-027",
+        "DX-106"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 131"
+    },
+    {
+      "case_id": "case-ptbxl-260",
+      "case_path": "cases/case-ptbxl-260.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 132,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-260",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-072",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 132"
+    },
+    {
+      "case_id": "case-ptbxl-2753",
+      "case_path": "cases/case-ptbxl-2753.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 56,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2753",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 056"
+    },
+    {
+      "case_id": "case-ptbxl-281",
+      "case_path": "cases/case-ptbxl-281.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 133,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-281",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-072",
+        "DX-081",
+        "DX-085",
+        "DX-087",
+        "DX-091"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения"
+      ],
+      "sections": [
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 133"
+    },
+    {
+      "case_id": "case-ptbxl-2833",
+      "case_path": "cases/case-ptbxl-2833.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 134,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2833",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-076",
+        "DX-078",
+        "DX-082",
+        "DX-095",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения сегмента ST, зубцов T и U",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "VI",
+        "VII",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 134"
+    },
+    {
+      "case_id": "case-ptbxl-286",
+      "case_path": "cases/case-ptbxl-286.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 135,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-286",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-074"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 135"
+    },
+    {
+      "case_id": "case-ptbxl-290",
+      "case_path": "cases/case-ptbxl-290.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 57,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-290",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-092"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 057"
+    },
+    {
+      "case_id": "case-ptbxl-2992",
+      "case_path": "cases/case-ptbxl-2992.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 58,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2992",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-100"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 058"
+    },
+    {
+      "case_id": "case-ptbxl-2993",
+      "case_path": "cases/case-ptbxl-2993.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 136,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2993",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 136"
+    },
+    {
+      "case_id": "case-ptbxl-2994",
+      "case_path": "cases/case-ptbxl-2994.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 59,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-2994",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 059"
+    },
+    {
+      "case_id": "case-ptbxl-3",
+      "case_path": "cases/case-ptbxl-3.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 60,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 060"
+    },
+    {
+      "case_id": "case-ptbxl-3076",
+      "case_path": "cases/case-ptbxl-3076.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 61,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3076",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-081",
+        "DX-085",
+        "DX-087"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 061"
+    },
+    {
+      "case_id": "case-ptbxl-32",
+      "case_path": "cases/case-ptbxl-32.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 62,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-32",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-073"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 062"
+    },
+    {
+      "case_id": "case-ptbxl-320",
+      "case_path": "cases/case-ptbxl-320.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 63,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-320",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 063"
+    },
+    {
+      "case_id": "case-ptbxl-3301",
+      "case_path": "cases/case-ptbxl-3301.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 64,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3301",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-016"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 064"
+    },
+    {
+      "case_id": "case-ptbxl-3306",
+      "case_path": "cases/case-ptbxl-3306.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 65,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3306",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-019",
+        "DX-050"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 065"
+    },
+    {
+      "case_id": "case-ptbxl-3319",
+      "case_path": "cases/case-ptbxl-3319.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 66,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3319",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-035"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 066"
+    },
+    {
+      "case_id": "case-ptbxl-3321",
+      "case_path": "cases/case-ptbxl-3321.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 67,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3321",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-078",
+        "DX-102",
+        "DX-103"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 067"
+    },
+    {
+      "case_id": "case-ptbxl-3476",
+      "case_path": "cases/case-ptbxl-3476.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 68,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3476",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-018"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 068"
+    },
+    {
+      "case_id": "case-ptbxl-348",
+      "case_path": "cases/case-ptbxl-348.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 69,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-348",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-067",
+        "DX-072"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 069"
+    },
+    {
+      "case_id": "case-ptbxl-3505",
+      "case_path": "cases/case-ptbxl-3505.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 137,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-3505",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-018",
+        "DX-019",
+        "DX-045",
+        "DX-050",
+        "DX-102"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 137"
+    },
+    {
+      "case_id": "case-ptbxl-39",
+      "case_path": "cases/case-ptbxl-39.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 138,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-39",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-106",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 138"
+    },
+    {
+      "case_id": "case-ptbxl-4054",
+      "case_path": "cases/case-ptbxl-4054.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 70,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4054",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-045"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении"
+      ],
+      "sections": [
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 070"
+    },
+    {
+      "case_id": "case-ptbxl-4110",
+      "case_path": "cases/case-ptbxl-4110.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 71,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4110",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-012"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 071"
+    },
+    {
+      "case_id": "case-ptbxl-414",
+      "case_path": "cases/case-ptbxl-414.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 139,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-414",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-100"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 139"
+    },
+    {
+      "case_id": "case-ptbxl-4438",
+      "case_path": "cases/case-ptbxl-4438.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 72,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4438",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-026"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 072"
+    },
+    {
+      "case_id": "case-ptbxl-4712",
+      "case_path": "cases/case-ptbxl-4712.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 73,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4712",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-090"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q"
+      ],
+      "sections": [
+        "VIII"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 073"
+    },
+    {
+      "case_id": "case-ptbxl-4824",
+      "case_path": "cases/case-ptbxl-4824.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 140,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4824",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q"
+      ],
+      "sections": [
+        "VIII"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 140"
+    },
+    {
+      "case_id": "case-ptbxl-4825",
+      "case_path": "cases/case-ptbxl-4825.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 141,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-4825",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 141"
+    },
+    {
+      "case_id": "case-ptbxl-49",
+      "case_path": "cases/case-ptbxl-49.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 74,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-49",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 074"
+    },
+    {
+      "case_id": "case-ptbxl-50",
+      "case_path": "cases/case-ptbxl-50.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 75,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-50",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-062",
+        "DX-076"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения зубца P",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 075"
+    },
+    {
+      "case_id": "case-ptbxl-5028",
+      "case_path": "cases/case-ptbxl-5028.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 142,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-5028",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 142"
+    },
+    {
+      "case_id": "case-ptbxl-514",
+      "case_path": "cases/case-ptbxl-514.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 143,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-514",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-089",
+        "DX-091"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 143"
+    },
+    {
+      "case_id": "case-ptbxl-5303",
+      "case_path": "cases/case-ptbxl-5303.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 144,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-5303",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 144"
+    },
+    {
+      "case_id": "case-ptbxl-532",
+      "case_path": "cases/case-ptbxl-532.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 76,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-532",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-091"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 076"
+    },
+    {
+      "case_id": "case-ptbxl-623",
+      "case_path": "cases/case-ptbxl-623.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 145,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-623",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-082",
+        "DX-086",
+        "DX-088"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q"
+      ],
+      "sections": [
+        "VIII"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 145"
+    },
+    {
+      "case_id": "case-ptbxl-6240",
+      "case_path": "cases/case-ptbxl-6240.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 146,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-6240",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-049"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 146"
+    },
+    {
+      "case_id": "case-ptbxl-6451",
+      "case_path": "cases/case-ptbxl-6451.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 77,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-6451",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-077",
+        "DX-078"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Гипертрофия и увеличение желудочков",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI",
+        "VII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 077"
+    },
+    {
+      "case_id": "case-ptbxl-6962",
+      "case_path": "cases/case-ptbxl-6962.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 147,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-6962",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-064",
+        "DX-089",
+        "DX-091",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "V",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 147"
+    },
+    {
+      "case_id": "case-ptbxl-7244",
+      "case_path": "cases/case-ptbxl-7244.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 148,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-7244",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-020",
+        "DX-093"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 148"
+    },
+    {
+      "case_id": "case-ptbxl-743",
+      "case_path": "cases/case-ptbxl-743.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 149,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-743",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-106",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 149"
+    },
+    {
+      "case_id": "case-ptbxl-8048",
+      "case_path": "cases/case-ptbxl-8048.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 78,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8048",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-046",
+        "DX-061",
+        "DX-073",
+        "DX-076",
+        "DX-082",
+        "DX-090"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения внутрижелудочкового проведения"
+      ],
+      "sections": [
+        "II",
+        "IV",
+        "VI",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 078"
+    },
+    {
+      "case_id": "case-ptbxl-8191",
+      "case_path": "cases/case-ptbxl-8191.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 150,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8191",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-083"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 150"
+    },
+    {
+      "case_id": "case-ptbxl-840",
+      "case_path": "cases/case-ptbxl-840.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 151,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-840",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-106",
+        "DX-109"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Изменения сегмента ST, зубцов T и U",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IX"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 151"
+    },
+    {
+      "case_id": "case-ptbxl-8505",
+      "case_path": "cases/case-ptbxl-8505.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 79,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8505",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-007",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 079"
+    },
+    {
+      "case_id": "case-ptbxl-8636",
+      "case_path": "cases/case-ptbxl-8636.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 80,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8636",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-082",
+        "DX-095"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 080"
+    },
+    {
+      "case_id": "case-ptbxl-8754",
+      "case_path": "cases/case-ptbxl-8754.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 1,
+      "display_number": 81,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8754",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-048",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Дополнительная образовательная программа",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I",
+        "II"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 081"
+    },
+    {
+      "case_id": "case-ptbxl-882",
+      "case_path": "cases/case-ptbxl-882.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 2,
+      "display_number": 82,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-882",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-010",
+        "DX-013",
+        "EXT-18"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Дополнительная образовательная программа",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "EXT",
+        "I"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 082"
+    },
+    {
+      "case_id": "case-ptbxl-8911",
+      "case_path": "cases/case-ptbxl-8911.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 83,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-8911",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-047",
+        "DX-053",
+        "DX-060",
+        "DX-065",
+        "DX-067",
+        "DX-073"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Комбинированные аритмии с участием АВ-соединения",
+        "Нарушения внутрижелудочкового проведения"
+      ],
+      "sections": [
+        "II",
+        "III",
+        "IV",
+        "V",
+        "VI"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 083"
+    },
+    {
+      "case_id": "case-ptbxl-9136",
+      "case_path": "cases/case-ptbxl-9136.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 84,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-9136",
+      "expert_review_status": "disputed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-017",
+        "DX-045",
+        "DX-051",
+        "DX-071"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии проведения в АВ-соединении",
+        "Нарушения внутрижелудочкового проведения",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "II",
+        "VI"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 084"
+    },
+    {
+      "case_id": "case-ptbxl-943",
+      "case_path": "cases/case-ptbxl-943.json",
+      "dataset_id": "ptb-xl",
+      "dataset_version": "1.0.3",
+      "difficulty": 3,
+      "display_number": 85,
+      "duration_seconds": 10.0,
+      "ecg_id": "ptbxl-943",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": null,
+      "has_annotations": false,
+      "has_measurements": false,
+      "n_leads": 12,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-004",
+        "DX-059",
+        "DX-060",
+        "DX-066",
+        "DX-067",
+        "DX-082"
+      ],
+      "sampling_frequency_hz": 500.0,
+      "section_titles": [
+        "Аномалии электрической оси и амплитуды QRS",
+        "Изменения зубца P",
+        "Инфаркт миокарда с зубцом Q",
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I",
+        "IV",
+        "V",
+        "VIII"
+      ],
+      "task_types": [
+        "grouped_select"
+      ],
+      "title": "ЭКГ № 085"
+    },
+    {
+      "case_id": "case-qtdb-sel100",
+      "case_path": "cases/case-qtdb-sel100.json",
+      "dataset_id": "qtdb",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 86,
+      "duration_seconds": 900.0,
+      "ecg_id": "qtdb-sel100",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference annotation beat",
+        "time_ms": 604516.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [],
+      "sections": [],
+      "task_types": [
+        "numeric"
+      ],
+      "title": "ЭКГ № 086"
+    },
+    {
+      "case_id": "case-qtdb-sel233",
+      "case_path": "cases/case-qtdb-sel233.json",
+      "dataset_id": "qtdb",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 87,
+      "duration_seconds": 900.0,
+      "ecg_id": "qtdb-sel233",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "MLII",
+        "reason": "reference annotation beat",
+        "time_ms": 612464.0
+      },
+      "has_annotations": true,
+      "has_measurements": true,
+      "n_leads": 2,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [],
+      "sections": [],
+      "task_types": [
+        "numeric"
+      ],
+      "title": "ЭКГ № 087"
+    },
+    {
+      "case_id": "case-vfdb-426",
+      "case_path": "cases/case-vfdb-426.json",
+      "dataset_id": "vfdb",
+      "dataset_version": "1.0.0",
+      "difficulty": 3,
+      "display_number": 88,
+      "duration_seconds": 2100.0,
+      "ecg_id": "vfdb-426",
+      "expert_review_status": "not_expert_reviewed",
+      "focus": {
+        "lead": "ECG",
+        "reason": "annotated VF segment",
+        "time_ms": 905902.0
+      },
+      "has_annotations": true,
+      "has_measurements": false,
+      "n_leads": 2,
+      "n_tasks": 1,
+      "normalized_taxonomy_ids": [
+        "DX-001",
+        "DX-018",
+        "DX-030",
+        "DX-032"
+      ],
+      "sampling_frequency_hz": 250.0,
+      "section_titles": [
+        "Нарушения ритма"
+      ],
+      "sections": [
+        "I"
+      ],
+      "task_types": [
+        "multi_select"
+      ],
+      "title": "ЭКГ № 088"
+    }
+  ],
+  "schema_version": "1.0.0"
+}

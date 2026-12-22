@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "algorithm_version": {
+      "title": "Algorithm Version",
+      "type": "string"
+    },
+    "constraints": {
+      "additionalProperties": {
+        "type": "boolean"
+      },
+      "title": "Constraints",
+      "type": "object"
+    },
+    "constraints_required": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Constraints Required",
+      "type": "array"
+    },
+    "coverage_percent": {
+      "title": "Coverage Percent",
+      "type": "number"
+    },
+    "diagnosis_strata": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Diagnosis Strata",
+      "type": "object"
+    },
+    "manifest_version": {
+      "title": "Manifest Version",
+      "type": "string"
+    },
+    "missing_diagnoses": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Missing Diagnoses",
+      "type": "array"
+    },
+    "rare_topics": {
+      "default": [],
+      "items": {},
+      "title": "Rare Topics",
+      "type": "array"
+    },
+    "required_min_count": {
+      "title": "Required Min Count",
+      "type": "integer"
+    },
+    "sample_count": {
+      "title": "Sample Count",
+      "type": "integer"
+    },
+    "sampling_policy": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Sampling Policy"
+    },
+    "schema_version": {
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "seed": {
+      "title": "Seed",
+      "type": "string"
+    },
+    "selected": {
+      "items": {
+        "additionalProperties": true,
+        "type": "object"
+      },
+      "title": "Selected",
+      "type": "array"
+    },
+    "total_unique_ecgs": {
+      "title": "Total Unique Ecgs",
+      "type": "integer"
+    },
+    "wide_checks": {
+      "additionalProperties": true,
+      "default": {},
+      "title": "Wide Checks",
+      "type": "object"
+    }
+  },
+  "required": [
+    "schema_version",
+    "manifest_version",
+    "algorithm_version",
+    "seed",
+    "total_unique_ecgs",
+    "sample_count",
+    "required_min_count",
+    "coverage_percent",
+    "constraints",
+    "selected"
+  ],
+  "title": "TestManifestDoc",
+  "type": "object"
+}

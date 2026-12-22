@@ -1,0 +1,306 @@
+{
+  "annotation_files": [],
+  "annotation_summary": {
+    "annotation_file": "annotations/chapman-JS11556.json",
+    "annotation_source": "none: dataset provides labels only, no beat-level annotations",
+    "available": false,
+    "beat_count": 0,
+    "beat_symbol_counts": {},
+    "beat_symbols_present": [],
+    "event_count": 0,
+    "rhythm_labels_present": []
+  },
+  "calibration": {
+    "adc_resolution": [
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "adc_zero": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "baseline": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gain_per_mv": [
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0,
+      1000.0
+    ]
+  },
+  "dataset_doi": "10.13026/wgex-er52",
+  "dataset_id": "chapman",
+  "dataset_title": "Chapman-Shaoxing-Ningbo 12-lead ECG database",
+  "dataset_url": "https://physionet.org/content/ecg-arrhythmia/1.0.0/",
+  "dataset_version": "1.0.0",
+  "duration_seconds": 10.0,
+  "ecg_id": "chapman-JS11556",
+  "expert_review_status": "not_expert_reviewed",
+  "label_suggested_taxonomy_ids": [
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-034"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-035"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-036"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-037"
+    },
+    {
+      "source": "excluded label labels.conditions=10370003 pacing rhythm",
+      "taxonomy_id": "DX-038"
+    },
+    {
+      "source": "excluded label labels.conditions=55827005 left ventricular high voltage",
+      "taxonomy_id": "DX-078"
+    }
+  ],
+  "labels": {
+    "conditions": [
+      {
+        "acronym": "APB",
+        "code": "284470004",
+        "name": "atrial premature beats"
+      },
+      {
+        "acronym": "1AVB",
+        "code": "270492004",
+        "name": "1 degree atrioventricular block"
+      },
+      {
+        "acronym": "LVHV",
+        "code": "55827005",
+        "name": "left ventricular high voltage"
+      },
+      {
+        "acronym": "ARH",
+        "code": "106068003",
+        "name": "atrial rhythm"
+      },
+      {
+        "acronym": "STC",
+        "code": "55930002",
+        "name": "s t changes"
+      },
+      {
+        "acronym": "PR",
+        "code": "10370003",
+        "name": "pacing rhythm"
+      }
+    ],
+    "snomed_codes": [
+      "284470004",
+      "270492004",
+      "55827005",
+      "106068003",
+      "55930002",
+      "10370003"
+    ]
+  },
+  "leads": [
+    "I",
+    "II",
+    "III",
+    "aVR",
+    "aVL",
+    "aVF",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6"
+  ],
+  "license": "CC-BY-4.0",
+  "license_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/LICENSE.txt",
+  "mapping_status": "normalized_with_traceable_rules",
+  "metadata": {
+    "age": "82",
+    "hx": "Unknown",
+    "patient_id": "chapman-JS11556",
+    "rx": "Unknown",
+    "sex": "Female",
+    "sx": "Unknown"
+  },
+  "n_leads": 12,
+  "n_samples": 5000,
+  "normalized_diagnoses": [
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 106068003: atrial rhythm. 'atrial rhythm': a non-sinus atrial rhythm in the dataset's diagnostic vocabulary; mapped to ectopic atrial rhythm and queued for expert confirmation.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-106068003",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Ectopic atrial rhythm",
+      "name_ru": "Эктопический предсердный ритм",
+      "source_field": "labels.conditions[].code",
+      "source_label": "106068003 atrial rhythm",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-009"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 284470004: atrial premature beats. APB atrial premature beats, as PTB-XL PAC (conduction subtype not labelled).",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-284470004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Premature atrial complexes with normal conduction",
+      "name_ru": "Предсердные экстрасистолы с нормальным проведением",
+      "source_field": "labels.conditions[].code",
+      "source_label": "284470004 atrial premature beats",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-010"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 270492004: 1 degree AV block",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-270492004",
+      "mapping_status": "source_label_mapped",
+      "name_en": "First-degree AV block",
+      "name_ru": "АВ-блокада I степени",
+      "source_field": "labels.conditions[].code",
+      "source_label": "270492004 1 degree atrioventricular block",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-042"
+    },
+    {
+      "expert_review_status": "not_expert_reviewed",
+      "limitation_note": "SNOMED CT 55930002: s t changes. 's t changes', as PTB-XL NST_.",
+      "mapping_confidence": "source_label_explicit",
+      "mapping_rule_id": "chapman-55930002",
+      "mapping_status": "source_label_mapped",
+      "name_en": "Nonspecific ST-T changes",
+      "name_ru": "Неспецифические изменения ST-T",
+      "source_field": "labels.conditions[].code",
+      "source_label": "55930002 s t changes",
+      "source_label_field": "labels.conditions",
+      "taxonomy_id": "DX-106"
+    }
+  ],
+  "original_files": [
+    {
+      "path": "WFDBRecords/12/121/JS11556.hea",
+      "sha256": "cccbd17e13c9a3e5be7c9fda6897fde3c2b48a38895acce414547ae5b2778641",
+      "size_bytes": 723,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11556.hea"
+    },
+    {
+      "path": "WFDBRecords/12/121/JS11556.mat",
+      "sha256": "f0e68f8979d7afcda8bbc87fc72a80cc1a1877250be6175034854acde18112b2",
+      "size_bytes": 120024,
+      "url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11556.mat"
+    }
+  ],
+  "original_files_fingerprint_sha256": "404a1b9466677b59a4eac4b0a3e2219e396023ab62a756077fb5410848d7cbfb",
+  "original_id": "JS11556",
+  "prepared_files_fingerprint_sha256": "d4b7b595cea29c2d0fabf9ddbc41b004f36ca58a0b4854d0ec04e9680ff381ac",
+  "prepared_signal": {
+    "file": "data/ecg/signals/chapman-JS11556.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "sha256": "993f37e1ed153d8562a338a106fd1eaaec7cb58a1c3794f1f904696632185937",
+    "size_bytes": 120000
+  },
+  "publish_permission": "allowed_by_dataset_license",
+  "sampling_frequency_hz": 500.0,
+  "schema_version": "1.0.0",
+  "segments": null,
+  "signal": {
+    "file": "signals/chapman-JS11556.bin",
+    "format": "int16_le",
+    "layout": "sample_major_interleaved",
+    "n_leads": 12,
+    "n_samples": 5000,
+    "raw_adc": true,
+    "scale_formula": "mV = (raw_adc - baseline) / gain_per_mv"
+  },
+  "source_format": "16+24",
+  "source_header_comments": [
+    "Age: 82",
+    "Sex: Female",
+    "Dx: 284470004,270492004,55827005,106068003,55930002,10370003",
+    "Rx: Unknown",
+    "Hx: Unknown",
+    "Sx: Unknown"
+  ],
+  "source_record_path": "WFDBRecords/12/121/JS11556",
+  "source_url": "https://physionet.org/files/ecg-arrhythmia/1.0.0/WFDBRecords/12/121/JS11556.hea",
+  "transforms": [
+    "decoded WFDB format 16 into int16 raw ADC values with wfdb",
+    "preserved lead order, sample order, polarity and raw ADC scaling",
+    "no resampling, no filtering, no interpolation, no synthetic leads"
+  ],
+  "units": [
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV",
+    "mV"
+  ],
+  "unmapped_raw_labels": [
+    {
+      "field": "labels.conditions",
+      "label": "10370003 pacing rhythm"
+    },
+    {
+      "field": "labels.conditions",
+      "label": "55827005 left ventricular high voltage"
+    }
+  ],
+  "verification_status": "source_verified"
+}

@@ -1,0 +1,11 @@
+/* The opened ECG needs the whole width, so the row becomes a column. */
+.example.example {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-4);
+}
+
+.example.example > :first-child {
+  flex: none;
+}
