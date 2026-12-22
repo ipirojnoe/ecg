@@ -58,13 +58,15 @@ jobs:
           npm test
           npm run test:e2e
 
+      - name: Configure GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
       - name: Production build
         run: npm run build
         env:
-          VITE_BASE_PATH: /${{ github.event.repository.name }}/
-
-      - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+          # Empty base_path on a custom domain, "/<repository>" on github.io.
+          VITE_BASE_PATH: ${{ steps.pages.outputs.base_path }}/
 
       - name: Upload production build as Pages artifact
         uses: actions/upload-pages-artifact@v3
