@@ -38,23 +38,17 @@ jobs:
         run: |
           python -m venv .venv
           .venv/bin/pip install --upgrade pip
-          .venv/bin/pip install -r requirements-dev.txt
+          .venv/bin/pip install -r requirements.txt
           npm ci
           google-chrome --version || true
 
-      - name: Cache verified source and dataset caches
-        uses: actions/cache@v4
-        with:
-          path: .cache
-          key: ecg-cache-${{ hashFiles('medical/datasets/download_manifest.json', 'medical/sources/sources.json', 'medical/datasets/selection.json') }}
-
-      - name: Rebuild medical artifacts from locked sources/datasets
+      # The committed data is published as is. Rebuilding it needs the local .cache (full source documents and raw
+      # recordings, not redistributed), so build_all.py and test:python are run locally when the data changes.
+      - name: Validate committed medical data
         run: |
-          .venv/bin/python scripts/medical/build_all.py
-          .venv/bin/python scripts/medical/validate_all.py
-
-      - name: Rebuilt artifacts equal the committed ones
-        run: git diff --exit-code -- medical public/data tests/reference tests/fixtures
+          for check in validate_schemas validate_cases validate_knowledge validate_curriculum validate_licenses detect_duplicates check_coverage; do
+            .venv/bin/python "scripts/medical/$check.py"
+          done
 
       - name: Lint, types and tests before any deployment
         run: |
@@ -62,13 +56,12 @@ jobs:
           npm run lint
           npm run typecheck
           npm test
-          npm run test:python
           npm run test:e2e
 
       - name: Production build
         run: npm run build
         env:
-          VITE_BASE_PATH: /medical_ecg/
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
